@@ -99,6 +99,10 @@
   "description": "Repo for counting stars and contributing. Press F to pay respect to glorious developers.",
   "language": null
  },
+ "AFK-surf/xnulinux": {
+  "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+  "language": "C"
+ },
  "AFNetworking/AFNetworking": {
   "description": "A delightful networking framework for iOS, macOS, watchOS, and tvOS.",
   "language": "Objective-C"
@@ -731,6 +735,10 @@
   "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
   "language": "TypeScript"
  },
+ "EL4CTEO/fast-anything": {
+  "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+  "language": "Rust"
+ },
  "Ebony-Vinyl/dsh-our-free-model": {
   "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
   "language": "JavaScript"
@@ -1113,7 +1121,7 @@
  },
  "HarnessMD/munder-difflin": {
   "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
-  "language": "TypeScript"
+  "language": "JavaScript"
  },
  "HeartMuLa/heartlib": {
   "description": "HeartMuLa Official Repo: The Most Powerful Open-Source Music Generation Model of 2026",
@@ -1254,6 +1262,10 @@
  "Jeffallan/claude-skills": {
   "description": "67 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
   "language": "Python"
+ },
+ "JenkinWoo/sheeridVerify": {
+  "description": "",
+  "language": "JavaScript"
  },
  "JerryZLiu/Dayflow": {
   "description": "The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first.",
@@ -1646,6 +1658,10 @@
  "NVIDIA/OpenShell": {
   "description": "OpenShell is the safe, private runtime for autonomous AI agents.",
   "language": "Rust"
+ },
+ "NVIDIA/SkillEvaluator": {
+  "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+  "language": "Python"
  },
  "NVIDIA/SkillSpector": {
   "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
@@ -2058,6 +2074,10 @@
  "RightNow-AI/openfang": {
   "description": "Open-source Agent Operating System",
   "language": "Rust"
+ },
+ "RikkaApps/Shizuku": {
+  "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
+  "language": "Kotlin"
  },
  "Robbyant/lingbot-map": {
   "description": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
@@ -4057,7 +4077,7 @@
  },
  "davebcn87/pi-autoresearch": {
   "description": "Autonomous experiment loop extension for pi",
-  "language": "TypeScript"
+  "language": "JavaScript"
  },
  "davidondrej/skills": {
   "description": "access to david ondrej's personal agent skills",
@@ -5783,6 +5803,10 @@
   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "language": "Python"
  },
+ "kalil0321/reverse-api-engineer": {
+  "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+  "language": "Python"
+ },
  "kangarooking/cangjie-skill": {
   "description": "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）",
   "language": "Python"
@@ -6684,7 +6708,7 @@
   "language": "Python"
  },
  "mjmirza/app-store-compliance": {
-  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
   "language": "Shell"
  },
  "mksglu/context-mode": {
@@ -6841,6 +6865,10 @@
  },
  "n8n-io/n8n": {
   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+  "language": "TypeScript"
+ },
+ "n8n-io/nod": {
+  "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
   "language": "TypeScript"
  },
  "nab138/iloader": {
@@ -7140,11 +7168,11 @@
   "language": "Python"
  },
  "ohmyzsh/ohmyzsh": {
-  "description": "🙃   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+  "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
   "language": "Shell"
  },
  "ollama/ollama": {
-  "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+  "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
   "language": "Go"
  },
  "omacom/omarchy": {
@@ -8192,7 +8220,7 @@
   "language": "TypeScript"
  },
  "shy3130/tick-stock-panel": {
-  "description": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台  | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 ",
+  "description": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
   "language": "Python"
  },
  "sickcodes/Docker-OSX": {
