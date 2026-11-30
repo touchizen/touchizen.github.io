@@ -891,6 +891,10 @@
   "description": "中国软件著作权申请材料 生成器 Skills，本 Skills 通过阅读本地项目，自动生成全套 .docx 软著申请材料，全开源，无须再付费购买任何软著申请服务",
   "language": "Python"
  },
+ "Folkbench/folkbench": {
+  "description": "AI API 中转站推荐与评测：中转站排行榜、中转站检测、Claude / GPT / Gemini 中转站对比 · AI API relay rankings · Folkbench Switch for Claude Code, Codex & Gemini CLI",
+  "language": "TypeScript"
+ },
  "ForeactLabs/OpenExecutive": {
   "description": "AI-powered virtual executive team — a single coherent executive persona backed by 8 specialist agents (FastAPI + Next.js).",
   "language": "Python"
@@ -1128,6 +1132,10 @@
   "language": "Python"
  },
  "HenryNdubuaku/cognition-compendium": {
+  "description": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
+  "language": "Cuda"
+ },
+ "HenryNdubuaku/intelligent-systems-compendium": {
   "description": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
   "language": "Cuda"
  },
@@ -1560,7 +1568,7 @@
   "language": "Python"
  },
  "MemeCalculate/moyin-creator": {
-  "description": "AI 影视生产级工具 | 支持 Seedance 2.0 | 剧本到成片全流程批量化 | AI-powered film production tool with Seedance 2.0 support",
+  "description": "AI 影视生产级工具 | 支持 Seedance 2.5| 剧本到成片全流程批量化 | AI-powered film production tool with Seedance 2.5 support",
   "language": "TypeScript"
  },
  "MengTo/Skills": {
@@ -1868,7 +1876,7 @@
   "language": "JavaScript"
  },
  "Osmantic/ODS": {
-  "description": "ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch. Turn your PC, Mac, or Linux box into a private AI server.",
+  "description": "ODS V3: Turn your PC, Mac, or Linux box into a private AI server.",
   "language": "Python"
  },
  "OthmanAdi/planning-with-files": {
@@ -2771,6 +2779,10 @@
   "description": "OpenShell is the safe, private runtime for autonomous AI agents.",
   "language": "Rust"
  },
+ "aicodeking/leanrea": {
+  "description": "One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP. Benchmarked: 38% faster, 35% cheaper.",
+  "language": "Python"
+ },
  "aidenybai/react-grab": {
   "description": "Copy any UI element for your agent",
   "language": "TypeScript"
@@ -3408,7 +3420,7 @@
   "language": "Java"
  },
  "beenuar/AiSOC": {
-  "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
+  "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
   "language": "Python"
  },
  "bellard/mquickjs": {
@@ -3552,7 +3564,7 @@
   "language": "Python"
  },
  "browser-use/browser-use": {
-  "description": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
+  "description": "Browser Use: open source browser agent infrastructure",
   "language": "Python"
  },
  "browser-use/jev-ultrafast": {
@@ -3616,7 +3628,7 @@
   "language": "Python"
  },
  "caamer20/Telegram-Drive": {
-  "description": "Turn your Telegram account into an unlimited, secure cloud storage drive. an Open-source desktop app built with Tauri, Rust, and React.",
+  "description": "Turn your Telegram account into an unlimited, secure cloud storage drive. An Open-source desktop app built with Tauri, Rust, and React.",
   "language": "Rust"
  },
  "cacggghp/vk-turn-proxy": {
@@ -3898,6 +3910,10 @@
  "composio-community/open-claude-cowork": {
   "description": "Open Source version of Claude Cowork with 500+ SaaS app integrations",
   "language": "JavaScript"
+ },
+ "concord-net/FlClash": {
+  "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
+  "language": "Dart"
  },
  "conorbronsdon/avoid-ai-writing": {
   "description": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
@@ -5277,7 +5293,7 @@
  },
  "hicccc77/WeFlow": {
   "description": "WeFlow - 一个本地的微信聊天记录导出和年度报告应用",
-  "language": null
+  "language": "TypeScript"
  },
  "hieunc229/mailflare": {
   "description": "Email for professionals and teams",
@@ -5334,6 +5350,10 @@
  "htdt/godogen": {
   "description": "Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well",
   "language": "Python"
+ },
+ "htrftygbyun/ftgu": {
+  "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
+  "language": "JavaScript"
  },
  "httpie/cli": {
   "description": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
@@ -6681,7 +6701,7 @@
  },
  "miqdadbadjuber/anti-slop": {
   "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
-  "language": "JavaScript"
+  "language": "Python"
  },
  "mistralai/mistral-vibe": {
   "description": "Minimal CLI coding agent by Mistral",
@@ -7178,6 +7198,10 @@
  "omacom/omarchy": {
   "description": "Beautiful, Modern & Opinionated Linux",
   "language": "Shell"
+ },
+ "ombharatiya/ai-system-design-guide": {
+  "description": "AI system design guide for engineers building production AI systems and evals.",
+  "language": null
  },
  "omdsh-dev/DSH-better-sidebar": {
   "description": "开放的侧边栏底座，支持三方拓展注册新侧边栏页面。内置文件渲染编辑/终端/侧边对话/Git/子代理页面 ｜ Open sidebar foundation, supports third-party extensions to register new sidebar pages. Built-in file rendering/editing, terminal, side chat, Git, and sub-agent pages.",
@@ -8124,7 +8148,7 @@
   "language": "Python"
  },
  "serhii-londar/open-source-mac-os-apps": {
-  "description": "🚀 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps",
+  "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
   "language": null
  },
  "serverless/serverless": {
@@ -9045,7 +9069,7 @@
  },
  "usememos/memos": {
   "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-  "language": "Go"
+  "language": "TypeScript"
  },
  "usestrix/strix": {
   "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
@@ -9312,7 +9336,7 @@
   "language": "Python"
  },
  "wdcpclover/ai4paper": {
-  "description": "Zotero AI 插件(Zotero AI plugin):PDF 全文翻译(双语对照,尽量保持排版)· 划词翻译 · 文库知识库问答 · AI 精读 · 列表直显期刊分区 / 影响因子 · 2.4 亿文献检索一键入库 · 适配 Zotero 7–10 · 免安装网页版 app.ai4paper.pro",
+  "description": "Zotero AI 插件 | Zotero PDF 全文对照翻译 · 期刊分区显示 · AI 精读与综述写作 (Zotero 7–10)",
   "language": "HTML"
  },
  "weave-os/router": {
@@ -9416,7 +9440,7 @@
   "language": "JavaScript"
  },
  "xiaoyang111222/cn-math-taxonomy": {
-  "description": "中小学 11 学科知识图谱数据集（JSON）：4,231 知识点、6,700 条先修关系、17,092 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
+  "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
   "language": "Python"
  },
  "xindoo/agentic-design-patterns": {
