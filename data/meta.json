@@ -344,7 +344,7 @@
   "language": "Python"
  },
  "Arekejoker/qwen21-nsfw-pose-skill": {
-  "description": "Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词配方 + NSFW LoRA + 136 姿势 VNCCS 人偶控制；适用 Claude Code / Codex / Cursor / OpenClaw",
+  "description": "Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词配方 + NSFW LoRA + 136 个 VNCCS 3D 姿势 + 1,439 张在线姿势参考图（288 组多角度，按需下载）",
   "language": "Python"
  },
  "Arthur-Ficial/apfel": {
@@ -526,6 +526,10 @@
  "CloakHQ/CloakBrowser": {
   "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
   "language": "Python"
+ },
+ "CloudAI-X/threejs-skills": {
+  "description": "",
+  "language": null
  },
  "Cocoon-AI/architecture-diagram-generator": {
   "description": "Generate beautiful dark-themed system architecture diagrams as standalone HTML/SVG files. Works as a Claude AI skill.    ",
@@ -1484,7 +1488,7 @@
   "language": null
  },
  "LibreChat-AI/LibreChat": {
-  "description": "Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active",
+  "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
   "language": "TypeScript"
  },
  "Light-City/CPlusPlusThings": {
@@ -1975,6 +1979,10 @@
   "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
   "language": "Rust"
  },
+ "ProjectLeonida/mandy": {
+  "description": "A port interface for running Xbox games on PC",
+  "language": "Python"
+ },
  "PurpleDoubleD/locally-uncensored": {
   "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
   "language": "TypeScript"
@@ -2026,6 +2034,10 @@
  "QuipNetwork/xquad": {
   "description": "A hardware-agnostic SDK for optimization problems: define a problem once, then lower it to any quantum or classical solver",
   "language": "Python"
+ },
+ "QuixiAI/nvdriver": {
+  "description": "",
+  "language": "Rust"
  },
  "QwenLM/Qwen3-ASR": {
   "description": "Qwen3-ASR is an open-source series of ASR models developed by the Qwen team at Alibaba Cloud, supporting stable multilingual speech/music/song recognition, language detection and timestamp prediction.",
@@ -2110,6 +2122,14 @@
  "RyanCodrai/turbovec": {
   "description": "A vector index built on TurboQuant, written in Rust with Python bindings",
   "language": "Rust"
+ },
+ "Ryze-AI-Adgent/marketing-engineering-skills": {
+  "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
+  "language": null
+ },
+ "Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
+  "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+  "language": "Shell"
  },
  "Ryze-AI-Adgent/open-seo-mcp-skills": {
   "description": "Free SEO MCP server + open-source SEO and GEO skills for Claude: keyword research, rank tracking, audits, backlinks, AI visibility on your real GSC/GA4/ads data. claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
@@ -2527,6 +2547,10 @@
   "description": "🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.",
   "language": "C++"
  },
+ "WhiteTowerAI/ohmygame": {
+  "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
+  "language": "TypeScript"
+ },
  "Windy3f3f3f3f/how-claude-code-works": {
   "description": "Deep dive into Claude Code internals — architecture, agent loop, context engineering, and more. / 深入解析 Claude Code 源码：架构、Agent 循环、上下文工程、工具系统等",
   "language": null
@@ -2870,6 +2894,10 @@
  "alebcay/awesome-shell": {
   "description": "A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.",
   "language": null
+ },
+ "alesha-pro/llm.asm": {
+  "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+  "language": "Assembly"
  },
  "alex/what-happens-when": {
   "description": "An attempt to answer the age old interview question \"What happens when you type google.com into your browser and press enter?\"",
@@ -3243,6 +3271,10 @@
   "description": "Learn System Design concepts and prepare for interviews using free resources.",
   "language": "Java"
  },
+ "asnfdjknakjanfj/fase": {
+  "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
+  "language": "JavaScript"
+ },
  "astaxie/build-web-application-with-golang": {
   "description": "A golang ebook intro how to build a web with golang",
   "language": "Go"
@@ -3588,7 +3620,7 @@
   "language": "Lua"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
-  "description": "🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP.",
+  "description": "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的可复现实证研究，支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
   "language": "Stata"
  },
  "builderz-labs/mission-control": {
@@ -3688,7 +3720,7 @@
   "language": "Rust"
  },
  "cathrynlavery/diagram-design": {
-  "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+  "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "language": "HTML"
  },
  "ccch1mneyyy/dsh-Go": {
@@ -3764,7 +3796,7 @@
   "language": "Ruby"
  },
  "cheaper-inference/OmniRoute": {
-  "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
+  "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
   "language": "TypeScript"
  },
  "chen08209/FlClash": {
@@ -4097,7 +4129,7 @@
  },
  "davebcn87/pi-autoresearch": {
   "description": "Autonomous experiment loop extension for pi",
-  "language": "JavaScript"
+  "language": "TypeScript"
  },
  "davidondrej/skills": {
   "description": "access to david ondrej's personal agent skills",
@@ -4222,6 +4254,10 @@
  "dgtlmoon/changedetection.io": {
   "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
   "language": "Python"
+ },
+ "dickwu/apple-design-skill": {
+  "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+  "language": "JavaScript"
  },
  "didilili/ai-agents-from-zero": {
   "description": " 🚀 2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径  + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 · 企业级部署与微调 · 从0到企业级落地 + 从学习到上线项目 + 面试准备一体化 ",
@@ -4500,7 +4536,7 @@
   "language": "C"
  },
  "erkamyaman/rust-anything": {
-  "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+  "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "language": "Rust"
  },
  "ersinkoc/phonebox": {
@@ -5188,7 +5224,7 @@
   "language": "Go"
  },
  "guokaigdg/animal-island-ui": {
-  "description": "A Kawaii React UI component library  一个可爱的 React UI  组件库",
+  "description": "A Kawaii React UI component library | Vibe-coding friendly 一个可爱的 React UI 组件库 | vibecoding 友好",
   "language": "TypeScript"
  },
  "h4ckf0r0day/obscura": {
@@ -5224,7 +5260,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
+  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
@@ -5844,7 +5880,7 @@
   "language": "Python"
  },
  "kajisho5/ffmpeg-skill": {
-  "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+  "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "language": "Python"
  },
  "kalil0321/reverse-api-engineer": {
@@ -6785,7 +6821,7 @@
  },
  "modelflare-ai/AnyModelBot": {
   "description": "🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember you, work in the background, run commands and use your computer. Pay per use.",
-  "language": "Python"
+  "language": "TypeScript"
  },
  "modem-dev/hunk": {
   "description": "Review-first terminal diff viewer for agentic coders",
@@ -6892,7 +6928,7 @@
   "language": "Go"
  },
  "mvanhorn/last30days-skill": {
-  "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+  "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
   "language": "Python"
  },
  "mvschwarz/openrig": {
@@ -7021,6 +7057,10 @@
  },
  "nexu-io/open-design": {
   "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+  "language": "TypeScript"
+ },
+ "nexu-io/opengame": {
+  "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
   "language": "TypeScript"
  },
  "nexu-io/openmotion": {
@@ -7745,6 +7785,10 @@
  },
  "punkpeye/awesome-mcp-servers": {
   "description": "A collection of MCP servers.",
+  "language": null
+ },
+ "punkpeye/awesome-remote-mcp-servers": {
+  "description": "A collection of remote MCP servers.",
   "language": null
  },
  "puppeteer/puppeteer": {
@@ -8824,7 +8868,7 @@
   "language": "Rust"
  },
  "tonhowtf/omniget": {
-  "description": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a downloader for video, music and the courses you bought. Everything stays on your machine. Windows, macOS, Linux.",
+  "description": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a free, open source downloader for video, music, torrents and the courses you bought. Everything stays on your machine. Windows, macOS, Linux.",
   "language": "Rust"
  },
  "tonsky/FiraCode": {
@@ -9613,7 +9657,7 @@
  },
  "yuaotian/antigravity-proxy": {
   "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
-  "language": "C++"
+  "language": "JavaScript"
  },
  "yuaotian/go-cursor-help": {
   "description": "解决Cursor在免费订阅期间出现以下提示的问题:  Your request has been blocked as our system has detected suspicious activity / You've reached your trial request limit.  /  Too many free trial accounts used on this machine.",
@@ -9705,7 +9749,7 @@
  },
  "zenbu-labs/terminal-browser": {
   "description": "A real browser inside your terminal",
-  "language": "TypeScript"
+  "language": "Rust"
  },
  "zenc-lang/zenc": {
   "description": "Write like a high-level language, run like C.",
