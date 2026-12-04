@@ -33,7 +33,7 @@
  },
  "1c7/chinese-independent-developer": {
   "description": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
-  "language": null
+  "language": "Python"
  },
  "1jehuang/jcode": {
   "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
@@ -196,7 +196,7 @@
   "language": "TypeScript"
  },
  "AhmadHassan-BTed/Jantt": {
-  "description": "Create interactive Gantt charts with AI : no code required, free forever. Built-in BYOK AI Copilot (10 providers + Ollama), free cloud rooms, working-calendar CPM, 6 views, React/Vue/Svelte/Python/MCP.",
+  "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vue, Svelte, Python, and MCP.",
   "language": "TypeScript"
  },
  "AhmadHassan-BTed/Ledgerify": {
@@ -344,7 +344,7 @@
   "language": "Python"
  },
  "Arekejoker/qwen21-nsfw-pose-skill": {
-  "description": "Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词配方 + NSFW LoRA + 136 个 VNCCS 3D 姿势 + 1,439 张在线姿势参考图（288 组多角度，按需下载）",
+  "description": "Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词 + NSFW LoRA + 136 个 VNCCS 3D 姿势 + 288 组在线姿势参考 + 12 库角色参考（5,703 条，按需下载）",
   "language": "Python"
  },
  "Arthur-Ficial/apfel": {
@@ -2091,6 +2091,10 @@
   "description": "",
   "language": "Python"
  },
+ "Reukix/Reloc": {
+  "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+  "language": "Swift"
+ },
  "Revivedx/SavageWindRecomp": {
   "description": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
   "language": "C"
@@ -2204,7 +2208,7 @@
   "language": "Python"
  },
  "Significant-Gravitas/AutoGPT": {
-  "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+  "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
   "language": "Python"
  },
  "SillyTavern/SillyTavern": {
@@ -2580,7 +2584,7 @@
   "language": "TypeScript"
  },
  "XinaTian/MROffice": {
-  "description": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+  "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
   "language": "TypeScript"
  },
  "XingangPan/DragGAN": {
@@ -3194,6 +3198,10 @@
  "arcboxlabs/arcbox": {
   "description": "Run AI agents on real and isolated machines — own kernel, filesystem, and network — with <100ms boot. Local first, OCI compatible, pure Rust.",
   "language": "Rust"
+ },
+ "arferferferfer/asfaf": {
+  "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
+  "language": "JavaScript"
  },
  "argoproj/argo-cd": {
   "description": "Declarative Continuous Deployment for Kubernetes",
@@ -4129,7 +4137,7 @@
  },
  "davebcn87/pi-autoresearch": {
   "description": "Autonomous experiment loop extension for pi",
-  "language": "TypeScript"
+  "language": "JavaScript"
  },
  "davidondrej/skills": {
   "description": "access to david ondrej's personal agent skills",
@@ -4718,6 +4726,10 @@
  "fathah/hermes-desktop": {
   "description": "Desktop Companion for Hermes Agent",
   "language": "TypeScript"
+ },
+ "feitangyuan/onetake": {
+  "description": "Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.",
+  "language": "Python"
  },
  "fengdu78/Coursera-ML-AndrewNg-Notes": {
   "description": "吴恩达老师的机器学习课程个人笔记",
@@ -5352,7 +5364,7 @@
   "language": "TypeScript"
  },
  "hieunc229/mailflare": {
-  "description": "Email for professionals and teams",
+  "description": "Email and Workspace, open-source for Professionals and Teams",
   "language": "TypeScript"
  },
  "highlightjs/highlight.js": {
@@ -5812,7 +5824,7 @@
   "language": "Go"
  },
  "jub0t/Concat": {
-  "description": "The open-source CapCut & Edits alternative.",
+  "description": "The open-source CapCut alternative.",
   "language": "Rust"
  },
  "jub0t/concat": {
@@ -6176,7 +6188,7 @@
   "language": "TeX"
  },
  "libracoder/kiri": {
-  "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+  "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
   "language": "Rust"
  },
  "libukai/awesome-agent-skills": {
@@ -7195,6 +7207,10 @@
   "description": "Magnificent app which corrects your previous console command.",
   "language": "Python"
  },
+ "nvdriver/nvdriver": {
+  "description": "",
+  "language": "Rust"
+ },
  "nvm-sh/nvm": {
   "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
   "language": "Shell"
@@ -7828,7 +7844,7 @@
   "language": "Rust"
  },
  "qingjian-team/qingjian": {
-  "description": "青简 Qingjian：用 Rust 写的拼音输入法，候选词旁多一条正在学的语言的译词",
+  "description": "青简 Qingjian：开源、跨平台的智能输入法。整句、纠错与学习都在你的设备上完成，支持拼音、双拼与五笔。",
   "language": "Rust"
  },
  "qishibo/AnotherRedisDesktopManager": {
@@ -8166,6 +8182,10 @@
  "scanopy/scanopy": {
   "description": "Network diagrams that update themselves",
   "language": "Rust"
+ },
+ "scenario-labs/skills": {
+  "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+  "language": "Python"
  },
  "schollz/croc": {
   "description": "Easily and securely send things from one computer to another :crocodile: :package:",
@@ -8784,7 +8804,7 @@
   "language": "Python"
  },
  "thtbee/nectarlink": {
-  "description": "Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account.",
+  "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
   "language": "Rust"
  },
  "thu-ml/TurboDiffusion": {
@@ -8878,6 +8898,10 @@
  "tonyantony300/dashbeam": {
   "description": "Share files nearby and beyond. ",
   "language": "TypeScript"
+ },
+ "tonyzedginidze/awesome-opensource-ai": {
+  "description": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.",
+  "language": "Python"
  },
  "toon-format/toon": {
   "description": "🎒 Token-Oriented Object Notation (TOON) – compact, human-readable serialization of JSON data for LLM prompts. TypeScript SDK, CLI, benchmarks.",
@@ -9124,7 +9148,7 @@
   "language": "Go"
  },
  "unslothai/unsloth": {
-  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
   "language": "Python"
  },
  "upscayl/upscayl": {
@@ -9284,7 +9308,7 @@
   "language": "TypeScript"
  },
  "virgiliojr94/book-to-skill": {
-  "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
+  "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
   "language": "Python"
  },
  "vitejs/vite": {
@@ -9458,6 +9482,10 @@
  "withmarbleapp/os-taxonomy": {
   "description": "",
   "language": "HTML"
+ },
+ "wrong-nebula/forma": {
+  "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+  "language": "Rust"
  },
  "wshobson/agents": {
   "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
