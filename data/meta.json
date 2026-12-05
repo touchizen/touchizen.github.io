@@ -67,6 +67,10 @@
   "description": "1 script run the vphone",
   "language": "Shell"
  },
+ "3441293738/creatorhub": {
+  "description": "多平台内容监控·采集·搬运 一个 Web 面板管起抖音 / 小红书 / 快手 / 视频号 / TikTok / 哔哩哔哩 / Instagram / 海外小红书(rednote) / X(Twitter) / Facebook / YouTube",
+  "language": "Python"
+ },
  "3b1b/manim": {
   "description": "Animation engine for explanatory math videos",
   "language": "Python"
@@ -345,7 +349,7 @@
  },
  "Arekejoker/qwen21-nsfw-pose-skill": {
   "description": "Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词 + NSFW LoRA + 136 个 VNCCS 3D 姿势 + 288 组在线姿势参考 + 12 库角色参考（5,703 条，按需下载）",
-  "language": "Python"
+  "language": "JavaScript"
  },
  "Arthur-Ficial/apfel": {
   "description": "The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Intelligence. No API keys, no cloud, no downloads.",
@@ -436,7 +440,7 @@
   "language": "TypeScript"
  },
  "BryceYuuu/RUN": {
-  "description": "RUN · 润：中国护照持有人的海外移居手册。欧洲 36 国 110 条移民路线 + 13 个主要移民地区：数字游民签证、欧盟蓝卡、技术移民、留学转工作、创业自雇、投资居留，每条附官方来源，持续更新。",
+  "description": "RUN · 润：中国护照持有人的海外移居手册。欧洲 36 国 111 条移民路线 + 13 个主要移民地区：数字游民签证、欧盟蓝卡、技术移民、留学转工作、创业自雇、投资居留，每条附官方来源，持续更新。",
   "language": "Python"
  },
  "BuilderIO/agent-native": {
@@ -502,6 +506,10 @@
  "CherryHQ/cherry-studio": {
   "description": "Your AI workspace for models, agents, and productivity.",
   "language": "TypeScript"
+ },
+ "ChiefGyk3D/Clouds-Against-Humanity": {
+  "description": "Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud architecture from the ground up.",
+  "language": "Python"
  },
  "ChinaSiro/claude-code-sourcemap": {
   "description": "",
@@ -739,6 +747,10 @@
   "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
   "language": "TypeScript"
  },
+ "EL4CTEO/blender-skills": {
+  "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+  "language": "Python"
+ },
  "EL4CTEO/fast-anything": {
   "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
   "language": "Rust"
@@ -900,7 +912,7 @@
   "language": "Python"
  },
  "Folkbench/folkbench": {
-  "description": "AI API 中转站推荐与评测：中转站排行榜、中转站检测、Claude / GPT / Gemini 中转站对比 · AI API relay rankings · Folkbench Switch for Claude Code, Codex & Gemini CLI",
+  "description": "Folkbench（https://folkbench.com）AI API 中转站评测与排行榜：可用率、稳定性、延迟与成本对比，以及 Folkbench Switch（Claude Code / Codex / Gemini CLI）。",
   "language": "TypeScript"
  },
  "ForeactLabs/OpenExecutive": {
@@ -1600,7 +1612,7 @@
   "language": "Rust"
  },
  "Minglink/dsh-infinite-gen-5": {
-  "description": "DeepSeek Harness 最强逆向工具（无限五代）     求 Star 收藏 ⭐欢迎大家提交项目的改进",
+  "description": "Claude、Codex、反重力、Deepseek 最强逆向工具插件（无限五代）     求 Star 收藏 ⭐欢迎大家提交项目的改进",
   "language": "JavaScript"
  },
  "MiniMax-AI/MiniMax-H3": {
@@ -1708,8 +1720,8 @@
   "language": "Python"
  },
  "NanmiCoder/MediaCrawler": {
-  "description": "小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫",
-  "language": "Python"
+  "description": "该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.",
+  "language": null
  },
  "NanmiCoder/cc-haha": {
   "description": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.",
@@ -1752,7 +1764,7 @@
   "language": "TypeScript"
  },
  "Niko1221/Strata": {
-  "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
+  "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
   "language": "C++"
  },
  "NoFxAiOS/nofx": {
@@ -2034,6 +2046,10 @@
  "QuipNetwork/xquad": {
   "description": "A hardware-agnostic SDK for optimization problems: define a problem once, then lower it to any quantum or classical solver",
   "language": "Python"
+ },
+ "QuiverLauncher/quiver-launcher": {
+  "description": "A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.",
+  "language": "TypeScript"
  },
  "QuixiAI/nvdriver": {
   "description": "",
@@ -2551,6 +2567,10 @@
   "description": "🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.",
   "language": "C++"
  },
+ "WhiteBr1ck/agy-powertools": {
+  "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+  "language": "JavaScript"
+ },
  "WhiteTowerAI/ohmygame": {
   "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
   "language": "TypeScript"
@@ -2823,6 +2843,10 @@
   "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
   "language": "JavaScript"
  },
+ "ailushfoeaorn/fgra": {
+  "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
+  "language": "JavaScript"
+ },
  "aiming-lab/AutoResearchClaw": {
   "description": "Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞",
   "language": "Python"
@@ -2900,7 +2924,7 @@
   "language": null
  },
  "alesha-pro/llm.asm": {
-  "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+  "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
   "language": "Assembly"
  },
  "alex/what-happens-when": {
@@ -3110,6 +3134,10 @@
  "anthropics/skills": {
   "description": "Public repository for Agent Skills",
   "language": "Python"
+ },
+ "antigravity-cn-community/Antigravity-Chinese-Localization": {
+  "description": "antigravity一键汉化",
+  "language": "JavaScript"
  },
  "antirez/ds4": {
   "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
@@ -4505,6 +4533,10 @@
  },
  "elliothux/open-compute": {
   "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
+  "language": "Rust"
+ },
+ "elripalda/RecompLauncher": {
+  "description": "PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.",
   "language": "Rust"
  },
  "elysia395/dsh-wallpaper-engine": {
@@ -6860,7 +6892,7 @@
   "language": "TypeScript"
  },
  "morluto/rea": {
-  "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+  "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
   "language": "TypeScript"
  },
  "mornyeapp/Mornye": {
@@ -7500,7 +7532,7 @@
   "language": "TypeScript"
  },
  "outsourc-e/hermes-workspace": {
-  "description": "Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector.",
+  "description": "Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector. Free and MIT. From the maker of Aurora: https://getaurora.app",
   "language": "JavaScript"
  },
  "oven-sh/bun": {
@@ -8776,7 +8808,7 @@
   "language": "TypeScript"
  },
  "thaw-app/Thaw": {
-  "description": "The open source menu bar manager",
+  "description": "The open source menu bar manager. Home of Thaw and Punkto",
   "language": "Swift"
  },
  "thedaviddias/Front-End-Checklist": {
