@@ -33,7 +33,7 @@
  },
  "1c7/chinese-independent-developer": {
   "description": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
-  "language": "Python"
+  "language": null
  },
  "1jehuang/jcode": {
   "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
@@ -1612,7 +1612,7 @@
   "language": "Rust"
  },
  "Minglink/dsh-infinite-gen-5": {
-  "description": "Claude、Codex、反重力、Deepseek 最强逆向工具插件（无限五代）     求 Star 收藏 ⭐欢迎大家提交项目的改进",
+  "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
   "language": "JavaScript"
  },
  "MiniMax-AI/MiniMax-H3": {
@@ -2091,6 +2091,10 @@
   "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
   "language": "PowerShell"
  },
+ "Ray-lea/Argus": {
+  "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+  "language": "Rust"
+ },
  "ReactiveX/RxJava": {
   "description": "RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.",
   "language": "Java"
@@ -2122,6 +2126,10 @@
  "RikkaApps/Shizuku": {
   "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
   "language": "Kotlin"
+ },
+ "RinDig/icm-architect": {
+  "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "language": "Python"
  },
  "Robbyant/lingbot-map": {
   "description": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
@@ -3440,7 +3448,7 @@
   "language": "TypeScript"
  },
  "backnotprop/pstack": {
-  "description": "Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering",
+  "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
   "language": "TypeScript"
  },
  "backstage/backstage": {
@@ -3832,7 +3840,7 @@
   "language": "Ruby"
  },
  "cheaper-inference/OmniRoute": {
-  "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
+  "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 412 providers and 1,430+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
   "language": "TypeScript"
  },
  "chen08209/FlClash": {
@@ -5111,6 +5119,10 @@
   "description": "Cross-platform, customizable ML solutions for live and streaming media.",
   "language": "C++"
  },
+ "google-gemini/demolab": {
+  "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+  "language": null
+ },
  "google-gemini/gemini-api-cli": {
   "description": "An (experimental) CLI for the Gemini API",
   "language": "Go"
@@ -5550,6 +5562,10 @@
  "iOfficeAI/OfficeCLI": {
   "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
   "language": "C#"
+ },
+ "iadiangingi/sfas": {
+  "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
+  "language": "JavaScript"
  },
  "iamkun/dayjs": {
   "description": "⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API",
@@ -6892,7 +6908,7 @@
   "language": "TypeScript"
  },
  "morluto/rea": {
-  "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+  "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
   "language": "TypeScript"
  },
  "mornyeapp/Mornye": {
@@ -8056,7 +8072,7 @@
   "language": "HTML"
  },
  "rlaope/oh-my-hermes": {
-  "description": "⚚ The ultrawork agent with AI coworkers wired into you",
+  "description": "⚚ The coding agent with AI coworkers wired into you",
   "language": "Python"
  },
  "rmyndharis/OpenWA": {
@@ -8954,6 +8970,10 @@
  "totec448-spec/chat-on-steroids": {
   "description": "Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact & Resume, and durable multi-agent workflows.",
   "language": "TypeScript"
+ },
+ "toyxyz/toyxyz_RGBMocap": {
+  "description": "Native Windows video motion capture, contact correction, humanoid retargeting, and FBX/VMD export.",
+  "language": "Python"
  },
  "tradecatlabs/vibe-coding-cn": {
   "description": "Vibe Coding 非严肃开发的从入门到门入的工具箱",
