@@ -7,7 +7,7 @@ export type Work = {
   firstSeenAt: string; latestAt: string; fresh: boolean; articles: NewsItem[];
   officialVideos: Video[]; competitorVideos: Video[]; score: number;
 };
-export type Snapshot = { generatedAt: string; windowHours: 48; works: Work[]; errors: string[]; seen?: Record<string, string> };
+export type Snapshot = { generatedAt: string; windowHours: 48; works: Work[]; errors: string[]; seen?: Record<string, string>; lastSeen?: Record<string, string> };
 
 export function within(date: string, now: string, hours: number): boolean {
   const age = Date.parse(now) - Date.parse(date);

@@ -10,8 +10,8 @@ export const EVENT_PATTERNS = {
   still: /스틸(?!러)/,
   poster: /포스터/,
   trailer: /티저|예고편/,
-  release: /(?:개봉일|개봉|편성)\s*확정|(?<!(?:티저|예고편|포스터|스틸)[^,.;!?…‘’'"]*)공개일?\s*확정/,
-};
+  release: /(?:개봉일|개봉|편성)\s*확정|(?<!(?:티저|예고편|포스터|스틸)[^,.;!?…⋯→|‘’'"]*)공개일?\s*확정/,
+} satisfies Record<Event, RegExp>;
 const QUOTED_TITLE = /‘([^’]+)’|'([^']*)'|「([^」]+)」|《([^》]+)》|〈([^〉]+)〉|“([^”]+)”|"([^"]*)"/g;
 const eventText = (title: string) => title.replace(QUOTED_TITLE, match => ' '.repeat(match.length)).replace(/\s(?:및|그리고)\s/g, match => ',' + ' '.repeat(match.length - 1));
 
@@ -82,7 +82,7 @@ export function buildWorks(news: NewsItem[], official: Video[], competitors: Vid
     const firstSeenAt = [...articles.map(a => a.publishedAt), ...(old && Number.isFinite(Date.parse(old)) ? [old] : [])].sort((a, b) => Date.parse(a) - Date.parse(b))[0];
     const officialVideos = matchingVideos(official, key, now, 7 * 24);
     const competitorVideos = matchingVideos(competitors, key, now, 30 * 24);
-    const sourceCount = new Set(articles.map(a => a.source.trim())).size;
+    const sourceCount = new Set(articles.map(a => a.source)).size;
     const isOfficial = articles.some(a => /\[공식\]/.test(a.title));
     const events = (Object.keys(EVENT_PATTERNS) as Event[]).filter(e => group.events.has(e));
     return { key, title: group.title, events, sourceCount, official: isOfficial, firstSeenAt, latestAt: articles[0].publishedAt, fresh: isFresh(firstSeenAt, now), articles: articles.slice(0, 5), officialVideos, competitorVideos, score: sourceCount + (isOfficial ? 2 : 0) + officialVideos.length };

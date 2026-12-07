@@ -71,3 +71,21 @@ it('remembers firstSeenAt after disappearance and prunes history older than 60 d
   expect(result.works[0].firstSeenAt).toBe('2026-12-01T00:00:00Z');
   expect(result.works[0].fresh).toBe(false);
 });
+
+it('keeps a long-known work through a missed run and does not mark it new again', async () => {
+  const dataDir = await dir();
+  const feed = (title: string, pub: string) => `<rss><channel><item><title>${title} - 출처</title><link>https://example.com/${encodeURIComponent(title)}</link><pubDate>${pub}</pubDate></item></channel></rss>`;
+  const run = (now: string, failing: string[]) => runCollector({ ...options, now, dataDir, queries: ['qa', 'qb', 'qc'], fetcher: async url => {
+    const query = ['qa', 'qb', 'qc'].find(q => String(url).includes(`q=${q}%20`))!;
+    if (failing.includes(query)) return new Response('down', { status: 503 });
+    return new Response(query === 'qa' ? feed("'하늘' 출연 확정", 'Mon, 07 Dec 2026 01:00:00 GMT') : feed("'바다' 출연 확정", 'Mon, 07 Dec 2026 01:00:00 GMT'));
+  } });
+  await writeFile(path.join(dataDir, 'latest.json'), JSON.stringify({ works: [], seen: { 하늘: '2026-10-01T00:00:00Z' } }));
+  await run('2026-12-07T03:00:00.000Z', []);
+  await run('2026-12-07T15:00:00.000Z', ['qa']);
+  const third = await run('2026-12-08T03:00:00.000Z', []);
+  const work = third.works.find(w => w.key === '하늘')!;
+  expect(work.firstSeenAt).toBe('2026-10-01T00:00:00Z');
+  expect(work.fresh).toBe(false);
+  expect(third.seen?.하늘).toBe('2026-10-01T00:00:00Z');
+});

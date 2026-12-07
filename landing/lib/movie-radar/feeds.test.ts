@@ -39,6 +39,7 @@ describe('feed parsing', () => {
     expect(parseNews('<rss><channel></channel></rss>')).toEqual([]);
     expect(() => parseNews('<html>blocked</html>')).toThrow(/RSS/);
     expect(() => parseNews('<rss><channel><item>')).toThrow(/RSS/);
+    expect(() => parseNews('<rss><channel><item><title>a - b</title><link>https://example.com</link><pubDate>2026-12-07T00:00:00Z</pubDate></item><item><title>잘린')).toThrow(/not a complete RSS/);
     expect(() => parseVideos('<html>blocked</html>', OFFICIAL_CHANNELS[0])).toThrow(/Atom/);
     expect(parseVideos('<feed></feed>', OFFICIAL_CHANNELS[0])).toEqual([]);
   });

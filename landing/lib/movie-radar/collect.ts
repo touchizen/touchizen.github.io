@@ -3,7 +3,7 @@ import { parseNews, parseVideos, type NewsItem, type Video } from './feeds';
 import { buildWorks, type Snapshot, type Work } from './works';
 
 export type CollectOptions = {
-  now?: string; previous?: Pick<Work, 'key' | 'firstSeenAt'>[]; fetcher?: typeof fetch; sleep?: (ms: number) => Promise<void>;
+  now?: string; previous?: (Pick<Work, 'key' | 'firstSeenAt'> & { lastSeenAt?: string })[]; fetcher?: typeof fetch; sleep?: (ms: number) => Promise<void>;
   queries?: string[]; officialChannels?: Channel[]; competitorChannels?: Channel[]; timeoutMs?: number;
 };
 const sleep = (ms: number) => new Promise<void>(resolve => setTimeout(resolve, ms));
@@ -56,11 +56,17 @@ export async function collectRadar(options: CollectOptions = {}): Promise<Snapsh
     .sort((a, b) => Date.parse(a.firstSeenAt) - Date.parse(b.firstSeenAt));
   const works = buildWorks(news, official, competitors, now, previous);
   if ((!works.length && successfulNews < newsQueries.length) || successfulNews * 2 < newsQueries.length) throw new Error(`incomplete news collection; keeping latest.json\n${errors.join('\n')}`);
-  const currentKeys = new Set(works.map(w => w.key));
+  // Pruning is 60 days after the work was last seen, not after it was first seen.
+  const lastSeen: Record<string, string> = Object.create(null);
+  for (const entry of previous) {
+    const at = entry.lastSeenAt;
+    if (at && Date.parse(at) <= Date.parse(now) && (!lastSeen[entry.key] || Date.parse(at) > Date.parse(lastSeen[entry.key]))) lastSeen[entry.key] = at;
+  }
+  for (const work of works) lastSeen[work.key] = now;
   const seen: Record<string, string> = Object.create(null);
   for (const work of [...previous, ...works]) {
-    if (Date.parse(work.firstSeenAt) <= Date.parse(now) && (Date.parse(work.firstSeenAt) > cutoff || currentKeys.has(work.key))
-      && (!seen[work.key] || Date.parse(work.firstSeenAt) < Date.parse(seen[work.key]))) seen[work.key] = work.firstSeenAt;
+    if (Date.parse(lastSeen[work.key] ?? work.firstSeenAt) > cutoff && (!seen[work.key] || Date.parse(work.firstSeenAt) < Date.parse(seen[work.key]))) seen[work.key] = work.firstSeenAt;
   }
-  return { generatedAt: now, windowHours: 48, works, errors, seen };
+  for (const key of Object.keys(lastSeen)) if (!(key in seen)) delete lastSeen[key];
+  return { generatedAt: now, windowHours: 48, works, errors, seen, lastSeen };
 }

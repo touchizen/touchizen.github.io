@@ -16,12 +16,18 @@ describe('work names and events', () => {
   it.each(['‘빛’', "'빛'", '「빛」', '《빛》', '〈빛〉', '“빛”', '"빛"'])('extracts paired quotes: %s', title => {
     expect(keysOf(`${title} 영화 제작 확정`)).toEqual(['빛']);
   });
-  it('rejects names, generic phrases, empty/long titles and deduplicates normalized titles', () => {
-    expect(keysOf("'김남길' '공식' '출연 확정' '' '사짜 변호사' ‘사짜변호사’ '" + '가'.repeat(26) + "' 제작 확정")).toEqual(['사짜변호사']);
+  it('rejects names, long titles and deduplicates normalized titles', () => {
+    expect(keysOf("'김남길' '사짜 변호사' ‘사짜변호사’ '" + '가'.repeat(26) + "' 제작 확정")).toEqual(['사짜변호사']);
     expect(normalizeTitle(' 사짜 : 변호사! ')).toBe('사짜변호사');
   });
+  it.each(["'공식' 제작 확정", "'' 제작 확정", "'…' 제작 확정"])('rejects a generic or empty title: %s', title => {
+    expect(keysOf(title)).toEqual([]);
+  });
+  it('rejects a listed non-title that is not a person-name shape', () => {
+    expect(keysOf("'출연 확정' 제작 확정")).toEqual([]);
+  });
   it.each([
-    ['출연 확정·캐스팅', ['casting']], ['크랭크인·촬영 돌입·촬영 시작', ['filming']], ['제작 확정', ['production']], ['첫 스틸 공개', ['still']], ['포스터 공개', ['poster']], ['티저 예고편', ['trailer']], ['공개 확정·개봉 확정·편성 확정', ['release']], ['출연 검토 중', []],
+    ['출연 확정·캐스팅', ['casting']], ['크랭크인·촬영 돌입·촬영 시작', ['filming']], ['제작 확정', ['production']], ['첫 스틸 공개', ['still']], ['포스터 공개', ['poster']], ['티저 예고편', ['trailer']], ["'현혹' 티저 예고편 공개⋯12월 18일 공개 확정", ['trailer', 'release']], ["'현혹' 티저 공개→12월 18일 공개 확정", ['trailer', 'release']], ["'현혹' 티저 공개|12월 18일 공개 확정", ['trailer', 'release']], ['공개 확정·개봉 확정·편성 확정', ['release']], ['출연 검토 중', []],
   ])('classifies %s', (title, events) => expect(classifyEvents(title)).toEqual(events));
 });
 

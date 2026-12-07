@@ -38,7 +38,7 @@ export function parseNews(xml: string): NewsItem[] {
     const title = field(item, 'title');
     const url = field(item, 'link');
     const publishedAt = date(field(item, 'pubDate'));
-    const source = field(item, 'source') || (title.includes(' - ') ? title.slice(title.lastIndexOf(' - ') + 3).trim() : '') || '';
+    const source = field(item, 'source') || (title.includes(' - ') ? title.slice(title.lastIndexOf(' - ') + 3).trim() : '');
     if (!title || !validUrl(url) || !publishedAt || !source) return [];
     return [{ title, url, publishedAt, source }];
   });

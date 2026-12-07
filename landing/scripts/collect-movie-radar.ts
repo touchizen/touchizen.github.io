@@ -13,15 +13,18 @@ export const DATA_DIR = path.join(REPO_ROOT, 'data', 'movie-radar');
 export async function runCollector(options: CollectOptions & { dataDir?: string } = {}): Promise<Snapshot> {
   const dataDir = options.dataDir ?? DATA_DIR;
   const destination = path.join(dataDir, 'latest.json');
-  let previous: { key: string; firstSeenAt: string }[] = [];
+  let previous: { key: string; firstSeenAt: string; lastSeenAt?: string }[] = [];
   try {
     const stored = JSON.parse(await readFile(destination, 'utf8'));
     const history = stored?.seen && typeof stored.seen === 'object' && !Array.isArray(stored.seen)
       ? Object.entries(stored.seen).map(([key, firstSeenAt]) => ({ key, firstSeenAt })) : [];
+    const lastSeen = stored?.lastSeen && typeof stored.lastSeen === 'object' && !Array.isArray(stored.lastSeen) ? stored.lastSeen as Record<string, unknown> : undefined;
     previous = [...(Array.isArray(stored?.works) ? stored.works : []), ...history].flatMap((work: unknown) => {
       if (!work || typeof work !== 'object') return [];
       const { key, firstSeenAt } = work as Record<string, unknown>;
-      return typeof key === 'string' && key.trim() && typeof firstSeenAt === 'string' && Number.isFinite(Date.parse(firstSeenAt)) ? [{ key, firstSeenAt }] : [];
+      if (typeof key !== 'string' || !key.trim() || typeof firstSeenAt !== 'string' || !Number.isFinite(Date.parse(firstSeenAt))) return [];
+      const lastSeenAt = lastSeen?.[key];
+      return [{ key, firstSeenAt, ...(typeof lastSeenAt === 'string' && Number.isFinite(Date.parse(lastSeenAt)) ? { lastSeenAt } : {}) }];
     });
   } catch (error) {
     if (!(error instanceof SyntaxError) && (error as NodeJS.ErrnoException).code !== 'ENOENT') throw error;

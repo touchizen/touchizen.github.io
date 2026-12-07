@@ -4,7 +4,7 @@
 // deploy.yml 이 `landing/out/` 에 그대로 복사하는 손으로 쓴 정적 HTML. 한쪽만 고치면 나머지가
 // 조용히 빠지므로 **모양 전체**에 건다 — 새 레이아웃이나 새 정적 폴더를 더해도 이 테스트가 잡는다.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
-import { join, relative } from 'node:path';
+import { join, relative, sep } from 'node:path';
 
 import { describe, expect, it, vi } from 'vitest';
 import { createElement } from 'react';
@@ -128,12 +128,12 @@ const exported = join(LANDING, 'out');
 it.skipIf(!process.env.CHECK_BUILT_HTML)('checks built HTML ads and bundle syntax across languages and sections', () => {
   expect(existsSync(exported), 'CHECK_BUILT_HTML is set but landing/out/ is missing; run npm run build first').toBe(true);
   const pages = walk(exported, file => file.endsWith('.html'));
-  const radar = pages.filter(file => /\/[^/]+\/movie-radar\/index\.html$/.test(file));
+  const radar = pages.filter(file => /^[^/]+\/movie-radar\/index\.html$/.test(relative(exported, file).split(sep).join('/')));
   expect(radar).toHaveLength(languages.length);
   for (const file of radar) {
     const html = readFileSync(file, 'utf8');
     expect(html, file).toContain('noindex');
-    expect(html, file).not.toMatch(/rel="canonical"|hreflang=/);
+    expect(html, file).not.toMatch(/rel="canonical"|hreflang=/i);
   }
   for (const file of radar) expect(readFileSync(file, 'utf8'), file).not.toMatch(/adsbygoogle|googlesyndication|ca-pub-/);
   for (const file of pages.filter(file => !radar.includes(file))) {
