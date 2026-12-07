@@ -72,6 +72,18 @@ it('remembers firstSeenAt after disappearance and prunes history older than 60 d
   expect(result.works[0].fresh).toBe(false);
 });
 
+it('prunes works 60 days after they were last seen, ignores future lastSeen, and drops pruned lastSeen entries', async () => {
+  const dataDir = await dir();
+  await writeFile(path.join(dataDir, 'latest.json'), JSON.stringify({ works: [], seen: {
+    stale: '2026-08-01T00:00:00Z', kept: '2026-08-01T00:00:00Z', future: '2026-08-01T00:00:00Z',
+  }, lastSeen: {
+    stale: '2026-10-01T00:00:00Z', kept: '2026-11-01T00:00:00Z', future: '2027-01-01T00:00:00Z',
+  } }));
+  const result = await runCollector({ ...options, dataDir, fetcher: async () => new Response('<rss><channel></channel></rss>') });
+  expect(result.seen).toEqual({ kept: '2026-08-01T00:00:00Z' });
+  expect(result.lastSeen).toEqual({ kept: '2026-11-01T00:00:00Z' });
+});
+
 it('keeps a long-known work through a missed run and does not mark it new again', async () => {
   const dataDir = await dir();
   const feed = (title: string, pub: string) => `<rss><channel><item><title>${title} - 출처</title><link>https://example.com/${encodeURIComponent(title)}</link><pubDate>${pub}</pubDate></item></channel></rss>`;

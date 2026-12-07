@@ -77,7 +77,7 @@ describe('AdSense auto ads code', () => {
     expect(renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'radar' }))).not.toContain(ADSENSE_SRC);
   });
 
-  it.each(['/ko/movie-radar/index.html', '/ja/movie-radar/index.html', '/de/movie-radar/'])('omits ads on the radar route %s', route => {
+  it.each(['/ko/movie-radar/index.html', '/ja/movie-radar/index.html', '/en/movie-radar/index.html'])('omits ads on the radar route %s', route => {
     pathname = route;
     expect(renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'radar' }))).not.toContain(ADSENSE_SRC);
   });
@@ -134,8 +134,8 @@ it.skipIf(!process.env.CHECK_BUILT_HTML)('checks built HTML ads and bundle synta
     const html = readFileSync(file, 'utf8');
     expect(html, file).toContain('noindex');
     expect(html, file).not.toMatch(/rel="canonical"|hreflang=/i);
+    expect(html, file).not.toMatch(/adsbygoogle|googlesyndication|ca-pub-/);
   }
-  for (const file of radar) expect(readFileSync(file, 'utf8'), file).not.toMatch(/adsbygoogle|googlesyndication|ca-pub-/);
   for (const file of pages.filter(file => !radar.includes(file))) {
     const route = relative(exported, file);
     const html = readFileSync(file, 'utf8');

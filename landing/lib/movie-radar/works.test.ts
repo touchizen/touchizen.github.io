@@ -16,9 +16,17 @@ describe('work names and events', () => {
   it.each(['‘빛’', "'빛'", '「빛」', '《빛》', '〈빛〉', '“빛”', '"빛"'])('extracts paired quotes: %s', title => {
     expect(keysOf(`${title} 영화 제작 확정`)).toEqual(['빛']);
   });
-  it('rejects names, long titles and deduplicates normalized titles', () => {
+  it('rejects long titles and normalizes titles', () => {
     expect(keysOf("'김남길' '사짜 변호사' ‘사짜변호사’ '" + '가'.repeat(26) + "' 제작 확정")).toEqual(['사짜변호사']);
     expect(normalizeTitle(' 사짜 : 변호사! ')).toBe('사짜변호사');
+  });
+  it('merges differently-spelled titles from different sources into one work', () => {
+    const works = buildWorks([
+      article({ title: "'사짜 변호사' 출연 확정", source: 'A', url: 'https://example.com/a' }),
+      article({ title: '‘사짜변호사’ 출연 확정', source: 'B', url: 'https://example.com/b' }),
+    ], [], [], now);
+    expect(works).toHaveLength(1);
+    expect(works[0].sourceCount).toBe(2);
   });
   it.each(["'공식' 제작 확정", "'' 제작 확정", "'…' 제작 확정"])('rejects a generic or empty title: %s', title => {
     expect(keysOf(title)).toEqual([]);
