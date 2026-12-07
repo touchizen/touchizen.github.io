@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseNews, parseVideos, type NewsItem, type Video } from './feeds';
 import { fetchSnapshot } from './client';
-import { OFFICIAL_CHANNELS } from './config';
+import { DRAMA_CHANNELS, DRAMA_CLUES, FILM_CHANNELS, OFFICIAL_CHANNELS } from './config';
 import { normalizeTitle, classifyEvents, classifyKind, buildWorks, isFresh } from './works';
 
 const now = '2026-12-07T03:00:00.000Z';
@@ -269,6 +269,22 @@ describe('film/drama kind', () => {
     expect(classifyKind([], ['쇼박스'])).toBe('film');
     expect(classifyKind([], ['tvN DRAMA'])).toBe('drama');
     expect(classifyKind([], ['Netflix Korea', 'TVING', '스튜디오지니'])).toBe('unknown');
+    for (const channel of ['Netflix Korea', 'Disney Plus Korea', 'TVING', '쿠팡플레이', 'wavve', '스튜디오지니']) expect(classifyKind([], [channel])).toBe('unknown');
+  });
+  it('only names real official channels', () => {
+    const names = OFFICIAL_CHANNELS.map(c => c.name);
+    for (const name of [...FILM_CHANNELS, ...DRAMA_CHANNELS]) expect(names).toContain(name);
+  });
+  it('counts official video channels in buildWorks, once per channel', () => {
+    const recent = new Date(Date.parse(now) - 3_600_000).toISOString();
+    const clip = (channel: string, id: string) => video({ title: '빛 공식 예고편', channel, videoId: id, publishedAt: recent });
+    const film = buildWorks([article({ title: "'빛' 출연 확정" })], [clip('쇼박스', 'aaaaaaaaaaa')], [], now);
+    expect(film.map(w => w.kind)).toEqual(['film']);
+    const dupes = buildWorks([
+      article({ title: "영화 '빛' 출연 확정", url: 'https://example.com/1' }),
+      article({ title: "'빛' 개봉 확정", url: 'https://example.com/2' }),
+    ], ['bbbbbbbbbbb', 'ccccccccccc', 'ddddddddddd'].map(id => clip('tvN DRAMA', id)), [], now);
+    expect(dupes.map(w => w.kind)).toEqual(['film']);
   });
   it('casts one vote per source: mixed clues abstain, ties and no votes are unknown, majority wins', () => {
     expect(classifyKind(['영화 드라마 캐스팅'], [])).toBe('unknown');
@@ -276,11 +292,36 @@ describe('film/drama kind', () => {
     expect(classifyKind(['영화 캐스팅', '개봉 확정', 'tvN 캐스팅'], [])).toBe('film');
     expect(classifyKind(['드라마 캐스팅', '드라마 캐스팅'], ['쇼박스'])).toBe('drama');
   });
+  it.each([
+    ["'빛' 편성 확정", 'drama'],
+    ["12부작 '빛' 캐스팅", 'drama'],
+    ["tvn '빛' 캐스팅", 'drama'],
+    ["'빛' 캐스팅 수목드라마", 'drama'],
+    ["박은빈, '빛' 출연 확정…2년 만에 안방극장 복귀", 'drama'],
+    ["'빛' 방영 확정", 'drama'],
+    ["'부작용' 캐스팅 확정", 'unknown'],
+    ["'수목원의 봄' 출연 확정", 'unknown'],
+    ["'빛' Scenario 캐스팅", 'unknown'],
+    ["마동석 '범죄도시5' 크랭크인…시리즈 새 빌런은", 'unknown'],
+  ])('matches kind clues as words: %s', (title, kind) => {
+    expect(classifyKind([title], [])).toBe(kind);
+  });
+  it('does not vote for headlines that name two works', () => {
+    const title = "영화 '가나다' 캐스팅 확정, '라마바사' 출연 확정";
+    expect(buildWorks([article({ title })], [], [], now).map(w => w.kind)).toEqual(['unknown', 'unknown']);
+  });
+  it('votes over every article, not just the five shown', () => {
+    const at = (h: number) => new Date(Date.parse(now) - h * 3_600_000).toISOString();
+    const items = [1, 2, 3].map(h => article({ title: "드라마 '빛' 출연 확정", url: `https://example.com/d${h}`, publishedAt: at(h) }))
+      .concat([4, 5, 6].map(h => article({ title: "영화 '빛' 출연 확정", url: `https://example.com/f${h}`, publishedAt: at(h) })));
+    expect(buildWorks(items, [], [], now).map(w => w.kind)).toEqual(['unknown']);
+  });
   it('lets 더 무비 alone vote film', () => {
     expect(classifyKind(["'신병 더 무비', 캐릭터 포스터 11종 공개.."], [])).toBe('film');
   });
   it('does not admit works whose only clue is a kind-only word (gate unchanged)', () => {
     for (const clue of ['관객', '첫 방송', '무비']) expect(keysOf(`'빛' 포스터 공개 ${clue}`)).toEqual([]);
+    expect(DRAMA_CLUES).toEqual(['영화', '드라마', '시리즈', '주연', '극장', '개봉', '넷플릭스', '디즈니', '티빙', '쿠팡', '웨이브', 'tvN', 'KBS', 'SBS', 'MBC', 'JTBC', 'ENA', '수목', '월화', '금토', '토일', '일일', '미니시리즈']);
   });
   it('strips the outlet suffix before voting', () => {
     const works = buildWorks([article({ title: "'빛' 출연 확정 - 영화뉴스", source: '영화뉴스' })], [], [], now);

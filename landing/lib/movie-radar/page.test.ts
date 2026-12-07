@@ -5,7 +5,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { languages } from '../i18n';
 import { parseNews, parseVideos } from './feeds';
 import { OFFICIAL_CHANNELS } from './config';
-import { buildWorks, type Snapshot } from './works';
+import { buildWorks, isFresh, type Snapshot } from './works';
 import { fetchSnapshot, formatKst, hoursAgo, SNAPSHOT_URL } from './client';
 import MovieRadarPage, * as pageExports from '@/app/(main)/[lang]/movie-radar/page';
 import { RadarContent } from '@/app/(main)/[lang]/movie-radar/RadarContent';
@@ -109,15 +109,17 @@ describe('kind tag', () => {
   const base = snapshot.works[0];
   const cards = (['film', 'drama', 'unknown', undefined] as const).map(kind => ({ ...base, key: `k-${kind}`, title: `T-${kind}`, kind }));
   const card = (html: string, kind: string) => html.split('<li ').find(part => part.includes(`T-${kind}<`)) ?? '';
+  const tags = { ko: ['영화', '드라마'], en: ['Film', 'Series'], ja: ['映画', 'ドラマ'], de: ['Film', 'Serie'] } as const;
+  const badges = (html: string, kind: string) => (card(html, kind).split('text-xs">')[1]?.split('</div>')[0].match(/<span /g) ?? []).length;
   it.each(languages.map(l => l.code))('shows film and drama tags only in %s', lang => {
     const html = renderToStaticMarkup(createElement(RadarContent, { snapshot: { ...snapshot, works: cards }, error: false, lang, now }));
-    const s = strings[lang];
-    expect(card(html, 'film')).toContain(`>${s.kinds.film}<`);
-    expect(card(html, 'drama')).toContain(`>${s.kinds.drama}<`);
-    for (const kind of ['unknown', 'undefined']) {
-      expect(card(html, kind)).not.toContain(`>${s.kinds.film}<`);
-      expect(card(html, kind)).not.toContain(`>${s.kinds.drama}<`);
-    }
+    const [film, drama] = tags[lang];
+    expect(card(html, 'film')).toContain(`>${film}<`);
+    expect(card(html, 'drama')).toContain(`>${drama}<`);
+    const plain = base.events.length + Number(base.official) + Number(isFresh(base.firstSeenAt, now));
+    expect(badges(html, 'film')).toBe(plain + 1);
+    expect(badges(html, 'drama')).toBe(plain + 1);
+    for (const kind of ['unknown', 'undefined']) expect(badges(html, kind)).toBe(plain);
   });
   it('validates kind in the client: optional, but only the three values', async () => {
     const fetchWith = (kind: unknown) => fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, works: [{ ...base, kind }] })));
