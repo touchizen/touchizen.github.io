@@ -1,6 +1,6 @@
 import { DRAMA_CLUES, EXCLUDED_WORKS, NOISE, NON_TITLES, PERSON_NAME } from './config';
 import type { NewsItem, Video } from './feeds';
-import { validDate, within, isFresh, type Event, type Work } from './shared';
+import { within, isFresh, type Event, type Work } from './shared';
 export { isFresh, type Event, type Work, type Snapshot } from './shared';
 
 export const EVENT_PATTERNS = {
@@ -16,15 +16,6 @@ const QUOTED_TITLE = /‘([^’]+)’|'([^']*)'|「([^」]+)」|《([^》]+)》|
 const eventText = (title: string) => title.replace(QUOTED_TITLE, match => ' '.repeat(match.length)).replace(/\s(?:및|그리고)\s/g, match => ',' + ' '.repeat(match.length - 1));
 
 export const normalizeTitle = (title: string) => title.normalize('NFKC').toLowerCase().replace(new RegExp('[^\\p{L}\\p{N}]', 'gu'), '');
-export function extractTitles(title: string): string[] {
-  const seen = new Set<string>();
-  return titleCandidates(title).flatMap(({ name }) => {
-    const key = normalizeTitle(name);
-    if (seen.has(key)) return [];
-    seen.add(key);
-    return [name];
-  });
-}
 function titleCandidates(title: string): { name: string; index: number }[] {
   return Array.from(title.matchAll(QUOTED_TITLE))
     .flatMap(match => {
@@ -67,21 +58,20 @@ function eventSubjects(title: string, events: Event[]): { title: string; events:
 export function buildWorks(news: NewsItem[], official: Video[], competitors: Video[], now: string, previous: Pick<Work, 'key' | 'firstSeenAt'>[] = []): Work[] {
   const groups = new Map<string, { title: string; articles: Map<string, NewsItem>; events: Set<Event> }>();
   for (const item of news) {
-    if (!within(item.publishedAt, now, 48) || NOISE.test(item.title)) continue;
-    const events = classifyEvents(item.title);
+    const suffix = ` - ${item.source}`;
+    const headline = item.title.endsWith(suffix) ? item.title.slice(0, -suffix.length) : item.title;
+    if (!within(item.publishedAt, now, 48) || NOISE.test(headline)) continue;
+    const events = classifyEvents(headline);
     if (!events.length) continue;
-    for (const subject of eventSubjects(item.title, events)) {
+    for (const subject of eventSubjects(headline, events)) {
       const { title } = subject;
       const key = normalizeTitle(title);
       if (EXCLUDED_WORKS.some(work => work.key === key)) continue;
       const unconditional = subject.events.some(e => ['casting', 'filming', 'production'].includes(e));
-      if (!unconditional && !DRAMA_CLUES.some(clue => item.title.toLowerCase().includes(clue.toLowerCase())) && !matchingVideos(official, key, now, 7 * 24).length) continue;
+      if (!unconditional && !DRAMA_CLUES.some(clue => headline.toLowerCase().includes(clue.toLowerCase())) && !matchingVideos(official, key, now, 7 * 24).length) continue;
       const group = groups.get(key) ?? { title, articles: new Map<string, NewsItem>(), events: new Set<Event>() };
       const existing = group.articles.get(item.url);
-      const earliest = [existing?.originalPublishedAt, existing?.publishedAt, item.originalPublishedAt, item.publishedAt]
-        .filter((date): date is string => validDate(date) && Date.parse(date) <= Date.parse(item.publishedAt))
-        .sort((a, b) => Date.parse(a) - Date.parse(b))[0];
-      group.articles.set(item.url, { ...item, ...(existing && earliest ? { originalPublishedAt: earliest } : {}) });
+      if (!existing || Date.parse(item.publishedAt) < Date.parse(existing.publishedAt)) group.articles.set(item.url, item);
       subject.events.forEach(event => group.events.add(event));
       groups.set(key, group);
     }
@@ -89,7 +79,7 @@ export function buildWorks(news: NewsItem[], official: Video[], competitors: Vid
   return Array.from(groups.entries()).map(([key, group]): Work => {
     const articles = Array.from(group.articles.values()).sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.url.localeCompare(b.url));
     const old = previous.find(w => w.key === key)?.firstSeenAt;
-    const firstSeenAt = [...articles.map(a => a.originalPublishedAt ?? a.publishedAt), ...(old && Number.isFinite(Date.parse(old)) ? [old] : [])].sort((a, b) => Date.parse(a) - Date.parse(b))[0];
+    const firstSeenAt = [...articles.map(a => a.publishedAt), ...(old && Number.isFinite(Date.parse(old)) ? [old] : [])].sort((a, b) => Date.parse(a) - Date.parse(b))[0];
     const officialVideos = matchingVideos(official, key, now, 7 * 24);
     const competitorVideos = matchingVideos(competitors, key, now, 30 * 24);
     const sourceCount = new Set(articles.map(a => a.source.trim())).size;

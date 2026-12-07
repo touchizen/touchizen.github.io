@@ -76,6 +76,16 @@ describe('AdSense auto ads code', () => {
     expect(renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'radar' }))).not.toContain(ADSENSE_SRC);
   });
 
+  it.each(['/ko/movie-radar/index.html', '/ja/movie-radar/index.html', '/de/movie-radar/'])('omits ads on the radar route %s', route => {
+    pathname = route;
+    expect(renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'radar' }))).not.toContain(ADSENSE_SRC);
+  });
+
+  it('keeps ads on a look-alike path that is not the radar', () => {
+    pathname = '/ko/movie-radar-foo/';
+    expect(renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'x' }))).toContain(ADSENSE_SRC);
+  });
+
   it.each(['/ko/blog/', '/de/blog/', '/en/', '/ja/products/', '/es/drama/'])('keeps ads exactly once in ordinary documents: %s', route => {
     pathname = route;
     const html = renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'blog' }));
@@ -108,12 +118,9 @@ describe('AdSense auto ads code', () => {
 });
 
 const exported = join(LANDING, 'out');
-it('checks built HTML ads across languages and sections (skips when out/ is absent)', context => {
-  if (!existsSync(exported)) {
-    console.info('SKIP built AdSense check: landing/out/ is absent; run npm run build first.');
-    context.skip();
-    return;
-  }
+// Only meaningful right after a fresh build (deploy.yml sets CHECK_BUILT_HTML=1); a stale out/ would lie.
+it.skipIf(!process.env.CHECK_BUILT_HTML)('checks built HTML ads and bundle syntax across languages and sections', () => {
+  expect(existsSync(exported), 'CHECK_BUILT_HTML is set but landing/out/ is missing; run npm run build first').toBe(true);
   const pages = walk(exported, file => file.endsWith('.html'));
   const radar = pages.filter(file => /\/(en|ko|ja|de)\/movie-radar\/index\.html$/.test(file));
   expect(radar).toHaveLength(4);
@@ -129,5 +136,13 @@ it('checks built HTML ads across languages and sections (skips when out/ is abse
       const ads = (html.match(/<script\b[^>]*>/gi) ?? []).filter(tag => tag.includes(ADSENSE_SRC));
       expect(ads, route).toHaveLength(1);
     }
+  }
+  // Safari < 16.4 cannot parse regex lookbehind; every script the radar page loads must be free of it.
+  const radarHtml = readFileSync(join(exported, 'ko', 'movie-radar', 'index.html'), 'utf8');
+  const chunks = Array.from(radarHtml.matchAll(/<script\b[^>]*\bsrc="([^"]+\.js)"/g), m => m[1]);
+  expect(chunks.length).toBeGreaterThan(0);
+  for (const src of chunks) {
+    const code = readFileSync(join(exported, decodeURIComponent(src).replace(/^\//, '')), 'utf8');
+    expect(code, src).not.toMatch(/\(\?<[=!]/);
   }
 });

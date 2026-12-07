@@ -61,3 +61,8 @@ it.each(['<rss><channel/></rss>', '<rss><channel><item><title>unrelated - source
   let calls = 0;
   await expect(collectRadar({ ...options, officialChannels: [], competitorChannels: [], fetcher: async () => ++calls === 1 ? new Response(xml) : new Response('down', { status: 503 }) })).rejects.toThrow(/incomplete news collection.*keeping latest.json/);
 });
+
+it('keeps the snapshot when most news queries fail even though some works are found', async () => {
+  let calls = 0;
+  await expect(collectRadar({ ...options, queries: ['a', 'b', 'c'], officialChannels: [], competitorChannels: [], fetcher: async () => ++calls === 1 ? new Response(news) : new Response('down', { status: 429 }) })).rejects.toThrow(/incomplete news collection.*keeping latest.json/);
+});

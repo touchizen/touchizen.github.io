@@ -67,10 +67,6 @@ it.each(['<entry/>', '<entry><title>missing ID and date</title></entry>'])('reje
   expect(() => parseVideos(`<feed>${entry}</feed>`, COMPETITOR_CHANNELS[0])).toThrow(/all Atom entries/);
 });
 
-it.each(['+275760-09-13T00:00:00.000Z', '2026-12-08T00:00:00Z', 'invalid'])('omits unusable original dates: %s', original => {
-  const [item] = parseNews(`<rss><channel><item><title>영화 ‘빛’ 캐스팅 확정 - 신문</title><link>https://example.com/a</link><pubDate>2026-12-07</pubDate><dc:date>${original}</dc:date></item></channel></rss>`);
-  expect(item.originalPublishedAt).toBeUndefined();
-});
 it('rejects publication dates that overflow in KST', () => {
   expect(() => parseNews('<rss><channel><item><title>빛 - 신문</title><link>https://example.com/a</link><pubDate>+275760-09-13T00:00:00.000Z</pubDate></item></channel></rss>')).toThrow(/failed to parse/);
 });

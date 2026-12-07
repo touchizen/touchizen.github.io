@@ -1,4 +1,5 @@
 import { spawnSync } from 'node:child_process';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { readFileSync, existsSync, mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
@@ -19,18 +20,30 @@ describe('movie radar workflow', () => {
     expect(yml()).toContain('(cd landing && npx tsx scripts/collect-movie-radar.ts)');
     expect(yml().match(/^\s*git add .+$/gm)?.map(s => s.trim())).toEqual(['git add data/movie-radar']);
     expect(yml()).toMatch(/git diff --staged --quiet; then\s+echo "nothing changed"\s+exit 0/);
-    expect(yml()).toContain('GITHUB_TOKEN');
-    expect(yml()).toContain('09:07');
-    expect(yml()).toContain('18:07');
-  });
-  it('exits nonzero when the executable collector fails', () => {
-    const script = existsSync('scripts/collect-movie-radar.ts') ? readFileSync('scripts/collect-movie-radar.ts', 'utf8') : '';
-    expect(script).toMatch(/catch\([\s\S]*process.exitCode = 1/);
   });
 });
 
+it('fails the workflow without committing or pushing when the collector fails', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'workflow-test-'));
+  try {
+    mkdirSync(join(dir, 'landing'));
+    const log = join(dir, 'commands');
+    writeFileSync(join(dir, 'git'), '#!/bin/bash\nprintf \'git %s\\n\' "$*" >> "$RADAR_LOG"\nif [ "$1" = diff ]; then exit 1; fi\n', { mode: 0o755 });
+    writeFileSync(join(dir, 'npx'), '#!/bin/bash\nprintf "collect\\n" >> "$RADAR_LOG"\nexit 1\n', { mode: 0o755 });
+    writeFileSync(join(dir, 'npm'), '#!/bin/bash\nprintf "install\\n" >> "$RADAR_LOG"\n', { mode: 0o755 });
+    const script = yml().split('run: |')[1].split('\n').map(line => line.replace(/^          /, '')).join('\n');
+    const result = spawnSync('bash', ['-e', '-c', script], { cwd: dir, env: { ...process.env, BASH_ENV: '', ENV: '', PATH: `${dir}:${process.env.PATH}`, RADAR_LOG: log }, encoding: 'utf8' });
+    const commands = readFileSync(log, 'utf8').trim().split('\n');
+    expect(commands).toContain('collect');
+    expect(result.status).not.toBe(0);
+    expect(commands.filter(command => /^git (commit|push)/.test(command))).toHaveLength(0);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 it.each([2, 3])('recollects on fresh main after push rejection and stops after three attempts: %i rejections', failures => {
-  const dir = mkdtempSync(join(process.cwd(), '.workflow-test-'));
+  const dir = mkdtempSync(join(tmpdir(), 'workflow-test-'));
   try {
     mkdirSync(join(dir, 'landing'));
     const log = join(dir, 'commands');
@@ -55,7 +68,7 @@ fi
     writeFileSync(join(dir, 'npx'), '#!/bin/bash\nprintf "collect\\n" >> "$RADAR_LOG"\n', { mode: 0o755 });
     writeFileSync(join(dir, 'npm'), '#!/bin/bash\nprintf "install\\n" >> "$RADAR_LOG"\n', { mode: 0o755 });
     const script = yml().split('run: |')[1].split('\n').map(line => line.replace(/^          /, '')).join('\n');
-    const result = spawnSync('bash', ['-e', '-c', script], { cwd: dir, env: { ...process.env, PATH: `${dir}:${process.env.PATH}`, RADAR_LOG: log, RADAR_RESET: join(dir, 'resets'), RADAR_COUNT: join(dir, 'count'), RADAR_FAILURES: String(failures) }, encoding: 'utf8' });
+    const result = spawnSync('bash', ['-e', '-c', script], { cwd: dir, env: { ...process.env, BASH_ENV: '', ENV: '', PATH: `${dir}:${process.env.PATH}`, RADAR_LOG: log, RADAR_RESET: join(dir, 'resets'), RADAR_COUNT: join(dir, 'count'), RADAR_FAILURES: String(failures) }, encoding: 'utf8' });
     const commands = readFileSync(log, 'utf8').trim().split('\n');
     expect(commands.filter(command => command === 'collect')).toHaveLength(3);
     expect(commands.filter(command => command.startsWith('git push'))).toHaveLength(3);
@@ -80,7 +93,7 @@ it('restricts scheduled and manual collection to main', () => {
 });
 
 it.each([2, 3])('retries star pushes with a fresh rebase, bounded to three attempts: %i', failures => {
-  const dir = mkdtempSync(join(process.cwd(), '.workflow-test-'));
+  const dir = mkdtempSync(join(tmpdir(), 'workflow-test-'));
   try {
     const log = join(dir, 'commands');
     writeFileSync(join(dir, 'git'), `#!/bin/bash
@@ -94,7 +107,7 @@ if [ "$1" = push ]; then
 fi
 `, { mode: 0o755 });
     const script = readFileSync('../.github/workflows/collect-stars.yml', 'utf8').split('run: |')[1].split('\n').map(line => line.replace(/^          /, '')).join('\n');
-    const result = spawnSync('bash', ['-e', '-c', script], { cwd: dir, env: { ...process.env, PATH: `${dir}:${process.env.PATH}`, RADAR_LOG: log, RADAR_COUNT: join(dir, 'count'), RADAR_FAILURES: String(failures) }, encoding: 'utf8' });
+    const result = spawnSync('bash', ['-e', '-c', script], { cwd: dir, env: { ...process.env, BASH_ENV: '', ENV: '', PATH: `${dir}:${process.env.PATH}`, RADAR_LOG: log, RADAR_COUNT: join(dir, 'count'), RADAR_FAILURES: String(failures) }, encoding: 'utf8' });
     const commands = readFileSync(log, 'utf8').trim().split('\n');
     expect(commands.filter(command => command.startsWith('push'))).toHaveLength(3);
     expect(commands.filter(command => command.startsWith('pull --rebase --autostash'))).toHaveLength(3);

@@ -3,20 +3,21 @@ import { describe, expect, it } from 'vitest';
 import { parseNews, parseVideos, type NewsItem, type Video } from './feeds';
 import { fetchSnapshot } from './client';
 import { OFFICIAL_CHANNELS } from './config';
-import { extractTitles, normalizeTitle, classifyEvents, buildWorks, isFresh } from './works';
+import { normalizeTitle, classifyEvents, buildWorks, isFresh } from './works';
 
 const now = '2026-12-07T03:00:00.000Z';
 const news = parseNews(readFileSync('lib/__fixtures__/movie-radar/news.xml', 'utf8'));
 const videos = parseVideos(readFileSync('lib/__fixtures__/movie-radar/videos.xml', 'utf8'), OFFICIAL_CHANNELS[5]);
 const article = (over: Partial<NewsItem> = {}): NewsItem => ({ ...news[0], ...over });
+const keysOf = (title: string) => buildWorks([article({ title })], [], [], now).map(w => w.key);
 const video = (over: Partial<Video> = {}): Video => ({ ...videos[0], ...over });
 
 describe('work names and events', () => {
   it.each(['‘빛’', "'빛'", '「빛」', '《빛》', '〈빛〉', '“빛”', '"빛"'])('extracts paired quotes: %s', title => {
-    expect(extractTitles(`${title} 영화 제작 확정`)).toEqual(['빛']);
+    expect(keysOf(`${title} 영화 제작 확정`)).toEqual(['빛']);
   });
   it('rejects names, generic phrases, empty/long titles and deduplicates normalized titles', () => {
-    expect(extractTitles("'김남길' '공식' '출연 확정' '' '사짜 변호사' ‘사짜변호사’ '" + '가'.repeat(26) + "'")).toEqual(['사짜 변호사']);
+    expect(keysOf("'김남길' '공식' '출연 확정' '' '사짜 변호사' ‘사짜변호사’ '" + '가'.repeat(26) + "' 제작 확정")).toEqual(['사짜변호사']);
     expect(normalizeTitle(' 사짜 : 변호사! ')).toBe('사짜변호사');
   });
   it.each([
@@ -98,8 +99,8 @@ it('assigns each event only to its subject, including repeated event mentions', 
 });
 
 it('rejects an unlisted likely person name unless explicitly identified as a work', () => {
-  expect(extractTitles("'박보검' 출연 확정")).toEqual([]);
-  expect(extractTitles("영화 '김비서' 캐스팅 확정")).toEqual(['김비서']);
+  expect(keysOf("'박보검' 출연 확정")).toEqual([]);
+  expect(keysOf("영화 '김비서' 캐스팅 확정")).toEqual(['김비서']);
 });
 
 it('excludes released and non-Korean works identified in snapshot headlines', () => {
@@ -112,13 +113,6 @@ it('excludes released and non-Korean works identified in snapshot headlines', ()
     '‘리갈하이’ 원작 리메이크 티저 공개…진구X서은수, 싱크로율↑ - JTBC',
   ];
   expect(buildWorks(headlines.map(title => article({ title })), [], [], now)).toEqual([]);
-});
-
-it('uses the original article date supplied by RSS for the 48-hour badge', () => {
-  const items = parseNews('<rss><channel><item><title>영화 ‘하늘’ 캐스팅 확정 - 신문</title><link>https://example.com/original</link><pubDate>2026-12-07</pubDate><dc:date>2023-07-01T00:00:00Z</dc:date></item></channel></rss>');
-  const [work] = buildWorks(items, [], [], now);
-  expect(work.firstSeenAt).toBe('2023-07-01T00:00:00.000Z');
-  expect(work.fresh).toBe(false);
 });
 
 it('assigns events using quote positions rather than earlier unquoted words', () => {
@@ -141,7 +135,6 @@ it.each([
 
 it('retains repeated quote positions when assigning later events', () => {
   const title = '영화 ‘하늘’ 포스터 공개, 영화 ‘바다’ 티저 공개, 영화 ‘하늘’ 제작 확정';
-  expect(extractTitles(title)).toEqual(['하늘', '바다']);
   const result = buildWorks([article({ title })], [], [], now);
   expect(result.find(w => w.title === '하늘')?.events).toEqual(['production', 'poster']);
   expect(result.find(w => w.title === '바다')?.events).toEqual(['trailer']);
@@ -205,11 +198,22 @@ it('scores all six fixture outlets including the hidden official article', () =>
 });
 
 it.each([false, true])('preserves the earliest duplicate article timestamp regardless of order: %s', reverse => {
-  const rows = [article({ originalPublishedAt: '2023-07-01T00:00:00Z' }), article()];
+  const rows = [article({ publishedAt: '2026-12-06T10:00:00.000Z' }), article()];
   const [work] = buildWorks(reverse ? rows.reverse() : rows, [], [], now);
-  expect(work.firstSeenAt).toBe('2023-07-01T00:00:00Z');
-  expect(work.fresh).toBe(false);
+  expect(work.firstSeenAt).toBe('2026-12-06T10:00:00.000Z');
   expect(work.articles).toHaveLength(1);
+});
+
+describe('outlet suffix is not headline text', () => {
+  it('does not treat an outlet name as a drama clue', () => {
+    expect(buildWorks([article({ title: "아이브 '리부트' 티저 공개 - iMBC 연예", source: 'iMBC 연예' })], [], [], now)).toEqual([]);
+  });
+  it('does not classify an event from the outlet name', () => {
+    expect(buildWorks([article({ title: "영화 '하늘' 주연 검토 중 - 스틸데일리", source: '스틸데일리' })], [], [], now)).toEqual([]);
+  });
+  it('does not drop a headline because the outlet name matches NOISE', () => {
+    expect(buildWorks([article({ title: "영화 '하늘' 캐스팅 확정 - 한국광고신문", source: '한국광고신문' })], [], [], now).map(w => w.key)).toEqual(['하늘']);
+  });
 });
 
 it('ends a promo clause at a conjunction before a release announcement', () => {

@@ -24,6 +24,12 @@ describe('snapshot writer', () => {
     expect(saved.works[0].firstSeenAt).toBe('2026-12-01T00:00:00Z');
     expect(saved.works[0].fresh).toBe(false);
   });
+  it('records this run\'s works in seen', async () => {
+    const dataDir = await dir();
+    const xml = await readFile('lib/__fixtures__/movie-radar/news.xml', 'utf8');
+    const saved = await runCollector({ ...options, dataDir, fetcher: async () => new Response(xml) });
+    expect(saved.seen?.[saved.works[0].key]).toBe(saved.works[0].firstSeenAt);
+  });
   it('leaves the previous file byte-for-byte intact on total news failure', async () => {
     const dataDir = await dir();
     const old = '{"generatedAt":"yesterday","works":[],"errors":[]}\n';

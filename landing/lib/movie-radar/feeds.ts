@@ -38,10 +38,9 @@ export function parseNews(xml: string): NewsItem[] {
     const title = field(item, 'title');
     const url = field(item, 'link');
     const publishedAt = date(field(item, 'pubDate'));
-    const originalPublishedAt = date(field(item, 'dc:date'));
     const source = field(item, 'source') || (title.includes(' - ') ? title.slice(title.lastIndexOf(' - ') + 3).trim() : '') || '';
     if (!title || !validUrl(url) || !publishedAt || !source) return [];
-    return [{ title, url, publishedAt, source, ...(originalPublishedAt && Date.parse(originalPublishedAt) <= Date.parse(publishedAt) ? { originalPublishedAt } : {}) }];
+    return [{ title, url, publishedAt, source }];
   });
   if (entries.length && !items.length) throw new Error('all RSS items failed to parse');
   return items;

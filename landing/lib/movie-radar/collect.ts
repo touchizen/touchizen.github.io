@@ -54,7 +54,8 @@ export async function collectRadar(options: CollectOptions = {}): Promise<Snapsh
   const previous = (options.previous ?? []).filter(w => Date.parse(w.firstSeenAt) > cutoff && Date.parse(w.firstSeenAt) <= Date.parse(now))
     .sort((a, b) => Date.parse(a.firstSeenAt) - Date.parse(b.firstSeenAt));
   const works = buildWorks(news, official, competitors, now, previous);
-  if (!works.length && successfulNews < (options.queries ?? NEWS_QUERIES).length) throw new Error(`incomplete news collection; keeping latest.json\n${errors.join('\n')}`);
+  const newsQueries = options.queries ?? NEWS_QUERIES;
+  if ((!works.length && successfulNews < newsQueries.length) || successfulNews * 2 < newsQueries.length) throw new Error(`incomplete news collection; keeping latest.json\n${errors.join('\n')}`);
   const seen: Record<string, string> = Object.create(null);
   for (const work of [...previous, ...works]) {
     if (Date.parse(work.firstSeenAt) > cutoff && Date.parse(work.firstSeenAt) <= Date.parse(now)

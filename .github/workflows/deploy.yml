@@ -45,7 +45,7 @@ jobs:
           npm run build
 
       - name: Check built HTML ads
-        run: npx vitest run lib/adsense.test.ts
+        run: CHECK_BUILT_HTML=1 npx vitest run lib/adsense.test.ts
         working-directory: landing
 
       - name: Copy static folders to output

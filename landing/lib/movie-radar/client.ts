@@ -3,7 +3,7 @@ import { EVENT_KEYS, validDate, validUrl, type Snapshot } from './shared';
 const record = (value: unknown): value is Record<string, unknown> => !!value && typeof value === 'object' && !Array.isArray(value);
 const nonempty = (value: unknown): value is string => typeof value === 'string' && value.trim().length > 0;
 const list = (value: unknown, valid: (item: unknown) => boolean) => Array.isArray(value) && value.every(valid);
-const article = (value: unknown) => record(value) && nonempty(value.title) && validUrl(value.url) && validDate(value.publishedAt) && nonempty(value.source) && (value.originalPublishedAt === undefined || validDate(value.originalPublishedAt));
+const article = (value: unknown) => record(value) && nonempty(value.title) && validUrl(value.url) && validDate(value.publishedAt) && nonempty(value.source);
 const video = (value: unknown) => record(value) && nonempty(value.title) && validUrl(value.url) && validDate(value.publishedAt) && nonempty(value.channel) && typeof value.videoId === 'string' && /^[\w-]{11}$/.test(value.videoId);
 const work = (value: unknown) => record(value) && nonempty(value.key) && nonempty(value.title)
   && validDate(value.firstSeenAt) && validDate(value.latestAt)
