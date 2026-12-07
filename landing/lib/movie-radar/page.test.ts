@@ -6,7 +6,7 @@ import { languages } from '../i18n';
 import { parseNews, parseVideos } from './feeds';
 import { OFFICIAL_CHANNELS } from './config';
 import { buildWorks, isFresh, type Snapshot } from './works';
-import { fetchSnapshot, formatKst, hoursAgo, SNAPSHOT_URL } from './client';
+import { fetchSnapshot, formatKst, hoursAgo, SNAPSHOT_URL, type DayState } from './client';
 import MovieRadarPage, * as pageExports from '@/app/(main)/[lang]/movie-radar/page';
 import { RadarContent } from '@/app/(main)/[lang]/movie-radar/RadarContent';
 import { metadata } from '@/app/(main)/[lang]/movie-radar/layout';
@@ -21,7 +21,12 @@ const now = '2026-12-07T03:00:00.000Z';
 const news = parseNews(readFileSync('lib/__fixtures__/movie-radar/news.xml', 'utf8'));
 const videos = parseVideos(readFileSync('lib/__fixtures__/movie-radar/videos.xml', 'utf8'), OFFICIAL_CHANNELS[5]);
 const snapshot: Snapshot = { generatedAt: now, windowHours: 48, errors: ['feed unavailable'], works: buildWorks(news, videos, [{ ...videos[1], channel: '매드무비' }], now) };
-const render = (data: Snapshot | null, error = false, at = now) => renderToStaticMarkup(createElement(RadarContent, { snapshot: data, error, lang: 'ko', now: at }));
+const date = '2026-12-07';
+const view = (data: Snapshot, at = now, onOpen: (date: string) => void = () => {}) => ({
+  index: { updatedAt: data.generatedAt, dates: data.works.length ? [{ date, count: data.works.length }] : [] },
+  days: { [date]: { status: 'ok', works: data.works } } as Record<string, DayState>, error: false, lang: 'ko' as const, now: at, onOpen,
+});
+const render = (data: Snapshot | null, error = false, at = now) => renderToStaticMarkup(createElement(RadarContent, data ? { ...view(data, at), error } : { index: null, days: {}, error, lang: 'ko', now: at, onOpen: () => {} }));
 
 describe('raw snapshot client', () => {
   it('loads the main-branch snapshot without a site rebuild', async () => {
@@ -49,7 +54,7 @@ describe('radar cards', () => {
   });
   it('shows Korean data, events, source counts, official links, KST update and competitor warning', () => {
     const html = render(snapshot);
-    for (const text of ['사짜변호사', '캐스팅', '매체 2개', '[공식]', '2시간 전', '2026-12-07 12:00 KST', '피드 오류 1개', 'Netflix Korea', '매드무비가 12-06에 다룸']) expect(html).toContain(text);
+    for (const text of ['사짜변호사', '캐스팅', '매체 2개', '[공식]', '2시간 전', '2026-12-07 12:00 KST', 'Netflix Korea', '매드무비가 12-06에 다룸']) expect(html).toContain(text);
     expect(html).toContain('https://news.google.com/articles/1');
     expect(html).toContain('https://www.youtube.com/watch?v=lmnopqrstuv');
     expect(html).toContain('data-fresh="true"');
@@ -64,7 +69,7 @@ describe('radar cards', () => {
     expect(render(snapshot, true)).toContain('사짜변호사');
   });
   it.each(languages)('localizes the interface in $code without translating article data', ({ code }) => {
-    const html = renderToStaticMarkup(createElement(RadarContent, { snapshot, error: false, lang: code, now }));
+    const html = renderToStaticMarkup(createElement(RadarContent, { ...view(snapshot), lang: code }));
     expect(html).toContain(strings[code].sources(2));
     expect(html).toContain(strings[code].events.casting);
     expect(html).toContain('사짜변호사');
@@ -112,7 +117,7 @@ describe('kind tag', () => {
   const tags = { ko: ['영화', '드라마'], en: ['Film', 'Series'], ja: ['映画', 'ドラマ'], de: ['Film', 'Serie'] } as const;
   const badges = (html: string, kind: string) => (card(html, kind).split('text-xs">')[1]?.split('</div>')[0].match(/<span /g) ?? []).length;
   it.each(languages.map(l => l.code))('shows film and drama tags only in %s', lang => {
-    const html = renderToStaticMarkup(createElement(RadarContent, { snapshot: { ...snapshot, works: cards }, error: false, lang, now }));
+    const html = renderToStaticMarkup(createElement(RadarContent, { ...view({ ...snapshot, works: cards }), lang }));
     const [film, drama] = tags[lang];
     expect(card(html, 'film')).toContain(`>${film}<`);
     expect(card(html, 'drama')).toContain(`>${drama}<`);
@@ -126,5 +131,80 @@ describe('kind tag', () => {
     for (const kind of ['film', 'drama', 'unknown']) await expect(fetchWith(kind)).resolves.toBeTruthy();
     await expect(fetchWith(undefined)).resolves.toBeTruthy();
     for (const kind of ['movie', 1, null]) await expect(fetchWith(kind)).rejects.toThrow();
+  });
+});
+
+describe('date groups', () => {
+  const base = snapshot.works[0];
+  const mk = (key: string, kind: 'film' | 'drama' | 'unknown' | undefined, score: number) => ({ ...base, key, title: `T-${key}`, kind, score });
+  const index = { updatedAt: now, dates: [{ date: '2026-12-08', count: 2 }, { date: '2026-12-07', count: 3 }] };
+  const ok = (works: ReturnType<typeof mk>[]): DayState => ({ status: 'ok', works });
+  const props = (days: Record<string, DayState>, lang: 'ko' | 'en' | 'ja' | 'de' = 'ko', onOpen: (date: string) => void = () => {}) => ({ index, days, error: false, lang, now, onOpen });
+  const html = (days: Record<string, DayState>, lang: 'ko' | 'en' | 'ja' | 'de' = 'ko') => renderToStaticMarkup(createElement(RadarContent, props(days, lang)));
+  const mixed = ok([mk('u1', undefined, 9), mk('d1', 'drama', 1), mk('f1', 'film', 1), mk('f2', 'film', 7), mk('u2', 'unknown', 2)]);
+
+  it('lists dates newest first and opens only the newest', () => {
+    const out = html({ '2026-12-08': mixed });
+    expect(out.match(/<details/g)).toHaveLength(2);
+    expect(out.match(/<details[^>]* open=""/g)).toHaveLength(1);
+    expect(out.indexOf('12월 8일')).toBeLessThan(out.indexOf('12월 7일'));
+    expect(out.indexOf('open=""')).toBeLessThan(out.indexOf('12월 7일'));
+  });
+  it('groups film, drama, other in that order, by score descending, omitting empty groups', () => {
+    const out = html({ '2026-12-08': mixed });
+    const groups = Array.from(out.matchAll(/data-group="(\w+)"/g), m => m[1]);
+    expect(groups).toEqual(['film', 'drama', 'other']);
+    const titles = Array.from(out.matchAll(/>(T-\w+)</g), m => m[1]);
+    expect(titles).toEqual(['T-f2', 'T-f1', 'T-d1', 'T-u1', 'T-u2']);
+    expect(Array.from(html({ '2026-12-08': ok([mk('d1', 'drama', 1)]) }).matchAll(/data-group="(\w+)"/g), m => m[1])).toEqual(['drama']);
+  });
+  it.each([
+    ['ko', '12월 8일 (화)', '12월 7일 (월)', '2편', ['영화', '드라마', '기타']],
+    ['en', 'Tue, Dec 8', 'Mon, Dec 7', '2 works', ['Film', 'Series', 'Other']],
+    ['ja', '12月8日(火)', '12月7日(月)', '2件', ['映画', 'ドラマ', 'その他']],
+    ['de', 'Di., 8. Dez.', 'Mo., 7. Dez.', '2 Titel', ['Film', 'Serie', 'Sonstige']],
+  ] as const)('localizes date headers, counts and group labels in %s', (lang, first, second, count, labels) => {
+    const out = html({ '2026-12-08': mixed }, lang);
+    expect(out).toContain(`${first} · ${count}`);
+    expect(out).toContain(second);
+    labels.forEach(label => expect(out).toContain(`>${label}</h3>`));
+  });
+  it('shows loading for a day that is not loaded and an error only inside the failed section', () => {
+    const out = html({ '2026-12-08': mixed, '2026-12-07': { status: 'error' } });
+    expect(out).toContain(strings.ko.dayError);
+    expect(out.match(new RegExp(strings.ko.dayError, 'g'))).toHaveLength(1);
+    expect(out).toContain('T-f2');
+    expect(html({})).toContain(strings.ko.loading);
+    expect(html({ '2026-12-08': { status: 'loading' } })).not.toContain(strings.ko.dayError);
+  });
+  it('asks for a day only when its section is opened', () => {
+    const opened: string[] = [];
+    const tree = RadarContent(props({ '2026-12-08': mixed }, 'ko', date => opened.push(date)));
+    const found: { onToggle: (event: unknown) => void }[] = [];
+    const walk = (node: unknown): void => {
+      if (Array.isArray(node)) return node.forEach(walk);
+      if (!node || typeof node !== 'object' || !('props' in node)) return;
+      const { type, props: p } = node as { type: unknown; props: { onToggle?: (event: unknown) => void; children?: unknown } };
+      if (type === 'details') found.push({ onToggle: p.onToggle! });
+      walk(p.children);
+    };
+    walk(tree);
+    expect(found).toHaveLength(2);
+    found[1].onToggle({ currentTarget: { open: false } });
+    expect(opened).toEqual([]);
+    found[1].onToggle({ currentTarget: { open: true } });
+    expect(opened).toEqual(['2026-12-07']);
+  });
+  it('computes the 48 hour badge from firstSeenAt and the clock, not the stored flag', () => {
+    const fresh = { ...mk('new', 'film', 1), firstSeenAt: '2026-12-07T01:00:00Z', fresh: false };
+    const stale = { ...mk('old', 'film', 1), firstSeenAt: '2026-12-01T01:00:00Z', fresh: true };
+    const out = html({ '2026-12-08': ok([fresh, stale]) });
+    expect(out).toContain('data-fresh="true"');
+    expect(out.match(/data-fresh="true"/g)).toHaveLength(1);
+    expect(out.match(new RegExp(strings.ko.fresh, 'g'))).toHaveLength(1);
+  });
+  it('shows the page error when the index failed and the empty state for no dates', () => {
+    expect(renderToStaticMarkup(createElement(RadarContent, { ...props({}), index: null, error: true }))).toContain(strings.ko.error);
+    expect(renderToStaticMarkup(createElement(RadarContent, { ...props({}), index: { updatedAt: now, dates: [] } }))).toContain(strings.ko.empty);
   });
 });

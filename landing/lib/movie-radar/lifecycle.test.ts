@@ -19,33 +19,65 @@ vi.mock('react', async original => ({
 vi.mock('next/navigation', () => ({ useParams: () => ({ lang: 'ko' }), useRouter: () => ({ push() {} }) }));
 vi.mock('@/components/Header', () => ({ default: () => null }));
 vi.mock('@/components/Footer', () => ({ default: () => null }));
-const snapshot = { generatedAt: '2026-12-07T03:00:00Z', windowHours: 48, works: [], errors: [] };
+const at = '2026-12-07T03:00:00Z';
+const index = { updatedAt: at, dates: [{ date: '2026-12-07', count: 0 }, { date: '2026-12-06', count: 0 }] };
+const day = (date: string) => ({ date, updatedAt: at, works: [] });
+const serve = (overrides: Record<string, () => Response | Promise<Response>> = {}) => vi.fn(async (url: RequestInfo | URL) => {
+  const name = String(url).split('/').pop()!;
+  if (name in overrides) return overrides[name]();
+  return new Response(JSON.stringify(name === 'index.json' ? index : day(name.slice(0, 10))));
+});
 const render = () => { hooks.cursor = 0; return renderToStaticMarkup(createElement(Page)); };
 let cleanup: (() => void) | undefined;
 beforeEach(() => { hooks.values = []; hooks.effect = undefined; vi.useFakeTimers(); vi.setSystemTime(new Date('2026-12-07T04:00:00Z')); });
 afterEach(() => { cleanup?.(); cleanup = undefined; vi.useRealTimers(); vi.unstubAllGlobals(); });
 
 describe('radar client lifecycle', () => {
-  it('loads the fetched snapshot, advances the clock, and clears its timer on unmount', async () => {
-    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify(snapshot))));
+  it('loads the index and then only the newest day, advances the clock, and clears its timers on unmount', async () => {
+    const fetcher = serve();
+    vi.stubGlobal('fetch', fetcher);
     expect(render()).toContain(strings.ko.loading);
     cleanup = hooks.effect!();
     await vi.advanceTimersByTimeAsync(0);
-    expect(render()).toContain(strings.ko.empty);
+    expect(fetcher.mock.calls.map(call => String(call[0]).split('/').slice(-2).join('/'))).toEqual(['days/index.json', 'days/2026-12-07.json']);
     expect(render()).toContain('2026-12-07 12:00 KST');
+    expect(render()).toContain('12월 7일 (월)');
     expect(hooks.values[2]).toBe('2026-12-07T04:00:00.000Z');
     await vi.advanceTimersByTimeAsync(60_000);
     expect(hooks.values[2]).toBe('2026-12-07T04:01:00.000Z');
     cleanup();
     expect(vi.getTimerCount()).toBe(0);
   });
-  it('replaces loading with a visible error after a failed request', async () => {
+  it('replaces loading with a visible error after a failed index request', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => { throw new Error('offline'); }));
     render();
     cleanup = hooks.effect!();
     await vi.advanceTimersByTimeAsync(0);
     expect(render()).toContain(strings.ko.error);
     expect(render()).not.toContain(strings.ko.loading);
+  });
+  it('keeps the page and shows the error inside the section when the newest day file is bad', async () => {
+    vi.stubGlobal('fetch', serve({ '2026-12-07.json': () => new Response('{}') }));
+    render();
+    cleanup = hooks.effect!();
+    await vi.advanceTimersByTimeAsync(0);
+    const html = render();
+    expect(html).toContain(strings.ko.dayError);
+    expect(html).toContain('12월 6일 (일)');
+    expect(html).not.toContain(strings.ko.error);
+  });
+  it('fetches an older day once, when its section is opened', async () => {
+    const fetcher = serve();
+    vi.stubGlobal('fetch', fetcher);
+    render();
+    cleanup = hooks.effect!();
+    await vi.advanceTimersByTimeAsync(0);
+    expect(fetcher).toHaveBeenCalledTimes(2);
+    const loader = hooks.values[4] as { loadDay: (date: string) => void };
+    loader.loadDay('2026-12-06');
+    loader.loadDay('2026-12-06');
+    await vi.advanceTimersByTimeAsync(0);
+    expect(fetcher).toHaveBeenCalledTimes(3);
   });
   it.each(['success', 'failure'])('ignores a late %s after unmount', async outcome => {
     let resolve!: (value: Response) => void;
@@ -54,7 +86,7 @@ describe('radar client lifecycle', () => {
     render();
     cleanup = hooks.effect!();
     cleanup();
-    if (outcome === 'success') resolve(new Response(JSON.stringify(snapshot)));
+    if (outcome === 'success') resolve(new Response(JSON.stringify(index)));
     else reject(new Error('offline'));
     await vi.advanceTimersByTimeAsync(0);
     expect(hooks.values[0]).toBe(null);
@@ -69,7 +101,7 @@ it.each(['deadline', 'unmount'])('aborts a partial response body on %s', async r
     signal = init?.signal;
     return new Response(new ReadableStream({
       start(controller) {
-        controller.enqueue(new TextEncoder().encode('{"generatedAt":'));
+        controller.enqueue(new TextEncoder().encode('{"updatedAt":'));
         signal?.addEventListener('abort', () => controller.error(new Error('aborted')), { once: true });
       },
     }));

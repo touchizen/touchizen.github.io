@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-07T10:16:53.943Z",
+  "works": [
+    {
+      "key": "수리남",
+      "title": "수리남",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "firstSeenAt": "2026-12-06T12:26:46.000Z",
+      "latestAt": "2026-12-06T12:26:46.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "하정우·황정민 ‘수리남’ 도미니카공화국 안전 출국…해외촬영 시작 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XYlBFdHBlcVBwRXdrc2pJT2c4YWF1VkVQMWxvalhlM2R5T0ZaeFp2U3VBVERuUmVZVExKX2toR1RqMXpJSzhFUlpPMVRhTWgzUV9RRg?oc=5",
+          "publishedAt": "2026-12-06T12:26:46.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "은퇴요원관리팀",
+      "title": "은퇴요원+관리팀",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "firstSeenAt": "2026-12-06T13:49:39.000Z",
+      "latestAt": "2026-12-06T13:49:39.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "임철수, ‘은퇴요원+관리팀’ 출연 확정…김도훈 선임 ‘표범석’으로 변신 - 케이트렌디뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xeUNwUUZ2bkZmRnhObUdoWktXS1c2UmN3SXRXUmxEbW1odjNNdnNuRDBvSUFkUWliSHgyTW5Wd1l0RGRkdHFhdWZlc0VpNHFSRllyVDRKRWNaVS1tTFZpVHBSNWVmUzRMcVAxVDZyMUE?oc=5",
+          "publishedAt": "2026-12-06T13:49:39.000Z",
+          "source": "케이트렌디뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}

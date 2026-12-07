@@ -11,10 +11,14 @@ export type Work = {
 };
 export type Snapshot = { generatedAt: string; windowHours: 48; works: Work[]; errors: string[]; seen?: Record<string, string>; lastSeen?: Record<string, string> };
 
+export type DayIndex = { updatedAt: string; dates: { date: string; count: number }[] };
+export type Day = { date: string; updatedAt: string; works: Work[] };
+
 export function within(date: string, now: string, hours: number): boolean {
   const age = Date.parse(now) - Date.parse(date);
   return age >= 0 && age <= hours * 3_600_000;
 }
+export const kstDate = (iso: string) => new Date(Date.parse(iso) + 9 * 3_600_000).toISOString().slice(0, 10);
 export const isFresh = (date: string, now: string) => within(date, now, 48);
 
 export const validDate = (value: unknown): value is string => typeof value === 'string' && Number.isFinite(Date.parse(value)) && Number.isFinite(new Date(Date.parse(value) + 9 * 3_600_000).getTime());

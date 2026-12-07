@@ -27,9 +27,10 @@ it('gives concurrent invocations separate temporary files beside the snapshot', 
   control.wait = async () => { if (control.writes.length === 2) release(); await ready; };
   const results = await Promise.allSettled([runCollector({ ...options, dataDir }), runCollector({ ...options, dataDir })]);
   expect(results.map(result => result.status)).toEqual(['fulfilled', 'fulfilled']);
-  expect(new Set(control.writes).size).toBe(2);
-  expect(control.writes.every(file => path.dirname(file) === dataDir)).toBe(true);
-  expect(await readdir(dataDir)).toEqual(['latest.json']);
+  expect(new Set(control.writes).size).toBe(control.writes.length);
+  expect(control.writes.filter(file => path.dirname(file) === dataDir)).toHaveLength(2);
+  expect(await readdir(dataDir)).toEqual(['days', 'latest.json']);
+  expect(await readdir(path.join(dataDir, 'days'))).toEqual(['index.json']);
   expect(JSON.parse(await readFile(path.join(dataDir, 'latest.json'), 'utf8')).works).toEqual([]);
 });
 
