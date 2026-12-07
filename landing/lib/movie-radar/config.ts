@@ -32,6 +32,8 @@ export const COMPETITOR_CHANNELS: Channel[] = [
 
 export const DRAMA_CLUES = ['영화', '드라마', '시리즈', '주연', '극장', '개봉', '넷플릭스', '디즈니', '티빙', '쿠팡', '웨이브', 'tvN', 'KBS', 'SBS', 'MBC', 'JTBC', 'ENA', '수목', '월화', '금토', '토일', '일일', '미니시리즈'];
 export const NOISE = /예능|미스터트롯|미스트롯|브랜드\s*필름|광고|자동차|현대차|기아차|SUV|뮤직비디오|뮤지컬|콘서트|오디션|재방송|종영|최종회/i;
+// Ambiguous three-syllable names need an explicit film/drama marker to count as works.
+export const PERSON_NAME = /^[김이박최정강조윤장임한오서신권황안송류유홍전고문양손배백허남심노하곽성차주우구민진지엄채원천방공현변함도][가-힣]{2}$/;
 // A small denylist, not a claim that short Korean words can reliably be identified as people.
 export const NON_TITLES = new Set(['공식', '단독', '출연 확정', '캐스팅 확정', '제작 확정', '첫 스틸', '티저', '예고편', '포스터', '영화', '드라마', '주연', '김남길', '이주빈', '김예림', '우도환', '박은빈', '김재원', '오윤아', '안솔빈', '신용석', '정선경', '이화겸', '수지', '김선호', '신세경']);
 

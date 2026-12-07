@@ -66,3 +66,37 @@ describe('ranked works', () => {
     expect(works.map(w => w.title)).toEqual(['나중', '먼저']);
   });
 });
+
+// Regressions found in the first live snapshot: past roles and quoted ad copy
+// are not separate releases, and D.P. must not match the middle of GoodPartner.
+describe('live headline regressions', () => {
+  it.each([
+    ["김남길, ENA '사짜변호사' 출연 확정..'열혈사제'·'트리거' 잇는다 - Chosunbiz", ['사짜변호사']],
+    ['‘서른, 아홉’ 김지현, ‘D.P.’ 시즌2 출연 확정 - JTBC', ['D.P.']],
+    ['영화 ‘젠플루언서’ 메인 예고편 공개, “내가 사라질수록 그녀는 완벽해진다” - ABC뉴스', ['젠플루언서']],
+    ["디즈니+ 제대로 준비했다…호화 캐스팅으로 공개 전부터 난리난 '한국 드라마' - 위키트리", []],
+    ['TV CHOSUN [시고르 아모르] 김지훈-박주현, 초 신박 ‘메이드인 시장표 드라마’ 출격! 2차 티저 대공개! - 경기평화신문', []],
+  ])('selects the event subject from %s', (title, expected) => {
+    expect(buildWorks([article({ title })], [], [], now).map(w => w.title)).toEqual(expected);
+  });
+  it('matches whole work names, allowing punctuation and spacing but not word interiors', () => {
+    const dp = article({ title: "영화 'D.P.' 티저 공개" });
+    const blood = article({ title: "영화 '혈육' 캐스팅 확정", url: 'https://example.com/blood' });
+    const official = [video({ title: '#GoodPartner2 #sbsdrama' }), video({ videoId: 'match', title: '[D. P.] 공식 예고편' }), video({ videoId: 'blood', title: '[연애남매2] 혈육들의 솔직한 연애 상담' })];
+    const works = buildWorks([dp, blood], official, [], now);
+    expect(works.find(w => w.title === 'D.P.')?.officialVideos.map(v => v.videoId)).toEqual(['match']);
+    expect(works.find(w => w.title === '혈육')?.officialVideos).toEqual([]);
+  });
+});
+
+it('assigns each event only to its subject, including repeated event mentions', () => {
+  const result = buildWorks([article({ title: "영화 '하늘' 포스터 공개, '바다' 티저 공개, '구름' 포스터 공개" })], [], [], now);
+  expect(result.find(w => w.title === '하늘')?.events).toEqual(['poster']);
+  expect(result.find(w => w.title === '바다')?.events).toEqual(['trailer']);
+  expect(result.find(w => w.title === '구름')?.events).toEqual(['poster']);
+});
+
+it('rejects an unlisted likely person name unless explicitly identified as a work', () => {
+  expect(extractTitles("'박보검' 출연 확정")).toEqual([]);
+  expect(extractTitles("영화 '김비서' 캐스팅 확정")).toEqual(['김비서']);
+});

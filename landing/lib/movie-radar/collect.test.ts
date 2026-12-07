@@ -45,7 +45,6 @@ describe('collection', () => {
   });
   it('aborts a stalled request and continues to a working news feed', async () => {
     const result = await collectRadar({ ...options, timeoutMs: 5, fetcher: async (url, init) => {
-      if (String(url).includes(encodeURIComponent(' 출연'))) throw new Error('unused');
       if (String(url).includes(encodeURIComponent('출연'))) return new Promise((_resolve, reject) => init!.signal!.addEventListener('abort', () => reject(new Error('timeout')), { once: true }));
       return new Response(String(url).includes('news.google.com') ? news : videos);
     } });

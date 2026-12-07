@@ -1,4 +1,4 @@
-import { DRAMA_CLUES, NOISE, NON_TITLES } from './config';
+import { DRAMA_CLUES, NOISE, NON_TITLES, PERSON_NAME } from './config';
 import type { NewsItem, Video } from './feeds';
 
 export const EVENT_PATTERNS = {
@@ -18,14 +18,16 @@ export type Work = {
 };
 export type Snapshot = { generatedAt: string; windowHours: 48; works: Work[]; errors: string[] };
 
-export const normalizeTitle = (title: string) => title.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+export const normalizeTitle = (title: string) => title.normalize('NFKC').toLowerCase().replace(new RegExp('[^\\p{L}\\p{N}]', 'gu'), '');
 export function extractTitles(title: string): string[] {
   const seen = new Set<string>();
   return Array.from(title.matchAll(/‘([^’]+)’|'([^']*)'|「([^」]+)」|《([^》]+)》|〈([^〉]+)〉|“([^”]+)”|"([^"]*)"/g))
     .flatMap(match => {
       const name = (match.slice(1).find(v => v !== undefined) ?? '').trim();
       const key = normalizeTitle(name);
-      if (!key || [...name].length > 25 || NON_TITLES.has(name) || seen.has(key)) return [];
+      const workMarker = /(?:영화|드라마|시리즈|작품)\s*$/.test(title.slice(0, match.index)) || /^\s*(?:영화|드라마|시리즈)/.test(title.slice(match.index! + match[0].length));
+      if (PERSON_NAME.test(name) && !workMarker) return [];
+      if (!key || Array.from(name).length > 25 || NON_TITLES.has(name) || /(?:한국 |새 |신작 |표 )(?:영화|드라마|시리즈)$/.test(name) || seen.has(key)) return [];
       seen.add(key);
       return [name];
     });
@@ -39,34 +41,55 @@ function within(date: string, now: string, hours: number): boolean {
 }
 export const isFresh = (date: string, now: string) => within(date, now, 48);
 function matchingVideos(videos: Video[], key: string, now: string, hours: number): Video[] {
-  return [...new Map(videos.filter(v => within(v.publishedAt, now, hours) && normalizeTitle(v.title).includes(key) && !NOISE.test(v.title)).map(v => [v.videoId, v])).values()]
+  // Preserve word boundaries before normalization: "D.P." is not GoodPartner,
+  // and a common noun inside a sentence is not evidence of a matching work.
+  const letters = '[^\\p{L}\\p{N}]';
+  const pattern = new RegExp(`(^|${letters})${Array.from(key).join(`${letters}*`)}($|${letters})`, 'iu');
+  return Array.from(new Map(videos.filter(v => within(v.publishedAt, now, hours) && pattern.test(v.title.normalize('NFKC')) && !NOISE.test(v.title)).map(v => [v.videoId, v])).values())
     .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+}
+function eventSubjects(title: string, events: Event[]): { title: string; events: Event[] }[] {
+  const candidates = extractTitles(title).map(name => ({ name, index: title.indexOf(name) }));
+  const selected = new Map<string, Set<Event>>();
+  for (const event of events) {
+    for (const match of Array.from(title.matchAll(new RegExp(EVENT_PATTERNS[event].source, 'g')))) {
+      const preceding = candidates.filter(c => c.index < match.index!);
+      const subject = preceding[preceding.length - 1] ?? candidates[0];
+      if (!subject) continue;
+      const assigned = selected.get(subject.name) ?? new Set<Event>();
+      assigned.add(event);
+      selected.set(subject.name, assigned);
+    }
+  }
+  return Array.from(selected, ([name, assigned]) => ({ title: name, events: Array.from(assigned) }));
 }
 
 export function buildWorks(news: NewsItem[], official: Video[], competitors: Video[], now: string, previous: Work[] = []): Work[] {
-  const groups = new Map<string, { title: string; articles: Map<string, NewsItem> }>();
+  const groups = new Map<string, { title: string; articles: Map<string, NewsItem>; events: Set<Event> }>();
   for (const item of news) {
     if (!within(item.publishedAt, now, 48) || NOISE.test(item.title)) continue;
     const events = classifyEvents(item.title);
     if (!events.length) continue;
-    for (const title of extractTitles(item.title)) {
+    for (const subject of eventSubjects(item.title, events)) {
+      const { title } = subject;
       const key = normalizeTitle(title);
-      const unconditional = events.some(e => ['casting', 'filming', 'production'].includes(e));
+      const unconditional = subject.events.some(e => ['casting', 'filming', 'production'].includes(e));
       if (!unconditional && !DRAMA_CLUES.some(clue => item.title.toLowerCase().includes(clue.toLowerCase())) && !matchingVideos(official, key, now, 7 * 24).length) continue;
-      const group = groups.get(key) ?? { title, articles: new Map<string, NewsItem>() };
+      const group = groups.get(key) ?? { title, articles: new Map<string, NewsItem>(), events: new Set<Event>() };
       group.articles.set(item.url, item);
+      subject.events.forEach(event => group.events.add(event));
       groups.set(key, group);
     }
   }
-  return [...groups.entries()].map(([key, group]): Work => {
-    const articles = [...group.articles.values()].sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.url.localeCompare(b.url));
+  return Array.from(groups.entries()).map(([key, group]): Work => {
+    const articles = Array.from(group.articles.values()).sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.url.localeCompare(b.url));
     const old = previous.find(w => w.key === key)?.firstSeenAt;
     const firstSeenAt = [articles[articles.length - 1].publishedAt, ...(old && Number.isFinite(Date.parse(old)) ? [old] : [])].sort((a, b) => Date.parse(a) - Date.parse(b))[0];
     const officialVideos = matchingVideos(official, key, now, 7 * 24);
     const competitorVideos = matchingVideos(competitors, key, now, 30 * 24);
     const sourceCount = new Set(articles.map(a => a.source.trim())).size;
     const isOfficial = articles.some(a => /\[공식\]/.test(a.title));
-    const events = (Object.keys(EVENT_PATTERNS) as Event[]).filter(e => articles.some(a => EVENT_PATTERNS[e].test(a.title)));
+    const events = (Object.keys(EVENT_PATTERNS) as Event[]).filter(e => group.events.has(e));
     return { key, title: group.title, events, sourceCount, official: isOfficial, firstSeenAt, latestAt: articles[0].publishedAt, fresh: isFresh(firstSeenAt, now), articles: articles.slice(0, 5), officialVideos, competitorVideos, score: sourceCount + (isOfficial ? 2 : 0) + officialVideos.length };
   }).sort((a, b) => b.score - a.score || Date.parse(b.latestAt) - Date.parse(a.latestAt) || a.key.localeCompare(b.key, 'ko'));
 }

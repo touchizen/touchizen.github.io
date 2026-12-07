@@ -43,3 +43,8 @@ describe('feed parsing', () => {
     expect(parseVideos('<feed></feed>', OFFICIAL_CHANNELS[0])).toEqual([]);
   });
 });
+
+it('takes the last publisher suffix when a headline itself contains a separator', () => {
+  const [item] = parseNews('<rss><channel><item><title>영화 티저 - 부제 - 신문</title><link>https://example.com</link><pubDate>2026-12-07</pubDate></item></channel></rss>');
+  expect(item.source).toBe('신문');
+});
