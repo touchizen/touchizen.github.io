@@ -52,3 +52,7 @@ describe('collection', () => {
     expect(result.errors[0]).toContain('timeout');
   });
 });
+
+it.each(['<title>bad - source</title><link>https://example.com</link><pubDate>never</pubDate>', '<pubDate>2026-12-07</pubDate>'])('rejects feeds whose existing items all fail parsing: %s', async item => {
+  await expect(collectRadar({ ...options, fetcher: async () => new Response(`<rss><channel><item>${item}</item></channel></rss>`) })).rejects.toThrow(/all news feeds failed/);
+});

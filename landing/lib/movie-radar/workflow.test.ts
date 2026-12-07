@@ -1,4 +1,6 @@
-import { readFileSync, existsSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { join } from 'node:path';
+import { readFileSync, existsSync, mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
 const file = '../.github/workflows/collect-movie-radar.yml';
@@ -12,13 +14,11 @@ describe('movie radar workflow', () => {
     expect(yml()).toContain('cancel-in-progress: false');
     expect(yml()).toContain("if: github.repository == 'touchizen/touchizen.github.io'");
   });
-  it('runs the collector and stages only its own directory before rebasing and pushing', () => {
+  it('runs the collector and stages only its own directory before pushing', () => {
     expect(yml()).toContain('npx tsx scripts/collect-movie-radar.ts');
     expect(yml()).toMatch(/working-directory: landing/);
     expect(yml().match(/^\s*git add .+$/gm)?.map(s => s.trim())).toEqual(['git add data/movie-radar']);
     expect(yml()).toMatch(/git diff --staged --quiet; then\s+echo "nothing changed"\s+exit 0/);
-    expect(yml()).toContain('git pull --rebase --autostash');
-    expect(yml().indexOf('git push')).toBeGreaterThan(yml().indexOf('git pull --rebase --autostash'));
     expect(yml()).toContain('GITHUB_TOKEN');
     expect(yml()).toContain('09:07');
     expect(yml()).toContain('18:07');
@@ -27,4 +27,39 @@ describe('movie radar workflow', () => {
     const script = existsSync('scripts/collect-movie-radar.ts') ? readFileSync('scripts/collect-movie-radar.ts', 'utf8') : '';
     expect(script).toMatch(/catch\([\s\S]*process.exitCode = 1/);
   });
+});
+
+it.each([2, 3])('recollects on fresh main after push rejection and stops after three attempts: %i rejections', failures => {
+  const dir = mkdtempSync(join(process.cwd(), '.workflow-test-'));
+  try {
+    mkdirSync(join(dir, 'landing'));
+    const log = join(dir, 'commands');
+    writeFileSync(join(dir, 'git'), `#!/bin/bash
+printf 'git %s\\n' "$*" >> "$RADAR_LOG"
+if [ "$1" = diff ]; then exit 1; fi
+if [ "$1" = push ]; then
+  count=$(cat "$RADAR_COUNT" 2>/dev/null || echo 0)
+  count=$((count + 1))
+  echo "$count" > "$RADAR_COUNT"
+  if [ "$count" -le "$RADAR_FAILURES" ]; then exit 1; fi
+fi
+`, { mode: 0o755 });
+    writeFileSync(join(dir, 'npx'), '#!/bin/bash\nprintf "collect\\n" >> "$RADAR_LOG"\n', { mode: 0o755 });
+    const script = yml().split('run: |')[1].split('\n').map(line => line.replace(/^          /, '')).join('\n');
+    const result = spawnSync('bash', ['-e', '-c', script], { cwd: dir, env: { ...process.env, PATH: `${dir}:${process.env.PATH}`, RADAR_LOG: log, RADAR_COUNT: join(dir, 'count'), RADAR_FAILURES: String(failures) }, encoding: 'utf8' });
+    const commands = readFileSync(log, 'utf8').trim().split('\n');
+    expect(commands.filter(command => command === 'collect')).toHaveLength(3);
+    expect(commands.filter(command => command.startsWith('git push'))).toHaveLength(3);
+    expect(commands.filter(command => command === 'git reset --hard origin/main')).toHaveLength(3);
+    for (let i = 0; i < commands.length; i++) {
+      if (commands[i] === 'collect') expect(commands.slice(i - 2, i)).toEqual(['git fetch origin main', 'git reset --hard origin/main']);
+    }
+    expect(result.status, result.stderr).toBe(failures === 3 ? 1 : 0);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+it('restricts scheduled and manual collection to main', () => {
+  expect(yml()).toMatch(/if: github.repository == 'touchizen\/touchizen.github.io' && github.ref == 'refs\/heads\/main'/);
 });

@@ -41,3 +41,11 @@ export const newsUrl = (query: string) =>
   `https://news.google.com/rss/search?q=${encodeURIComponent(`${query} when:2d`)}&hl=ko&gl=KR&ceid=KR:ko`;
 export const videoUrl = (channel: Channel) =>
   `https://www.youtube.com/feeds/videos.xml?channel_id=${channel.id}`;
+
+// Normalized title keys; revisit explicitly when a new season is announced.
+export const EXCLUDED_WORKS: { key: string; seasonNote?: string }[] = [
+  { key: 'dp', seasonNote: 'Snapshot headline announces 김지현 joining season 2 (2023).' },
+  { key: '모범택시3', seasonNote: 'Snapshot headline announces 이제훈 joining season 3, already released.' },
+  { key: '약사의혼잣말', seasonNote: 'Snapshot trailer headline names 마오마오: Japanese animation.' },
+  { key: '리갈하이', seasonNote: 'Snapshot teaser names 진구 and 서은수: the released Korean remake.' },
+];

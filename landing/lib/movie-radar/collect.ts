@@ -3,7 +3,7 @@ import { parseNews, parseVideos, type NewsItem, type Video } from './feeds';
 import { buildWorks, type Snapshot, type Work } from './works';
 
 export type CollectOptions = {
-  now?: string; previous?: Work[]; fetcher?: typeof fetch; sleep?: (ms: number) => Promise<void>;
+  now?: string; previous?: Pick<Work, 'key' | 'firstSeenAt'>[]; fetcher?: typeof fetch; sleep?: (ms: number) => Promise<void>;
   queries?: string[]; officialChannels?: Channel[]; competitorChannels?: Channel[]; timeoutMs?: number;
 };
 const sleep = (ms: number) => new Promise<void>(resolve => setTimeout(resolve, ms));
@@ -50,5 +50,14 @@ export async function collectRadar(options: CollectOptions = {}): Promise<Snapsh
       output.push(...(await request(channel.name, videoUrl(channel), xml => parseVideos(xml, channel)) ?? []));
     }
   }
-  return { generatedAt: now, windowHours: 48, works: buildWorks(news, official, competitors, now, options.previous), errors };
+  const cutoff = Date.parse(now) - 60 * 24 * 3_600_000;
+  const previous = (options.previous ?? []).filter(w => Date.parse(w.firstSeenAt) > cutoff && Date.parse(w.firstSeenAt) <= Date.parse(now))
+    .sort((a, b) => Date.parse(a.firstSeenAt) - Date.parse(b.firstSeenAt));
+  const works = buildWorks(news, official, competitors, now, previous);
+  const seen: Record<string, string> = Object.create(null);
+  for (const work of [...previous, ...works]) {
+    if (Date.parse(work.firstSeenAt) > cutoff && Date.parse(work.firstSeenAt) <= Date.parse(now)
+      && (!seen[work.key] || Date.parse(work.firstSeenAt) < Date.parse(seen[work.key]))) seen[work.key] = work.firstSeenAt;
+  }
+  return { generatedAt: now, windowHours: 48, works, errors, seen };
 }

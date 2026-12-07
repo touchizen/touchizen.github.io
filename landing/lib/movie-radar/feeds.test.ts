@@ -48,3 +48,8 @@ it('takes the last publisher suffix when a headline itself contains a separator'
   const [item] = parseNews('<rss><channel><item><title>영화 티저 - 부제 - 신문</title><link>https://example.com</link><pubDate>2026-12-07</pubDate></item></channel></rss>');
   expect(item.source).toBe('신문');
 });
+
+it('preserves literal CDATA while decoding adjacent plain XML text', () => {
+  const [item] = parseNews('<rss><channel><item><title>영화 <![CDATA[‘A <B> &amp; C’]]> &amp; 제작 확정 - 신문</title><link>https://example.com</link><pubDate>2026-12-07</pubDate></item></channel></rss>');
+  expect(item.title).toBe('영화 ‘A <B> &amp; C’ & 제작 확정 - 신문');
+});

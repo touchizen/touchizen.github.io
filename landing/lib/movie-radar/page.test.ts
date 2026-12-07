@@ -82,3 +82,20 @@ describe('radar cards', () => {
     expect(readFileSync('next.config.js', 'utf8')).toContain("output: 'export'");
   });
 });
+
+it.each([
+  null, {}, { firstSeenAt: 'never' }, { latestAt: null }, { title: null }, { key: '' },
+  { events: ['unknown'] }, { events: null }, { sourceCount: -1 }, { official: 'yes' },
+  { fresh: null }, { score: 'high' }, { articles: [null] }, { articles: [{ ...news[0], publishedAt: 'bad' }] },
+  { articles: [{ ...news[0], source: null }] }, { articles: [{ ...news[0], url: 'javascript:alert(1)' }] },
+  { officialVideos: null }, { officialVideos: [{ ...videos[0], videoId: null }] },
+  { competitorVideos: [{ ...videos[0], channel: null }] }, { competitorVideos: [{ ...videos[0], publishedAt: 'bad' }] },
+])('rejects malformed cards before rendering: %j', async invalid => {
+  const work = invalid === null || Object.keys(invalid).length === 0 ? invalid : { ...snapshot.works[0], ...invalid };
+  await expect(fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, works: [work] })))).rejects.toThrow('invalid radar snapshot');
+});
+
+it('rejects invalid optional original article dates', async () => {
+  const work = { ...snapshot.works[0], articles: [{ ...news[0], originalPublishedAt: 'bad' }] };
+  await expect(fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, works: [work] })))).rejects.toThrow('invalid radar snapshot');
+});

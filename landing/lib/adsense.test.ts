@@ -3,7 +3,7 @@
 // 이 사이트의 페이지는 두 군데서 나온다 — Next 루트 레이아웃(`<html>` 을 그리는 layout.tsx)과,
 // deploy.yml 이 `landing/out/` 에 그대로 복사하는 손으로 쓴 정적 HTML. 한쪽만 고치면 나머지가
 // 조용히 빠지므로 **모양 전체**에 건다 — 새 레이아웃이나 새 정적 폴더를 더해도 이 테스트가 잡는다.
-import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
 import { describe, expect, it, vi } from 'vitest';
@@ -74,10 +74,10 @@ describe('AdSense auto ads code', () => {
     expect(renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'radar' }))).not.toContain(ADSENSE_SRC);
   });
 
-  it('keeps ads in ordinary documents', () => {
-    pathname = '/ko/blog/';
+  it.each(['/ko/blog/', '/de/blog/', '/en/', '/ja/products/', '/es/drama/'])('keeps ads exactly once in ordinary documents: %s', route => {
+    pathname = route;
     const html = renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'blog' }));
-    expect(headOf(html)).toContain(ADSENSE_SRC);
+    expect(headOf(html).split(ADSENSE_SRC)).toHaveLength(2);
   });
 
   it('is in the <head> of every deployed static HTML page exactly once, or says why not', () => {
@@ -103,4 +103,22 @@ describe('AdSense auto ads code', () => {
     const adsTxt = readFileSync(join(LANDING, 'public', 'ads.txt'), 'utf8');
     expect(adsTxt).toContain('google.com, pub-1889477374800958, DIRECT, f08c47fec0942fa0');
   });
+});
+
+const exported = join(LANDING, 'out');
+it('checks built HTML ads across languages and sections (skips when out/ is absent)', context => {
+  if (!existsSync(exported)) {
+    console.info('SKIP built AdSense check: landing/out/ is absent; run npm run build first.');
+    context.skip();
+    return;
+  }
+  const pages = walk(exported, file => file.endsWith('.html'));
+  const radar = pages.filter(file => /\/(en|ko|ja|de)\/movie-radar\/index\.html$/.test(file));
+  expect(radar).toHaveLength(4);
+  for (const file of radar) expect(readFileSync(file, 'utf8'), file).not.toMatch(/adsbygoogle|googlesyndication|ca-pub-/);
+  for (const route of ['en/index.html', 'ko/blog/index.html', 'de/blog/index.html', 'ja/index.html']) {
+    const html = readFileSync(join(exported, route), 'utf8');
+    expect(headOf(html).split(ADSENSE_SRC), route).toHaveLength(2);
+    expect(html.split(ADSENSE_SRC), route).toHaveLength(2);
+  }
 });

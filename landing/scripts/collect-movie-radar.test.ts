@@ -32,3 +32,36 @@ describe('snapshot writer', () => {
     expect(await readFile(path.join(dataDir, 'latest.json'), 'utf8')).toBe(old);
   });
 });
+
+it.each(['{"works":', '{"works":[null,{}, {"key":"사짜변호사","firstSeenAt":"bad"}, {"key":"사짜변호사","firstSeenAt":"2026-12-01T00:00:00Z"}]}', '{"works":null}', 'null'])('recovers usable history from a damaged snapshot: %s', async old => {
+  const dataDir = await dir();
+  await writeFile(path.join(dataDir, 'latest.json'), old);
+  const xml = await readFile('lib/__fixtures__/movie-radar/news.xml', 'utf8');
+  const result = await runCollector({ ...options, dataDir, fetcher: async () => new Response(xml) });
+  expect(result.works.length).toBeGreaterThan(0);
+  if (old.includes('2026-12-01')) expect(result.works[0].firstSeenAt).toBe('2026-12-01T00:00:00Z');
+  expect(JSON.parse(await readFile(path.join(dataDir, 'latest.json'), 'utf8'))).toEqual(result);
+});
+
+it('keeps truncated JSON intact when new collection fails', async () => {
+  const dataDir = await dir();
+  const old = '{"works":';
+  await writeFile(path.join(dataDir, 'latest.json'), old);
+  await expect(runCollector({ ...options, dataDir, fetcher: async () => new Response('down', { status: 503 }) })).rejects.toThrow(/all news feeds failed/);
+  expect(await readFile(path.join(dataDir, 'latest.json'), 'utf8')).toBe(old);
+});
+
+it('remembers firstSeenAt after disappearance and prunes history older than 60 days', async () => {
+  const dataDir = await dir();
+  const xml = await readFile('lib/__fixtures__/movie-radar/news.xml', 'utf8');
+  await writeFile(path.join(dataDir, 'latest.json'), JSON.stringify({ works: [], seen: {
+    사짜변호사: '2026-12-01T00:00:00Z', expired: '2026-10-01T00:00:00Z', boundary: '2026-10-08T03:00:00Z', recent: '2026-10-08T03:00:01Z', invalid: 'bad', future: '2027-01-01T00:00:00Z',
+  } }));
+  await runCollector({ ...options, dataDir, fetcher: async () => new Response('<rss><channel></channel></rss>') });
+  const empty = JSON.parse(await readFile(path.join(dataDir, 'latest.json'), 'utf8'));
+  expect(empty.works).toEqual([]);
+  expect(empty.seen).toEqual({ 사짜변호사: '2026-12-01T00:00:00Z', recent: '2026-10-08T03:00:01Z' });
+  const result = await runCollector({ ...options, dataDir, fetcher: async () => new Response(xml) });
+  expect(result.works[0].firstSeenAt).toBe('2026-12-01T00:00:00Z');
+  expect(result.works[0].fresh).toBe(false);
+});

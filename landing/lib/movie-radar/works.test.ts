@@ -72,7 +72,7 @@ describe('ranked works', () => {
 describe('live headline regressions', () => {
   it.each([
     ["김남길, ENA '사짜변호사' 출연 확정..'열혈사제'·'트리거' 잇는다 - Chosunbiz", ['사짜변호사']],
-    ['‘서른, 아홉’ 김지현, ‘D.P.’ 시즌2 출연 확정 - JTBC', ['D.P.']],
+    ['‘서른, 아홉’ 김지현, ‘D.P.’ 시즌2 출연 확정 - JTBC', []],
     ['영화 ‘젠플루언서’ 메인 예고편 공개, “내가 사라질수록 그녀는 완벽해진다” - ABC뉴스', ['젠플루언서']],
     ["디즈니+ 제대로 준비했다…호화 캐스팅으로 공개 전부터 난리난 '한국 드라마' - 위키트리", []],
     ['TV CHOSUN [시고르 아모르] 김지훈-박주현, 초 신박 ‘메이드인 시장표 드라마’ 출격! 2차 티저 대공개! - 경기평화신문', []],
@@ -80,11 +80,11 @@ describe('live headline regressions', () => {
     expect(buildWorks([article({ title })], [], [], now).map(w => w.title)).toEqual(expected);
   });
   it('matches whole work names, allowing punctuation and spacing but not word interiors', () => {
-    const dp = article({ title: "영화 'D.P.' 티저 공개" });
+    const dp = article({ title: "영화 'A.B.' 티저 공개" });
     const blood = article({ title: "영화 '혈육' 캐스팅 확정", url: 'https://example.com/blood' });
-    const official = [video({ title: '#GoodPartner2 #sbsdrama' }), video({ videoId: 'match', title: '[D. P.] 공식 예고편' }), video({ videoId: 'blood', title: '[연애남매2] 혈육들의 솔직한 연애 상담' })];
+    const official = [video({ title: '#GrabBag #sbsdrama' }), video({ videoId: 'match', title: '[A. B.] 공식 예고편' }), video({ videoId: 'blood', title: '[연애남매2] 혈육들의 솔직한 연애 상담' })];
     const works = buildWorks([dp, blood], official, [], now);
-    expect(works.find(w => w.title === 'D.P.')?.officialVideos.map(v => v.videoId)).toEqual(['match']);
+    expect(works.find(w => w.title === 'A.B.')?.officialVideos.map(v => v.videoId)).toEqual(['match']);
     expect(works.find(w => w.title === '혈육')?.officialVideos).toEqual([]);
   });
 });
@@ -99,4 +99,58 @@ it('assigns each event only to its subject, including repeated event mentions', 
 it('rejects an unlisted likely person name unless explicitly identified as a work', () => {
   expect(extractTitles("'박보검' 출연 확정")).toEqual([]);
   expect(extractTitles("영화 '김비서' 캐스팅 확정")).toEqual(['김비서']);
+});
+
+it('excludes released and non-Korean works identified in snapshot headlines', () => {
+  // Headlines inspected in the committed snapshot; keep this fixture independent
+  // of future collector commits, which should no longer contain these works.
+  const headlines = [
+    '‘서른, 아홉’ 김지현, ‘D.P.’ 시즌2 출연 확정 - JTBC',
+    "이제훈, '모범택시3' 출연 확정됐다 - 브런치",
+    '영화 ‘약사의 혼잣말’ 최종 예고편, 사상 최대의 위기에 빠진 마오마오 - Hypebeast.KR',
+    '‘리갈하이’ 원작 리메이크 티저 공개…진구X서은수, 싱크로율↑ - JTBC',
+  ];
+  expect(buildWorks(headlines.map(title => article({ title })), [], [], now)).toEqual([]);
+});
+
+it('uses the original article date supplied by RSS for the 48-hour badge', () => {
+  const items = parseNews('<rss><channel><item><title>영화 ‘하늘’ 캐스팅 확정 - 신문</title><link>https://example.com/original</link><pubDate>2026-12-07</pubDate><dc:date>2023-07-01T00:00:00Z</dc:date></item></channel></rss>');
+  const [work] = buildWorks(items, [], [], now);
+  expect(work.firstSeenAt).toBe('2023-07-01T00:00:00.000Z');
+  expect(work.fresh).toBe(false);
+});
+
+it('assigns events using quote positions rather than earlier unquoted words', () => {
+  const result = buildWorks([article({ title: '바다를 배경으로 한 영화 ‘하늘’ 포스터 공개, 영화 ‘바다’ 티저 공개' })], [], [], now);
+  expect(result.find(w => w.title === '하늘')?.events).toEqual(['poster']);
+  expect(result.find(w => w.title === '바다')?.events).toEqual(['trailer']);
+});
+
+it.each([
+  ['‘하늘’ 메인 예고편 공개 확정', ['trailer']],
+  ['‘하늘’ 티저 공개 확정', ['trailer']],
+  ['‘하늘’ 포스터 공개 확정', ['poster']],
+  ['‘하늘’ 공개일 확정', ['release']],
+  ['‘하늘’ 개봉일 확정', ['release']],
+  ['‘하늘’ 포스터 공개 확정, 개봉일 확정', ['poster', 'release']],
+])('distinguishes release dates from promotional announcements: %s', (title, events) => {
+  expect(classifyEvents(title)).toEqual(events);
+  expect(buildWorks([article({ title: `영화 ${title}` })], [], [], now)[0].events).toEqual(events);
+});
+
+it('retains repeated quote positions when assigning later events', () => {
+  const title = '영화 ‘하늘’ 포스터 공개, 영화 ‘바다’ 티저 공개, 영화 ‘하늘’ 제작 확정';
+  expect(extractTitles(title)).toEqual(['하늘', '바다']);
+  const result = buildWorks([article({ title })], [], [], now);
+  expect(result.find(w => w.title === '하늘')?.events).toEqual(['production', 'poster']);
+  expect(result.find(w => w.title === '바다')?.events).toEqual(['trailer']);
+});
+
+it.each([
+  ['영화 ‘하늘’ 티저 12월 10일 공개 확정', ['trailer']],
+  ['영화 ‘하늘’ 메인 포스터 오늘 공개 확정', ['poster']],
+  ['영화 ‘하늘’ 포스터 공개, 공개일 확정', ['poster', 'release']],
+])('keeps dated promotional announcements out of release tags: %s', (title, events) => {
+  expect(classifyEvents(title)).toEqual(events);
+  expect(buildWorks([article({ title })], [], [], now)[0].events).toEqual(events);
 });
