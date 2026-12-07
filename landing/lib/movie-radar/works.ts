@@ -35,7 +35,7 @@ export function classifyEvents(title: string): Event[] {
 const voteText = (headline: string) => headline.replace(/안방\s*극장/g, '드라마').replace(/(^|[^니])시리즈\s*(?:새(?=\s)|최초|사상)/g, '$1').replace(new RegExp(`(${QUOTED_TITLE.source})(?:\\s*시리즈)?`, 'g'), '$1');
 const clueFound = (text: string, clue: string) => new RegExp(CLUE_CONTEXT[clue] ?? (/^[A-Za-z]+$/.test(clue) ? `(?:^|[^A-Za-z])${clue}(?![A-Za-z])` : clue), 'i').test(text);
 const hasClue = (text: string, clues: string[]) => clues.some(clue => clueFound(text, clue));
-const stripSource = (item: NewsItem) => item.title.endsWith(` - ${item.source}`) ? item.title.slice(0, -` - ${item.source}`.length) : item.title;
+export const stripSource = (item: NewsItem) => item.title.endsWith(` - ${item.source}`) ? item.title.slice(0, -` - ${item.source}`.length) : item.title;
 // One vote per headline or channel; a headline with both film and drama clues abstains.
 export function classifyKind(headlines: string[], channels: string[]): Kind {
   let film = 0, drama = 0;

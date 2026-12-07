@@ -6,7 +6,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { collectRadar, type CollectOptions } from '../lib/movie-radar/collect';
 import { isWork } from '../lib/movie-radar/client';
-import { kstDate, type Snapshot, type Work } from '../lib/movie-radar/shared';
+import { EXCLUDED_WORKS, NOISE } from '../lib/movie-radar/config';
+import { kstDate, validDate, type Snapshot, type Work } from '../lib/movie-radar/shared';
+import { stripSource } from '../lib/movie-radar/works';
 
 const REPO_ROOT = fileURLToPath(new URL('../..', import.meta.url));
 export const DATA_DIR = path.join(REPO_ROOT, 'data', 'movie-radar');
@@ -28,42 +30,53 @@ async function writeAtomic(file: string, text: string) {
 }
 
 // A damaged day file is not fatal: keep whatever valid works of that date it still holds.
-async function readDay(file: string, date: string): Promise<Work[]> {
+async function readDay(file: string, date: string): Promise<{ works: Work[]; updatedAt?: string }> {
   try {
     const stored = JSON.parse(await readFile(file, 'utf8'));
-    return (Array.isArray(stored?.works) ? stored.works : []).filter((work: unknown): work is Work => isWork(work) && kstDate((work as Work).firstSeenAt) === date);
+    const works = (Array.isArray(stored?.works) ? stored.works : []).filter((work: unknown): work is Work => isWork(work) && kstDate((work as Work).latestAt) === date);
+    return { works, updatedAt: typeof stored?.updatedAt === 'string' && validDate(stored.updatedAt) ? stored.updatedAt : undefined };
   } catch (error) {
-    if (error instanceof SyntaxError || (error as NodeJS.ErrnoException).code === 'ENOENT') return [];
+    if (error instanceof SyntaxError || (error as NodeJS.ErrnoException).code === 'ENOENT') return { works: [] };
     throw error;
   }
 }
+// Works the collector would no longer accept must leave the archive as well.
+const rejected = (work: Work) => EXCLUDED_WORKS.some(excluded => excluded.key === work.key)
+  || (work.articles.length > 0 && work.articles.every(article => NOISE.test(stripSource(article))));
 
-// Upsert this run's works into the day file of their first sighting, drop day
-// files older than 30 KST days, and rewrite the index of what is kept.
+// A work lives in exactly one day file: the KST date of its newest news. Every kept
+// day file is rewritten together with this run's dates, so a work that moved to a
+// newer day leaves its old copy behind, rejected works disappear, and a damaged
+// file is replaced by its valid works (or deleted). Untouched healthy files stay as written.
 export async function archiveSnapshot(snapshot: Snapshot, dataDir: string): Promise<void> {
   const daysDir = path.join(dataDir, 'days');
   await mkdir(daysDir, { recursive: true });
   const today = dayNumber(kstDate(snapshot.generatedAt));
   const kept = (date: string) => today - dayNumber(date) <= KEEP_DAYS;
-  const byDate = new Map<string, Work[]>();
+  const current = new Map<string, Work[]>();
   for (const work of snapshot.works) {
-    const date = kstDate(work.firstSeenAt);
-    if (kept(date)) byDate.set(date, [...(byDate.get(date) ?? []), work]);
+    const date = kstDate(work.latestAt);
+    if (kept(date)) current.set(date, [...(current.get(date) ?? []), work]);
   }
-  for (const [date, works] of Array.from(byDate)) {
-    const file = path.join(daysDir, `${date}.json`);
-    const merged = new Map((await readDay(file, date)).map(work => [work.key, work]));
-    for (const work of works) merged.set(work.key, work);
-    const sorted = Array.from(merged.values()).sort((a, b) => b.score - a.score || a.key.localeCompare(b.key, 'ko'));
-    await writeAtomic(file, JSON.stringify({ date, updatedAt: snapshot.generatedAt, works: sorted }, null, 2) + '\n');
-  }
-  const dates: { date: string; count: number }[] = [];
+  const currentKeys = new Set(snapshot.works.map(work => work.key));
+  const names = new Map<string, string>();
   for (const name of await readdir(daysDir)) {
     const date = DAY_FILE.exec(name)?.[1];
     if (!date || !Number.isFinite(dayNumber(date))) continue;
-    if (!kept(date)) { await rm(path.join(daysDir, name), { force: true }); continue; }
-    const count = (await readDay(path.join(daysDir, name), date)).length;
-    if (count) dates.push({ date, count });
+    if (kept(date)) names.set(date, name); else await rm(path.join(daysDir, name), { force: true });
+  }
+  for (const date of Array.from(current.keys())) names.set(date, `${date}.json`);
+  const dates: { date: string; count: number }[] = [];
+  for (const [date, name] of Array.from(names)) {
+    const file = path.join(daysDir, name);
+    const stored = await readDay(file, date);
+    const works = [...stored.works.filter(work => !currentKeys.has(work.key) && !rejected(work)), ...(current.get(date) ?? [])]
+      .sort((a, b) => b.score - a.score || a.key.localeCompare(b.key, 'ko'));
+    if (!works.length) { await rm(file, { force: true }); continue; }
+    const updatedAt = current.has(date) ? snapshot.generatedAt : stored.updatedAt ?? snapshot.generatedAt;
+    const text = JSON.stringify({ date, updatedAt, works }, null, 2) + '\n';
+    if (text !== await readFile(file, 'utf8').catch(() => '')) await writeAtomic(file, text);
+    dates.push({ date, count: works.length });
   }
   dates.sort((a, b) => b.date.localeCompare(a.date));
   await writeAtomic(path.join(daysDir, 'index.json'), JSON.stringify({ updatedAt: snapshot.generatedAt, dates }, null, 2) + '\n');
