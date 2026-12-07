@@ -1,0 +1,54 @@
+import { NEWS_QUERIES, OFFICIAL_CHANNELS, COMPETITOR_CHANNELS, newsUrl, videoUrl, type Channel } from './config';
+import { parseNews, parseVideos, type NewsItem, type Video } from './feeds';
+import { buildWorks, type Snapshot, type Work } from './works';
+
+export type CollectOptions = {
+  now?: string; previous?: Work[]; fetcher?: typeof fetch; sleep?: (ms: number) => Promise<void>;
+  queries?: string[]; officialChannels?: Channel[]; competitorChannels?: Channel[]; timeoutMs?: number;
+};
+const sleep = (ms: number) => new Promise<void>(resolve => setTimeout(resolve, ms));
+
+export async function collectRadar(options: CollectOptions = {}): Promise<Snapshot> {
+  const now = options.now ?? new Date().toISOString();
+  const fetcher = options.fetcher ?? fetch;
+  const errors: string[] = [];
+  const news: NewsItem[] = [];
+  const official: Video[] = [];
+  const competitors: Video[] = [];
+  let successfulNews = 0;
+  let requested = false;
+
+  async function request<T>(label: string, url: string, parse: (xml: string) => T[]): Promise<T[] | null> {
+    if (requested) await (options.sleep ?? sleep)(250);
+    requested = true;
+    try {
+      const response = await fetcher(url, {
+        headers: { 'User-Agent': 'MovieRadar/1.0', Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml' },
+        signal: AbortSignal.timeout(options.timeoutMs ?? 12_000),
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return parse(await response.text());
+    } catch (error) {
+      errors.push(`${label}: ${error instanceof Error ? error.message : String(error)}`);
+      return null;
+    }
+  }
+
+  for (const query of options.queries ?? NEWS_QUERIES) {
+    const items = await request(`news ${query}`, newsUrl(query), parseNews);
+    if (items !== null) { successfulNews++; news.push(...items); }
+  }
+  // A failed collection must never replace yesterday's usable snapshot with an
+  // empty list. A valid, empty RSS response is a successful request, not a failure.
+  if (!successfulNews) throw new Error(`all news feeds failed; keeping latest.json\n${errors.join('\n')}`);
+
+  for (const [channels, output] of [
+    [options.officialChannels ?? OFFICIAL_CHANNELS, official],
+    [options.competitorChannels ?? COMPETITOR_CHANNELS, competitors],
+  ] as const) {
+    for (const channel of channels) {
+      output.push(...(await request(channel.name, videoUrl(channel), xml => parseVideos(xml, channel)) ?? []));
+    }
+  }
+  return { generatedAt: now, windowHours: 48, works: buildWorks(news, official, competitors, now, options.previous), errors };
+}

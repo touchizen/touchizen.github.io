@@ -1,0 +1,54 @@
+# KST 09:07 and 18:07: morning/evening candidate checks, seven minutes away
+# from the crowded top of the hour. Cron is UTC (00:07 and 09:07).
+# GITHUB_TOKEN commits do not trigger deploy.yml. The page reads raw GitHub
+# JSON, so the snapshot reaches readers through its CDN without a redeploy.
+name: Collect movie radar
+
+on:
+  schedule:
+    - cron: '7 0,9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-movie-radar
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.repository == 'touchizen/touchizen.github.io'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: landing/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+        working-directory: landing
+
+      - name: Collect
+        run: npx tsx scripts/collect-movie-radar.ts
+        working-directory: landing
+
+      - name: Commit the snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/movie-radar
+          if git diff --staged --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git commit -m "data: movie radar snapshot for $(date -u +%FT%H:%MZ)"
+          # Another collector or author may have pushed during collection.
+          git pull --rebase --autostash
+          git push
