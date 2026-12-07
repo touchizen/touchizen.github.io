@@ -45,4 +45,3 @@ export function RadarContent({ snapshot, error, lang, now }: { snapshot: Snapsho
     </>
   );
 }
-
