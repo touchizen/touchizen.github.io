@@ -7,7 +7,7 @@ export const EVENT_PATTERNS = {
   casting: /출연\s*확정|캐스팅/,
   filming: /크랭크인|촬영\s*(돌입|시작)/,
   production: /제작\s*확정/,
-  still: /스틸/,
+  still: /스틸(?!러)/,
   poster: /포스터/,
   trailer: /티저|예고편/,
   release: /(?:개봉일|개봉|편성)\s*확정|(?<!(?:티저|예고편|포스터|스틸)[^,.;!?…‘’'"]*)공개일?\s*확정/,
@@ -19,7 +19,7 @@ export const normalizeTitle = (title: string) => title.normalize('NFKC').toLower
 function titleCandidates(title: string): { name: string; index: number }[] {
   return Array.from(title.matchAll(QUOTED_TITLE))
     .flatMap(match => {
-      const name = (match.slice(1).find(v => v !== undefined) ?? '').trim();
+      const name = (match.slice(1).find(v => v !== undefined) ?? '').replace(/^\\+|\\+$/g, '').trim();
       const key = normalizeTitle(name);
       const workMarker = /(?:영화|드라마|시리즈|작품)\s*$/.test(title.slice(0, match.index)) || /^\s*(?:영화|드라마|시리즈)/.test(title.slice(match.index! + match[0].length));
       if (PERSON_NAME.test(name) && !workMarker) return [];

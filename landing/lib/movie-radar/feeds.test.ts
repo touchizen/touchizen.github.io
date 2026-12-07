@@ -81,6 +81,6 @@ it('accepts a single root with XML declaration and comments', () => {
   expect(parseNews('<?xml version="1.0"?><!-- feed --><rss><channel/></rss>')).toEqual([]);
 });
 
-it.each(['https://', 'http://', 'https://[broken'])('rejects article links without a valid hostname: %s', url => {
+it.each(['https://', 'http://', 'https://[broken'])('rejects article links with an invalid URL: %s', url => {
   expect(() => parseNews(`<rss><channel><item><title>빛 - 신문</title><link>${url}</link><pubDate>2026-12-07</pubDate></item></channel></rss>`)).toThrow(/failed to parse/);
 });

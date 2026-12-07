@@ -66,3 +66,11 @@ it('keeps the snapshot when most news queries fail even though some works are fo
   let calls = 0;
   await expect(collectRadar({ ...options, queries: ['a', 'b', 'c'], officialChannels: [], competitorChannels: [], fetcher: async () => ++calls === 1 ? new Response(news) : new Response('down', { status: 429 }) })).rejects.toThrow(/incomplete news collection.*keeping latest.json/);
 });
+
+it('keeps firstSeenAt for a work that still gets articles after 60 days', async () => {
+  const snapshot = await collectRadar({ ...options, previous: [{ key: '사짜변호사', firstSeenAt: '2026-10-08T03:00:00Z' }], fetcher: async url => new Response(String(url).includes('news.google.com') ? news : videos) });
+  const work = snapshot.works.find(w => w.key === '사짜변호사')!;
+  expect(work.firstSeenAt).toBe('2026-10-08T03:00:00Z');
+  expect(work.fresh).toBe(false);
+  expect(snapshot.seen?.['사짜변호사']).toBe('2026-10-08T03:00:00Z');
+});

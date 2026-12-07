@@ -2,7 +2,7 @@ import { XMLParser, XMLValidator } from 'fast-xml-parser';
 import { validDate, validUrl } from './shared';
 import type { Channel } from './config';
 
-export type NewsItem = { title: string; url: string; publishedAt: string; source: string; originalPublishedAt?: string };
+export type NewsItem = { title: string; url: string; publishedAt: string; source: string };
 export type Video = { videoId: string; title: string; url: string; publishedAt: string; channel: string };
 
 // Parse structure without resolving external entities; preserve CDATA as literal text.

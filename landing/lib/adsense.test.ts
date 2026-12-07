@@ -10,6 +10,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import SiteDocument from '@/components/SiteDocument';
+import { languages } from '@/lib/i18n';
 
 let pathname = '/ko/';
 vi.mock('next/navigation', () => ({ usePathname: () => pathname }));
@@ -81,6 +82,11 @@ describe('AdSense auto ads code', () => {
     expect(renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'radar' }))).not.toContain(ADSENSE_SRC);
   });
 
+  it.each(['/ko/movie%2Dradar/', '/ko/movie%2dradar', '/ko/movie%ZZradar/', '/fr/movie-radar/'])('omits ads on the encoded or unlisted-language radar route %s', route => {
+    pathname = route;
+    expect(renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'radar' }))).not.toContain(ADSENSE_SRC);
+  });
+
   it('keeps ads on a look-alike path that is not the radar', () => {
     pathname = '/ko/movie-radar-foo/';
     expect(renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'x' }))).toContain(ADSENSE_SRC);
@@ -122,8 +128,13 @@ const exported = join(LANDING, 'out');
 it.skipIf(!process.env.CHECK_BUILT_HTML)('checks built HTML ads and bundle syntax across languages and sections', () => {
   expect(existsSync(exported), 'CHECK_BUILT_HTML is set but landing/out/ is missing; run npm run build first').toBe(true);
   const pages = walk(exported, file => file.endsWith('.html'));
-  const radar = pages.filter(file => /\/(en|ko|ja|de)\/movie-radar\/index\.html$/.test(file));
-  expect(radar).toHaveLength(4);
+  const radar = pages.filter(file => /\/[^/]+\/movie-radar\/index\.html$/.test(file));
+  expect(radar).toHaveLength(languages.length);
+  for (const file of radar) {
+    const html = readFileSync(file, 'utf8');
+    expect(html, file).toContain('noindex');
+    expect(html, file).not.toMatch(/rel="canonical"|hreflang=/);
+  }
   for (const file of radar) expect(readFileSync(file, 'utf8'), file).not.toMatch(/adsbygoogle|googlesyndication|ca-pub-/);
   for (const file of pages.filter(file => !radar.includes(file))) {
     const route = relative(exported, file);

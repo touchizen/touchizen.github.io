@@ -21,7 +21,7 @@ export function validUrl(value: unknown): value is string {
   if (typeof value !== 'string') return false;
   try {
     const url = new URL(value);
-    return ['http:', 'https:'].includes(url.protocol) && !!url.hostname;
+    return ['http:', 'https:'].includes(url.protocol);
   } catch {
     return false;
   }

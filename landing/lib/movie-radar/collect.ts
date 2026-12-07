@@ -34,7 +34,8 @@ export async function collectRadar(options: CollectOptions = {}): Promise<Snapsh
     }
   }
 
-  for (const query of options.queries ?? NEWS_QUERIES) {
+  const newsQueries = options.queries ?? NEWS_QUERIES;
+  for (const query of newsQueries) {
     const items = await request(`news ${query}`, newsUrl(query), parseNews);
     if (items !== null) { successfulNews++; news.push(...items); }
   }
@@ -51,14 +52,14 @@ export async function collectRadar(options: CollectOptions = {}): Promise<Snapsh
     }
   }
   const cutoff = Date.parse(now) - 60 * 24 * 3_600_000;
-  const previous = (options.previous ?? []).filter(w => Date.parse(w.firstSeenAt) > cutoff && Date.parse(w.firstSeenAt) <= Date.parse(now))
+  const previous = (options.previous ?? []).filter(w => Date.parse(w.firstSeenAt) <= Date.parse(now))
     .sort((a, b) => Date.parse(a.firstSeenAt) - Date.parse(b.firstSeenAt));
   const works = buildWorks(news, official, competitors, now, previous);
-  const newsQueries = options.queries ?? NEWS_QUERIES;
   if ((!works.length && successfulNews < newsQueries.length) || successfulNews * 2 < newsQueries.length) throw new Error(`incomplete news collection; keeping latest.json\n${errors.join('\n')}`);
+  const currentKeys = new Set(works.map(w => w.key));
   const seen: Record<string, string> = Object.create(null);
   for (const work of [...previous, ...works]) {
-    if (Date.parse(work.firstSeenAt) > cutoff && Date.parse(work.firstSeenAt) <= Date.parse(now)
+    if (Date.parse(work.firstSeenAt) <= Date.parse(now) && (Date.parse(work.firstSeenAt) > cutoff || currentKeys.has(work.key))
       && (!seen[work.key] || Date.parse(work.firstSeenAt) < Date.parse(seen[work.key]))) seen[work.key] = work.firstSeenAt;
   }
   return { generatedAt: now, windowHours: 48, works, errors, seen };

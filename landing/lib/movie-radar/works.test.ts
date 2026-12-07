@@ -228,3 +228,14 @@ it.each([
 ])('excludes already released works from the round-three snapshot headlines: %s', title => {
   expect(buildWorks([article({ title })], [], [], now)).toEqual([]);
 });
+
+it.each(['명품 신스틸러 임철수, ‘은퇴요원’ 출연 확정', '신스틸러 임철수, 드라마 ‘은퇴요원’ 합류'])('does not treat 신스틸러 as a still event: %s', title => {
+  expect(classifyEvents(title)).not.toContain('still');
+});
+it('classifies 신스틸러 headline with 출연 확정 as casting only', () => {
+  expect(classifyEvents('명품 신스틸러 임철수, ‘은퇴요원’ 출연 확정')).toEqual(['casting']);
+});
+it('strips stray backslashes around an escaped quoted title', () => {
+  const works = buildWorks([article({ title: "\\'꽃은 미끼야\\' 캐스팅 확정" })], [], [], now);
+  expect(works[0].title).toBe('꽃은 미끼야');
+});
