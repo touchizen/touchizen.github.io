@@ -204,5 +204,9 @@ describe('daily archive', () => {
     await archiveSnapshot(snapshot('2026-12-10T03:00:00Z', []), dataDir);
     expect(await days(dataDir)).toEqual(['2026-12-08.json', 'index.json']);
     expect((await read(dataDir, '2026-12-08.json')).works[0].officialVideos).toHaveLength(2);
+    // Videos older than the collector's 7 day window are not inherited when the work comes back.
+    await archiveSnapshot(snapshot('2026-12-16T03:00:00Z', [item({ latestAt: '2026-12-16T01:00:00Z', score: 2 })]), dataDir);
+    expect(await days(dataDir)).toEqual(['2026-12-16.json', 'index.json']);
+    expect((await read(dataDir, '2026-12-16.json')).works[0]).toMatchObject({ officialVideos: [], score: 2 });
   });
 });

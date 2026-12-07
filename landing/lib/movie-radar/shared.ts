@@ -21,6 +21,7 @@ export function within(date: string, now: string, hours: number): boolean {
 export const kstDate = (iso: string) => new Date(Date.parse(iso) + 9 * 3_600_000).toISOString().slice(0, 10);
 // The newest news of a work: its latest article or official video.
 export const newestAt = (work: Work) => work.officialVideos.reduce((newest, video) => Date.parse(video.publishedAt) > Date.parse(newest) ? video.publishedAt : newest, work.latestAt);
+export const OFFICIAL_VIDEO_HOURS = 7 * 24;
 export const isFresh = (date: string, now: string) => within(date, now, 48);
 
 export const validDate = (value: unknown): value is string => typeof value === 'string' && Number.isFinite(Date.parse(value)) && Number.isFinite(new Date(Date.parse(value) + 9 * 3_600_000).getTime());

@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { collectRadar, type CollectOptions } from '../lib/movie-radar/collect';
 import { isWork } from '../lib/movie-radar/client';
 import { EXCLUDED_WORKS, NOISE, NON_TITLES } from '../lib/movie-radar/config';
-import { kstDate, newestAt, validDate, type Snapshot, type Work } from '../lib/movie-radar/shared';
+import { kstDate, newestAt, OFFICIAL_VIDEO_HOURS, validDate, within, type Snapshot, type Work } from '../lib/movie-radar/shared';
 import { stripSource } from '../lib/movie-radar/works';
 
 const REPO_ROOT = fileURLToPath(new URL('../..', import.meta.url));
@@ -66,12 +66,13 @@ export async function archiveSnapshot(snapshot: Snapshot, dataDir: string): Prom
     storedDays.set(date, stored);
     for (const work of stored.works) storedByKey.set(work.key, work);
   }
-  // A video that has left the feed must not pull a work back to an earlier day:
-  // keep the stored official videos too (same videoId: the current entry wins), newest first.
+  // Only official videos are carried over (the YouTube RSS returns just the latest 15 items and a
+  // channel feed can fail on its own), within the collector's window. Articles, events and latestAt
+  // reflect the latest run, so a work can still move to an earlier day if Google News drops its newest article.
   const current = new Map<string, Work[]>();
   for (const work of snapshot.works) {
     const old = storedByKey.get(work.key);
-    const videos = new Map([...(old?.officialVideos ?? []), ...work.officialVideos].map(video => [video.videoId, video]));
+    const videos = new Map([...(old?.officialVideos ?? []).filter(video => within(video.publishedAt, snapshot.generatedAt, OFFICIAL_VIDEO_HOURS)), ...work.officialVideos].map(video => [video.videoId, video]));
     const merged = old ? { ...work, officialVideos: Array.from(videos.values()).sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)), score: work.score + videos.size - work.officialVideos.length } : work;
     const date = kstDate(newestAt(merged));
     if (kept(date)) current.set(date, [...(current.get(date) ?? []), merged]);

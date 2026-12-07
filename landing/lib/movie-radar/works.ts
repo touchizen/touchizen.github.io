@@ -1,6 +1,6 @@
 import { CLUE_CONTEXT, DRAMA_CHANNELS, DRAMA_CLUES, DRAMA_ONLY_CLUES, EXCLUDED_WORKS, FILM_CHANNELS, FILM_CLUES, NOISE, NON_TITLES, PERSON_NAME } from './config';
 import type { NewsItem, Video } from './feeds';
-import { within, isFresh, type Event, type Kind, type Work } from './shared';
+import { within, isFresh, OFFICIAL_VIDEO_HOURS, type Event, type Kind, type Work } from './shared';
 export { isFresh, type Event, type Work, type Snapshot } from './shared';
 
 export const EVENT_PATTERNS = {
@@ -86,7 +86,7 @@ export function buildWorks(news: NewsItem[], official: Video[], competitors: Vid
       const key = normalizeTitle(title);
       if (EXCLUDED_WORKS.some(work => work.key === key)) continue;
       const unconditional = subject.events.some(e => ['casting', 'filming', 'production'].includes(e));
-      if (!unconditional && !DRAMA_CLUES.some(clue => headline.toLowerCase().includes(clue.toLowerCase())) && !matchingVideos(official, key, now, 7 * 24).length) continue;
+      if (!unconditional && !DRAMA_CLUES.some(clue => headline.toLowerCase().includes(clue.toLowerCase())) && !matchingVideos(official, key, now, OFFICIAL_VIDEO_HOURS).length) continue;
       const group = groups.get(key) ?? { title, articles: new Map<string, NewsItem>(), events: new Set<Event>(), multi: new Set<string>() };
       const existing = group.articles.get(item.url);
       if (!existing || Date.parse(item.publishedAt) < Date.parse(existing.publishedAt)) group.articles.set(item.url, item);
@@ -99,7 +99,7 @@ export function buildWorks(news: NewsItem[], official: Video[], competitors: Vid
     const articles = Array.from(group.articles.values()).sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.url.localeCompare(b.url));
     const old = previous.find(w => w.key === key)?.firstSeenAt;
     const firstSeenAt = [...articles.map(a => a.publishedAt), ...(old && Number.isFinite(Date.parse(old)) ? [old] : [])].sort((a, b) => Date.parse(a) - Date.parse(b))[0];
-    const officialVideos = matchingVideos(official, key, now, 7 * 24);
+    const officialVideos = matchingVideos(official, key, now, OFFICIAL_VIDEO_HOURS);
     const competitorVideos = matchingVideos(competitors, key, now, 30 * 24);
     const sourceCount = new Set(articles.map(a => a.source)).size;
     const isOfficial = articles.some(a => /\[공식\]/.test(a.title));
