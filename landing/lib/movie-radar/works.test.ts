@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseNews, parseVideos, type NewsItem, type Video } from './feeds';
 import { fetchSnapshot } from './client';
-import { DRAMA_CHANNELS, DRAMA_CLUES, FILM_CHANNELS, OFFICIAL_CHANNELS } from './config';
+import { DRAMA_CHANNELS, DRAMA_CLUES, DRAMA_ONLY_CLUES, FILM_CHANNELS, FILM_CLUES, OFFICIAL_CHANNELS } from './config';
 import { normalizeTitle, classifyEvents, classifyKind, buildWorks, isFresh } from './works';
 
 const now = '2026-12-07T03:00:00.000Z';
@@ -299,12 +299,28 @@ describe('film/drama kind', () => {
     ["'빛' 캐스팅 수목드라마", 'drama'],
     ["박은빈, '빛' 출연 확정…2년 만에 안방극장 복귀", 'drama'],
     ["'빛' 방영 확정", 'drama'],
+    ["영화배우 김OO, 넷플릭스 시리즈의 주인공 됐다…'빛' 출연 확정", 'unknown'],
+    ["영화제 수상 OOO, 미니시리즈 새 도전…'빛' 출연 확정", 'unknown'],
+    ["'빛' 캐스팅 확정…새 미니시리즈의 주인공", 'drama'],
+    ["'신과함께' 시리즈 김용화 감독 신작 '빛' 제작 확정", 'unknown'],
+    ["'범죄도시5' 캐스팅 확정…시리즈 최초 여성 빌런", 'unknown'],
+    ["'빛' Arena 캐스팅", 'unknown'],
+    ["'빛' ENAble 캐스팅", 'unknown'],
     ["'부작용' 캐스팅 확정", 'unknown'],
     ["'수목원의 봄' 출연 확정", 'unknown'],
     ["'빛' Scenario 캐스팅", 'unknown'],
     ["마동석 '범죄도시5' 크랭크인…시리즈 새 빌런은", 'unknown'],
   ])('matches kind clues as words: %s', (title, kind) => {
     expect(classifyKind([title], [])).toBe(kind);
+  });
+  it('keeps one work spelled two ways as a single subject', () => {
+    expect(buildWorks([article({ title: "tvN '사짜 변호사' 출연 확정…‘사짜변호사’ 포스터 공개" })], [], [], now).map(w => w.kind)).toEqual(['drama']);
+  });
+  it('pins the kind clue lists', () => {
+    expect(FILM_CLUES).toEqual(['영화', '개봉', '극장', '관객', '무비']);
+    expect(DRAMA_ONLY_CLUES).toEqual(['드라마', '시리즈', '첫 방송', '편성', '부작', '방영', '월화', '수목', '금토', '토일', '일일', '미니시리즈', 'tvN', 'KBS', 'SBS', 'MBC', 'JTBC', 'ENA']);
+    expect(FILM_CHANNELS).toEqual(['CJ ENM Movie', '롯데엔터테인먼트', '쇼박스', '플러스엠', '바이포엠스튜디오']);
+    expect(DRAMA_CHANNELS).toEqual(['tvN DRAMA', 'KBS Drama', 'SBS Drama', 'MBCdrama', 'JTBC Drama', 'ENA DRAMA', 'ENA']);
   });
   it('does not vote for headlines that name two works', () => {
     const title = "영화 '가나다' 캐스팅 확정, '라마바사' 출연 확정";
@@ -321,6 +337,7 @@ describe('film/drama kind', () => {
   });
   it('does not admit works whose only clue is a kind-only word (gate unchanged)', () => {
     for (const clue of ['관객', '첫 방송', '무비']) expect(keysOf(`'빛' 포스터 공개 ${clue}`)).toEqual([]);
+    expect(keysOf("새 수목 '빛' 포스터 공개")).toEqual(['빛']);
     expect(DRAMA_CLUES).toEqual(['영화', '드라마', '시리즈', '주연', '극장', '개봉', '넷플릭스', '디즈니', '티빙', '쿠팡', '웨이브', 'tvN', 'KBS', 'SBS', 'MBC', 'JTBC', 'ENA', '수목', '월화', '금토', '토일', '일일', '미니시리즈']);
   });
   it('strips the outlet suffix before voting', () => {

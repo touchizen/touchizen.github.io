@@ -31,8 +31,8 @@ export function classifyEvents(title: string): Event[] {
   title = eventText(title);
   return (Object.keys(EVENT_PATTERNS) as Event[]).filter(event => EVENT_PATTERNS[event].test(title));
 }
-// 안방극장 is a stock drama phrase; 시리즈 새/의 names a franchise, not a series.
-const voteText = (headline: string) => headline.replace(/안방\s*극장/g, '드라마').replace(/시리즈\s*(?:새|의)/g, '');
+// 안방극장 is a stock drama phrase; 시리즈 after a quoted title or before 새/최초/사상 names a franchise, not a series.
+const voteText = (headline: string) => headline.replace(/안방\s*극장/g, '드라마').replace(/(^|[^니])시리즈\s*(?:새(?=\s)|최초|사상)/g, '$1').replace(/(['’"”」》〉])\s*시리즈/g, '$1');
 const clueFound = (text: string, clue: string) => new RegExp(CLUE_CONTEXT[clue] ?? (/^[A-Za-z]+$/.test(clue) ? `(?:^|[^A-Za-z])${clue}(?![A-Za-z])` : clue), 'i').test(text);
 const hasClue = (text: string, clues: string[]) => clues.some(clue => clueFound(text, clue));
 const stripSource = (item: NewsItem) => item.title.endsWith(` - ${item.source}`) ? item.title.slice(0, -` - ${item.source}`.length) : item.title;
@@ -90,7 +90,7 @@ export function buildWorks(news: NewsItem[], official: Video[], competitors: Vid
       const group = groups.get(key) ?? { title, articles: new Map<string, NewsItem>(), events: new Set<Event>(), multi: new Set<string>() };
       const existing = group.articles.get(item.url);
       if (!existing || Date.parse(item.publishedAt) < Date.parse(existing.publishedAt)) group.articles.set(item.url, item);
-      if (subjects.length > 1) group.multi.add(item.url);
+      if (new Set(subjects.map(s => normalizeTitle(s.title))).size > 1) group.multi.add(item.url);
       subject.events.forEach(event => group.events.add(event));
       groups.set(key, group);
     }

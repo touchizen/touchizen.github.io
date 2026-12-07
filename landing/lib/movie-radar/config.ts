@@ -33,7 +33,7 @@ export const COMPETITOR_CHANNELS: Channel[] = [
 export const FILM_CLUES = ['영화', '개봉', '극장', '관객', '무비'];
 export const DRAMA_ONLY_CLUES = ['드라마', '시리즈', '첫 방송', '편성', '부작', '방영', '월화', '수목', '금토', '토일', '일일', '미니시리즈', 'tvN', 'KBS', 'SBS', 'MBC', 'JTBC', 'ENA'];
 // Kind clues that need context to avoid false hits (부작용, 수목원); ASCII clues always match as whole words.
-export const CLUE_CONTEXT: Record<string, string> = { 부작: '\\d\\s*부작', 수목: '수목(?:극|드라마)' };
+export const CLUE_CONTEXT: Record<string, string> = { 부작: '\\d\\s*부작', 수목: '수목극' };
 // Netflix/Disney+/TVING/Coupang Play/wavve/스튜디오지니 carry both kinds, so they gate works but never vote.
 export const FILM_CHANNELS = ['CJ ENM Movie', '롯데엔터테인먼트', '쇼박스', '플러스엠', '바이포엠스튜디오'];
 export const DRAMA_CHANNELS = ['tvN DRAMA', 'KBS Drama', 'SBS Drama', 'MBCdrama', 'JTBC Drama', 'ENA DRAMA', 'ENA'];
