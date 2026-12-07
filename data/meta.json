@@ -659,6 +659,10 @@
   "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
   "language": "TypeScript"
  },
+ "DeadInternetStudios/100x-engineer-skill": {
+  "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+  "language": "JavaScript"
+ },
  "DeanChensj/jiangshan-map": {
   "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
   "language": "JavaScript"
@@ -1896,7 +1900,7 @@
   "language": "JavaScript"
  },
  "Osmantic/ODS": {
-  "description": "ODS V3: Turn your PC, Mac, or Linux box into a private AI server.",
+  "description": "Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows",
   "language": "Python"
  },
  "OthmanAdi/planning-with-files": {
@@ -2074,6 +2078,10 @@
  "RICHQAQ/PasteMD": {
   "description": "一键将 Markdown 和网页 AI 对话（ChatGPT/DeepSeek等）完美粘贴到 Word、WPS 和 Excel 的效率工具 | One-click paste Markdown and AI responses (ChatGPT/DeepSeek) into Word, WPS, and Excel perfectly.",
   "language": "Python"
+ },
+ "RMvdesi/obsidian-prism": {
+  "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+  "language": "JavaScript"
  },
  "RSSNext/Folo": {
   "description": "🧡 Folo is the AI RSS Reader",
@@ -2511,6 +2519,10 @@
   "description": "",
   "language": "C"
  },
+ "VUILabsAI/Luna-Translator": {
+  "description": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+  "language": "TypeScript"
+ },
  "ValueCell-ai/ClawX": {
   "description": "ClawX is a desktop app that provides a graphical interface for OpenClaw AI agents. It turns CLI-based AI orchestration into a desktop experience without using the terminal. China website is https://clawx.com.cn.",
   "language": "TypeScript"
@@ -2694,6 +2706,10 @@
  "ZhuLinsen/daily_stock_analysis": {
   "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
   "language": "Python"
+ },
+ "ZiChuanLan/freebie-radar": {
+  "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+  "language": "TypeScript"
  },
  "Zie619/n8n-workflows": {
   "description": "all of the workflows of n8n i could find (also from the site itself)",
@@ -3840,7 +3856,7 @@
   "language": "Ruby"
  },
  "cheaper-inference/OmniRoute": {
-  "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 412 providers and 1,430+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
+  "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "language": "TypeScript"
  },
  "chen08209/FlClash": {
@@ -4193,7 +4209,7 @@
  },
  "deanpeters/Product-Manager-Skills": {
   "description": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.",
-  "language": "Python"
+  "language": "HTML"
  },
  "debpalash/VoiceStudio": {
   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
@@ -4724,7 +4740,7 @@
   "language": "Python"
  },
  "fallow-rs/fallow": {
-  "description": "Codebase intelligence for TypeScript and JavaScript. Health, complexity hotspots, duplication, architecture boundaries, circular dependencies, design-system drift, and unused code, from one graph. CLI, GitHub Action, LSP, MCP, and VS Code. Rust, MIT licensed.",
+  "description": "Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.",
   "language": "Rust"
  },
  "farion1231/cc-switch": {
@@ -4926,6 +4942,10 @@
  "garrytan/gstack": {
   "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
   "language": "TypeScript"
+ },
+ "gary23w/f-ck_data_brokers": {
+  "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+  "language": "Python"
  },
  "gastownhall/beads": {
   "description": "Beads - A memory upgrade for your coding agent",
@@ -6179,6 +6199,10 @@
   "description": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.",
   "language": "Go"
  },
+ "larpcity/larp": {
+  "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+  "language": "HLSL"
+ },
  "latent-spaces/brag": {
   "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
   "language": "Python"
@@ -6485,7 +6509,7 @@
  },
  "markedjs/marked": {
   "description": "A markdown parser and compiler. Built for speed.",
-  "language": "TypeScript"
+  "language": "JavaScript"
  },
  "marktext/marktext": {
   "description": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows.",
@@ -6998,6 +7022,10 @@
  "mxgmn/WaveFunctionCollapse": {
   "description": "Bitmap & tilemap generation from a single example with the help of ideas from quantum mechanics",
   "language": "C#"
+ },
+ "mxhm11cr/WSM": {
+  "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+  "language": "C++"
  },
  "myshell-ai/OpenVoice": {
   "description": "Instant voice cloning by MIT and MyShell. Audio foundation model.",
@@ -7672,7 +7700,7 @@
   "language": "TypeScript"
  },
  "peetzweg/opendisplay": {
-  "description": "Use an iPhone, iPad, or spare Mac as a true second display for your Mac without restrictions.",
+  "description": "Turn any screen into a second monitor: use an iPhone, iPad, Android device or spare laptop as a true extended display for your Mac or Linux computer.",
   "language": "Rust"
  },
  "pengchujin/aerial-tv": {
@@ -8072,7 +8100,7 @@
   "language": "HTML"
  },
  "rlaope/oh-my-hermes": {
-  "description": "⚚ The coding agent with AI coworkers wired into you",
+  "description": "⚚ The agentic coding framework built for hermes agent",
   "language": "Python"
  },
  "rmyndharis/OpenWA": {
@@ -8348,7 +8376,7 @@
   "language": "Rust"
  },
  "sharpemu/sharpemu": {
-  "description": "An experimental PlayStation 5 emulator for Windows and Linux",
+  "description": "A PlayStation 5 emulator for Windows and Linux.",
   "language": "C#"
  },
  "shengjidaguai-china/goutoujunshi": {
@@ -8936,7 +8964,7 @@
   "language": "Rust"
  },
  "tonhowtf/omniget": {
-  "description": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a free, open source downloader for video, music, torrents and the courses you bought. Everything stays on your machine. Windows, macOS, Linux.",
+  "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
   "language": "Rust"
  },
  "tonsky/FiraCode": {
