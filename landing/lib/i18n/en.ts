@@ -426,6 +426,7 @@ The young prince practices sword fighting in the courtyard`,
   footer_copyright: '2026 Touchizen. All rights reserved.',
 
   // Blog
+  nav_movie_radar: 'Release Radar',
   nav_blog: 'Blog',
   blog_title: 'Blog',
   blog_subtitle: 'Tutorials, tips, and updates for AI video creators',

@@ -8,6 +8,7 @@ export const es = {
   brand_name: 'Touchizen',
   brand_slogan: 'Crea más, trabaja menos',
   nav_products: 'Productos',
+  nav_movie_radar: 'Radar de estrenos',
   nav_features: 'Funciones',
 
   // Footer

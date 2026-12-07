@@ -426,6 +426,7 @@ style,cinematic,images/cinematic.png,"Dramatic lighting"`,
   footer_copyright: '2026 Touchizen. All rights reserved.',
 
   // Blog
+  nav_movie_radar: '기대작 레이더',
   nav_blog: '블로그',
   blog_title: '블로그',
   blog_subtitle: 'AI 영상 크리에이터를 위한 튜토리얼, 팁, 업데이트',

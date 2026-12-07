@@ -11,7 +11,7 @@ import type { Metadata } from 'next';
 
 const push = vi.fn();
 let lastHeader: { lang: string; languages?: readonly string[]; onLanguageChange: (lang: string) => void } | undefined;
-vi.mock('next/navigation', () => ({ useRouter: () => ({ push }) }));
+vi.mock('next/navigation', () => ({ useRouter: () => ({ push }), usePathname: () => '/es/blog/drama/' }));
 vi.mock('@/components/Header', () => ({
   default: (p: NonNullable<typeof lastHeader>) => {
     lastHeader = p;

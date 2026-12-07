@@ -18,6 +18,7 @@ const APP_DIR = join(process.cwd(), 'app', '(main)', '[lang]');
 
 /** 메인에 **일부러** 안 올리는 페이지. 이유 없이 넣지 마라 — 이유가 이 테스트의 값이다. */
 const NOT_ON_MAIN_PAGE: Record<string, string> = {
+  'movie-radar': '영상 후보를 고르는 검색·광고 제외 도구 — 상품 목록 대신 헤더에서 연결',
   blog: '상품이 아니라 글 목록이다',
   whisk2capcut: '서비스 종료 — lib/products.ts 의 주석 참고',
   autoflowcut: '운영 종료(2026-11-19) — lib/products.ts 의 주석 참고',

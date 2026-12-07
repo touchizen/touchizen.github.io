@@ -1,0 +1,84 @@
+import { readFileSync } from 'node:fs';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { describe, expect, it, vi } from 'vitest';
+import { languages } from '../i18n';
+import { parseNews, parseVideos } from './feeds';
+import { OFFICIAL_CHANNELS } from './config';
+import { buildWorks, type Snapshot } from './works';
+import { fetchSnapshot, formatKst, hoursAgo, SNAPSHOT_URL } from './client';
+import MovieRadarPage, * as pageExports from '@/app/(main)/[lang]/movie-radar/page';
+import { RadarContent } from '@/app/(main)/[lang]/movie-radar/RadarContent';
+import { metadata } from '@/app/(main)/[lang]/movie-radar/layout';
+import { strings } from '@/app/(main)/[lang]/movie-radar/strings';
+
+const push = vi.fn();
+let onLanguageChange: (lang: string) => void;
+vi.mock('next/navigation', () => ({ useParams: () => ({ lang: 'ko' }), useRouter: () => ({ push }) }));
+vi.mock('@/components/Header', () => ({ default: (props: { onLanguageChange: typeof onLanguageChange }) => { onLanguageChange = props.onLanguageChange; return null; } }));
+vi.mock('@/components/Footer', () => ({ default: () => null }));
+const now = '2026-12-07T03:00:00.000Z';
+const news = parseNews(readFileSync('lib/__fixtures__/movie-radar/news.xml', 'utf8'));
+const videos = parseVideos(readFileSync('lib/__fixtures__/movie-radar/videos.xml', 'utf8'), OFFICIAL_CHANNELS[5]);
+const snapshot: Snapshot = { generatedAt: now, windowHours: 48, errors: ['feed unavailable'], works: buildWorks(news, videos, [{ ...videos[1], channel: '매드무비' }], now) };
+const render = (data: Snapshot | null, error = false, at = now) => renderToStaticMarkup(createElement(RadarContent, { snapshot: data, error, lang: 'ko', now: at }));
+
+describe('raw snapshot client', () => {
+  it('loads the main-branch snapshot without a site rebuild', async () => {
+    expect(SNAPSHOT_URL).toBe('https://raw.githubusercontent.com/touchizen/touchizen.github.io/main/data/movie-radar/latest.json');
+    expect(await fetchSnapshot(async url => {
+      expect(url).toBe(SNAPSHOT_URL);
+      return new Response(JSON.stringify(snapshot));
+    })).toEqual(snapshot);
+  });
+  it('rejects a missing snapshot, malformed JSON or wrong schema', async () => {
+    await expect(fetchSnapshot(async () => new Response('', { status: 404 }))).rejects.toThrow();
+    await expect(fetchSnapshot(async () => new Response('not json'))).rejects.toThrow();
+    await expect(fetchSnapshot(async () => new Response('{}'))).rejects.toThrow();
+  });
+  it('formats absolute dates in KST, including day rollover, and elapsed whole hours', () => {
+    expect(formatKst('2026-12-06T23:00:00Z')).toBe('2026-12-07 08:00 KST');
+    expect(formatKst('2026-12-06T23:00:00Z', true)).toBe('12-07');
+    expect(hoursAgo('2026-12-07T01:01:00Z', now)).toBe(1);
+  });
+});
+
+describe('radar cards', () => {
+  it('exports only the route component from the Next page module', () => {
+    expect(Object.keys(pageExports)).toEqual(['default']);
+  });
+  it('shows Korean data, events, source counts, official links, KST update and competitor warning', () => {
+    const html = render(snapshot);
+    for (const text of ['사짜변호사', '캐스팅', '매체 2개', '[공식]', '2시간 전', '2026-12-07 12:00 KST', '피드 오류 1개', 'Netflix Korea', '매드무비가 12-06에 다룸']) expect(html).toContain(text);
+    expect(html).toContain('https://news.google.com/articles/1');
+    expect(html).toContain('https://www.youtube.com/watch?v=lmnopqrstuv');
+    expect(html).toContain('data-fresh="true"');
+  });
+  it('recomputes freshness at view time when the collector has been down', () => {
+    expect(render(snapshot, false, '2026-12-10T03:00:00Z')).not.toContain('data-fresh="true"');
+  });
+  it('shows loading, empty and fetch failure states, keeping data visible if present', () => {
+    expect(render(null)).toContain(strings.ko.loading);
+    expect(render({ ...snapshot, works: [] })).toContain(strings.ko.empty);
+    expect(render(null, true)).toContain(strings.ko.error);
+    expect(render(snapshot, true)).toContain('사짜변호사');
+  });
+  it.each(languages)('localizes the interface in $code without translating article data', ({ code }) => {
+    const html = renderToStaticMarkup(createElement(RadarContent, { snapshot, error: false, lang: code, now }));
+    expect(html).toContain(strings[code].sources(2));
+    expect(html).toContain(strings[code].events.casting);
+    expect(html).toContain('사짜변호사');
+    expect(Object.keys(strings[code]).sort()).toEqual(Object.keys(strings.en).sort());
+  });
+  it('switches languages on the radar route', () => {
+    expect(renderToStaticMarkup(createElement(MovieRadarPage))).toContain(strings.ko.title);
+    onLanguageChange('en');
+    expect(push).toHaveBeenCalledWith('/en/movie-radar/');
+  });
+  it('explicitly disables indexing and following and has no sitemap entry', () => {
+    expect(metadata.robots).toEqual({ index: false, follow: false });
+    expect(readFileSync('public/sitemap-pages.xml', 'utf8')).not.toContain('movie-radar');
+    expect(readFileSync('../.github/workflows/deploy.yml', 'utf8')).toContain('path: ./landing/out');
+    expect(readFileSync('next.config.js', 'utf8')).toContain("output: 'export'");
+  });
+});

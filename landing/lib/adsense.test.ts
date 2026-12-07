@@ -6,7 +6,13 @@
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import SiteDocument from '@/components/SiteDocument';
+
+let pathname = '/ko/';
+vi.mock('next/navigation', () => ({ usePathname: () => pathname }));
 
 const LANDING = process.cwd();
 const REPO = join(LANDING, '..');
@@ -44,7 +50,7 @@ function headOf(html: string): string {
 }
 
 describe('AdSense auto ads code', () => {
-  it('is in the <head> of every root layout', () => {
+  it('is in the <head> of each public root layout through the shared ad gate', () => {
     // The site's root layouts ([lang] and the Spanish drama blog's es) draw <html> through one shared
     // shell, so that is where their <head> is.
     const SHELL = join(LANDING, 'components', 'SiteDocument.tsx');
@@ -55,9 +61,23 @@ describe('AdSense auto ads code', () => {
     expect(rootLayouts).toContain(SHELL);
 
     const missing = rootLayouts
-      .filter((f) => !headOf(readFileSync(f, 'utf8')).includes(ADSENSE_SRC))
+      .filter((f) => !headOf(readFileSync(f, 'utf8')).includes('<SiteAds') && !headOf(readFileSync(f, 'utf8')).includes(ADSENSE_SRC))
       .map((f) => relative(LANDING, f));
     expect(missing).toEqual([]);
+  });
+
+  it.each(['en', 'ko', 'ja', 'de'])('omits all ad code from the %s radar document', (lang) => {
+    pathname = `/${lang}/movie-radar/`;
+    const html = renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'radar' }));
+    expect(html).not.toMatch(/adsbygoogle|googlesyndication|ca-pub-/);
+    pathname = `/${lang}/movie-radar`;
+    expect(renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'radar' }))).not.toContain(ADSENSE_SRC);
+  });
+
+  it('keeps ads in ordinary documents', () => {
+    pathname = '/ko/blog/';
+    const html = renderToStaticMarkup(createElement(SiteDocument, { lang: 'ko', children: 'blog' }));
+    expect(headOf(html)).toContain(ADSENSE_SRC);
   });
 
   it('is in the <head> of every deployed static HTML page exactly once, or says why not', () => {

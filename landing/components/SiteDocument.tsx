@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import SiteAds from './SiteAds';
 import type { BlogLanguage } from '@/lib/i18n';
 
 /** What crawlers may do with the site's pages — the root layouts' default; posts set their own. */
@@ -22,12 +23,8 @@ export default function SiteDocument({ lang, children }: { lang: BlogLanguage; c
   return (
     <html lang={lang} suppressHydrationWarning>
       <head>
-        {/* Google AdSense (auto ads) */}
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1889477374800958"
-          crossOrigin="anonymous"
-        />
+        {/* The radar is an ad-free research page; all other routes keep auto ads. */}
+        <SiteAds />
         {/* Google Analytics */}
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-S0JLFKK5G0" />
         <script

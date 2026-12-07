@@ -426,6 +426,7 @@ Der junge Prinz übt im Burghof Schwertkampf`,
   footer_copyright: '2026 Touchizen. Alle Rechte vorbehalten.',
 
   // Blog
+  nav_movie_radar: 'Filmradar',
   nav_blog: 'Blog',
   blog_title: 'Blog',
   blog_subtitle: 'Tutorials, Tipps und Updates für KI-Video-Creator',

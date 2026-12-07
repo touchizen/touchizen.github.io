@@ -73,6 +73,7 @@ export default function Header<L extends BlogLanguage = Language>({ lang, onLang
   const navItems = [
     { key: 'nav_products' as TranslationKey, href: `/${site}/#products`, section: true },
     { key: 'nav_features' as TranslationKey, href: `/${site}/#features`, section: true },
+    { key: 'nav_movie_radar' as TranslationKey, href: `/${site}/movie-radar/`, section: false },
     { key: 'nav_blog' as TranslationKey, href: `/${site}/blog/`, section: false },
   ];
   // A single category needs no menu: the blog link already leads to it.
