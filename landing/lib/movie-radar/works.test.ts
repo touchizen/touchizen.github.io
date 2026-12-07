@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseNews, parseVideos, type NewsItem, type Video } from './feeds';
+import { fetchSnapshot } from './client';
 import { OFFICIAL_CHANNELS } from './config';
 import { extractTitles, normalizeTitle, classifyEvents, buildWorks, isFresh } from './works';
 
@@ -182,14 +183,44 @@ it.each([
   expect(buildWorks([article({ title })], [], [], now)).toEqual([]);
 });
 
-it('stores a snapshot consistent with the classifier and seen history', () => {
-  const stored = JSON.parse(readFileSync('../data/movie-radar/latest.json', 'utf8'));
-  expect(stored.works.map((w: { key: string }) => w.key)).not.toEqual(expect.arrayContaining(['리갈하이']));
-  expect(stored.works.some((w: { key: string }) => ['스타파이터', '삭숲특수부대'].includes(w.key))).toBe(false);
-  const rebuilt = buildWorks(stored.works.flatMap((w: { articles: NewsItem[] }) => w.articles),
-    stored.works.flatMap((w: { officialVideos: Video[] }) => w.officialVideos),
-    stored.works.flatMap((w: { competitorVideos: Video[] }) => w.competitorVideos), stored.generatedAt, stored.works);
-  expect(stored.works).toEqual(rebuilt);
-  expect(stored.seen).toBeDefined();
-  for (const work of stored.works) expect(stored.seen[work.key]).toBe(work.firstSeenAt);
+const sixOutletWorks = buildWorks(Array.from({ length: 6 }, (_, i) => article({
+  url: `https://example.com/${i}`, source: `Outlet ${i}`,
+  title: `영화 ‘빛’ 캐스팅 확정${i === 5 ? ' [공식]' : ''}`,
+})), [], [], now);
+it.each([
+  ['committed', JSON.parse(readFileSync('../data/movie-radar/latest.json', 'utf8'))],
+  ['six outlets with official sixth article', { generatedAt: now, windowHours: 48, errors: [], works: sixOutletWorks, seen: { 빛: sixOutletWorks[0].firstSeenAt } }],
+])('stores valid snapshot invariants: %s', async (_name, stored) => {
+  await expect(fetchSnapshot(async () => new Response(JSON.stringify(stored)))).resolves.toEqual(stored);
+  for (const work of stored.works) {
+    expect(work.score).toBeGreaterThanOrEqual(work.sourceCount);
+    expect(work.sourceCount).toBeGreaterThanOrEqual(new Set(work.articles.map((a: NewsItem) => a.source.trim())).size);
+    expect(work.articles.length).toBeLessThanOrEqual(5);
+  }
+});
+
+it('scores all six fixture outlets including the hidden official article', () => {
+  expect(sixOutletWorks[0]).toMatchObject({ sourceCount: 6, official: true, score: 8 });
+  expect(sixOutletWorks[0].articles).toHaveLength(5);
+});
+
+it.each([false, true])('preserves the earliest duplicate article timestamp regardless of order: %s', reverse => {
+  const rows = [article({ originalPublishedAt: '2023-07-01T00:00:00Z' }), article()];
+  const [work] = buildWorks(reverse ? rows.reverse() : rows, [], [], now);
+  expect(work.firstSeenAt).toBe('2023-07-01T00:00:00Z');
+  expect(work.fresh).toBe(false);
+  expect(work.articles).toHaveLength(1);
+});
+
+it('ends a promo clause at a conjunction before a release announcement', () => {
+  const title = '영화 ‘빛’ 티저 공개 및 12월 공개 확정';
+  expect(classifyEvents(title)).toEqual(['trailer', 'release']);
+  expect(buildWorks([article({ title })], [], [], now)[0].events).toEqual(['trailer', 'release']);
+});
+
+it.each([
+  "고인범, '오늘은 뭐묵지' 시즌3 출연 확정...구수한 생활 연기 선보인다! - RNX뉴스",
+  '드디어 새 포스터 ‘시맨틱에러:더무비’ 설레는 명장면 - JTBC',
+])('excludes already released works from the round-three snapshot headlines: %s', title => {
+  expect(buildWorks([article({ title })], [], [], now)).toEqual([]);
 });

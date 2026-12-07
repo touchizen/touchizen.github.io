@@ -44,6 +44,8 @@ export const videoUrl = (channel: Channel) =>
 
 // Normalized title keys; revisit explicitly when a new season is announced.
 export const EXCLUDED_WORKS: { key: string; seasonNote?: string }[] = [
+  { key: '오늘은뭐묵지', seasonNote: 'Snapshot casting headline names 고인범 in season 3, already premiered November 26.' },
+  { key: '시맨틱에러더무비', seasonNote: 'Snapshot JTBC poster headline: film released August 31, 2022.' },
   { key: '스타파이터', seasonNote: 'Snapshot headline names Ryan Gosling joining Star Wars: US film.' },
   { key: '삭숲특수부대', seasonNote: 'Vietnam.vn snapshot headline names 르 쉬안 티엔: Vietnamese film.' },
   { key: 'dp', seasonNote: 'Snapshot headline announces 김지현 joining season 2 (2023).' },

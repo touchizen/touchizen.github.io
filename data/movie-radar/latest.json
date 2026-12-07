@@ -259,52 +259,6 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 1
-    },
-    {
-      "key": "오늘은뭐묵지",
-      "title": "오늘은 뭐묵지",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "firstSeenAt": "2026-12-07T00:47:45.000Z",
-      "latestAt": "2026-12-07T00:47:45.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "고인범, '오늘은 뭐묵지' 시즌3 출연 확정...구수한 생활 연기 선보인다! - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IS3pTRnNNbVQtZWd1NHZZWl91MVQ1cENEeWx1QUVZZjl0NEd1cmk4Wk05U09UR3ZXaXJNTENKTk9WMTZ2WlRKa2RVRnZRZ3pBVTItMEVjd1drM0Z5UnJGeGtIaw?oc=5",
-          "publishedAt": "2026-12-07T00:47:45.000Z",
-          "source": "RNX뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "시맨틱에러더무비",
-      "title": "시맨틱에러:더무비",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "firstSeenAt": "2026-12-06T05:16:05.000Z",
-      "latestAt": "2026-12-06T05:16:05.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "드디어 새 포스터 ‘시맨틱에러:더무비’ 설레는 명장면 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKQW9wRjBNcGxmZmIycmtFSHJhX28xbTFBdzRCZE5HeTU4RnBjRktKTHVDTmhjanFsNjQtRFpDZ0hTY0s0U1lpODZXcUtzeGItVkxFYQ?oc=5",
-          "publishedAt": "2026-12-06T05:16:05.000Z",
-          "source": "JTBC"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
     }
   ],
   "errors": [],

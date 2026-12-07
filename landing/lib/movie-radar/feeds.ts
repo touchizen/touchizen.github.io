@@ -1,4 +1,5 @@
 import { XMLParser, XMLValidator } from 'fast-xml-parser';
+import { validDate, validUrl } from './shared';
 import type { Channel } from './config';
 
 export type NewsItem = { title: string; url: string; publishedAt: string; source: string; originalPublishedAt?: string };
@@ -19,15 +20,16 @@ function field(nodes: XmlNode[], tag: string): string {
 function blocks(xml: string, root: string, tag: string, label: string): XmlNode[][] {
   if (XMLValidator.validate(xml) !== true) throw new Error(`not a complete ${label} feed`);
   const document = parser.parse(xml) as XmlNode[];
-  const roots = children(document, root);
-  if (roots.length !== 1) throw new Error(`not a complete ${label} feed`);
+  const elements = document.filter(node => Object.keys(node).some(tag => !tag.startsWith('?') && !tag.startsWith('#')));
+  const roots = children(elements, root);
+  if (elements.length !== 1 || roots.length !== 1) throw new Error(`not a complete ${label} feed`);
   const containers = root === 'rss' ? children(roots[0], 'channel') : roots;
   if (containers.length !== 1) throw new Error(`not a complete ${label} feed`);
   return children(containers[0], tag);
 }
 function date(value: string): string | null {
   const ms = Date.parse(value);
-  return Number.isFinite(ms) ? new Date(ms).toISOString() : null;
+  return validDate(value) ? new Date(ms).toISOString() : null;
 }
 
 export function parseNews(xml: string): NewsItem[] {
@@ -38,8 +40,8 @@ export function parseNews(xml: string): NewsItem[] {
     const publishedAt = date(field(item, 'pubDate'));
     const originalPublishedAt = date(field(item, 'dc:date'));
     const source = field(item, 'source') || (title.includes(' - ') ? title.slice(title.lastIndexOf(' - ') + 3).trim() : '') || '';
-    if (!title || !/^https?:\/\//i.test(url) || !publishedAt || !source) return [];
-    return [{ title, url, publishedAt, source, ...(originalPublishedAt ? { originalPublishedAt } : {}) }];
+    if (!title || !validUrl(url) || !publishedAt || !source) return [];
+    return [{ title, url, publishedAt, source, ...(originalPublishedAt && Date.parse(originalPublishedAt) <= Date.parse(publishedAt) ? { originalPublishedAt } : {}) }];
   });
   if (entries.length && !items.length) throw new Error('all RSS items failed to parse');
   return items;

@@ -66,3 +66,25 @@ it('counts real RSS items without treating CDATA markup as nodes', () => {
 it.each(['<entry/>', '<entry><title>missing ID and date</title></entry>'])('rejects Atom feeds with no valid entries: %s', entry => {
   expect(() => parseVideos(`<feed>${entry}</feed>`, COMPETITOR_CHANNELS[0])).toThrow(/all Atom entries/);
 });
+
+it.each(['+275760-09-13T00:00:00.000Z', '2026-12-08T00:00:00Z', 'invalid'])('omits unusable original dates: %s', original => {
+  const [item] = parseNews(`<rss><channel><item><title>영화 ‘빛’ 캐스팅 확정 - 신문</title><link>https://example.com/a</link><pubDate>2026-12-07</pubDate><dc:date>${original}</dc:date></item></channel></rss>`);
+  expect(item.originalPublishedAt).toBeUndefined();
+});
+it('rejects publication dates that overflow in KST', () => {
+  expect(() => parseNews('<rss><channel><item><title>빛 - 신문</title><link>https://example.com/a</link><pubDate>+275760-09-13T00:00:00.000Z</pubDate></item></channel></rss>')).toThrow(/failed to parse/);
+});
+
+it.each(['<rss><channel/></rss><html/>', '<html/><rss><channel/></rss>'])('rejects additional top-level RSS elements: %s', xml => {
+  expect(() => parseNews(xml)).toThrow(/not a complete RSS/);
+});
+it('rejects additional top-level Atom elements', () => {
+  expect(() => parseVideos('<feed/><html/>', OFFICIAL_CHANNELS[0])).toThrow(/not a complete Atom/);
+});
+it('accepts a single root with XML declaration and comments', () => {
+  expect(parseNews('<?xml version="1.0"?><!-- feed --><rss><channel/></rss>')).toEqual([]);
+});
+
+it.each(['https://', 'http://', 'https://[broken'])('rejects article links without a valid hostname: %s', url => {
+  expect(() => parseNews(`<rss><channel><item><title>빛 - 신문</title><link>${url}</link><pubDate>2026-12-07</pubDate></item></channel></rss>`)).toThrow(/failed to parse/);
+});

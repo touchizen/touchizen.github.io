@@ -104,3 +104,8 @@ it('rejects dates that overflow during KST conversion', async () => {
   const generatedAt = '+275760-09-13T00:00:00.000Z';
   await expect(fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, generatedAt })))).rejects.toThrow('invalid radar snapshot');
 });
+
+it.each(['https://', 'http://', 'https://[broken'])('rejects snapshot links without a valid hostname: %s', url => {
+  const work = { ...snapshot.works[0], articles: [{ ...news[0], url }] };
+  return expect(fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, works: [work] })))).rejects.toThrow('invalid radar snapshot');
+});

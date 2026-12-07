@@ -62,3 +62,28 @@ describe('radar client lifecycle', () => {
     expect(vi.getTimerCount()).toBe(0);
   });
 });
+
+it.each(['deadline', 'unmount'])('aborts a partial response body on %s', async reason => {
+  let signal: AbortSignal | undefined;
+  vi.stubGlobal('fetch', vi.fn(async (_url, init) => {
+    signal = init?.signal;
+    return new Response(new ReadableStream({
+      start(controller) {
+        controller.enqueue(new TextEncoder().encode('{"generatedAt":'));
+        signal?.addEventListener('abort', () => controller.error(new Error('aborted')), { once: true });
+      },
+    }));
+  }));
+  render();
+  cleanup = hooks.effect!();
+  await vi.advanceTimersByTimeAsync(0);
+  if (reason === 'unmount') cleanup();
+  else await vi.advanceTimersByTimeAsync(12_000);
+  expect(signal?.aborted).toBe(true);
+  if (reason === 'deadline') {
+    expect(render()).toContain(strings.ko.error);
+    expect(render()).not.toContain(strings.ko.loading);
+  } else {
+    expect(vi.getTimerCount()).toBe(0);
+  }
+});

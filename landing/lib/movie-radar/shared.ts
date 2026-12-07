@@ -14,3 +14,15 @@ export function within(date: string, now: string, hours: number): boolean {
   return age >= 0 && age <= hours * 3_600_000;
 }
 export const isFresh = (date: string, now: string) => within(date, now, 48);
+
+export const validDate = (value: unknown): value is string => typeof value === 'string' && Number.isFinite(Date.parse(value)) && Number.isFinite(new Date(Date.parse(value) + 9 * 3_600_000).getTime());
+
+export function validUrl(value: unknown): value is string {
+  if (typeof value !== 'string') return false;
+  try {
+    const url = new URL(value);
+    return ['http:', 'https:'].includes(url.protocol) && !!url.hostname;
+  } catch {
+    return false;
+  }
+}

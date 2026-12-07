@@ -16,7 +16,7 @@ describe('movie radar workflow', () => {
   });
   it('runs the collector and stages only its own directory before pushing', () => {
     expect(yml()).toContain('npx tsx scripts/collect-movie-radar.ts');
-    expect(yml()).toMatch(/working-directory: landing/);
+    expect(yml()).toContain('(cd landing && npx tsx scripts/collect-movie-radar.ts)');
     expect(yml().match(/^\s*git add .+$/gm)?.map(s => s.trim())).toEqual(['git add data/movie-radar']);
     expect(yml()).toMatch(/git diff --staged --quiet; then\s+echo "nothing changed"\s+exit 0/);
     expect(yml()).toContain('GITHUB_TOKEN');
@@ -77,4 +77,35 @@ fi
 
 it('restricts scheduled and manual collection to main', () => {
   expect(yml()).toMatch(/if: github.repository == 'touchizen\/touchizen.github.io' && github.ref == 'refs\/heads\/main'/);
+});
+
+it.each([2, 3])('retries star pushes with a fresh rebase, bounded to three attempts: %i', failures => {
+  const dir = mkdtempSync(join(process.cwd(), '.workflow-test-'));
+  try {
+    const log = join(dir, 'commands');
+    writeFileSync(join(dir, 'git'), `#!/bin/bash
+printf '%s\\n' "$*" >> "$RADAR_LOG"
+if [ "$1" = diff ]; then exit 1; fi
+if [ "$1" = push ]; then
+  count=$(cat "$RADAR_COUNT" 2>/dev/null || echo 0)
+  count=$((count + 1))
+  echo "$count" > "$RADAR_COUNT"
+  if [ "$count" -le "$RADAR_FAILURES" ]; then exit 1; fi
+fi
+`, { mode: 0o755 });
+    const script = readFileSync('../.github/workflows/collect-stars.yml', 'utf8').split('run: |')[1].split('\n').map(line => line.replace(/^          /, '')).join('\n');
+    const result = spawnSync('bash', ['-e', '-c', script], { cwd: dir, env: { ...process.env, PATH: `${dir}:${process.env.PATH}`, RADAR_LOG: log, RADAR_COUNT: join(dir, 'count'), RADAR_FAILURES: String(failures) }, encoding: 'utf8' });
+    const commands = readFileSync(log, 'utf8').trim().split('\n');
+    expect(commands.filter(command => command.startsWith('push'))).toHaveLength(3);
+    expect(commands.filter(command => command.startsWith('pull --rebase --autostash'))).toHaveLength(3);
+    expect(result.status, result.stderr).toBe(failures === 3 ? 1 : 0);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+it('installs dependencies only after resetting to fresh main', () => {
+  expect(yml().match(/npm ci/g)).toHaveLength(1);
+  expect(yml().indexOf('npm ci')).toBeGreaterThan(yml().indexOf('git reset --hard origin/main'));
+  expect(yml()).not.toContain('name: Install dependencies');
 });

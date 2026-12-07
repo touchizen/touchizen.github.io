@@ -22,8 +22,10 @@ export default function MovieRadarPage() {
     let cancelled = false;
     setNow(new Date().toISOString());
     const timer = setInterval(() => setNow(new Date().toISOString()), 60_000);
-    fetchSnapshot().then(data => { if (!cancelled) setSnapshot(data); }).catch(() => { if (!cancelled) setError(true); });
-    return () => { cancelled = true; clearInterval(timer); };
+    const controller = new AbortController();
+    const deadline = setTimeout(() => controller.abort(), 12_000);
+    fetchSnapshot(fetch, controller.signal).then(data => { if (!cancelled) setSnapshot(data); }).catch(() => { if (!cancelled) setError(true); }).finally(() => clearTimeout(deadline));
+    return () => { cancelled = true; controller.abort(); clearTimeout(deadline); clearInterval(timer); };
   }, []);
   return <main className="min-h-screen">
     <Header lang={lang} onLanguageChange={next => router.push(`/${next}/movie-radar/`)} />

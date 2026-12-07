@@ -1,6 +1,6 @@
 import { DRAMA_CLUES, EXCLUDED_WORKS, NOISE, NON_TITLES, PERSON_NAME } from './config';
 import type { NewsItem, Video } from './feeds';
-import { within, isFresh, type Event, type Work } from './shared';
+import { validDate, within, isFresh, type Event, type Work } from './shared';
 export { isFresh, type Event, type Work, type Snapshot } from './shared';
 
 export const EVENT_PATTERNS = {
@@ -13,7 +13,7 @@ export const EVENT_PATTERNS = {
   release: /(?:개봉일|개봉|편성)\s*확정|(?<!(?:티저|예고편|포스터|스틸)[^,.;!?…‘’'"]*)공개일?\s*확정/,
 };
 const QUOTED_TITLE = /‘([^’]+)’|'([^']*)'|「([^」]+)」|《([^》]+)》|〈([^〉]+)〉|“([^”]+)”|"([^"]*)"/g;
-const eventText = (title: string) => title.replace(QUOTED_TITLE, match => ' '.repeat(match.length));
+const eventText = (title: string) => title.replace(QUOTED_TITLE, match => ' '.repeat(match.length)).replace(/\s(?:및|그리고)\s/g, match => ',' + ' '.repeat(match.length - 1));
 
 export const normalizeTitle = (title: string) => title.normalize('NFKC').toLowerCase().replace(new RegExp('[^\\p{L}\\p{N}]', 'gu'), '');
 export function extractTitles(title: string): string[] {
@@ -77,7 +77,11 @@ export function buildWorks(news: NewsItem[], official: Video[], competitors: Vid
       const unconditional = subject.events.some(e => ['casting', 'filming', 'production'].includes(e));
       if (!unconditional && !DRAMA_CLUES.some(clue => item.title.toLowerCase().includes(clue.toLowerCase())) && !matchingVideos(official, key, now, 7 * 24).length) continue;
       const group = groups.get(key) ?? { title, articles: new Map<string, NewsItem>(), events: new Set<Event>() };
-      group.articles.set(item.url, item);
+      const existing = group.articles.get(item.url);
+      const earliest = [existing?.originalPublishedAt, existing?.publishedAt, item.originalPublishedAt, item.publishedAt]
+        .filter((date): date is string => validDate(date) && Date.parse(date) <= Date.parse(item.publishedAt))
+        .sort((a, b) => Date.parse(a) - Date.parse(b))[0];
+      group.articles.set(item.url, { ...item, ...(existing && earliest ? { originalPublishedAt: earliest } : {}) });
       subject.events.forEach(event => group.events.add(event));
       groups.set(key, group);
     }

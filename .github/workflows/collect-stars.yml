@@ -65,5 +65,12 @@ jobs:
           fi
           git commit -m "data: star snapshot for $(date -u +%F)"
           # Someone may have pushed while the collection was running.
-          git pull --rebase --autostash
-          git push
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash
+            if git push; then
+              exit 0
+            fi
+            echo "push rejected on attempt $attempt"
+          done
+          echo "snapshot push failed after 3 attempts" >&2
+          exit 1
