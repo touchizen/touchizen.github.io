@@ -53,23 +53,35 @@ export async function archiveSnapshot(snapshot: Snapshot, dataDir: string): Prom
   await mkdir(daysDir, { recursive: true });
   const today = dayNumber(kstDate(snapshot.generatedAt));
   const kept = (date: string) => today - dayNumber(date) <= KEEP_DAYS;
-  const current = new Map<string, Work[]>();
-  for (const work of snapshot.works) {
-    const date = kstDate(newestAt(work));
-    if (kept(date)) current.set(date, [...(current.get(date) ?? []), work]);
-  }
-  const currentKeys = new Set(snapshot.works.map(work => work.key));
   const names = new Map<string, string>();
   for (const name of await readdir(daysDir)) {
     const date = DAY_FILE.exec(name)?.[1];
     if (!date || !Number.isFinite(dayNumber(date))) continue;
     if (kept(date)) names.set(date, name); else await rm(path.join(daysDir, name), { force: true });
   }
+  const storedDays = new Map<string, Awaited<ReturnType<typeof readDay>>>();
+  const storedByKey = new Map<string, Work>();
+  for (const [date, name] of Array.from(names)) {
+    const stored = await readDay(path.join(daysDir, name), date);
+    storedDays.set(date, stored);
+    for (const work of stored.works) storedByKey.set(work.key, work);
+  }
+  // A video that has left the feed must not pull a work back to an earlier day:
+  // keep the stored official videos too (same videoId: the current entry wins), newest first.
+  const current = new Map<string, Work[]>();
+  for (const work of snapshot.works) {
+    const old = storedByKey.get(work.key);
+    const videos = new Map([...(old?.officialVideos ?? []), ...work.officialVideos].map(video => [video.videoId, video]));
+    const merged = old ? { ...work, officialVideos: Array.from(videos.values()).sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)), score: work.score + videos.size - work.officialVideos.length } : work;
+    const date = kstDate(newestAt(merged));
+    if (kept(date)) current.set(date, [...(current.get(date) ?? []), merged]);
+  }
+  const currentKeys = new Set(snapshot.works.map(work => work.key));
   for (const date of Array.from(current.keys())) names.set(date, `${date}.json`);
   const dates: { date: string; count: number }[] = [];
   for (const [date, name] of Array.from(names)) {
     const file = path.join(daysDir, name);
-    const stored = await readDay(file, date);
+    const stored = storedDays.get(date) ?? { works: [] };
     const works = [...stored.works.filter(work => !currentKeys.has(work.key) && !rejected(work)), ...(current.get(date) ?? [])]
       .sort((a, b) => b.score - a.score || a.key.localeCompare(b.key, 'ko'));
     if (!works.length) { await rm(file, { force: true }); continue; }

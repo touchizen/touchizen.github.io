@@ -171,9 +171,38 @@ describe('daily archive', () => {
   it('drops works whose title is later listed in NON_TITLES, and strips the outlet before the noise check', async () => {
     const dataDir = await dir();
     const actor = work(Array.from(NON_TITLES)[0], '2026-12-05T01:00:00Z');
+    expect(NON_TITLES.has('출연 확정')).toBe(true);
+    const spaced = work('출연확정', '2026-12-05T03:00:00Z', { title: '출연 확정' });
     const outlet = work('뮤지컬매체', '2026-12-05T02:00:00Z', { articles: [{ title: '영화 개봉 - 더뮤지컬', url: 'https://example.com/o', publishedAt: '2026-12-05T02:00:00Z', source: '더뮤지컬' }] });
-    await seed(dataDir, '2026-12-05.json', { date: '2026-12-05', updatedAt: run, works: [actor, outlet] });
+    await seed(dataDir, '2026-12-05.json', { date: '2026-12-05', updatedAt: run, works: [actor, spaced, outlet] });
     await archiveSnapshot(snapshot(run, [work('now', '2026-12-08T01:00:00Z')]), dataDir);
     expect((await read(dataDir, '2026-12-05.json')).works.map((w: Work) => w.key)).toEqual(['뮤지컬매체']);
+  });
+  it('dates a work by its article when its official video is older', async () => {
+    const dataDir = await dir();
+    const teaser = { videoId: 'abcdefghijk', title: 't', url: 'https://example.com/v', publishedAt: '2026-12-03T01:00:00Z', channel: 'c' };
+    await archiveSnapshot(snapshot(run, [work('빛', '2026-12-01T01:00:00Z', { latestAt: '2026-12-08T01:00:00Z', officialVideos: [teaser] })]), dataDir);
+    expect(await days(dataDir)).toEqual(['2026-12-08.json', 'index.json']);
+  });
+  it('keeps a work and its official video in the later day when the video leaves the feed', async () => {
+    const dataDir = await dir();
+    const video = (id: string, publishedAt: string) => ({ videoId: id, title: id, url: `https://example.com/${id}`, publishedAt, channel: 'c' });
+    const teaser = video('abcdefghijk', '2026-12-08T01:00:00Z');
+    const item = (over: Partial<Work>) => work('빛', '2026-12-07T01:00:00Z', over);
+    await archiveSnapshot(snapshot(run, [item({ officialVideos: [teaser], score: 3 })]), dataDir);
+    // The channel feed failed on the next accepted run: same article, no videos.
+    await archiveSnapshot(snapshot('2026-12-08T09:00:00Z', [item({ score: 2 })]), dataDir);
+    expect(await days(dataDir)).toEqual(['2026-12-08.json', 'index.json']);
+    const stored = (await read(dataDir, '2026-12-08.json')).works[0];
+    expect(stored.officialVideos).toEqual([teaser]);
+    expect(stored.score).toBe(3);
+    // A newer teaser joins, newest first, and the same videoId takes the current entry.
+    const newer = video('lmnopqrstuv', '2026-12-08T05:00:00Z');
+    await archiveSnapshot(snapshot('2026-12-08T10:00:00Z', [item({ officialVideos: [{ ...teaser, title: 'renamed' }, newer], score: 4 })]), dataDir);
+    expect((await read(dataDir, '2026-12-08.json')).works[0].officialVideos).toEqual([newer, { ...teaser, title: 'renamed' }]);
+    // Later the article leaves the 48 hour window and the work disappears from the run.
+    await archiveSnapshot(snapshot('2026-12-10T03:00:00Z', []), dataDir);
+    expect(await days(dataDir)).toEqual(['2026-12-08.json', 'index.json']);
+    expect((await read(dataDir, '2026-12-08.json')).works[0].officialVideos).toHaveLength(2);
   });
 });
