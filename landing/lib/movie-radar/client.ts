@@ -1,4 +1,4 @@
-import { EVENT_KEYS, KIND_KEYS, validDate, validUrl, type Day, type DayIndex, type Snapshot, type Work } from './shared';
+import { EVENT_KEYS, KIND_KEYS, validDate, validUrl, type Day, type DayIndex, type Work } from './shared';
 
 const record = (value: unknown): value is Record<string, unknown> => !!value && typeof value === 'object' && !Array.isArray(value);
 const nonempty = (value: unknown): value is string => typeof value === 'string' && value.trim().length > 0;
@@ -18,18 +18,9 @@ export { work as isWork };
 
 // Collector commits are visible through the raw CDN without a site rebuild.
 const DATA_URL = 'https://raw.githubusercontent.com/touchizen/touchizen.github.io/main/data/movie-radar';
-export const SNAPSHOT_URL = `${DATA_URL}/latest.json`;
 export const INDEX_URL = `${DATA_URL}/days/index.json`;
 export const dayUrl = (date: string) => `${DATA_URL}/days/${date}.json`;
 const validDay = (value: unknown): value is string => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(`${value}T00:00:00Z`)) && new Date(`${value}T00:00:00Z`).toISOString().slice(0, 10) === value;
-export async function fetchSnapshot(fetcher: typeof fetch = fetch, signal?: AbortSignal): Promise<Snapshot> {
-  const response = await fetcher(SNAPSHOT_URL, { signal });
-  if (!response.ok) throw new Error(`snapshot HTTP ${response.status}`);
-  const snapshot: unknown = await response.json();
-  if (!record(snapshot) || !validDate(snapshot.generatedAt) || snapshot.windowHours !== 48 || !list(snapshot.works, work) || !list(snapshot.errors, nonempty)) throw new Error('invalid radar snapshot');
-  return snapshot as Snapshot;
-}
-
 export function formatKst(date: string, short = false): string {
   const kst = new Date(Date.parse(date) + 9 * 3_600_000).toISOString();
   return short ? kst.slice(5, 10) : `${kst.slice(0, 10)} ${kst.slice(11, 16)} KST`;
@@ -55,7 +46,7 @@ export async function fetchDay(date: string, fetcher: typeof fetch = fetch, sign
 
 export type DayState = { status: 'loading' | 'error' } | { status: 'ok'; works: Work[] };
 // Every request gets its own 12 second deadline (body included); close() aborts
-// whatever is still running. Each day is requested at most once.
+// whatever is still running. A day is requested once, and again only after a failure.
 export function createRadarLoader(fetcher: typeof fetch, onChange: (days: Record<string, DayState>) => void) {
   const active = new Map<AbortController, ReturnType<typeof setTimeout>>();
   const requested = new Set<string>();
@@ -73,7 +64,7 @@ export function createRadarLoader(fetcher: typeof fetch, onChange: (days: Record
       if (requested.has(date)) return;
       requested.add(date);
       set(date, { status: 'loading' });
-      run(signal => fetchDay(date, fetcher, signal)).then(day => set(date, { status: 'ok', works: day.works }), () => set(date, { status: 'error' }));
+      run(signal => fetchDay(date, fetcher, signal)).then(day => set(date, { status: 'ok', works: day.works }), () => { requested.delete(date); set(date, { status: 'error' }); });
     },
     close() { closed = true; active.forEach((deadline, controller) => { clearTimeout(deadline); controller.abort(); }); },
   };

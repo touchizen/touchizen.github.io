@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { createRadarLoader, dayUrl, fetchDay, fetchIndex, INDEX_URL, SNAPSHOT_URL } from './client';
+import { createRadarLoader, dayUrl, fetchDay, fetchIndex, INDEX_URL } from './client';
 import type { Work } from './shared';
 
 const at = '2026-12-08T01:00:00.000Z';
@@ -14,8 +14,8 @@ afterEach(() => { vi.useRealTimers(); });
 
 describe('day archive client', () => {
   it('reads the index and day files next to the snapshot on the raw CDN', async () => {
-    expect(INDEX_URL).toBe(SNAPSHOT_URL.replace('latest.json', 'days/index.json'));
-    expect(dayUrl('2026-12-08')).toBe(SNAPSHOT_URL.replace('latest.json', 'days/2026-12-08.json'));
+    expect(INDEX_URL).toBe('https://raw.githubusercontent.com/touchizen/touchizen.github.io/main/data/movie-radar/days/index.json');
+    expect(dayUrl('2026-12-08')).toBe('https://raw.githubusercontent.com/touchizen/touchizen.github.io/main/data/movie-radar/days/2026-12-08.json');
     const urls: string[] = [];
     const fetcher = async (url: RequestInfo | URL) => { urls.push(String(url)); return new Response(JSON.stringify(String(url).endsWith('index.json') ? index : day())); };
     expect(await fetchIndex(fetcher)).toEqual(index);
@@ -24,7 +24,7 @@ describe('day archive client', () => {
   });
   it.each([
     null, {}, { ...index, updatedAt: 'never' }, { ...index, dates: null }, { ...index, dates: [{ date: '2026-12-08' }] },
-    { ...index, dates: [{ date: '2026-13-40', count: 1 }] }, { ...index, dates: [{ date: '12-08', count: 1 }] },
+    { ...index, dates: [{ date: '2026-13-40', count: 1 }] }, { ...index, dates: [{ date: '2026-02-30', count: 1 }] }, { ...index, dates: [{ date: '12-08', count: 1 }] },
     { ...index, dates: [{ date: '2026-12-08', count: -1 }] }, { ...index, dates: [{ date: '2026-12-08', count: 1.5 }] },
   ])('rejects a malformed index: %j', async bad => {
     await expect(fetchIndex(json(bad))).rejects.toThrow('invalid radar index');
@@ -46,12 +46,13 @@ describe('day archive client', () => {
 });
 
 describe('radar loader', () => {
-  it('fetches each day once and reports loading, ok and per-day errors', async () => {
+  it('fetches each day once while it loads or after it loaded, and retries a failed day when reopened', async () => {
     const calls: string[] = [];
+    let failing = true;
     const fetcher = async (url: RequestInfo | URL) => {
       calls.push(String(url));
-      if (String(url).endsWith('2026-12-07.json')) return new Response('nope', { status: 500 });
-      return new Response(JSON.stringify(day()));
+      if (String(url).endsWith('2026-12-07.json') && failing) return new Response('nope', { status: 500 });
+      return new Response(JSON.stringify(String(url).endsWith('2026-12-07.json') ? day('2026-12-07') : day()));
     };
     const changes: Record<string, unknown>[] = [];
     const loader = createRadarLoader(fetcher, days => changes.push(days));
@@ -60,10 +61,27 @@ describe('radar loader', () => {
     expect(changes.at(-1)).toEqual({ '2026-12-08': { status: 'loading' } });
     await vi.waitFor(() => expect(changes.at(-1)).toEqual({ '2026-12-08': { status: 'ok', works: [work] } }));
     loader.loadDay('2026-12-07');
+    loader.loadDay('2026-12-07');
     await vi.waitFor(() => expect(changes.at(-1)).toEqual({ '2026-12-08': { status: 'ok', works: [work] }, '2026-12-07': { status: 'error' } }));
     loader.loadDay('2026-12-08');
-    loader.loadDay('2026-12-07');
     expect(calls).toEqual([dayUrl('2026-12-08'), dayUrl('2026-12-07')]);
+    failing = false;
+    loader.loadDay('2026-12-07');
+    await vi.waitFor(() => expect(changes.at(-1)).toMatchObject({ '2026-12-07': { status: 'ok' } }));
+    loader.loadDay('2026-12-07');
+    expect(calls).toEqual([dayUrl('2026-12-08'), dayUrl('2026-12-07'), dayUrl('2026-12-07')]);
+  });
+  it.each(['response', 'failure'])('never reports a late %s after close', async outcome => {
+    let settle!: (response: Response | Error) => void;
+    const fetcher = () => new Promise<Response>((resolve, reject) => { settle = value => value instanceof Error ? reject(value) : resolve(value); });
+    const changes: unknown[] = [];
+    const loader = createRadarLoader(fetcher, days => changes.push(days));
+    loader.loadDay('2026-12-08');
+    expect(changes).toHaveLength(1);
+    loader.close();
+    settle(outcome === 'response' ? new Response(JSON.stringify(day())) : new Error('offline'));
+    await new Promise(resolve => setTimeout(resolve, 0));
+    expect(changes).toHaveLength(1);
   });
   it('gives every request its own 12 second deadline, body included, and aborts all on close', async () => {
     vi.useFakeTimers();

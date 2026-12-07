@@ -43,6 +43,7 @@ describe('radar client lifecycle', () => {
     expect(render()).toContain('2026-12-07 12:00 KST');
     expect(render()).toContain('12월 7일 (월)');
     expect(hooks.values[2]).toBe('2026-12-07T04:00:00.000Z');
+    expect(vi.getTimerCount()).toBe(1);
     await vi.advanceTimersByTimeAsync(60_000);
     expect(hooks.values[2]).toBe('2026-12-07T04:01:00.000Z');
     cleanup();
@@ -66,16 +67,33 @@ describe('radar client lifecycle', () => {
     expect(html).toContain('12월 6일 (일)');
     expect(html).not.toContain(strings.ko.error);
   });
-  it('fetches an older day once, when its section is opened', async () => {
+  it('shows an empty list without a page error or a day request when the index has no dates', async () => {
+    const fetcher = serve({ 'index.json': () => new Response(JSON.stringify({ updatedAt: at, dates: [] })) });
+    vi.stubGlobal('fetch', fetcher);
+    render();
+    cleanup = hooks.effect!();
+    await vi.advanceTimersByTimeAsync(0);
+    expect(fetcher).toHaveBeenCalledTimes(1);
+    expect(render()).toContain(strings.ko.empty);
+    expect(render()).not.toContain(strings.ko.error);
+  });
+  it('fetches an older day once, when the page passes its open event to the loader', async () => {
     const fetcher = serve();
     vi.stubGlobal('fetch', fetcher);
     render();
     cleanup = hooks.effect!();
     await vi.advanceTimersByTimeAsync(0);
     expect(fetcher).toHaveBeenCalledTimes(2);
-    const loader = hooks.values[4] as { loadDay: (date: string) => void };
-    loader.loadDay('2026-12-06');
-    loader.loadDay('2026-12-06');
+    hooks.cursor = 0;
+    const find = (node: unknown): ((date: string) => void) | undefined => {
+      if (Array.isArray(node)) return node.map(find).find(Boolean);
+      if (!node || typeof node !== 'object' || !('props' in node)) return undefined;
+      const props = (node as { props: { onOpen?: (date: string) => void; children?: unknown } }).props;
+      return props.onOpen ?? find(props.children);
+    };
+    const onOpen = find(Page())!;
+    onOpen('2026-12-06');
+    onOpen('2026-12-06');
     await vi.advanceTimersByTimeAsync(0);
     expect(fetcher).toHaveBeenCalledTimes(3);
   });

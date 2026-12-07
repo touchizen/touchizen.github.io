@@ -24,7 +24,7 @@ export default function MovieRadarPage() {
     let cancelled = false;
     setNow(new Date().toISOString());
     const timer = setInterval(() => setNow(new Date().toISOString()), 60_000);
-    const loader = createRadarLoader(fetch, next => { if (!cancelled) setDays(next); });
+    const loader = createRadarLoader(fetch, setDays);
     setLoader(loader);
     // The newest date loads right away; older dates wait until their section is opened.
     loader.loadIndex().then(data => {

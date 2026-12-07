@@ -6,7 +6,7 @@ import { languages } from '../i18n';
 import { parseNews, parseVideos } from './feeds';
 import { OFFICIAL_CHANNELS } from './config';
 import { buildWorks, isFresh, type Snapshot } from './works';
-import { fetchSnapshot, formatKst, hoursAgo, SNAPSHOT_URL, type DayState } from './client';
+import { fetchDay, formatKst, hoursAgo, type DayState } from './client';
 import MovieRadarPage, * as pageExports from '@/app/(main)/[lang]/movie-radar/page';
 import { RadarContent } from '@/app/(main)/[lang]/movie-radar/RadarContent';
 import { metadata } from '@/app/(main)/[lang]/movie-radar/layout';
@@ -28,19 +28,7 @@ const view = (data: Snapshot, at = now, onOpen: (date: string) => void = () => {
 });
 const render = (data: Snapshot | null, error = false, at = now) => renderToStaticMarkup(createElement(RadarContent, data ? { ...view(data, at), error } : { index: null, days: {}, error, lang: 'ko', now: at, onOpen: () => {} }));
 
-describe('raw snapshot client', () => {
-  it('loads the main-branch snapshot without a site rebuild', async () => {
-    expect(SNAPSHOT_URL).toBe('https://raw.githubusercontent.com/touchizen/touchizen.github.io/main/data/movie-radar/latest.json');
-    expect(await fetchSnapshot(async url => {
-      expect(url).toBe(SNAPSHOT_URL);
-      return new Response(JSON.stringify(snapshot));
-    })).toEqual(snapshot);
-  });
-  it('rejects a missing snapshot, malformed JSON or wrong schema', async () => {
-    await expect(fetchSnapshot(async () => new Response('', { status: 404 }))).rejects.toThrow();
-    await expect(fetchSnapshot(async () => new Response('not json'))).rejects.toThrow();
-    await expect(fetchSnapshot(async () => new Response('{}'))).rejects.toThrow();
-  });
+describe('time formatting', () => {
   it('formats absolute dates in KST, including day rollover, and elapsed whole hours', () => {
     expect(formatKst('2026-12-06T23:00:00Z')).toBe('2026-12-07 08:00 KST');
     expect(formatKst('2026-12-06T23:00:00Z', true)).toBe('12-07');
@@ -88,6 +76,8 @@ describe('radar cards', () => {
   });
 });
 
+const loadDay = (works: unknown[], extra: object = {}) => fetchDay('2026-12-07', async () => new Response(JSON.stringify({ date: '2026-12-07', updatedAt: now, works, ...extra })));
+
 it.each([
   null, {}, { firstSeenAt: 'never' }, { latestAt: null }, { title: null }, { key: '' },
   { events: ['unknown'] }, { events: null }, { sourceCount: -1 }, { official: 'yes' },
@@ -97,17 +87,25 @@ it.each([
   { competitorVideos: [{ ...videos[0], channel: null }] }, { competitorVideos: [{ ...videos[0], publishedAt: 'bad' }] },
 ])('rejects malformed cards before rendering: %j', async invalid => {
   const work = invalid === null || Object.keys(invalid).length === 0 ? invalid : { ...snapshot.works[0], ...invalid };
-  await expect(fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, works: [work] })))).rejects.toThrow('invalid radar snapshot');
+  await expect(loadDay([work])).rejects.toThrow('invalid radar day');
 });
 
 it('rejects dates that overflow during KST conversion', async () => {
-  const generatedAt = '+275760-09-13T00:00:00.000Z';
-  await expect(fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, generatedAt })))).rejects.toThrow('invalid radar snapshot');
+  await expect(loadDay([snapshot.works[0]], { updatedAt: '+275760-09-13T00:00:00.000Z' })).rejects.toThrow('invalid radar day');
 });
 
 it.each(['https://', 'http://', 'https://[broken'])('rejects snapshot links without a valid hostname: %s', url => {
   const work = { ...snapshot.works[0], articles: [{ ...news[0], url }] };
-  return expect(fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, works: [work] })))).rejects.toThrow('invalid radar snapshot');
+  return expect(loadDay([work])).rejects.toThrow('invalid radar day');
+});
+
+it('tells readers in every language that reopening a failed day retries it', () => {
+  expect(Object.fromEntries(languages.map(l => [l.code, strings[l.code].dayError]))).toEqual({
+    ko: '이 날짜를 불러오지 못했어. 접었다 다시 펼치면 다시 시도해.',
+    en: 'Could not load this day. Close and reopen the section to try again.',
+    ja: 'この日の情報を取得できませんでした。閉じてもう一度開くと再試行します。',
+    de: 'Dieser Tag konnte nicht geladen werden. Zum erneuten Versuch den Abschnitt schließen und wieder öffnen.',
+  });
 });
 
 describe('kind tag', () => {
@@ -127,7 +125,7 @@ describe('kind tag', () => {
     for (const kind of ['unknown', 'undefined']) expect(badges(html, kind)).toBe(plain);
   });
   it('validates kind in the client: optional, but only the three values', async () => {
-    const fetchWith = (kind: unknown) => fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, works: [{ ...base, kind }] })));
+    const fetchWith = (kind: unknown) => loadDay([{ ...base, kind }]);
     for (const kind of ['film', 'drama', 'unknown']) await expect(fetchWith(kind)).resolves.toBeTruthy();
     await expect(fetchWith(undefined)).resolves.toBeTruthy();
     for (const kind of ['movie', 1, null]) await expect(fetchWith(kind)).rejects.toThrow();

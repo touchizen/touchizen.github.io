@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseNews, parseVideos, type NewsItem, type Video } from './feeds';
-import { fetchSnapshot } from './client';
+import { fetchDay } from './client';
 import { DRAMA_CHANNELS, DRAMA_CLUES, DRAMA_ONLY_CLUES, FILM_CHANNELS, FILM_CLUES, OFFICIAL_CHANNELS } from './config';
 import { normalizeTitle, classifyEvents, classifyKind, buildWorks, isFresh } from './works';
 
@@ -198,7 +198,8 @@ it.each([
   ['committed', JSON.parse(readFileSync('../data/movie-radar/latest.json', 'utf8'))],
   ['six outlets with official sixth article', { generatedAt: now, windowHours: 48, errors: [], works: sixOutletWorks, seen: { 빛: sixOutletWorks[0].firstSeenAt } }],
 ])('stores valid snapshot invariants: %s', async (_name, stored) => {
-  await expect(fetchSnapshot(async () => new Response(JSON.stringify(stored)))).resolves.toEqual(stored);
+  const day = { date: '2026-12-07', updatedAt: now, works: stored.works };
+  await expect(fetchDay('2026-12-07', async () => new Response(JSON.stringify(day)))).resolves.toEqual(day);
   for (const work of stored.works) {
     expect(work.score).toBeGreaterThanOrEqual(work.sourceCount);
     expect(work.sourceCount).toBeGreaterThanOrEqual(new Set(work.articles.map((a: NewsItem) => a.source.trim())).size);
