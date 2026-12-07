@@ -99,3 +99,8 @@ it('rejects invalid optional original article dates', async () => {
   const work = { ...snapshot.works[0], articles: [{ ...news[0], originalPublishedAt: 'bad' }] };
   await expect(fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, works: [work] })))).rejects.toThrow('invalid radar snapshot');
 });
+
+it('rejects dates that overflow during KST conversion', async () => {
+  const generatedAt = '+275760-09-13T00:00:00.000Z';
+  await expect(fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, generatedAt })))).rejects.toThrow('invalid radar snapshot');
+});

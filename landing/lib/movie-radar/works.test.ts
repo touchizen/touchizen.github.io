@@ -154,3 +154,42 @@ it.each([
   expect(classifyEvents(title)).toEqual(events);
   expect(buildWorks([article({ title })], [], [], now)[0].events).toEqual(events);
 });
+
+it.each([
+  ['영화 ‘하늘’ 포스터 공개일 확정', ['poster']],
+  ['영화 ‘하늘’ 첫 스틸 공개 확정', ['still']],
+  ['영화 ‘하늘’ 스틸 공개일 확정', ['still']],
+])('excludes promotional release confirmations: %s', (title, events) => {
+  expect(classifyEvents(title)).toEqual(events);
+  expect(buildWorks([article({ title })], [], [], now)[0].events).toEqual(events);
+});
+
+it('ignores event words inside quoted titles while preserving subject positions', () => {
+  const title = '영화 ‘스틸 라이프’ 주연 검토 중';
+  expect(classifyEvents(title)).toEqual([]);
+  expect(buildWorks([article({ title })], [], [], now)).toEqual([]);
+  const result = buildWorks([article({ title: '영화 ‘포스터’ 주연 검토 중, 영화 ‘하늘’ 티저 공개, 영화 ‘스틸 라이프’ 제작 확정' })], [], [], now);
+  expect(result.map(w => [w.title, w.events])).toEqual(expect.arrayContaining([
+    ['하늘', ['trailer']], ['스틸 라이프', ['production']],
+  ]));
+  expect(result).toHaveLength(2);
+});
+
+it.each([
+  '라이언 고슬링 ‘스타워즈’ 세계관 합류…‘스타파이터’ 2027년 5월 개봉 확정 - 스포츠동아',
+  '영화 "삭 숲 특수부대" 포스터에서 르 쉬안 티엔은 맨손으로 악어의 입을 막고 있다. - Vietnam.vn',
+])('excludes confirmed foreign films from snapshot headlines: %s', title => {
+  expect(buildWorks([article({ title })], [], [], now)).toEqual([]);
+});
+
+it('stores a snapshot consistent with the classifier and seen history', () => {
+  const stored = JSON.parse(readFileSync('../data/movie-radar/latest.json', 'utf8'));
+  expect(stored.works.map((w: { key: string }) => w.key)).not.toEqual(expect.arrayContaining(['리갈하이']));
+  expect(stored.works.some((w: { key: string }) => ['스타파이터', '삭숲특수부대'].includes(w.key))).toBe(false);
+  const rebuilt = buildWorks(stored.works.flatMap((w: { articles: NewsItem[] }) => w.articles),
+    stored.works.flatMap((w: { officialVideos: Video[] }) => w.officialVideos),
+    stored.works.flatMap((w: { competitorVideos: Video[] }) => w.competitorVideos), stored.generatedAt, stored.works);
+  expect(stored.works).toEqual(rebuilt);
+  expect(stored.seen).toBeDefined();
+  for (const work of stored.works) expect(stored.seen[work.key]).toBe(work.firstSeenAt);
+});

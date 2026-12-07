@@ -36,6 +36,14 @@ it.each([2, 3])('recollects on fresh main after push rejection and stops after t
     const log = join(dir, 'commands');
     writeFileSync(join(dir, 'git'), `#!/bin/bash
 printf 'git %s\\n' "$*" >> "$RADAR_LOG"
+if [ "$1" = rev-parse ]; then
+  count=$(cat "$RADAR_RESET" 2>/dev/null || echo 0)
+  if [ "$count" -ge 3 ]; then echo lock-b; else echo lock-a; fi
+fi
+if [ "$1" = reset ]; then
+  count=$(cat "$RADAR_RESET" 2>/dev/null || echo 0)
+  echo "$((count + 1))" > "$RADAR_RESET"
+fi
 if [ "$1" = diff ]; then exit 1; fi
 if [ "$1" = push ]; then
   count=$(cat "$RADAR_COUNT" 2>/dev/null || echo 0)
@@ -45,14 +53,21 @@ if [ "$1" = push ]; then
 fi
 `, { mode: 0o755 });
     writeFileSync(join(dir, 'npx'), '#!/bin/bash\nprintf "collect\\n" >> "$RADAR_LOG"\n', { mode: 0o755 });
+    writeFileSync(join(dir, 'npm'), '#!/bin/bash\nprintf "install\\n" >> "$RADAR_LOG"\n', { mode: 0o755 });
     const script = yml().split('run: |')[1].split('\n').map(line => line.replace(/^          /, '')).join('\n');
-    const result = spawnSync('bash', ['-e', '-c', script], { cwd: dir, env: { ...process.env, PATH: `${dir}:${process.env.PATH}`, RADAR_LOG: log, RADAR_COUNT: join(dir, 'count'), RADAR_FAILURES: String(failures) }, encoding: 'utf8' });
+    const result = spawnSync('bash', ['-e', '-c', script], { cwd: dir, env: { ...process.env, PATH: `${dir}:${process.env.PATH}`, RADAR_LOG: log, RADAR_RESET: join(dir, 'resets'), RADAR_COUNT: join(dir, 'count'), RADAR_FAILURES: String(failures) }, encoding: 'utf8' });
     const commands = readFileSync(log, 'utf8').trim().split('\n');
     expect(commands.filter(command => command === 'collect')).toHaveLength(3);
     expect(commands.filter(command => command.startsWith('git push'))).toHaveLength(3);
     expect(commands.filter(command => command === 'git reset --hard origin/main')).toHaveLength(3);
-    for (let i = 0; i < commands.length; i++) {
-      if (commands[i] === 'collect') expect(commands.slice(i - 2, i)).toEqual(['git fetch origin main', 'git reset --hard origin/main']);
+    const runs = commands.reduce<string[][]>((groups, command) => {
+      if (command === 'git reset --hard origin/main') groups.push([]);
+      else if (groups.length) groups[groups.length - 1].push(command);
+      return groups;
+    }, []);
+    expect(runs.map(run => run.includes('install'))).toEqual([true, false, true]);
+    for (const run of runs.filter(run => run.includes('install'))) {
+      expect(run.indexOf('install')).toBeLessThan(run.indexOf('collect'));
     }
     expect(result.status, result.stderr).toBe(failures === 3 ? 1 : 0);
   } finally {

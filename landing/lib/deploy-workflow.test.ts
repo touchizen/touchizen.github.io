@@ -15,3 +15,10 @@ describe('deploy workflow', () => {
     expect(build).toBeGreaterThan(test);
   });
 });
+
+it('runs only the built HTML ads test after build and before upload', () => {
+  const build = yml.indexOf('npm run build');
+  const ads = yml.indexOf('npx vitest run lib/adsense.test.ts');
+  expect(ads).toBeGreaterThan(build);
+  expect(ads).toBeLessThan(yml.indexOf('uses: actions/upload-pages-artifact'));
+});

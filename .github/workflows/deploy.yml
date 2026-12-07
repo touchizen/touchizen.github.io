@@ -44,6 +44,10 @@ jobs:
           rm -rf .next out
           npm run build
 
+      - name: Check built HTML ads
+        run: npx vitest run lib/adsense.test.ts
+        working-directory: landing
+
       - name: Copy static folders to output
         run: |
           # Copy existing static projects

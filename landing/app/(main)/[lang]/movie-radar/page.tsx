@@ -6,7 +6,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { languages, type Language } from '@/lib/i18n';
 import { fetchSnapshot } from '@/lib/movie-radar/client';
-import { type Snapshot } from '@/lib/movie-radar/works';
+import { type Snapshot } from '@/lib/movie-radar/shared';
 import { strings } from './strings';
 import { RadarContent } from './RadarContent';
 

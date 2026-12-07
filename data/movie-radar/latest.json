@@ -8,7 +8,7 @@
       "events": [
         "casting"
       ],
-      "sourceCount": 8,
+      "sourceCount": 5,
       "official": true,
       "firstSeenAt": "2026-12-07T00:01:49.000Z",
       "latestAt": "2026-12-07T01:53:00.000Z",
@@ -47,7 +47,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 10
+      "score": 7
     },
     {
       "key": "꽃은미끼야",
@@ -284,29 +284,6 @@
       "score": 1
     },
     {
-      "key": "약사의혼잣말",
-      "title": "약사의 혼잣말",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "firstSeenAt": "2026-12-06T08:00:02.000Z",
-      "latestAt": "2026-12-06T08:00:02.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "영화 ‘약사의 혼잣말’ 최종 예고편, 사상 최대의 위기에 빠진 마오마오 - Hypebeast.KR",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlRPSC12cWp1aW5TQ2VZZUdkU1ZZX2NOVEpSdnJOangzTkd1SmFXaGZGbXVFMmVMOUVvT2dwQ2E3YUdrcG52RnZhRHJ5eWNXdHpabFdOSUEtRTl5OTduU2pkVENMN1BUNlZ1Y3RPWmRfamMzTXlfXzlpRDI1djMtZ0h6VHdGcnlldFpj?oc=5",
-          "publishedAt": "2026-12-06T08:00:02.000Z",
-          "source": "Hypebeast.KR"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "시맨틱에러더무비",
       "title": "시맨틱에러:더무비",
       "events": [
@@ -328,122 +305,24 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 1
-    },
-    {
-      "key": "스타파이터",
-      "title": "스타파이터",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "firstSeenAt": "2026-12-05T23:13:30.000Z",
-      "latestAt": "2026-12-05T23:13:30.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "라이언 고슬링 ‘스타워즈’ 세계관 합류…‘스타파이터’ 2027년 5월 개봉 확정 - 스포츠동아",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Db2RPX19zRHFyTThoY2x1dVAyY2lZZ09oa2FiaHgxeDRPc0paSDl3V0Z5dDMzUW1GSE1jQTliamJfRGV1d0dEZ3pSc3laVFB1Smo5cF9XV0JKS0psMkVFX3QySURDN2RLR3NSd3p3?oc=5",
-          "publishedAt": "2026-12-05T23:13:30.000Z",
-          "source": "스포츠동아"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "모범택시3",
-      "title": "모범택시3",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "firstSeenAt": "2026-12-05T18:13:43.000Z",
-      "latestAt": "2026-12-05T18:13:43.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "이제훈, '모범택시3' 출연 확정됐다 - 브런치",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BMmxnMF9obFV4OXNPUDUxa09OUFFuT0R0V3dsbXYxNHVWVENLUHZEYVFkTXlxaEowNlYyallhZm9ZY0Z2RkxFNjJjTDU?oc=5",
-          "publishedAt": "2026-12-05T18:13:43.000Z",
-          "source": "브런치"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "삭숲특수부대",
-      "title": "삭 숲 특수부대",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "firstSeenAt": "2026-12-05T14:18:25.000Z",
-      "latestAt": "2026-12-05T14:18:25.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "영화 \"삭 숲 특수부대\" 포스터에서 르 쉬안 티엔은 맨손으로 악어의 입을 막고 있다. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQanBpYUdNTzVfMnRCQ25VdjhCWVcwcVdRelEtUHRhVTc4RzFQUXl1QU9ydElqWVdxUDEyMEZGVThzSkpURzZqcnVnSnR3QW1FTFRyVmhpVWpDWEg3Q1RUNjRxZzhkYXRfcWU5d2l0RmxJZ3lZMlFWejNZajZjRkJPLXhOeTB5WXBYaFoxMElocFFnUTJZMmN5XzdqVmUzU3B4djRr?oc=5",
-          "publishedAt": "2026-12-05T14:18:25.000Z",
-          "source": "Vietnam.vn"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "dp",
-      "title": "D.P.",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "firstSeenAt": "2026-12-05T09:33:30.000Z",
-      "latestAt": "2026-12-05T09:33:30.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "‘서른, 아홉’ 김지현, ‘D.P.’ 시즌2 출연 확정 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XT1N1ZGNrTEV4bEFZb0t5ekFrVFhTRldCRHkyWFNpdjhtWFVmMmk4YjJOa0lyb0pYVXhIMndIYVQ4eEhVZV82ZXRvZXRSX2cxcG4tRg?oc=5",
-          "publishedAt": "2026-12-05T09:33:30.000Z",
-          "source": "JTBC"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "리갈하이",
-      "title": "리갈하이",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "firstSeenAt": "2026-12-05T04:50:10.000Z",
-      "latestAt": "2026-12-05T04:50:10.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "‘리갈하이’ 원작 리메이크 티저 공개…진구X서은수, 싱크로율↑ - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lZHNuME9mT0FfN1hGSms2VWxta3h0MmRWcWtTVkVybFRTcnJHUV9haGVDcGhiSkpkME9uS2JzZjhHTVgyTEN3OGMxUW54VFV0b2NRMg?oc=5",
-          "publishedAt": "2026-12-05T04:50:10.000Z",
-          "source": "JTBC"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
     }
   ],
-  "errors": []
+  "errors": [],
+  "seen": {
+    "사짜변호사": "2026-12-07T00:01:49.000Z",
+    "꽃은미끼야": "2026-12-06T23:12:36.000Z",
+    "현혹": "2026-12-06T23:06:00.000Z",
+    "신병더무비": "2026-12-06T22:34:58.000Z",
+    "궁에는개꽃이산다": "2026-12-07T00:42:37.000Z",
+    "젠플루언서": "2026-12-07T00:44:37.000Z",
+    "혈육": "2026-12-07T01:21:53.000Z",
+    "오늘은뭐묵지": "2026-12-07T00:47:45.000Z",
+    "약사의혼잣말": "2026-12-06T08:00:02.000Z",
+    "시맨틱에러더무비": "2026-12-06T05:16:05.000Z",
+    "스타파이터": "2026-12-05T23:13:30.000Z",
+    "모범택시3": "2026-12-05T18:13:43.000Z",
+    "삭숲특수부대": "2026-12-05T14:18:25.000Z",
+    "dp": "2026-12-05T09:33:30.000Z",
+    "리갈하이": "2026-12-05T04:50:10.000Z"
+  }
 }

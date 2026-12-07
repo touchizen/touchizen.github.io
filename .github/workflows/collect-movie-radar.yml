@@ -41,8 +41,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3; do
             # Recollect on fresh main: latest.json cannot safely be rebased.
+            lockfile_before=$(git rev-parse HEAD:landing/package-lock.json)
             git fetch origin main
             git reset --hard origin/main
+            if [ "$attempt" -eq 1 ] || [ "$lockfile_before" != "$(git rev-parse HEAD:landing/package-lock.json)" ]; then
+              (cd landing && npm ci)
+            fi
             (cd landing && npx tsx scripts/collect-movie-radar.ts)
             git add data/movie-radar
             if git diff --staged --quiet; then

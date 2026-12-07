@@ -53,3 +53,16 @@ it('preserves literal CDATA while decoding adjacent plain XML text', () => {
   const [item] = parseNews('<rss><channel><item><title>영화 <![CDATA[‘A <B> &amp; C’]]> &amp; 제작 확정 - 신문</title><link>https://example.com</link><pubDate>2026-12-07</pubDate></item></channel></rss>');
   expect(item.title).toBe('영화 ‘A <B> &amp; C’ & 제작 확정 - 신문');
 });
+
+it.each(['<rss><channel><item/></channel></rss>', '<rss></rss>', '<rss><other><channel/></other></rss>'])('rejects invalid RSS structure or entirely invalid items: %s', xml => {
+  expect(() => parseNews(xml)).toThrow(/RSS/);
+});
+
+it('counts real RSS items without treating CDATA markup as nodes', () => {
+  const xml = '<rss><channel><item><title><![CDATA[영화 <item> 제작 확정 - 신문]]></title><link>https://example.com</link><pubDate>2026-12-07</pubDate></item></channel></rss>';
+  expect(parseNews(xml)[0].title).toBe('영화 <item> 제작 확정 - 신문');
+});
+
+it.each(['<entry/>', '<entry><title>missing ID and date</title></entry>'])('rejects Atom feeds with no valid entries: %s', entry => {
+  expect(() => parseVideos(`<feed>${entry}</feed>`, COMPETITOR_CHANNELS[0])).toThrow(/all Atom entries/);
+});

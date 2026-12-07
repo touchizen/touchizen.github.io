@@ -1,5 +1,7 @@
 import { DRAMA_CLUES, EXCLUDED_WORKS, NOISE, NON_TITLES, PERSON_NAME } from './config';
 import type { NewsItem, Video } from './feeds';
+import { within, isFresh, type Event, type Work } from './shared';
+export { isFresh, type Event, type Work, type Snapshot } from './shared';
 
 export const EVENT_PATTERNS = {
   casting: /출연\s*확정|캐스팅/,
@@ -8,15 +10,10 @@ export const EVENT_PATTERNS = {
   still: /스틸/,
   poster: /포스터/,
   trailer: /티저|예고편/,
-  release: /(?:공개일|개봉일|개봉|편성)\s*확정|(?<!(?:티저|예고편|포스터)[^,.;!?…‘’'"]*)공개\s*확정/,
+  release: /(?:개봉일|개봉|편성)\s*확정|(?<!(?:티저|예고편|포스터|스틸)[^,.;!?…‘’'"]*)공개일?\s*확정/,
 };
-export type Event = keyof typeof EVENT_PATTERNS;
-export type Work = {
-  key: string; title: string; events: Event[]; sourceCount: number; official: boolean;
-  firstSeenAt: string; latestAt: string; fresh: boolean; articles: NewsItem[];
-  officialVideos: Video[]; competitorVideos: Video[]; score: number;
-};
-export type Snapshot = { generatedAt: string; windowHours: 48; works: Work[]; errors: string[]; seen?: Record<string, string> };
+const QUOTED_TITLE = /‘([^’]+)’|'([^']*)'|「([^」]+)」|《([^》]+)》|〈([^〉]+)〉|“([^”]+)”|"([^"]*)"/g;
+const eventText = (title: string) => title.replace(QUOTED_TITLE, match => ' '.repeat(match.length));
 
 export const normalizeTitle = (title: string) => title.normalize('NFKC').toLowerCase().replace(new RegExp('[^\\p{L}\\p{N}]', 'gu'), '');
 export function extractTitles(title: string): string[] {
@@ -29,7 +26,7 @@ export function extractTitles(title: string): string[] {
   });
 }
 function titleCandidates(title: string): { name: string; index: number }[] {
-  return Array.from(title.matchAll(/‘([^’]+)’|'([^']*)'|「([^」]+)」|《([^》]+)》|〈([^〉]+)〉|“([^”]+)”|"([^"]*)"/g))
+  return Array.from(title.matchAll(QUOTED_TITLE))
     .flatMap(match => {
       const name = (match.slice(1).find(v => v !== undefined) ?? '').trim();
       const key = normalizeTitle(name);
@@ -40,13 +37,9 @@ function titleCandidates(title: string): { name: string; index: number }[] {
     });
 }
 export function classifyEvents(title: string): Event[] {
+  title = eventText(title);
   return (Object.keys(EVENT_PATTERNS) as Event[]).filter(event => EVENT_PATTERNS[event].test(title));
 }
-function within(date: string, now: string, hours: number): boolean {
-  const age = Date.parse(now) - Date.parse(date);
-  return age >= 0 && age <= hours * 3_600_000;
-}
-export const isFresh = (date: string, now: string) => within(date, now, 48);
 function matchingVideos(videos: Video[], key: string, now: string, hours: number): Video[] {
   // Preserve word boundaries before normalization: "D.P." is not GoodPartner,
   // and a common noun inside a sentence is not evidence of a matching work.
@@ -59,7 +52,7 @@ function eventSubjects(title: string, events: Event[]): { title: string; events:
   const candidates = titleCandidates(title);
   const selected = new Map<string, Set<Event>>();
   for (const event of events) {
-    for (const match of Array.from(title.matchAll(new RegExp(EVENT_PATTERNS[event].source, 'g')))) {
+    for (const match of Array.from(eventText(title).matchAll(new RegExp(EVENT_PATTERNS[event].source, 'g')))) {
       const preceding = candidates.filter(c => c.index < match.index!);
       const subject = preceding[preceding.length - 1] ?? candidates[0];
       if (!subject) continue;

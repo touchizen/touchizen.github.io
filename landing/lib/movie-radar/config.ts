@@ -44,6 +44,8 @@ export const videoUrl = (channel: Channel) =>
 
 // Normalized title keys; revisit explicitly when a new season is announced.
 export const EXCLUDED_WORKS: { key: string; seasonNote?: string }[] = [
+  { key: '스타파이터', seasonNote: 'Snapshot headline names Ryan Gosling joining Star Wars: US film.' },
+  { key: '삭숲특수부대', seasonNote: 'Vietnam.vn snapshot headline names 르 쉬안 티엔: Vietnamese film.' },
   { key: 'dp', seasonNote: 'Snapshot headline announces 김지현 joining season 2 (2023).' },
   { key: '모범택시3', seasonNote: 'Snapshot headline announces 이제훈 joining season 3, already released.' },
   { key: '약사의혼잣말', seasonNote: 'Snapshot trailer headline names 마오마오: Japanese animation.' },

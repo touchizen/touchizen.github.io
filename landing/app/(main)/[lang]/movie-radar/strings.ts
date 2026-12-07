@@ -1,5 +1,5 @@
 import type { Language } from '@/lib/i18n';
-import type { Event } from '@/lib/movie-radar/works';
+import type { Event } from '@/lib/movie-radar/shared';
 
 // Only the navigation label belongs in the site's shared translation bundle.
 type Strings = {

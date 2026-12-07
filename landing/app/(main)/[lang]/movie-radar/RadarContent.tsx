@@ -1,6 +1,6 @@
 import type { Language } from '@/lib/i18n';
 import { formatKst, hoursAgo } from '@/lib/movie-radar/client';
-import { isFresh, type Snapshot } from '@/lib/movie-radar/works';
+import { isFresh, type Snapshot } from '@/lib/movie-radar/shared';
 import { strings } from './strings';
 
 const external = { target: '_blank', rel: 'noopener noreferrer', className: 'underline underline-offset-2 break-words hover:text-primary-500' };

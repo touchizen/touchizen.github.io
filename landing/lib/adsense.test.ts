@@ -22,6 +22,8 @@ const ADSENSE_SRC =
 
 /** 일부러 광고를 안 붙이는 정적 페이지. 이유 없이 넣지 마라. */
 const NO_ADS: Record<string, string> = {
+  '404.html': 'Next 기본 404 — main 빌드에서도 광고 없음',
+  '404/index.html': 'Next 기본 404 — main 빌드에서도 광고 없음',
   'srt2short/callback.html': 'OAuth 인증 완료 화면 — 콘텐츠 없는 화면에 광고 금지(애드센스 정책)',
   'solvemath/ChatView.html': '개발용 채팅 UI 예제 페이지',
   'solvemath/mmd.html': '개발용 Mathpix 렌더링 예제 페이지',
@@ -116,9 +118,16 @@ it('checks built HTML ads across languages and sections (skips when out/ is abse
   const radar = pages.filter(file => /\/(en|ko|ja|de)\/movie-radar\/index\.html$/.test(file));
   expect(radar).toHaveLength(4);
   for (const file of radar) expect(readFileSync(file, 'utf8'), file).not.toMatch(/adsbygoogle|googlesyndication|ca-pub-/);
-  for (const route of ['en/index.html', 'ko/blog/index.html', 'de/blog/index.html', 'ja/index.html']) {
-    const html = readFileSync(join(exported, route), 'utf8');
-    expect(headOf(html).split(ADSENSE_SRC), route).toHaveLength(2);
-    expect(html.split(ADSENSE_SRC), route).toHaveLength(2);
+  for (const file of pages.filter(file => !radar.includes(file))) {
+    const route = relative(exported, file);
+    const html = readFileSync(file, 'utf8');
+    if (route in NO_ADS) {
+      expect(html, route).not.toMatch(/adsbygoogle|googlesyndication|ca-pub-/);
+    } else {
+      expect(headOf(html).split(ADSENSE_SRC), route).toHaveLength(2);
+      // Flight payloads can repeat the URL as data; count executable script tags.
+      const ads = (html.match(/<script\b[^>]*>/gi) ?? []).filter(tag => tag.includes(ADSENSE_SRC));
+      expect(ads, route).toHaveLength(1);
+    }
   }
 });

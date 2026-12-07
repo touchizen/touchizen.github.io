@@ -1,34 +1,29 @@
+import { XMLParser, XMLValidator } from 'fast-xml-parser';
 import type { Channel } from './config';
 
 export type NewsItem = { title: string; url: string; publishedAt: string; source: string; originalPublishedAt?: string };
 export type Video = { videoId: string; title: string; url: string; publishedAt: string; channel: string };
 
-// Only the text fields in these two public feeds are needed. Never evaluate XML,
-// fetch entities or carry markup into the page; React escapes the resulting text.
-function text(value: string): string {
-  return value.split(/(<!\[CDATA\[[\s\S]*?\]\]>)/g).map(part => {
-    if (part.startsWith('<![CDATA[')) return part.slice(9, -3);
-    return part.replace(/<[^>]*>/g, '').replace(
-      /&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos);/gi,
-      (entity, key: string) => {
-        if (key.startsWith('#')) {
-          const n = key[1].toLowerCase() === 'x' ? parseInt(key.slice(2), 16) : Number(key.slice(1));
-          return n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : entity;
-        }
-        return ({ amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" } as Record<string, string>)[key.toLowerCase()];
-      },
-    );
-  }).join('').trim();
+// Parse structure without resolving external entities; preserve CDATA as literal text.
+type XmlNode = { [tag: string]: XmlNode[] | string };
+const parser = new XMLParser({ preserveOrder: true, htmlEntities: true, cdataPropName: '#cdata', trimValues: false, parseTagValue: false });
+function children(nodes: XmlNode[], tag: string): XmlNode[][] {
+  return nodes.flatMap(node => Array.isArray(node[tag]) ? [node[tag] as XmlNode[]] : []);
 }
-function field(xml: string, tag: string): string {
-  return text(xml.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)</${tag}>`, 'i'))?.[1] ?? '');
+function text(nodes: XmlNode[]): string {
+  return nodes.map(node => Object.values(node).map(value => Array.isArray(value) ? text(value) : value).join('')).join('');
 }
-function blocks(xml: string, root: string, tag: string, label: string): string[] {
-  if (!new RegExp(`<${root}(?:\\s[^>]*)?>[\\s\\S]*</${root}>`, 'i').test(xml)) throw new Error(`not a complete ${label} feed`);
-  const entries = Array.from(xml.matchAll(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)</${tag}>`, 'gi')), m => m[1]);
-  const starts = xml.match(new RegExp(`<${tag}(?:\\s[^>]*)?>`, 'gi'))?.length ?? 0;
-  if (starts !== entries.length) throw new Error(`truncated ${label} entries`);
-  return entries;
+function field(nodes: XmlNode[], tag: string): string {
+  return text(children(nodes, tag)[0] ?? []).trim();
+}
+function blocks(xml: string, root: string, tag: string, label: string): XmlNode[][] {
+  if (XMLValidator.validate(xml) !== true) throw new Error(`not a complete ${label} feed`);
+  const document = parser.parse(xml) as XmlNode[];
+  const roots = children(document, root);
+  if (roots.length !== 1) throw new Error(`not a complete ${label} feed`);
+  const containers = root === 'rss' ? children(roots[0], 'channel') : roots;
+  if (containers.length !== 1) throw new Error(`not a complete ${label} feed`);
+  return children(containers[0], tag);
 }
 function date(value: string): string | null {
   const ms = Date.parse(value);
@@ -50,11 +45,14 @@ export function parseNews(xml: string): NewsItem[] {
   return items;
 }
 export function parseVideos(xml: string, channel: Channel): Video[] {
-  return blocks(xml, 'feed', 'entry', 'Atom').flatMap(entry => {
+  const entries = blocks(xml, 'feed', 'entry', 'Atom');
+  const videos = entries.flatMap(entry => {
     const videoId = field(entry, 'yt:videoId');
     const title = field(entry, 'title');
     const publishedAt = date(field(entry, 'published'));
     if (!/^[\w-]{11}$/.test(videoId) || !title || !publishedAt) return [];
     return [{ videoId, title, publishedAt, channel: channel.name, url: `https://www.youtube.com/watch?v=${videoId}` }];
   });
+  if (entries.length && !videos.length) throw new Error('all Atom entries failed to parse');
+  return videos;
 }
