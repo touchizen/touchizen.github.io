@@ -1,6 +1,6 @@
-import { DRAMA_CLUES, EXCLUDED_WORKS, NOISE, NON_TITLES, PERSON_NAME } from './config';
+import { DRAMA_CHANNELS, DRAMA_CLUES, DRAMA_ONLY_CLUES, EXCLUDED_WORKS, FILM_CHANNELS, FILM_CLUES, NOISE, NON_TITLES, PERSON_NAME } from './config';
 import type { NewsItem, Video } from './feeds';
-import { within, isFresh, type Event, type Work } from './shared';
+import { within, isFresh, type Event, type Kind, type Work } from './shared';
 export { isFresh, type Event, type Work, type Snapshot } from './shared';
 
 export const EVENT_PATTERNS = {
@@ -31,6 +31,21 @@ export function classifyEvents(title: string): Event[] {
   title = eventText(title);
   return (Object.keys(EVENT_PATTERNS) as Event[]).filter(event => EVENT_PATTERNS[event].test(title));
 }
+const hasClue = (text: string, clues: string[]) => clues.some(clue => text.toLowerCase().includes(clue.toLowerCase()));
+const stripSource = (item: NewsItem) => item.title.endsWith(` - ${item.source}`) ? item.title.slice(0, -` - ${item.source}`.length) : item.title;
+// One vote per headline or channel; a headline with both film and drama clues abstains.
+export function classifyKind(headlines: string[], channels: string[]): Kind {
+  let film = 0, drama = 0;
+  for (const headline of headlines) {
+    const f = hasClue(headline, FILM_CLUES), d = hasClue(headline, DRAMA_ONLY_CLUES);
+    if (f !== d) f ? film++ : drama++;
+  }
+  for (const channel of channels) {
+    if (FILM_CHANNELS.includes(channel)) film++;
+    else if (DRAMA_CHANNELS.includes(channel)) drama++;
+  }
+  return film === drama ? 'unknown' : film > drama ? 'film' : 'drama';
+}
 function matchingVideos(videos: Video[], key: string, now: string, hours: number): Video[] {
   // Preserve word boundaries before normalization: "D.P." is not GoodPartner,
   // and a common noun inside a sentence is not evidence of a matching work.
@@ -58,8 +73,7 @@ function eventSubjects(title: string, events: Event[]): { title: string; events:
 export function buildWorks(news: NewsItem[], official: Video[], competitors: Video[], now: string, previous: Pick<Work, 'key' | 'firstSeenAt'>[] = []): Work[] {
   const groups = new Map<string, { title: string; articles: Map<string, NewsItem>; events: Set<Event> }>();
   for (const item of news) {
-    const suffix = ` - ${item.source}`;
-    const headline = item.title.endsWith(suffix) ? item.title.slice(0, -suffix.length) : item.title;
+    const headline = stripSource(item);
     if (!within(item.publishedAt, now, 48) || NOISE.test(headline)) continue;
     const events = classifyEvents(headline);
     if (!events.length) continue;
@@ -85,6 +99,6 @@ export function buildWorks(news: NewsItem[], official: Video[], competitors: Vid
     const sourceCount = new Set(articles.map(a => a.source)).size;
     const isOfficial = articles.some(a => /\[공식\]/.test(a.title));
     const events = (Object.keys(EVENT_PATTERNS) as Event[]).filter(e => group.events.has(e));
-    return { key, title: group.title, events, sourceCount, official: isOfficial, firstSeenAt, latestAt: articles[0].publishedAt, fresh: isFresh(firstSeenAt, now), articles: articles.slice(0, 5), officialVideos, competitorVideos, score: sourceCount + (isOfficial ? 2 : 0) + officialVideos.length };
+    return { key, title: group.title, events, sourceCount, official: isOfficial, kind: classifyKind(Array.from(group.articles.values(), stripSource), officialVideos.map(v => v.channel)), firstSeenAt, latestAt: articles[0].publishedAt, fresh: isFresh(firstSeenAt, now), articles: articles.slice(0, 5), officialVideos, competitorVideos, score: sourceCount + (isOfficial ? 2 : 0) + officialVideos.length };
   }).sort((a, b) => b.score - a.score || Date.parse(b.latestAt) - Date.parse(a.latestAt) || a.key.localeCompare(b.key, 'ko'));
 }

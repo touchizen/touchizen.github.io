@@ -1,4 +1,4 @@
-import { EVENT_KEYS, validDate, validUrl, type Snapshot } from './shared';
+import { EVENT_KEYS, KIND_KEYS, validDate, validUrl, type Snapshot } from './shared';
 
 const record = (value: unknown): value is Record<string, unknown> => !!value && typeof value === 'object' && !Array.isArray(value);
 const nonempty = (value: unknown): value is string => typeof value === 'string' && value.trim().length > 0;
@@ -8,6 +8,7 @@ const video = (value: unknown) => record(value) && nonempty(value.title) && vali
 const work = (value: unknown) => record(value) && nonempty(value.key) && nonempty(value.title)
   && validDate(value.firstSeenAt) && validDate(value.latestAt)
   && list(value.events, event => typeof event === 'string' && EVENT_KEYS.some(key => key === event))
+  && (value.kind === undefined || KIND_KEYS.some(kind => kind === value.kind))
   && typeof value.sourceCount === 'number' && Number.isInteger(value.sourceCount) && value.sourceCount >= 0
   && typeof value.score === 'number' && Number.isFinite(value.score)
   && typeof value.official === 'boolean' && typeof value.fresh === 'boolean'

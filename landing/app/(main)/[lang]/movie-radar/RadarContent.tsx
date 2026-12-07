@@ -24,6 +24,7 @@ export function RadarContent({ snapshot, error, lang, now }: { snapshot: Snapsho
             return <li key={work.key} data-fresh={fresh} className={`rounded-2xl border p-4 sm:p-6 ${fresh ? 'border-primary-400 dark:border-primary-600 bg-primary-50/30 dark:bg-primary-900/20' : 'border-gray-200 dark:border-gray-800'}`}>
               <h2 className="text-xl font-bold break-words">{work.title}</h2>
               <div className="mt-2 flex flex-wrap gap-2 text-xs">
+                {work.kind && work.kind !== 'unknown' && <span className="rounded-full bg-gray-100 dark:bg-gray-800 px-2.5 py-1">{s.kinds[work.kind]}</span>}
                 {work.events.map(event => <span key={event} className="rounded-full bg-gray-100 dark:bg-gray-800 px-2.5 py-1">{s.events[event]}</span>)}
                 {work.official && <span className="rounded-full bg-blue-100 dark:bg-blue-950 px-2.5 py-1">{s.official}</span>}
                 {fresh && <span className="rounded-full bg-primary-100 dark:bg-primary-900 px-2.5 py-1">{s.fresh}</span>}

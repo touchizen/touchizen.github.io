@@ -104,3 +104,25 @@ it.each(['https://', 'http://', 'https://[broken'])('rejects snapshot links with
   const work = { ...snapshot.works[0], articles: [{ ...news[0], url }] };
   return expect(fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, works: [work] })))).rejects.toThrow('invalid radar snapshot');
 });
+
+describe('kind tag', () => {
+  const base = snapshot.works[0];
+  const cards = (['film', 'drama', 'unknown', undefined] as const).map(kind => ({ ...base, key: `k-${kind}`, title: `T-${kind}`, kind }));
+  const card = (html: string, kind: string) => html.split('<li ').find(part => part.includes(`T-${kind}<`)) ?? '';
+  it.each(languages.map(l => l.code))('shows film and drama tags only in %s', lang => {
+    const html = renderToStaticMarkup(createElement(RadarContent, { snapshot: { ...snapshot, works: cards }, error: false, lang, now }));
+    const s = strings[lang];
+    expect(card(html, 'film')).toContain(`>${s.kinds.film}<`);
+    expect(card(html, 'drama')).toContain(`>${s.kinds.drama}<`);
+    for (const kind of ['unknown', 'undefined']) {
+      expect(card(html, kind)).not.toContain(`>${s.kinds.film}<`);
+      expect(card(html, kind)).not.toContain(`>${s.kinds.drama}<`);
+    }
+  });
+  it('validates kind in the client: optional, but only the three values', async () => {
+    const fetchWith = (kind: unknown) => fetchSnapshot(async () => new Response(JSON.stringify({ ...snapshot, works: [{ ...base, kind }] })));
+    for (const kind of ['film', 'drama', 'unknown']) await expect(fetchWith(kind)).resolves.toBeTruthy();
+    await expect(fetchWith(undefined)).resolves.toBeTruthy();
+    for (const kind of ['movie', 1, null]) await expect(fetchWith(kind)).rejects.toThrow();
+  });
+});

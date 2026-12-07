@@ -2,9 +2,11 @@ import type { NewsItem, Video } from './feeds';
 
 export const EVENT_KEYS = ['casting', 'filming', 'production', 'still', 'poster', 'trailer', 'release'] as const;
 export type Event = typeof EVENT_KEYS[number];
+export const KIND_KEYS = ['film', 'drama', 'unknown'] as const;
+export type Kind = typeof KIND_KEYS[number];
 export type Work = {
   key: string; title: string; events: Event[]; sourceCount: number; official: boolean;
-  firstSeenAt: string; latestAt: string; fresh: boolean; articles: NewsItem[];
+  kind?: Kind; firstSeenAt: string; latestAt: string; fresh: boolean; articles: NewsItem[];
   officialVideos: Video[]; competitorVideos: Video[]; score: number;
 };
 export type Snapshot = { generatedAt: string; windowHours: 48; works: Work[]; errors: string[]; seen?: Record<string, string>; lastSeen?: Record<string, string> };

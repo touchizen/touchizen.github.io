@@ -30,6 +30,11 @@ export const COMPETITOR_CHANNELS: Channel[] = [
   { name: '매드무비', id: 'UCBquPwf_YEAzCmPpd_tfzAA' },
 ];
 
+export const FILM_CLUES = ['영화', '개봉', '극장', '관객', '더 무비', '무비'];
+export const DRAMA_ONLY_CLUES = ['드라마', '시리즈', '첫 방송', '편성', '부작', '방영', '월화', '수목', '금토', '토일', '일일', '미니시리즈', 'tvN', 'KBS', 'SBS', 'MBC', 'JTBC', 'ENA'];
+// Netflix/Disney+/TVING/Coupang Play/wavve/스튜디오지니 carry both kinds, so they gate works but never vote.
+export const FILM_CHANNELS = ['CJ ENM Movie', '롯데엔터테인먼트', '쇼박스', '플러스엠', '바이포엠스튜디오'];
+export const DRAMA_CHANNELS = ['tvN DRAMA', 'KBS Drama', 'SBS Drama', 'MBCdrama', 'JTBC Drama', 'ENA DRAMA', 'ENA'];
 export const DRAMA_CLUES = ['영화', '드라마', '시리즈', '주연', '극장', '개봉', '넷플릭스', '디즈니', '티빙', '쿠팡', '웨이브', 'tvN', 'KBS', 'SBS', 'MBC', 'JTBC', 'ENA', '수목', '월화', '금토', '토일', '일일', '미니시리즈'];
 export const NOISE = /예능|미스터트롯|미스트롯|브랜드\s*필름|광고|자동차|현대차|기아차|SUV|뮤직비디오|뮤지컬|콘서트|오디션|재방송|종영|최종회/i;
 // Ambiguous three-syllable names need an explicit film/drama marker to count as works.

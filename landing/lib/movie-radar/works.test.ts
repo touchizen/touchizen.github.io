@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { parseNews, parseVideos, type NewsItem, type Video } from './feeds';
 import { fetchSnapshot } from './client';
 import { OFFICIAL_CHANNELS } from './config';
-import { normalizeTitle, classifyEvents, buildWorks, isFresh } from './works';
+import { normalizeTitle, classifyEvents, classifyKind, buildWorks, isFresh } from './works';
 
 const now = '2026-12-07T03:00:00.000Z';
 const news = parseNews(readFileSync('lib/__fixtures__/movie-radar/news.xml', 'utf8'));
@@ -252,4 +252,38 @@ it('classifies 신스틸러 headline with 출연 확정 as casting only', () => 
 it('strips stray backslashes around an escaped quoted title', () => {
   const works = buildWorks([article({ title: "\\'꽃은 미끼야\\' 캐스팅 확정" })], [], [], now);
   expect(works[0].title).toBe('꽃은 미끼야');
+});
+
+describe('film/drama kind', () => {
+  it.each([
+    ["김남길·이주빈 만남 성사…ENA '사짜변호사' 출연 확정", 'drama'],
+    ["김예림, SBS 새 드라마 '꽃은 미끼야' 캐스팅…", 'drama'],
+    ["영화 '신병 더 무비' 캐릭터 포스터 11종 공개", 'film'],
+    ["영화 '젠플루언서' 메인 예고편 공개", 'film'],
+    ["'빛' 출연 확정", 'unknown'],
+  ])('classifies %s as %s', (title, kind) => {
+    expect(classifyKind([title], [])).toBe(kind);
+    expect(buildWorks([article({ title: `${title} - 매체`, source: '매체' })], [], [], now).map(w => w.kind)).toEqual([kind]);
+  });
+  it('lets official channels vote and ignores ambiguous platforms', () => {
+    expect(classifyKind([], ['쇼박스'])).toBe('film');
+    expect(classifyKind([], ['tvN DRAMA'])).toBe('drama');
+    expect(classifyKind([], ['Netflix Korea', 'TVING', '스튜디오지니'])).toBe('unknown');
+  });
+  it('casts one vote per source: mixed clues abstain, ties and no votes are unknown, majority wins', () => {
+    expect(classifyKind(['영화 드라마 캐스팅'], [])).toBe('unknown');
+    expect(classifyKind(['영화 캐스팅', 'SBS 드라마 캐스팅'], [])).toBe('unknown');
+    expect(classifyKind(['영화 캐스팅', '개봉 확정', 'tvN 캐스팅'], [])).toBe('film');
+    expect(classifyKind(['드라마 캐스팅', '드라마 캐스팅'], ['쇼박스'])).toBe('drama');
+  });
+  it('lets 더 무비 alone vote film', () => {
+    expect(classifyKind(["'신병 더 무비', 캐릭터 포스터 11종 공개.."], [])).toBe('film');
+  });
+  it('does not admit works whose only clue is a kind-only word (gate unchanged)', () => {
+    for (const clue of ['관객', '첫 방송', '무비']) expect(keysOf(`'빛' 포스터 공개 ${clue}`)).toEqual([]);
+  });
+  it('strips the outlet suffix before voting', () => {
+    const works = buildWorks([article({ title: "'빛' 출연 확정 - 영화뉴스", source: '영화뉴스' })], [], [], now);
+    expect(works[0].kind).toBe('unknown');
+  });
 });
