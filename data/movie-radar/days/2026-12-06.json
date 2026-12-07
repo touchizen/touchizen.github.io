@@ -10,7 +10,6 @@
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "unknown",
       "firstSeenAt": "2026-12-06T12:26:46.000Z",
       "latestAt": "2026-12-06T12:26:46.000Z",
       "fresh": true,
@@ -24,7 +23,8 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 1
+      "score": 1,
+      "kind": "unknown"
     },
     {
       "key": "은퇴요원관리팀",
@@ -34,7 +34,6 @@
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "unknown",
       "firstSeenAt": "2026-12-06T13:49:39.000Z",
       "latestAt": "2026-12-06T13:49:39.000Z",
       "fresh": true,
@@ -48,7 +47,8 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 1
+      "score": 1,
+      "kind": "unknown"
     }
   ]
 }

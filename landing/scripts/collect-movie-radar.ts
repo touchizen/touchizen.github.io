@@ -6,8 +6,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { collectRadar, type CollectOptions } from '../lib/movie-radar/collect';
 import { isWork } from '../lib/movie-radar/client';
-import { EXCLUDED_WORKS, NOISE } from '../lib/movie-radar/config';
-import { kstDate, validDate, type Snapshot, type Work } from '../lib/movie-radar/shared';
+import { EXCLUDED_WORKS, NOISE, NON_TITLES } from '../lib/movie-radar/config';
+import { kstDate, newestAt, validDate, type Snapshot, type Work } from '../lib/movie-radar/shared';
 import { stripSource } from '../lib/movie-radar/works';
 
 const REPO_ROOT = fileURLToPath(new URL('../..', import.meta.url));
@@ -33,7 +33,7 @@ async function writeAtomic(file: string, text: string) {
 async function readDay(file: string, date: string): Promise<{ works: Work[]; updatedAt?: string }> {
   try {
     const stored = JSON.parse(await readFile(file, 'utf8'));
-    const works = (Array.isArray(stored?.works) ? stored.works : []).filter((work: unknown): work is Work => isWork(work) && kstDate((work as Work).latestAt) === date);
+    const works = (Array.isArray(stored?.works) ? stored.works : []).filter((work: unknown): work is Work => isWork(work) && kstDate(newestAt(work as Work)) === date);
     return { works, updatedAt: typeof stored?.updatedAt === 'string' && validDate(stored.updatedAt) ? stored.updatedAt : undefined };
   } catch (error) {
     if (error instanceof SyntaxError || (error as NodeJS.ErrnoException).code === 'ENOENT') return { works: [] };
@@ -41,7 +41,7 @@ async function readDay(file: string, date: string): Promise<{ works: Work[]; upd
   }
 }
 // Works the collector would no longer accept must leave the archive as well.
-const rejected = (work: Work) => EXCLUDED_WORKS.some(excluded => excluded.key === work.key)
+const rejected = (work: Work) => EXCLUDED_WORKS.some(excluded => excluded.key === work.key) || NON_TITLES.has(work.title)
   || (work.articles.length > 0 && work.articles.every(article => NOISE.test(stripSource(article))));
 
 // A work lives in exactly one day file: the KST date of its newest news. Every kept
@@ -55,7 +55,7 @@ export async function archiveSnapshot(snapshot: Snapshot, dataDir: string): Prom
   const kept = (date: string) => today - dayNumber(date) <= KEEP_DAYS;
   const current = new Map<string, Work[]>();
   for (const work of snapshot.works) {
-    const date = kstDate(work.latestAt);
+    const date = kstDate(newestAt(work));
     if (kept(date)) current.set(date, [...(current.get(date) ?? []), work]);
   }
   const currentKeys = new Set(snapshot.works.map(work => work.key));

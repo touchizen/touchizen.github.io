@@ -2,7 +2,7 @@ import { mkdir, mkdtemp, readdir, readFile, rm, stat, utimes, writeFile } from '
 import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import { archiveSnapshot, runCollector } from './collect-movie-radar';
-import { EXCLUDED_WORKS } from '../lib/movie-radar/config';
+import { EXCLUDED_WORKS, NON_TITLES } from '../lib/movie-radar/config';
 import { kstDate, type Snapshot, type Work } from '../lib/movie-radar/shared';
 
 const dirs: string[] = [];
@@ -156,5 +156,24 @@ describe('daily archive', () => {
     await archiveSnapshot(snapshot('2026-12-07T16:00:00Z', [work('a', '2026-12-08T01:00:00Z', { score: 1 }), work('b', '2026-12-08T02:00:00Z', { score: 5 })]), dataDir);
     expect(await days(dataDir)).toEqual(['2026-11-08.json', '2026-12-08.json', '2026-13-45.json', 'index.json']);
     expect((await read(dataDir, '2026-12-08.json')).works.map((w: Work) => w.key)).toEqual(['b', 'a']);
+  });
+  it('dates a work by its newest article or official video', async () => {
+    const dataDir = await dir();
+    const teaser = { videoId: 'abcdefghijk', title: 't', url: 'https://example.com/v', publishedAt: '2026-12-08T01:00:00Z', channel: 'c' };
+    const item = work('빛', '2026-12-07T01:00:00Z', { officialVideos: [teaser] });
+    await archiveSnapshot(snapshot(run, [item]), dataDir);
+    expect(await days(dataDir)).toEqual(['2026-12-08.json', 'index.json']);
+    await rm(path.join(dataDir, 'days'), { recursive: true });
+    await seed(dataDir, '2026-12-08.json', { date: '2026-12-08', updatedAt: run, works: [item] });
+    await archiveSnapshot(snapshot('2026-12-08T04:00:00Z', []), dataDir);
+    expect((await read(dataDir, 'index.json')).dates).toEqual([{ date: '2026-12-08', count: 1 }]);
+  });
+  it('drops works whose title is later listed in NON_TITLES, and strips the outlet before the noise check', async () => {
+    const dataDir = await dir();
+    const actor = work(Array.from(NON_TITLES)[0], '2026-12-05T01:00:00Z');
+    const outlet = work('뮤지컬매체', '2026-12-05T02:00:00Z', { articles: [{ title: '영화 개봉 - 더뮤지컬', url: 'https://example.com/o', publishedAt: '2026-12-05T02:00:00Z', source: '더뮤지컬' }] });
+    await seed(dataDir, '2026-12-05.json', { date: '2026-12-05', updatedAt: run, works: [actor, outlet] });
+    await archiveSnapshot(snapshot(run, [work('now', '2026-12-08T01:00:00Z')]), dataDir);
+    expect((await read(dataDir, '2026-12-05.json')).works.map((w: Work) => w.key)).toEqual(['뮤지컬매체']);
   });
 });

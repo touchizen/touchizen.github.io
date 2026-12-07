@@ -67,6 +67,7 @@ describe('radar loader', () => {
     expect(calls).toEqual([dayUrl('2026-12-08'), dayUrl('2026-12-07')]);
     failing = false;
     loader.loadDay('2026-12-07');
+    expect(changes.at(-1)).toMatchObject({ '2026-12-07': { status: 'loading' } });
     await vi.waitFor(() => expect(changes.at(-1)).toMatchObject({ '2026-12-07': { status: 'ok' } }));
     loader.loadDay('2026-12-07');
     expect(calls).toEqual([dayUrl('2026-12-08'), dayUrl('2026-12-07'), dayUrl('2026-12-07')]);
