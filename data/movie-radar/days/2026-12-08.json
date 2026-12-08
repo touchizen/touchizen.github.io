@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T04:02:48.397Z",
+  "updatedAt": "2026-12-08T10:49:52.214Z",
   "works": [
     {
       "key": "두번째시그널",
@@ -9,7 +9,7 @@
         "poster",
         "trailer"
       ],
-      "sourceCount": 2,
+      "sourceCount": 1,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-07T02:26:00.000Z",
@@ -21,12 +21,6 @@
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnc4VkoyTmdtN2NoUGVjZ2tIN3hENU9ENzN6WFctT0RfSzNNUHlwaXNhTzJLT3VKSWF1YjNlNnp0VEw0UG9vTmw5QS1PeTk2VWdTeUZBbUxfRHNoWHhMbWxqTWlGekMwSUFzaG5ubDhjYnFyQi1QeERsY21XeHRyQVpNXzRjYnExeWfSAZ4BQVVfeXFMTVRINGJCb2F6ZTVYYjh1MkhhX25ZSU9TVGRYWmtoMnFfS1JwQXhmR3BJUTd2NWdoREo0YUtmZlNsejk5YnBFcGZqaWlQc2NIaThUVTVUZ3F3U1NLWW4zQW1FZXBKX29fNXRHRUdocXJKM2hIOXlWMjVzOHRQM1VfWmpDZ2d6WWt6WjVGcXEteWd6Ym5CYVVzb1I4N1JSaGc?oc=5",
           "publishedAt": "2026-12-07T05:11:00.000Z",
           "source": "Chosunbiz"
-        },
-        {
-          "title": "조진웅 못 지운 ‘두번째 시그널’ 오늘 첫방…포스터에선 ‘실종’ - 한겨레",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yeVhLSl9KdEFEcXQ4bmRrUFhBc0RMN3BHRnZuRXI2LW9FT2FNTWFabVFRWW5vNVhua2ZINnY4VDBhUEZ5ZmY0bE1rdE1PR0lOWVZrdHMyTW94R2VXa3hsSDY0U1Iwek5RZW5RM0poQ3NGUQ?oc=5",
-          "publishedAt": "2026-12-07T02:26:00.000Z",
-          "source": "한겨레"
         }
       ],
       "officialVideos": [
@@ -137,7 +131,7 @@
         }
       ],
       "competitorVideos": [],
-      "score": 17
+      "score": 16
     },
     {
       "key": "너의그라운드",
@@ -161,10 +155,10 @@
           "source": "한국사회복지저널"
         },
         {
-          "title": "한효주·공명, 야구장서 맞잡은 두 손…‘너의 그라운드’ 메인 포스터 공개 - www.frame-less.co.kr",
+          "title": "한효주·공명, 야구장서 맞잡은 두 손…‘너의 그라운드’ 메인 포스터 공개 - https://www.frame-less.co.kr/",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BWWp2b24zNm00SU0wNW9DWUVjVEtPV291VmdERThORFFjS0VmbXkxZTk2TjJDenZyOWJLZURiU1NEQ2xjQVFEOUY5NlZTQ0ppQzgyZWE5NUhnTVBudkFlNGotb09DY3JsbUtQMWZ3?oc=5",
           "publishedAt": "2026-12-08T00:08:10.000Z",
-          "source": "www.frame-less.co.kr"
+          "source": "https://www.frame-less.co.kr/"
         },
         {
           "title": "'기프트' 김우빈 잡으러 간다? 한효주X공명 '너의 그라운드', 메인 포스터 공개 - 뉴스버즈",
@@ -253,6 +247,72 @@
       "score": 7
     },
     {
+      "key": "신병더무비",
+      "title": "신병 더 무비",
+      "events": [
+        "still",
+        "poster"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-06T22:34:58.000Z",
+      "latestAt": "2026-12-08T00:55:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "무표정 하나로 시선 강탈한 전승훈, ‘신병 더 무비’ 캐릭터 포스터에서도 압도적 존재감 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TUUFrUmt3UE5NZjNIa2NBei1tNnN6VVlSNjRwZ3otZ3pCQkY3bDBWQTVKZDBBa0plVVJFN1UtZ1dRZzZ2OVIxMEYxZ1lWSmN0d0s1MjdWalAwRjNEOGfSAWNBVV95cUxPbm8wVXR0aEV3cGpoVEJ1WVhKSHY5V3RlRXowVmhncEVURUsySzZ2OVdpVkNGM3YyM1Z3OHFacWpOLVpJMEk4bzZWcE05dEhaeE16NWxBUUluVF9RaVZCeU5Eclk?oc=5",
+          "publishedAt": "2026-12-08T00:55:00.000Z",
+          "source": "스포츠경향"
+        },
+        {
+          "title": "전승훈, '신병 더 무비' 캐릭터 포스터 공개 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GQjF3ekFYdXZUOFN5Y3hWUTFwcXpweWRLTUhUTHhwSmVra3dNdVdLeDBudWNKMFB5YlRwdy1UajFjczl5NW85WFpOcVk3V3VFdUtwZ1c4N05DV1d4YVJVNmJaZENhUmU3YXJld0hiS1RRdw?oc=5",
+          "publishedAt": "2026-12-08T00:36:06.000Z",
+          "source": "톱스타뉴스"
+        },
+        {
+          "title": "'신병 더 무비' 군병원 괴담 휘말린 유정연·류경수...2차 스틸 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TZXhNcmNmR1ZJVS14SnI4bFd4bjQxSmpGZFZjT2FWd2ZRQ2NqcDM4SnUxRGd6Z0E1NjJsWnhOMHNjOWZFaUhTbWtNQ3dvN2ptM3hrRVpaOEQzVmZHQWtpZ2lUd1RuUQ?oc=5",
+          "publishedAt": "2026-12-07T22:42:27.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "8-Yg2-Yfqj4",
+          "title": "[신병 더 무비: 군병원에 귀신이 산다] 신병즈의 일상짤 모음.zip",
+          "publishedAt": "2026-12-08T09:00:21.000Z",
+          "channel": "스튜디오지니",
+          "url": "https://www.youtube.com/watch?v=8-Yg2-Yfqj4"
+        },
+        {
+          "videoId": "-Mxo6iCgmWY",
+          "title": "[신병 더 무비: 군병원에 귀신이 산다] 비행기를 발견한 신병즈✈️",
+          "publishedAt": "2026-12-08T07:00:03.000Z",
+          "channel": "스튜디오지니",
+          "url": "https://www.youtube.com/watch?v=-Mxo6iCgmWY"
+        },
+        {
+          "videoId": "gIo2qoXVD2w",
+          "title": "[신병 더 무비: 군병원에 귀신이 산다] 캐릭터 영상 | 충성! 사랑합니다!",
+          "publishedAt": "2026-12-06T22:30:14.000Z",
+          "channel": "스튜디오지니",
+          "url": "https://www.youtube.com/watch?v=gIo2qoXVD2w"
+        },
+        {
+          "videoId": "Ohuheh3yqOQ",
+          "title": "[신병 더 무비: 군병원에 귀신이 산다] 캐릭터 영상 | 충성! 사랑합니다!",
+          "publishedAt": "2026-12-06T22:30:07.000Z",
+          "channel": "스튜디오지니",
+          "url": "https://www.youtube.com/watch?v=Ohuheh3yqOQ"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 7
+    },
+    {
       "key": "궁에는개꽃이산다",
       "title": "궁에는 개꽃이 산다",
       "events": [
@@ -273,7 +333,7 @@
         },
         {
           "title": "박은빈, '궁에는 개꽃이 산다' 출연 확정...6년만에 사극으로 돌아온다 - 아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MaFFNVUtDcko5Q0hod0t4SWZ1c3U4OG1mc29xX25VSjEzZDlmZmU5bEwwVUpFRmN4eGU1TWJNdzJlaUpoN3JrTUU5aDdOb1VpR0FHenpJNGdzbVpvTkgyQUdR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHYWRSdVExNjV2cHNMelE5aUowa2oxR3hwVmQ1QnZock5PVDBYZWQ2UVM4MWJ0bDJocHdlUkVSeDFyOVRTLUxpMWZhWUxBeTFnQTR3V2dUZUR4REVLWk5hWjE3Tk1NSTFfVWc0WFJnazVTOWFW?oc=5",
           "publishedAt": "2026-12-07T15:00:00.000Z",
           "source": "아시아뉴스통신"
         },
@@ -301,53 +361,52 @@
       "score": 5
     },
     {
-      "key": "신병더무비",
-      "title": "신병 더 무비",
+      "key": "스파이더맨비욘드더유니버스",
+      "title": "스파이더맨: 비욘드 더 유니버스",
       "events": [
-        "poster"
+        "poster",
+        "trailer",
+        "release"
       ],
-      "sourceCount": 3,
+      "sourceCount": 5,
       "official": false,
       "kind": "film",
-      "firstSeenAt": "2026-12-06T22:34:58.000Z",
-      "latestAt": "2026-12-08T00:55:00.000Z",
+      "firstSeenAt": "2026-12-07T22:38:31.000Z",
+      "latestAt": "2026-12-08T06:56:00.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "무표정 하나로 시선 강탈한 전승훈, ‘신병 더 무비’ 캐릭터 포스터에서도 압도적 존재감 - 스포츠경향",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TUUFrUmt3UE5NZjNIa2NBei1tNnN6VVlSNjRwZ3otZ3pCQkY3bDBWQTVKZDBBa0plVVJFN1UtZ1dRZzZ2OVIxMEYxZ1lWSmN0d0s1MjdWalAwRjNEOGfSAWNBVV95cUxPbm8wVXR0aEV3cGpoVEJ1WVhKSHY5V3RlRXowVmhncEVURUsySzZ2OVdpVkNGM3YyM1Z3OHFacWpOLVpJMEk4bzZWcE05dEhaeE16NWxBUUluVF9RaVZCeU5Eclk?oc=5",
-          "publishedAt": "2026-12-08T00:55:00.000Z",
-          "source": "스포츠경향"
+          "title": "‘스파이더맨: 비욘드 더 유니버스’, 2027년 6월 개봉 확정… 티저 포스터·예고편 공개 - 씨네플레이",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ybElDOWJjYnQtaGN4b0EzLVI1ZUFDZjZhbXJTSDhxMUpuZ01paGRFZEFiVUZlVWFWYm9YWHNid3BHMzRhZm1CUVBWdXUxamhDSlhyaWdYMU5KNGM?oc=5",
+          "publishedAt": "2026-12-08T06:56:00.000Z",
+          "source": "씨네플레이"
         },
         {
-          "title": "전승훈, '신병 더 무비' 캐릭터 포스터 공개 - 톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GQjF3ekFYdXZUOFN5Y3hWUTFwcXpweWRLTUhUTHhwSmVra3dNdVdLeDBudWNKMFB5YlRwdy1UajFjczl5NW85WFpOcVk3V3VFdUtwZ1c4N05DV1d4YVJVNmJaZENhUmU3YXJld0hiS1RRdw?oc=5",
-          "publishedAt": "2026-12-08T00:36:06.000Z",
-          "source": "톱스타뉴스"
+          "title": "스파이더맨 시리즈의 진정한 고트가 오셨다 '스파이더맨 비욘드 더 유니버스' 개봉 확정 - https://cinejin.co.kr/ko-kr",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsdWxfUGE4UVVHdHI5c0tSYk1Ld0oxanc0cUduT0RxNlJfc194WW16bzhuV0NGMTh1em1VT2VjeTVlUTRoZDlNV1FuWGxBVGVaWnFROA?oc=5",
+          "publishedAt": "2026-12-08T02:51:04.000Z",
+          "source": "https://cinejin.co.kr/ko-kr"
         },
         {
-          "title": "‘신병 더 무비’, 캐릭터 포스터 11종 공개..류경수·유정연 합류 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Ga3RYdFdsQW1WTnZtTmJGUUR3MDFqbTFCclgxVnhIS3UtNlBvMncyRThHTS1BdGpDU0thdjJpMHdmdw?oc=5",
-          "publishedAt": "2026-12-07T05:07:00.000Z",
+          "title": "4년 만의 피날레 '스파이더맨: 비욘드 더 유니버스' 내년 6월 극장 개봉 확정 - 게임포커스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaF9vX1lEeGFZdkJJY3pCZTRoVHZ3VXQ0Unh3RFVTSXAySkNwWVY2bFBJNGZxZ2tNdXdMOGdkM2FMVy0yY0NiTFVTMEE2SDRiTXJmT3prNndseW91RmlsSg?oc=5",
+          "publishedAt": "2026-12-08T00:46:09.000Z",
+          "source": "게임포커스"
+        },
+        {
+          "title": "‘스파이더맨: 비욘드 더 유니버스’, 내년 6월 개봉 확정..티저 포스터·예고편 공개 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB1WVNGQlFqZ1lwbHdRT3dEbWVqa3BSaGpSYlR3ZUlHTGhxcGk5RFU0TThZV2E0c2xyYl9RZDlIVW5paEZvVDkxRA?oc=5",
+          "publishedAt": "2026-12-07T23:13:00.000Z",
           "source": "브레이크뉴스"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "gIo2qoXVD2w",
-          "title": "[신병 더 무비: 군병원에 귀신이 산다] 캐릭터 영상 | 충성! 사랑합니다!",
-          "publishedAt": "2026-12-06T22:30:14.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=gIo2qoXVD2w"
         },
         {
-          "videoId": "Ohuheh3yqOQ",
-          "title": "[신병 더 무비: 군병원에 귀신이 산다] 캐릭터 영상 | 충성! 사랑합니다!",
-          "publishedAt": "2026-12-06T22:30:07.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=Ohuheh3yqOQ"
+          "title": "'스파이더맨: 비욘드 더 유니버스' 6월 국내 개봉 확정 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FX1BOVDNEVnFPaE85UzJiSFFkVTE5QWQ4YS1VTXZfMXZBWktIdWltYnFKMW85UzhEcmplTGU5eTdUNW0tWm1fWVpILTFaZ3ZkZjFCMzRwUlgxd1NaM1hZZzU5NlBuZw?oc=5",
+          "publishedAt": "2026-12-07T22:38:31.000Z",
+          "source": "싱글리스트"
         }
       ],
+      "officialVideos": [],
       "competitorVideos": [],
       "score": 5
     },
@@ -380,6 +439,13 @@
       ],
       "officialVideos": [
         {
+          "videoId": "UC2bk8rgbew",
+          "title": "[대본리딩] 차승원X김도훈 티키타카 케미는 차원이 달라병이 아니라 실제로 차원이 다름🤟🥴 #은퇴요원관리팀",
+          "publishedAt": "2026-12-08T08:45:40.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=UC2bk8rgbew"
+        },
+        {
           "videoId": "7BgxlGOzS6M",
           "title": "[은퇴요원+관리팀] 잘(?) 어울리는 차승원X김도훈의 환장의 공조가 시작된다! | 은퇴요원 티저 | 웨이브",
           "publishedAt": "2026-12-08T01:00:09.000Z",
@@ -395,6 +461,52 @@
         }
       ],
       "competitorVideos": [],
+      "score": 5
+    },
+    {
+      "key": "니돈내산",
+      "title": "니돈내산",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-07T23:09:34.000Z",
+      "latestAt": "2026-12-07T23:09:34.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "정규 편성 '니돈내산' 예고편 공개…허성태·이준혁·제이블랙 출연 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50MXdqTzVtelJiMFZJYnQxNTYtVDdCczlpYVhxY3YxaEpMLW1sd2hhX1RibUlrY1dtd2dUV1dSUnltMUJJaGp4ZWNJZ2JPd3MwNzh6bzNrazNnNXhKdDJoX0Z0Sm9lQQ?oc=5",
+          "publishedAt": "2026-12-07T23:09:34.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "9uyj-C61PiY",
+          "title": "제이블랙 X 이준 - NEON 챌린지(이왜진;;;) #니돈내산 #쇼츠",
+          "publishedAt": "2026-12-08T06:02:18.000Z",
+          "channel": "ENA",
+          "url": "https://www.youtube.com/watch?v=9uyj-C61PiY"
+        },
+        {
+          "videoId": "u1_U6mUW09E",
+          "title": "제이블랙한테 NEON 1:1 강습 받은 허성태 #니돈내산 #쇼츠",
+          "publishedAt": "2026-12-08T06:00:43.000Z",
+          "channel": "ENA",
+          "url": "https://www.youtube.com/watch?v=u1_U6mUW09E"
+        },
+        {
+          "videoId": "bXHlyEDxI4g",
+          "title": "[메인 예고] (경) 정규 편성 (축) #니돈내산 #클립",
+          "publishedAt": "2026-12-07T23:00:37.000Z",
+          "channel": "ENA",
+          "url": "https://www.youtube.com/watch?v=bXHlyEDxI4g"
+        }
+      ],
+      "competitorVideos": [],
       "score": 4
     },
     {
@@ -403,7 +515,7 @@
       "events": [
         "casting"
       ],
-      "sourceCount": 4,
+      "sourceCount": 3,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-07T01:21:53.000Z",
@@ -412,7 +524,7 @@
       "articles": [
         {
           "title": "최민영, 한·호 공식 공동제작 영화 ‘혈육’ 캐스팅 - 스포츠경향",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iV2NNeDRQVXRQcXhhY1RSVGVrMzBkU0pVd1YyQUJvMjVNNXpUVGdKaHJ3WlNhRzgxQTk0clczS192UUp0SVdtb1Z5RThSMUFFV2luejRQN19RRDViVmVhUS1ra9IBY0FVX3lxTE5iV2NNeDRQVXRQcXhhY1RSVGVrMzBkU0pVd1YyQUJvMjVNNXpUVGdKaHJ3WlNhRzgxQTk0clczS192UUp0SVdtb1Z5RThSMUFFV2luejRQN19RRDViVmVhUS1raw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53RE9PdlprVHdRdTBYTTZCX0I4dE1pQkRVcVVTaThpQ2VLd3lBSzd1aWgxOTZibU00M0NuZzRDN1V2N2pyd1FmX09WZFNfbWFKWDAxUmQ2T05ZWDFkUlHSAWNBVV95cUxOYldjTXg0UFV0UHF4YWNUUlRlazMwZFNKVXdWMkFCbzI1TTV6VFRnSmhyd1pTYUc4MUE5NHJXM0tfdlFKdElXbW9WeUU4UjFBRVdpbno0UDdfUUQ1YlZlYVEta2s?oc=5",
           "publishedAt": "2026-12-07T17:48:00.000Z",
           "source": "스포츠경향"
         },
@@ -427,17 +539,11 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96ck03YUlyMW9rUEFXTmdZemxLdnlpeFNwSHBNZXRReG12Mi1WU0tkeHRoUTM4eW5xLTVoMExtTW5jT0xuS1lSWnpxeXdUdDhQRzF1X0hiM1BYbW9iVkItRWd4T2E?oc=5",
           "publishedAt": "2026-12-07T05:58:03.000Z",
           "source": "bnt뉴스"
-        },
-        {
-          "title": "최민영, 한·호 공식 공동제작 영화 ‘혈육’ 캐스팅 - 아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92U3VsTEdkSmFNTzhSS0VBQ2V0RVVUd3Vqcm1DT3RjclVfcW44OURrY25oUFBSS3hXMF80bjdWdWIzRXUzZ1BLYjEtWkJtWERPbHoyNnpOSVF0ZWlRT0RRbDN3SWZhZWFNYWtPMWlSMFllazJX?oc=5",
-          "publishedAt": "2026-12-07T01:21:53.000Z",
-          "source": "아시아뉴스통신"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 4
+      "score": 3
     },
     {
       "key": "2026kbs연기대상",
@@ -445,19 +551,13 @@
       "events": [
         "trailer"
       ],
-      "sourceCount": 2,
+      "sourceCount": 1,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-07T23:38:56.000Z",
-      "latestAt": "2026-12-08T00:01:27.000Z",
+      "latestAt": "2026-12-07T23:38:56.000Z",
       "fresh": true,
       "articles": [
-        {
-          "title": "‘2026 KBS 연기대상’ 1차 티저 공개…대상 수상자는 누구? 오는 12월 31일 방송 - 스타데일리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Qbm0ybTI0OXNJNVRldWV1UnF5Q3pjNEd6WktjUTRTaGdyRkpJdGJjVHV3WmZwa2RnbktZRU5yQUFGTEFxd2RQTU1hM3RZS2xRRmZEaDNIbXM3NFo3SDFaNmFTTks5UzU1TWZ6Z2l5YldtRU41?oc=5",
-          "publishedAt": "2026-12-08T00:01:27.000Z",
-          "source": "스타데일리뉴스"
-        },
         {
           "title": "장혁·남궁민·서강준·남지현 총출동...'2026 KBS 연기대상' 1차 티저 공개 - 싱글리스트",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jTndLc0xxeW1WOTE0LWhSOU5vWWFQUTU5TDNjRHZod3VhOVMyTy1jdUJzQ1ptUjRBRzY3aENsUXN2ZnNhb3p2dWJVX3RmcFIxdWI3c1JOaWxmMF9pZVVDMEZ0OHRzUQ?oc=5",
@@ -475,45 +575,7 @@
         }
       ],
       "competitorVideos": [],
-      "score": 3
-    },
-    {
-      "key": "스파이더맨비욘드더유니버스",
-      "title": "스파이더맨: 비욘드 더 유니버스",
-      "events": [
-        "poster",
-        "trailer",
-        "release"
-      ],
-      "sourceCount": 3,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-07T22:38:31.000Z",
-      "latestAt": "2026-12-08T00:46:09.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "4년 만의 피날레 '스파이더맨: 비욘드 더 유니버스' 내년 6월 극장 개봉 확정 - 게임포커스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaF9vX1lEeGFZdkJJY3pCZTRoVHZ3VXQ0Unh3RFVTSXAySkNwWVY2bFBJNGZxZ2tNdXdMOGdkM2FMVy0yY0NiTFVTMEE2SDRiTXJmT3prNndseW91RmlsSg?oc=5",
-          "publishedAt": "2026-12-08T00:46:09.000Z",
-          "source": "게임포커스"
-        },
-        {
-          "title": "‘스파이더맨: 비욘드 더 유니버스’, 내년 6월 개봉 확정..티저 포스터·예고편 공개 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB1WVNGQlFqZ1lwbHdRT3dEbWVqa3BSaGpSYlR3ZUlHTGhxcGk5RFU0TThZV2E0c2xyYl9RZDlIVW5paEZvVDkxRA?oc=5",
-          "publishedAt": "2026-12-07T23:13:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "'스파이더맨: 비욘드 더 유니버스' 6월 국내 개봉 확정 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FX1BOVDNEVnFPaE85UzJiSFFkVTE5QWQ4YS1VTXZfMXZBWktIdWltYnFKMW85UzhEcmplTGU5eTdUNW0tWm1fWVpILTFaZ3ZkZjFCMzRwUlgxd1NaM1hZZzU5NlBuZw?oc=5",
-          "publishedAt": "2026-12-07T22:38:31.000Z",
-          "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 3
+      "score": 2
     },
     {
       "key": "금지된여자",
@@ -542,38 +604,6 @@
           "publishedAt": "2026-12-07T22:53:33.000Z",
           "channel": "KBS Drama",
           "url": "https://www.youtube.com/watch?v=abJM3H3C4KE"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 2
-    },
-    {
-      "key": "니돈내산",
-      "title": "니돈내산",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-07T23:09:34.000Z",
-      "latestAt": "2026-12-07T23:09:34.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "정규 편성 '니돈내산' 예고편 공개…허성태·이준혁·제이블랙 출연 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50MXdqTzVtelJiMFZJYnQxNTYtVDdCczlpYVhxY3YxaEpMLW1sd2hhX1RibUlrY1dtd2dUV1dSUnltMUJJaGp4ZWNJZ2JPd3MwNzh6bzNrazNnNXhKdDJoX0Z0Sm9lQQ?oc=5",
-          "publishedAt": "2026-12-07T23:09:34.000Z",
-          "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "bXHlyEDxI4g",
-          "title": "[메인 예고] (경) 정규 편성 (축) #니돈내산 #클립",
-          "publishedAt": "2026-12-07T23:00:37.000Z",
-          "channel": "ENA",
-          "url": "https://www.youtube.com/watch?v=bXHlyEDxI4g"
         }
       ],
       "competitorVideos": [],
@@ -610,6 +640,38 @@
       ],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "2027",
+      "title": "2027",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-08T04:49:37.000Z",
+      "latestAt": "2026-12-08T04:49:37.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "도라에몽 극장판 '2027'의 예고편이 공개됐다. 이번 영화에서는 노비타와 그의 친구들이 19세기 런던을 배경으로 모험을 떠난다. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkRIeEFmeXdBWjRIbFprb0xPYWMya3M1VWJJRHA0VzRIN3RWRDgyRmZ0Q2s0Sm1KSHYyWl9UNXBTZ21YMDFETWIzSWM4bWdsYjRqR2twTW04X1FyVXgtRERtMy16LWc5d3AzX0ExNlJ2SHVndnNpQ09wN1kybWRUOGpPdXk0SVRqaWVGd2paX0FhLVpBMHF2WVBJNkVEVlk1QXdkTktSVno5bHc?oc=5",
+          "publishedAt": "2026-12-08T04:49:37.000Z",
+          "source": "Vietnam.vn"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "_1KsFkEpvyo",
+          "title": "넷플릭스 괸당, 조정석 페이퍼맨ㄷㄷ🔥 라인업 지린다는 '윤계상'표 느와르부터, 오리지널은 첫 출연인 조정석 범죄 드라마까지..!!《2027 한국작품 넷플 엄선작》",
+          "publishedAt": "2026-12-01T10:18:45.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=_1KsFkEpvyo"
+        }
+      ],
+      "score": 1
     },
     {
       "key": "격동의시대",
@@ -738,6 +800,30 @@
       "score": 1
     },
     {
+      "key": "스파이더맨비욘드더스파이더버스",
+      "title": "스파이더맨: 비욘드 더 스파이더버스",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-08T10:33:16.000Z",
+      "latestAt": "2026-12-08T10:33:16.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "소니가 영화 '스파이더맨: 비욘드 더 스파이더버스'의 예고편을 공개했습니다. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSXJTODNqMElQUjdPc3ZQQU52cFVJM0loUmpIUXNtWE1TOTdZb1MyZm1FTFlUOG42R1VwNUxidk5UZW5Fem9ObkNHQnNCSDgzdW1SQ19LeXJWRC1uTl8tMElnS2c5dHNOdG0zVi1kWkIyNFJZNmNDdW0zYklYS3ZWVW81b2g?oc=5",
+          "publishedAt": "2026-12-08T10:33:16.000Z",
+          "source": "Vietnam.vn"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "약사의혼잣말망비의비보",
       "title": "약사의 혼잣말: 망비의 비보",
       "events": [
@@ -780,6 +866,30 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfUTlmUTZ6Y0dWZUEtS2cwcFdkaGRfWlI4MUF6RWJUaVJJYTRPNzdIZGVvWFhIT0dkZFBNcjZMMXpPQnUtdnh2Y2N5eUt6MWotTGdFODREYWtoT21WLWxjX3hlOWNkQVJk?oc=5",
           "publishedAt": "2026-12-08T01:34:46.000Z",
           "source": "CBC뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "하얀스캔들",
+      "title": "하얀 스캔들",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-08T09:12:08.000Z",
+      "latestAt": "2026-12-08T09:12:08.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "윤보미, '눈물의 여왕' 2년만 차기작 소식..'하얀 스캔들' 출연 확정 - 스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0VvTlZPVmktWkFmeVhtb1NPV01kYTZTZHdIQUVfbG4tbFRvZ3BTRzBzV2RtOGM0T1Myd3VQc2J2ZWxiTFA0Z3ZLMHdiMWhKLVIyRWc0elhWRU1zbGo4Q0E3X2RVSkYwUW1nZHJkbW5obkNyaWlJcFhpbzRzOGF0Ul9R?oc=5",
+          "publishedAt": "2026-12-08T09:12:08.000Z",
+          "source": "스타뉴스"
         }
       ],
       "officialVideos": [],

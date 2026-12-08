@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-08T04:02:48.397Z",
+  "updatedAt": "2026-12-08T10:49:52.214Z",
   "works": [
     {
       "key": "사짜변호사",
@@ -8,7 +8,7 @@
       "events": [
         "casting"
       ],
-      "sourceCount": 11,
+      "sourceCount": 10,
       "official": true,
       "kind": "drama",
       "firstSeenAt": "2026-12-07T00:01:49.000Z",
@@ -48,7 +48,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 13
+      "score": 12
     },
     {
       "key": "연애남매2",
@@ -192,6 +192,30 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10NW9mZnM4OE5kZDlSZTlXSHQtLW5TX09KeVpScEFLbFFPX01aVmhmOWpfWHRXaUtMd2JiMndvLXFFeEE5T3FEckpGOFFWTTRQZ0s4eDlGUGNRamZKN1U2TFd2RU45anFEOEtN?oc=5",
           "publishedAt": "2026-12-07T08:32:38.000Z",
           "source": "뉴스인"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "상실의장면",
+      "title": "상실의 장면",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-07T06:45:53.000Z",
+      "latestAt": "2026-12-07T06:45:53.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "한국영상대 학사장편영화 ‘상실의 장면’ 크랭크인 - 금강일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzaGhkaVJady1DYVFvNDNCNm5zSUxiQWZndHZ3Q0VrTXlIdEtLMWRvUHFia0tIT3RtMEltaFgzcFBKZGpKb0k5SEpKV1AxbTZ0WnhqVFA0SExsMUtqR3VoOXdCRU9pR3E3bFE?oc=5",
+          "publishedAt": "2026-12-07T06:45:53.000Z",
+          "source": "금강일보"
         }
       ],
       "officialVideos": [],
