@@ -2332,7 +2332,7 @@
   "language": "Swift"
  },
  "TabularisDB/tabularis": {
-  "description": "Open-source desktop SQL workspace with 3 built-in database drivers and 29 shipped driver plugins, including SQL Server, DuckDB, ClickHouse and Redis. Built-in MCP server for Claude, Cursor and Devin, SQL notebooks and visual EXPLAIN.",
+  "description": "Open-source desktop SQL workspace with 3 built-in database drivers and 30 installable driver plugins, including SQL Server, DuckDB, ClickHouse and Redis. Built-in MCP server for Claude, Cursor and Devin, SQL notebooks and visual EXPLAIN.",
   "language": "TypeScript"
  },
  "TanStack/query": {
@@ -2528,7 +2528,7 @@
   "language": "C"
  },
  "VUILabsAI/Luna-Translator": {
-  "description": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+  "description": "Self-hosted real-time simultaneous interpreting app (Web & iOS) and solutions for meetings, lectures, livestreams & calls. BYOK OpenAI Realtime or Luna API.",
   "language": "TypeScript"
  },
  "ValueCell-ai/ClawX": {
@@ -3668,7 +3668,7 @@
   "language": "Python"
  },
  "browser-use/browser-use": {
-  "description": "Browser Use: open source browser agent infrastructure",
+  "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
   "language": "Python"
  },
  "browser-use/jev-ultrafast": {
@@ -4449,7 +4449,7 @@
  },
  "dramaclaw/dramaclaw": {
   "description": "A general-purpose AIGC video engine: script to finished film in one pipeline — dramas, ads, product videos, otome games, and more. | 通用 AIGC 视频引擎 —— 从剧本到成片一条流水线，漫剧、广告、电商、乙游皆可",
-  "language": "Python"
+  "language": "TypeScript"
  },
  "drawdb-io/drawdb": {
   "description": "Free, simple, and intuitive online database diagram editor and SQL generator.",
@@ -4600,7 +4600,7 @@
   "language": "TypeScript"
  },
  "epoko77-ai/im-not-ai": {
-  "description": "AI가 쓴 한글을 사람 글처럼 윤문하는 Claude 스킬 — Korean AI-text humanizer: detects and rewrites translationese, mechanical parallelism, and 71 other AI tells",
+  "description": "AI가 쓴 한글을 사람 글처럼 윤문하는 에이전트 스킬 (Claude Code · Codex CLI · Gemini CLI · GitHub Copilot CLI) — Korean AI-text humanizer: detects and rewrites translationese, mechanical parallelism, awkward AI vocabulary and 80+ other AI tells",
   "language": "Python"
  },
  "ericosiu/ai-marketing-skills": {
@@ -4999,6 +4999,10 @@
   "description": "🌍 针对小白的算法训练 | 包括四部分：①.大厂面经 ②.力扣图解  ③.千本开源电子书 ④.百张技术思维导图（项目花了上百小时，希望可以点 star 支持，🌹感谢~）推荐免费ChatGPT使用网站",
   "language": "Java"
  },
+ "gelenmedya/rustyfiles": {
+  "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+  "language": "Rust"
+ },
  "gemini-cli-extensions/conductor": {
   "description": "A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven Development to specify, plan, and implement software features.",
   "language": "Python"
@@ -5153,7 +5157,7 @@
  },
  "google-gemini/demolab": {
   "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-  "language": null
+  "language": "JavaScript"
  },
  "google-gemini/gemini-api-cli": {
   "description": "An (experimental) CLI for the Gemini API",
@@ -5348,7 +5352,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
+  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
@@ -5807,6 +5811,10 @@
   "description": "The Free Software Media System - Server Backend & API",
   "language": "C#"
  },
+ "jesdga95/basalt": {
+  "description": "Local inference engine optimized for NVIDIA Blackwell",
+  "language": "C++"
+ },
  "jesseduffield/lazydocker": {
   "description": "The lazier way to manage everything docker",
   "language": "Go"
@@ -5838,6 +5846,10 @@
  "jgthms/bulma": {
   "description": "Modern CSS framework based on Flexbox",
   "language": "CSS"
+ },
+ "jhaizhou-ops/S2Arm": {
+  "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
+  "language": "C#"
  },
  "jhaizhou-ops/d2r-mobile": {
   "description": "Open-source compatibility layer for Diablo II: Resurrected with the Reign of the Warlock expansion. Runs your own Switch copy natively on iPhone, iPad, Mac, Android and HarmonyOS — full touch controls, 60 fps, new endgame modes. Bring your own game files. 开源的《暗黑破坏神 II：狱火重生》术士君临 iOS / macOS / 安卓 / 鸿蒙兼容层",
@@ -8035,6 +8047,10 @@
   "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
   "language": "TypeScript"
  },
+ "realidkroo/Mochy-Music": {
+  "description": "A modern, cool, sleek music player. made with <3",
+  "language": "Kotlin"
+ },
  "realiti4/claude-swap": {
   "description": "Switch between multiple Claude Code accounts, with automatic rate-limit rotation, usage dashboard, and parallel sessions",
   "language": "Python"
@@ -9588,7 +9604,7 @@
   "language": "Rust"
  },
  "wrong-nebula/sculta": {
-  "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+  "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
   "language": "Rust"
  },
  "wshobson/agents": {
