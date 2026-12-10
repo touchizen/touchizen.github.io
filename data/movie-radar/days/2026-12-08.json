@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-09T11:07:08.699Z",
+  "updatedAt": "2026-12-10T06:03:19.542Z",
   "works": [
     {
       "key": "두번째시그널",
@@ -414,42 +414,6 @@
       "score": 4
     },
     {
-      "key": "하얀스캔들",
-      "title": "하얀 스캔들",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 3,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-07T23:26:00.000Z",
-      "latestAt": "2026-12-08T09:12:08.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "윤보미, '눈물의 여왕' 2년만 차기작 소식..'하얀 스캔들' 출연 확정 - 스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0VvTlZPVmktWkFmeVhtb1NPV01kYTZTZHdIQUVfbG4tbFRvZ3BTRzBzV2RtOGM0T1Myd3VQc2J2ZWxiTFA0Z3ZLMHdiMWhKLVIyRWc0elhWRU1zbGo4Q0E3X2RVSkYwUW1nZHJkbW5obkNyaWlJcFhpbzRzOGF0Ul9R?oc=5",
-          "publishedAt": "2026-12-08T09:12:08.000Z",
-          "source": "스타뉴스"
-        },
-        {
-          "title": "윤보미, 드라마 '하얀 스캔들' 출연 확정…김유미 役 활약 - entersia.net",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnRHRuUnV6RWhNQlhzTm80OHl3YndBclNhVU9qNC02eEJrVkVIdVI2SnJVWVVnb0xTcjNFc0M3Z29TVjBSMDlfOVZYM3JLY1A4cFh3?oc=5",
-          "publishedAt": "2026-12-08T08:50:51.000Z",
-          "source": "entersia.net"
-        },
-        {
-          "title": "윤보미, '하얀 스캔들' 출연 확정⋯김소현과 배우x매니저 케미 - 조이뉴스24",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EQ3VidnF1MTZzOTNYWEVrMnFDRXFSS2J1d2JUTWVWVjgtLS1rdU5pN3JVb0F1Z0lCcXJBa21IclFGWUhlY3VqVzVQcGhudEU?oc=5",
-          "publishedAt": "2026-12-07T23:26:00.000Z",
-          "source": "조이뉴스24"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 3
-    },
-    {
       "key": "2026kbs연기대상",
       "title": "2026 KBS 연기대상",
       "events": [
@@ -540,6 +504,36 @@
           "url": "https://www.youtube.com/watch?v=abJM3H3C4KE"
         }
       ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "하얀스캔들",
+      "title": "하얀 스캔들",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-07T23:26:00.000Z",
+      "latestAt": "2026-12-08T09:12:08.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "윤보미, '눈물의 여왕' 2년만 차기작 소식..'하얀 스캔들' 출연 확정 - 스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0VvTlZPVmktWkFmeVhtb1NPV01kYTZTZHdIQUVfbG4tbFRvZ3BTRzBzV2RtOGM0T1Myd3VQc2J2ZWxiTFA0Z3ZLMHdiMWhKLVIyRWc0elhWRU1zbGo4Q0E3X2RVSkYwUW1nZHJkbW5obkNyaWlJcFhpbzRzOGF0Ul9R?oc=5",
+          "publishedAt": "2026-12-08T09:12:08.000Z",
+          "source": "스타뉴스"
+        },
+        {
+          "title": "윤보미, 드라마 '하얀 스캔들' 출연 확정…김유미 役 활약 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnRHRuUnV6RWhNQlhzTm80OHl3YndBclNhVU9qNC02eEJrVkVIdVI2SnJVWVVnb0xTcjNFc0M3Z29TVjBSMDlfOVZYM3JLY1A4cFh3?oc=5",
+          "publishedAt": "2026-12-08T08:50:51.000Z",
+          "source": "entersia.net"
+        }
+      ],
+      "officialVideos": [],
       "competitorVideos": [],
       "score": 2
     },

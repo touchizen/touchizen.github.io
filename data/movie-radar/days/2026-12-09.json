@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T11:07:08.699Z",
+  "updatedAt": "2026-12-10T06:03:19.542Z",
   "works": [
     {
       "key": "두번째시그널",
@@ -379,6 +379,55 @@
       "score": 7
     },
     {
+      "key": "고질라x콩슈퍼노바",
+      "title": "고질라 X 콩: 슈퍼노바",
+      "events": [
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 6,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-08T23:55:53.000Z",
+      "latestAt": "2026-12-09T11:47:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘몬스터버스’ 메가 블록버스터 '고질라 X 콩: 슈퍼노바' 2027년 3월 극장 개봉 확정! - 연예투데이뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9COE5CdjBURDYzZGdYNWY0SjEwYnZ4Y2V2Ql9GQ2xPRzFpOFR4cGVkenZtZ1ZEUlZpZlNWMXVySWdHVzczMUl5NmVpdVNqZDdWWXpKQnlKWmh4N1pZdWgwZlI4cE5OZlnSAWtBVV95cUxPVENGdXNvejZONGZkTlhLOVRPRUNCUzVJa0dZX3pnXzU2bnhqRWdBb0w4cXJUbWJrbDFGclJEZXMxZ3lKMUVXUjZpakVreEVNTEhfeC1IRFFlRG9Ma2JxWnBmWHB5RlBVM2J6TQ?oc=5",
+          "publishedAt": "2026-12-09T11:47:00.000Z",
+          "source": "연예투데이뉴스"
+        },
+        {
+          "title": "'고질라 X 콩: 슈퍼노바', 2027년 3월 개봉 확정…스페이스고질라 등장 예고 - Queen 이코노미퀸",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wckRXMjBZMlY1RjNHSmtCVUVyLVBLT0RBR2wyUDUxRGpIMTJWVy15NjQ4X1JVR3NiekFvanJORXZlTHdrMWxBWUdoNlBTRE5VYnk3UUxjdlBfbHVrTUVaSURETzZJOWti?oc=5",
+          "publishedAt": "2026-12-09T11:24:05.000Z",
+          "source": "Queen 이코노미퀸"
+        },
+        {
+          "title": "'고질라 X 콩: 슈퍼노바' 내년 3월 극장 개봉 확정 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15MnRROWs0YVJsYU5zdkdsZ3p1eVdWbFZnMklfaHBJdTRSVXhtb2xVU2xJMThQWDVuVzloMnIxRGVYYzZNTXN6QmdLRk5JeWpsNmYxaGJycmo2ZF9wMDhBZVJFY29mS0RpTGJn?oc=5",
+          "publishedAt": "2026-12-09T09:03:20.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "'고질라 X 콩: 슈퍼노바', 2027년 3월 극장 개봉 확정 - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OWEpHcnNMdjREVEFUMVVIUF9ITzVPQkIwSWpNM25vSk94ckp4RF9HNzJNYUFYTE51UWhQRFI0bUpsV3ZIUWdSV0x4bU9PSU0zTVp3SUdLNA?oc=5",
+          "publishedAt": "2026-12-09T08:23:14.000Z",
+          "source": "뉴스1"
+        },
+        {
+          "title": "폭주하는 콩, 돌아온 고질라…‘고질라 X 콩: 슈퍼노바’, 내년 3월 개봉 확정 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zSEpaaTA5cDJmVlJtTGluYl80aGJra3BadHBhN0RWd3VZY1JRREQ3TldFZnJkM1hEWUVVcE9OVnplcTdZczhWNFRrU2p6SUdYM1F2ZzRoOGMzVFdYd3UtWXAtVFZqSTVBSHJsZWpB?oc=5",
+          "publishedAt": "2026-12-08T23:59:45.000Z",
+          "source": "스포츠동아"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 6
+    },
+    {
       "key": "너의그라운드",
       "title": "너의 그라운드",
       "events": [
@@ -496,6 +545,59 @@
       "score": 6
     },
     {
+      "key": "나인투식스",
+      "title": "나인 투 식스",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T06:30:30.000Z",
+      "latestAt": "2026-12-09T06:30:30.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'나인 투 식스' 박민영·육성재, 의상실 스틸 공개…로맨스 시동 - 스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SWnlsRkxrdXFzZzF5RmJFMHVXYVRTSmtVNklvNGxibHVmUlVHdzdMVmwxbWhOYzhjcDZLSVpZMnBESlo5dHEyYmFKRjdseWllYWhPSzlkUkdGbXVJejNrVTNTb053a3JnaGNhY291dXlDa1E?oc=5",
+          "publishedAt": "2026-12-09T06:30:30.000Z",
+          "source": "스페셜타임스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "8h51SLFUhlY",
+          "title": "그 연하 놀리는 재미로 사는 연상 #나인투식스 #NinetoSix #sbsdrama",
+          "publishedAt": "2026-12-09T13:44:05.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=8h51SLFUhlY"
+        },
+        {
+          "videoId": "vLPMYxNSjIM",
+          "title": "쌓여왔던 서운함이 터져버린 지원 #나인투식스 #NinetoSix #sbsdrama",
+          "publishedAt": "2026-12-09T13:42:10.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=vLPMYxNSjIM"
+        },
+        {
+          "videoId": "UhR6Pj2BNmI",
+          "title": "본부장 현태에게 스카우트당한 이지와 워크숍에서 일어난 사건💋 #나인투식스 #NinetoSix #sbsdrama",
+          "publishedAt": "2026-12-09T13:40:19.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=UhR6Pj2BNmI"
+        },
+        {
+          "videoId": "c_Ggm1JBXgc",
+          "title": "내가 일 잘하는 게 내 탓이냐고.. #나인투식스 #NinetoSix #sbsdrama",
+          "publishedAt": "2026-12-09T13:40:12.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=c_Ggm1JBXgc"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 5
+    },
+    {
       "key": "스마일클리닉",
       "title": "스마일 클리닉",
       "events": [
@@ -547,99 +649,6 @@
       ],
       "competitorVideos": [],
       "score": 5
-    },
-    {
-      "key": "스파이더맨비욘드더유니버스",
-      "title": "스파이더맨: 비욘드 더 유니버스",
-      "events": [
-        "poster",
-        "trailer",
-        "release"
-      ],
-      "sourceCount": 5,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-07T22:38:31.000Z",
-      "latestAt": "2026-12-08T22:08:34.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "'스파이더맨: 비욘드 더 유니버스' 2027년 6월 개봉 확정! 티저 포스터&예고편 전격 공개! 화려한 컴백을 확인하라!:내외신문 - 내외신문",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFRkUxdENUTkl3WXFUZUM0ZVdYMmIxUXBTS1hmV0ZvRUYzRUVQajY1N2tvc2dMWWg1X0RpaW1ETFdqSmdKakpFLWNoV3l3bjNQX1J5adIBZEFVX3lxTE1zLWo4OGdSWTZRNXVOclBYYllEbmFEV1VRYTNLaXBTWG9zNkNFMkVrUHJlWUhQd3c1cVQ0TzBoSnNXQ1QwdXZsS1RSSVZhZDVrSkRMclpWTnFNbW9BTEV4bjgxOUM?oc=5",
-          "publishedAt": "2026-12-08T22:08:34.000Z",
-          "source": "내외신문"
-        },
-        {
-          "title": "‘스파이더맨: 비욘드 더 유니버스’, 2027년 6월 개봉 확정… 티저 포스터·예고편 공개 - 씨네플레이",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ybElDOWJjYnQtaGN4b0EzLVI1ZUFDZjZhbXJTSDhxMUpuZ01paGRFZEFiVUZlVWFWYm9YWHNid3BHMzRhZm1CUVBWdXUxamhDSlhyaWdYMU5KNGM?oc=5",
-          "publishedAt": "2026-12-08T06:56:00.000Z",
-          "source": "씨네플레이"
-        },
-        {
-          "title": "스파이더맨 시리즈의 진정한 고트가 오셨다 '스파이더맨 비욘드 더 유니버스' 개봉 확정 - https://cinejin.co.kr/ko-kr",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsdWxfUGE4UVVHdHI5c0tSYk1Ld0oxanc0cUduT0RxNlJfc194WW16bzhuV0NGMTh1em1VT2VjeTVlUTRoZDlNV1FuWGxBVGVaWnFROA?oc=5",
-          "publishedAt": "2026-12-08T02:51:04.000Z",
-          "source": "https://cinejin.co.kr/ko-kr"
-        },
-        {
-          "title": "4년 만의 피날레 '스파이더맨: 비욘드 더 유니버스' 내년 6월 극장 개봉 확정 - 게임포커스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaF9vX1lEeGFZdkJJY3pCZTRoVHZ3VXQ0Unh3RFVTSXAySkNwWVY2bFBJNGZxZ2tNdXdMOGdkM2FMVy0yY0NiTFVTMEE2SDRiTXJmT3prNndseW91RmlsSg?oc=5",
-          "publishedAt": "2026-12-08T00:46:09.000Z",
-          "source": "게임포커스"
-        },
-        {
-          "title": "'스파이더맨: 비욘드 더 유니버스' 6월 국내 개봉 확정 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FX1BOVDNEVnFPaE85UzJiSFFkVTE5QWQ4YS1VTXZfMXZBWktIdWltYnFKMW85UzhEcmplTGU5eTdUNW0tWm1fWVpILTFaZ3ZkZjFCMzRwUlgxd1NaM1hZZzU5NlBuZw?oc=5",
-          "publishedAt": "2026-12-07T22:38:31.000Z",
-          "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 5
-    },
-    {
-      "key": "고질라x콩슈퍼노바",
-      "title": "고질라 X 콩: 슈퍼노바",
-      "events": [
-        "trailer",
-        "release"
-      ],
-      "sourceCount": 4,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-08T23:55:53.000Z",
-      "latestAt": "2026-12-09T09:03:20.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "'고질라 X 콩: 슈퍼노바' 내년 3월 극장 개봉 확정 - 맥스무비",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15MnRROWs0YVJsYU5zdkdsZ3p1eVdWbFZnMklfaHBJdTRSVXhtb2xVU2xJMThQWDVuVzloMnIxRGVYYzZNTXN6QmdLRk5JeWpsNmYxaGJycmo2ZF9wMDhBZVJFY29mS0RpTGJn?oc=5",
-          "publishedAt": "2026-12-09T09:03:20.000Z",
-          "source": "맥스무비"
-        },
-        {
-          "title": "'고질라 X 콩: 슈퍼노바', 2027년 3월 극장 개봉 확정 - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OWEpHcnNMdjREVEFUMVVIUF9ITzVPQkIwSWpNM25vSk94ckp4RF9HNzJNYUFYTE51UWhQRFI0bUpsV3ZIUWdSV0x4bU9PSU0zTVp3SUdLNA?oc=5",
-          "publishedAt": "2026-12-09T08:23:14.000Z",
-          "source": "뉴스1"
-        },
-        {
-          "title": "폭주하는 콩, 돌아온 고질라…‘고질라 X 콩: 슈퍼노바’, 내년 3월 개봉 확정 - 스포츠동아",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zSEpaaTA5cDJmVlJtTGluYl80aGJra3BadHBhN0RWd3VZY1JRREQ3TldFZnJkM1hEWUVVcE9OVnplcTdZczhWNFRrU2p6SUdYM1F2ZzRoOGMzVFdYd3UtWXAtVFZqSTVBSHJsZWpB?oc=5",
-          "publishedAt": "2026-12-08T23:59:45.000Z",
-          "source": "스포츠동아"
-        },
-        {
-          "title": "'고질라 X 콩: 슈퍼노바', 내년 3월 개봉 확정…폭주하는 콩 담은 티저 공개 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tTDNFT21Ga1gzWTNDUW9iQThKX2V5T19LTDJLTE52aVliemhKVW94aXZaOTFwOGZ5aktrU2ZHZTZzaU5GTHd4X3NRRVJOTlVKVlhIZHJCb0NWeVczNWt4SkJkWFpjQQ?oc=5",
-          "publishedAt": "2026-12-08T23:55:53.000Z",
-          "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 4
     },
     {
       "key": "천천히강렬하게",
@@ -700,24 +709,18 @@
       "events": [
         "trailer"
       ],
-      "sourceCount": 2,
+      "sourceCount": 1,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-07T23:38:56.000Z",
       "latestAt": "2026-12-08T17:07:27.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "‘2026 KBS 연기대상’, 1차 티저 공개, 오는 31일 KBS 2TV 방송 - https://www.frame-less.co.kr/",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16eXRIUXV6OGJueUcwMWdmMllNUk1fUk54ck9IOUtPOHJ0UEY2UEwtRXBNVThiNkpQZEhfc25KLUVlZWxDZmdwdmVzOS1DRWtubFhPRFJtczRSUWhYNklkdEpvYzRYQ2hocWNhN1B3?oc=5",
           "publishedAt": "2026-12-08T17:07:27.000Z",
           "source": "https://www.frame-less.co.kr/"
-        },
-        {
-          "title": "장혁·남궁민·서강준·남지현 총출동...'2026 KBS 연기대상' 1차 티저 공개 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jTndLc0xxeW1WOTE0LWhSOU5vWWFQUTU5TDNjRHZod3VhOVMyTy1jdUJzQ1ptUjRBRzY3aENsUXN2ZnNhb3p2dWJVX3RmcFIxdWI3c1JOaWxmMF9pZVVDMEZ0OHRzUQ?oc=5",
-          "publishedAt": "2026-12-07T23:38:56.000Z",
-          "source": "싱글리스트"
         }
       ],
       "officialVideos": [
@@ -730,7 +733,7 @@
         }
       ],
       "competitorVideos": [],
-      "score": 3
+      "score": 2
     },
     {
       "key": "금지된여자",
@@ -761,6 +764,38 @@
           "url": "https://www.youtube.com/watch?v=abJM3H3C4KE"
         }
       ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "스파이더맨비욘드더유니버스",
+      "title": "스파이더맨: 비욘드 더 유니버스",
+      "events": [
+        "poster",
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-07T22:38:31.000Z",
+      "latestAt": "2026-12-09T09:09:03.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'스파이더맨: 비욘드 더 유니버스' 2027년 6월 개봉 확정! 티저 포스터&예고편 전격 공개! 화려한 컴백을 확인하라!:내외신문 - 내외신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zLWo4OGdSWTZRNXVOclBYYllEbmFEV1VRYTNLaXBTWG9zNkNFMkVrUHJlWUhQd3c1cVQ0TzBoSnNXQ1QwdXZsS1RSSVZhZDVrSkRMclpWTnFNbW9BTEV4bjgxOUPSAWRBVV95cUxNcy1qODhnUlk2UTV1TnJQWGJZRG5hRFdVUWEzS2lwU1hvczZDRTJFa1ByZVlIUHd3NXFUNE8waEpzV0NUMHV2bEtUUklWYWQ1a0pETHJaVk5xTW1vQUxFeG44MTlD?oc=5",
+          "publishedAt": "2026-12-09T09:09:03.000Z",
+          "source": "내외신문"
+        },
+        {
+          "title": "‘스파이더맨: 비욘드 더 유니버스’, 2027년 6월 개봉 확정… 티저 포스터·예고편 공개 - 씨네플레이",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ybElDOWJjYnQtaGN4b0EzLVI1ZUFDZjZhbXJTSDhxMUpuZ01paGRFZEFiVUZlVWFWYm9YWHNid3BHMzRhZm1CUVBWdXUxamhDSlhyaWdYMU5KNGM?oc=5",
+          "publishedAt": "2026-12-08T06:56:00.000Z",
+          "source": "씨네플레이"
+        }
+      ],
+      "officialVideos": [],
       "competitorVideos": [],
       "score": 2
     },
@@ -869,6 +904,30 @@
       "score": 1
     },
     {
+      "key": "묘한미소",
+      "title": "묘한 미소",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T04:14:43.000Z",
+      "latestAt": "2026-12-09T04:14:43.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "차태현, 사극 영화 포스터 공개…한복 갓 쓰고 ‘묘한 미소’ - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YVHRZajBOVnFFNWZ5VXNVS1VPcFJRUVRYNFlCUVRsOXgtNXFxc0pfNmZYQUNPZ2NGZV91YlhDcGREM0RWWmFxdFFQOWpFbHJtMjhSTA?oc=5",
+          "publishedAt": "2026-12-09T04:14:43.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "밤을기다리는사람들",
       "title": "밤을 기다리는 사람들",
       "events": [
@@ -884,12 +943,6 @@
         {
           "title": "영화 '밤을 기다리는 사람들' 심은경X박호산X김준한, 극과 극 연기 변신 예고! 메인 포스터 공개! - RNX뉴스",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kYWFjTXU3UGtoaWR0d3pUcDVFWC1QOWNBeVlYTE8wRVJ4TzM4NGE5TDdVdHFiWE9fRVVjd1pJeGpwMk80VjF2ZkdiUlpxRmJBSHRYejljamxwZFlUOC00cTF3RQ?oc=5",
-          "publishedAt": "2026-12-09T04:07:04.000Z",
-          "source": "RNX뉴스"
-        },
-        {
-          "title": "영화 '밤을 기다리는 사람들' 심은경X박호산X김준한, 극과 극 연기 변신 예고! 메인 포스터 공개! - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aUVg5RTkyTFlwUm5mY0lKQmo3alVaN2lhWnNXM0FsWjF6VUNPd0ZxYUVTNlEtRXlKRkRQT3VrYVNFMk9Xb0x1M0Q1SzBBNHZhX09UTXFFNkdGY0tIMkVhZWJB?oc=5",
           "publishedAt": "2026-12-09T04:07:04.000Z",
           "source": "RNX뉴스"
         }
@@ -961,7 +1014,7 @@
       "articles": [
         {
           "title": "황금곰상 '옐로우 레터스: 발신인 미상' 1월 개봉 확정 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VWTNsYTBhbGVGeTV3cF9SeGxDXzhsODZjWmx3Vm1kTTM0OGZmSGw1My1JcUFHYXo0TGo0RlVCYndTOXJZOHBfVGJZdEV3clM5QnZjUTd3dmhXcks3cHUyQzlkWF9HUlFibkFV?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VWTNsYTBhbGVGeTV3cF9SeGxDXzhsODZjWmx3Vm1kTTM0OGZmSGw1My1JcUFHYXo0TGo0RlVCYndTOXJZOHBfVGJZdEV3clM5QnZjUTd3dmhXcks3cHUyQzlkWF9HUlFibkFV0gFvQVVfeXFMTk1BbVY0Ui13OGdFV2cycTVnY1FGVi1vVXZHNGh0alJYOFBRLU1oSkhWbmRCSWwzX09DUHdxbHRyOWk5RE9QM09JSld0Qmtjd0dLUHVST09oX0VncTh5ei1FVFJmb202ckFuOEZmTHZj?oc=5",
           "publishedAt": "2026-12-09T08:28:15.000Z",
           "source": "한스경제"
         }
@@ -1004,13 +1057,13 @@
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-09T08:24:07.000Z",
-      "latestAt": "2026-12-09T08:24:07.000Z",
+      "latestAt": "2026-12-09T08:43:42.000Z",
       "fresh": true,
       "articles": [
         {
           "title": "네티즌 8.0·평론가 호평…5개국 개봉 확정→오늘(9) 개봉한 韓 영화 (‘청어’) - MHN스포츠",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nRGlTaTQ4RXVTNkl3NE9CR1ZCUjBZUGhZcUtuY0RVcmNLYjZTcllLMzF6RmFpTENLVVVuSjdrbHhJMy1fUWdGQkFGbm1wdDhQUnZaSThqMU9LSXhBaGxuZ21mRQ?oc=5",
-          "publishedAt": "2026-12-09T08:24:07.000Z",
+          "publishedAt": "2026-12-09T08:43:42.000Z",
           "source": "MHN스포츠"
         }
       ],
