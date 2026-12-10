@@ -1404,7 +1404,7 @@
   "language": "Python"
  },
  "KnifeLemon/Filee": {
-  "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
+  "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
   "language": "C#"
  },
  "KnockOutEZ/wigolo": {
@@ -1654,6 +1654,10 @@
  "MisterBooo/LeetCodeAnimation": {
   "description": "Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.com）",
   "language": "Java"
+ },
+ "MobAI-App/simslim": {
+  "description": "Run more iOS simulators on one Mac by disabling background daemons a simulator doesn't need",
+  "language": "Go"
  },
  "MonitorControl/MonitorControl": {
   "description": "🖥 Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys or custom shortcuts. Shows the native macOS OSDs.",
@@ -2532,7 +2536,7 @@
   "language": "C"
  },
  "VUILabsAI/Luna-Translator": {
-  "description": "Open-source real-time speech-to-speech translator & live translate app (Web, iOS, macOS, Android) with live bilingual captions & translated audio. Self-host via Docker (BYOK OpenAI Realtime or Luna API).",
+  "description": "Open-source real-time speech-to-speech translator & live translate app (Web, iOS, macOS, Android) with live bilingual captions & translated audio. Self-host via Docker (BYOK OpenAI Realtime, Gemini Live or Luna API).",
   "language": "TypeScript"
  },
  "ValueCell-ai/ClawX": {
@@ -3551,6 +3555,10 @@
   "description": "A single archive of public exploit PoCs and vulnerability research writeups. At the time I post these, none have been reported. Feel free to report them yourself and take credit for the CVE if handed out lulz. Please do not abuse these. I do this so to allure people into the field, and I've always found this is the most efficient way.",
   "language": "Python"
  },
+ "bilalgursen/liquid-glass": {
+  "description": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+  "language": "TypeScript"
+ },
  "bilawalsidhu/gods-eye-view": {
   "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
   "language": "JavaScript"
@@ -4453,7 +4461,7 @@
  },
  "dramaclaw/dramaclaw": {
   "description": "A general-purpose AIGC video engine: script to finished film in one pipeline — dramas, ads, product videos, otome games, and more. | 通用 AIGC 视频引擎 —— 从剧本到成片一条流水线，漫剧、广告、电商、乙游皆可",
-  "language": "TypeScript"
+  "language": "Python"
  },
  "drawdb-io/drawdb": {
   "description": "Free, simple, and intuitive online database diagram editor and SQL generator.",
@@ -5356,7 +5364,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
+  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
@@ -5920,7 +5928,7 @@
   "language": "Go"
  },
  "jub0t/Concat": {
-  "description": "The open-source CapCut alternative.",
+  "description": "The open-source CapCut alternative (with MCP).",
   "language": "Rust"
  },
  "jub0t/concat": {
@@ -6001,7 +6009,7 @@
  },
  "kaomei/stickman-video-director": {
   "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-  "language": "JavaScript"
+  "language": "Python"
  },
  "karan/Projects": {
   "description": ":page_with_curl: A list of practical projects that anyone can solve in any programming language.",
@@ -7056,7 +7064,7 @@
   "language": "C#"
  },
  "mxhm11cr/WSM": {
-  "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+  "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
   "language": "C++"
  },
  "myshell-ai/OpenVoice": {
@@ -7760,7 +7768,7 @@
   "language": "JavaScript"
  },
  "phaserjs/phaser": {
-  "description": "Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.",
+  "description": "Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.",
   "language": "JavaScript"
  },
  "phone-harness/phone-harness": {
@@ -8104,7 +8112,7 @@
   "language": "TypeScript"
  },
  "repowise-dev/repowise": {
-  "description": "Codebase intelligence for AI and humans: code health scores, auto-generated docs, git analytics, dead code detection, and architectural decisions via MCP.",
+  "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
   "language": "Python"
  },
  "request/request": {
