@@ -9,6 +9,7 @@ import { isWork } from '../lib/movie-radar/client';
 import { EXCLUDED_WORKS, NOISE, NON_TITLES } from '../lib/movie-radar/config';
 import { kstDate, newestAt, OFFICIAL_VIDEO_HOURS, validDate, within, type Snapshot, type Work } from '../lib/movie-radar/shared';
 import { stripSource } from '../lib/movie-radar/works';
+import type { Video } from '../lib/movie-radar/feeds';
 
 const REPO_ROOT = fileURLToPath(new URL('../..', import.meta.url));
 export const DATA_DIR = path.join(REPO_ROOT, 'data', 'movie-radar');
@@ -44,10 +45,11 @@ async function readDay(file: string, date: string): Promise<{ works: Work[]; upd
 const rejected = (work: Work) => EXCLUDED_WORKS.some(excluded => excluded.key === work.key) || NON_TITLES.has(work.title)
   || (work.articles.length > 0 && work.articles.every(article => NOISE.test(stripSource(article))));
 
-// A work lives in exactly one day file: the KST date of its newest news. Every kept
-// day file is rewritten together with this run's dates, so a work that moved to a
-// newer day leaves its old copy behind, rejected works disappear, and a damaged
-// file is replaced by its valid works (or deleted). Untouched healthy files stay as written.
+// A day file records the works whose newest news fell on that KST date. This run's works
+// replace their own copy in the day they are filed under; a copy in any other day stays
+// as it was written, so follow-up news adds the work to the newer day without shrinking
+// the earlier one. Every kept day file is checked on each run: rejected works disappear
+// and a damaged file is replaced by its valid works (or deleted). Healthy files stay as written.
 export async function archiveSnapshot(snapshot: Snapshot, dataDir: string): Promise<void> {
   const daysDir = path.join(dataDir, 'days');
   await mkdir(daysDir, { recursive: true });
@@ -60,30 +62,31 @@ export async function archiveSnapshot(snapshot: Snapshot, dataDir: string): Prom
     if (kept(date)) names.set(date, name); else await rm(path.join(daysDir, name), { force: true });
   }
   const storedDays = new Map<string, Awaited<ReturnType<typeof readDay>>>();
-  const storedByKey = new Map<string, Work>();
-  for (const [date, name] of Array.from(names)) {
+  const storedVideos = new Map<string, Video[]>();
+  // Oldest day first, so the newest day's copy of a carried-over video wins whatever order readdir returns.
+  for (const [date, name] of Array.from(names).sort(([a], [b]) => a.localeCompare(b))) {
     const stored = await readDay(path.join(daysDir, name), date);
     storedDays.set(date, stored);
-    for (const work of stored.works) storedByKey.set(work.key, work);
+    for (const work of stored.works) storedVideos.set(work.key, [...(storedVideos.get(work.key) ?? []), ...work.officialVideos]);
   }
   // Only official videos are carried over (the YouTube RSS returns just the latest 15 items and a
   // channel feed can fail on its own), within the collector's window. Articles, events and latestAt
-  // reflect the latest run, so a work can still move to an earlier day if Google News drops its newest article.
+  // reflect the latest run, so a work can still be filed under an earlier day if Google News drops its newest article.
   const current = new Map<string, Work[]>();
   for (const work of snapshot.works) {
-    const old = storedByKey.get(work.key);
-    const videos = new Map([...(old?.officialVideos ?? []).filter(video => within(video.publishedAt, snapshot.generatedAt, OFFICIAL_VIDEO_HOURS)), ...work.officialVideos].map(video => [video.videoId, video]));
+    const old = storedVideos.get(work.key);
+    const videos = new Map([...(old ?? []).filter(video => within(video.publishedAt, snapshot.generatedAt, OFFICIAL_VIDEO_HOURS)), ...work.officialVideos].map(video => [video.videoId, video]));
     const merged = old ? { ...work, officialVideos: Array.from(videos.values()).sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)), score: work.score + videos.size - work.officialVideos.length } : work;
     const date = kstDate(newestAt(merged));
     if (kept(date)) current.set(date, [...(current.get(date) ?? []), merged]);
   }
-  const currentKeys = new Set(snapshot.works.map(work => work.key));
   for (const date of Array.from(current.keys())) names.set(date, `${date}.json`);
   const dates: { date: string; count: number }[] = [];
   for (const [date, name] of Array.from(names)) {
     const file = path.join(daysDir, name);
     const stored = storedDays.get(date) ?? { works: [] };
-    const works = [...stored.works.filter(work => !currentKeys.has(work.key) && !rejected(work)), ...(current.get(date) ?? [])]
+    const fresh = current.get(date) ?? [];
+    const works = [...stored.works.filter(work => !fresh.some(item => item.key === work.key) && !rejected(work)), ...fresh]
       .sort((a, b) => b.score - a.score || a.key.localeCompare(b.key, 'ko'));
     if (!works.length) { await rm(file, { force: true }); continue; }
     const updatedAt = current.has(date) ? snapshot.generatedAt : stored.updatedAt ?? snapshot.generatedAt;

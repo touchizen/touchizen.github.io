@@ -88,15 +88,44 @@ describe('daily archive', () => {
     expect(index.dates.reduce((sum: number, d: { count: number }) => sum + d.count, 0)).toBe(saved.works.length);
     expect(await readFile(path.join(dataDir, 'latest.json'), 'utf8')).toBe(JSON.stringify(saved, null, 2) + '\n');
   });
-  it('moves a work to the day of its newest news and leaves no copy behind', async () => {
+  it('keeps the earlier day as it was when follow-up news files a work under a newer day', async () => {
     const dataDir = await dir();
+    const raw = (name: string) => readFile(path.join(dataDir, 'days', name), 'utf8');
     await archiveSnapshot(snapshot('2026-12-07T10:00:00Z', [work('x', '2026-12-07T01:00:00Z'), work('y', '2026-12-07T02:00:00Z')]), dataDir);
-    await archiveSnapshot(snapshot(run, [work('x', '2026-12-07T01:00:00Z', { latestAt: '2026-12-08T01:00:00Z' })]), dataDir);
-    expect((await read(dataDir, '2026-12-07.json')).works.map((w: Work) => w.key)).toEqual(['y']);
+    const before = await raw('2026-12-07.json');
+    await archiveSnapshot(snapshot(run, [work('x', '2026-12-07T01:00:00Z', { latestAt: '2026-12-08T01:00:00Z', score: 4 })]), dataDir);
+    expect(await raw('2026-12-07.json')).toBe(before);
     expect((await read(dataDir, '2026-12-08.json')).works.map((w: Work) => w.key)).toEqual(['x']);
-    await archiveSnapshot(snapshot('2026-12-08T04:00:00Z', [work('y', '2026-12-07T02:00:00Z', { latestAt: '2026-12-08T03:30:00Z' })]), dataDir);
-    expect(await days(dataDir)).toEqual(['2026-12-08.json', 'index.json']);
-    expect(await read(dataDir, 'index.json')).toMatchObject({ dates: [{ date: '2026-12-08', count: 2 }] });
+    expect((await read(dataDir, 'index.json')).dates).toEqual([{ date: '2026-12-08', count: 1 }, { date: '2026-12-07', count: 2 }]);
+    // More news the same day replaces only that day's copy.
+    await archiveSnapshot(snapshot('2026-12-08T04:00:00Z', [work('x', '2026-12-07T01:00:00Z', { latestAt: '2026-12-08T03:30:00Z', score: 6 }), work('y', '2026-12-07T02:00:00Z', { latestAt: '2026-12-08T03:00:00Z' })]), dataDir);
+    expect(await raw('2026-12-07.json')).toBe(before);
+    expect((await read(dataDir, '2026-12-08.json')).works.map((w: Work) => [w.key, w.score])).toEqual([['x', 6], ['y', 1]]);
+    expect((await read(dataDir, 'index.json')).dates).toEqual([{ date: '2026-12-08', count: 2 }, { date: '2026-12-07', count: 2 }]);
+  });
+  it('carries a teaser over from the newer day when an earlier day also holds the work', async () => {
+    const dataDir = await dir();
+    const teaser = { videoId: 'abcdefghijk', title: 't', url: 'https://example.com/v', publishedAt: '2026-12-08T01:00:00Z', channel: 'c' };
+    await archiveSnapshot(snapshot('2026-12-07T10:00:00Z', [work('빛', '2026-12-07T01:00:00Z')]), dataDir);
+    await archiveSnapshot(snapshot(run, [work('빛', '2026-12-07T01:00:00Z', { officialVideos: [teaser], score: 2 })]), dataDir);
+    // The channel feed failed on the next accepted run: same article, no videos.
+    await archiveSnapshot(snapshot('2026-12-08T09:00:00Z', [work('빛', '2026-12-07T01:00:00Z')]), dataDir);
+    expect((await read(dataDir, '2026-12-07.json')).works[0].officialVideos).toEqual([]);
+    expect(await read(dataDir, '2026-12-08.json')).toMatchObject({ updatedAt: '2026-12-08T09:00:00Z', works: [{ officialVideos: [teaser], score: 2 }] });
+    expect((await read(dataDir, 'index.json')).dates).toEqual([{ date: '2026-12-08', count: 1 }, { date: '2026-12-07', count: 1 }]);
+  });
+  it('files a work under the earlier day again when its newest article drops out, leaving the newer day as written', async () => {
+    const dataDir = await dir();
+    const raw = (name: string) => readFile(path.join(dataDir, 'days', name), 'utf8');
+    await archiveSnapshot(snapshot('2026-12-07T10:00:00Z', [work('x', '2026-12-07T01:00:00Z', { score: 5 }), work('y', '2026-12-07T02:00:00Z')]), dataDir);
+    await archiveSnapshot(snapshot(run, [work('x', '2026-12-07T01:00:00Z', { latestAt: '2026-12-08T01:00:00Z', score: 6 })]), dataDir);
+    const newer = await raw('2026-12-08.json');
+    await archiveSnapshot(snapshot('2026-12-08T09:00:00Z', [work('x', '2026-12-07T01:00:00Z', { score: 1 })]), dataDir);
+    expect(await raw('2026-12-08.json')).toBe(newer);
+    const earlier = await read(dataDir, '2026-12-07.json');
+    expect(earlier.updatedAt).toBe('2026-12-08T09:00:00Z');
+    expect(earlier.works.map((w: Work) => [w.key, w.score])).toEqual([['x', 1], ['y', 1]]);
+    expect((await read(dataDir, 'index.json')).dates).toEqual([{ date: '2026-12-08', count: 1 }, { date: '2026-12-07', count: 2 }]);
   });
   it('files a long-running work under today when new news arrives, however old its first sighting', async () => {
     const dataDir = await dir();
@@ -206,7 +235,7 @@ describe('daily archive', () => {
     expect((await read(dataDir, '2026-12-08.json')).works[0].officialVideos).toHaveLength(2);
     // Videos older than the collector's 7 day window are not inherited when the work comes back.
     await archiveSnapshot(snapshot('2026-12-16T03:00:00Z', [item({ latestAt: '2026-12-16T01:00:00Z', score: 2 })]), dataDir);
-    expect(await days(dataDir)).toEqual(['2026-12-16.json', 'index.json']);
+    expect(await days(dataDir)).toEqual(['2026-12-08.json', '2026-12-16.json', 'index.json']);
     expect((await read(dataDir, '2026-12-16.json')).works[0]).toMatchObject({ officialVideos: [], score: 2 });
   });
 });
