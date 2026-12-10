@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:03:19.542Z",
+  "generatedAt": "2026-12-10T06:45:15.061Z",
   "windowHours": 48,
   "works": [
     {
@@ -94,12 +94,6 @@
           "source": "브레이크뉴스"
         },
         {
-          "title": "이민호, 송강호와 형제 호흡..영화 ‘허깨비’ 출연 확정 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jaDZJQWRVSTJ3cDlpd2JnSUZINHhET0pKTU9CZ2hodDYtYnktTzNxTERVWERvcTRsMFZlLVBfOHpKRFVkcDNqcg?oc=5",
-          "publishedAt": "2026-12-10T00:12:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
           "title": "이민호, 영화 ‘허깨비’ 출연 확정…송강호와 산골 촌부 형제로 호흡 - 이투데이",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sMkJJYl9FTUpnTlZkam5YSlZsSV9aWHByU21uLU5BdTNNV0pyZ2R2T1FLZjlabDBuTzFQNDVQV0VQTkczRDU3V0VHUlQxdmFJdnp2NQ?oc=5",
           "publishedAt": "2026-12-09T07:25:00.000Z",
@@ -116,11 +110,88 @@
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SdjBkaFpMQVluMHp6ZXhReEpOWjlUbTdrWGdhdWVEVUoxM2xIVGE5eE1fVU1fdDkwWFluLVpxWDI1bElnbldOYXZ4UGZVa0E?oc=5",
           "publishedAt": "2026-12-09T04:28:00.000Z",
           "source": "iMBC 연예"
+        },
+        {
+          "title": "이민호, 송강호 동생된다…영화 ‘허깨비’ 캐스팅 확정 - YTN",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yNXA2QzUtZWpZQjRyRlVkWFNucUJBQk1PNkN2bElOSkdPclQ2Q1ZkMWJiaW1sN0M1alMwN2RrZWdEV1ZpNWItcm9XTVd2Q1ZjazZMcW53dG9SeVNNemw4SVJVNlN2ZndFcU03TWlEaENnTFBOMHc?oc=5",
+          "publishedAt": "2026-12-09T00:54:00.000Z",
+          "source": "YTN"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
       "score": 10
+    },
+    {
+      "key": "은퇴요원관리팀",
+      "title": "은퇴요원+관리팀",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 5,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T13:49:39.000Z",
+      "latestAt": "2026-12-10T06:07:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘은퇴요원+관리팀’ 김도훈 앞에 특A급 은퇴요원 차승원 등장..관리팀 티저 공개 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FUmNYblB0T2xrbGFtb2J6MlNSdUctanlXcHBXSDhUZTlFNWJ2VTUxUG02YWh4QzdxZDNkYXo3RXVVckxEeWkw?oc=5",
+          "publishedAt": "2026-12-10T06:07:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "차승원·김도훈, tvN '은퇴요원+관리팀' 티저 공개…내년 1월 4일 첫 방송 - 스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qSGp3cUVTNTdwenVlZUtZYVp2RkFJa1BQQmlaOV9selk2Z3NDZEtGcnZXbl9TY3ZRNFF3bHhZR3hpRTNYWVhGd1N0dm01alBKMnF3QkdRcExOajkyRXVMd1J1eXZLUFFjbHZHRXExcDdHZw?oc=5",
+          "publishedAt": "2026-12-10T01:33:15.000Z",
+          "source": "스페셜타임스"
+        },
+        {
+          "title": "차승원·김도훈, 국정원 전현직 요원의 공조…'은퇴요원+관리팀' 티저 공개 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pa05pb2NGZGlFT2p0OXpvMFJhS2lWT2dpRHB1TFlqSmh1RThYYWlSTDFWRkNTVUwtUlR3Z01QZFlrWlZwdUVCYWJ0aTJiUlhpS25mb05FQS1Dc0ZO?oc=5",
+          "publishedAt": "2026-12-10T00:30:00.000Z",
+          "source": "뉴스핌"
+        },
+        {
+          "title": "\"세차장 아저씨 차승원X좌천된 에이스 김도훈\"… '은퇴요원+관리팀', 능력치 포스터 공개 - 뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FSFdZSGlQMGRGUTNRRVRLYWxXODlrRzltS1RJOFl3aXZraVZ2alA1M3FyRXpsOWZqck1DV1BqQ1Rta2JjRGlZOHdRckhqeUJod205UmVURHdIU0pNakVOeTQ2QkpGZHZlaExuRw?oc=5",
+          "publishedAt": "2026-12-08T23:20:51.000Z",
+          "source": "뉴스버즈"
+        },
+        {
+          "title": "‘은퇴요원+관리팀’ 차승원·김도훈 능력치 포스터 공개 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpc3JtRHJiT1J3ODBxU1g4VWlhRi0zYkU5ZFk1QXpVTHZkTGEzenc1Nk43alNoTklrRGFCaFRMLWxuOE85QlF0aVpJZF8yRTRHVG1pSTJLaWpNTzlQZXJteWk1NDk2Sm5NallfSEExdWhxdw?oc=5",
+          "publishedAt": "2026-12-08T23:13:15.000Z",
+          "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "HAIxk8rcKEw",
+          "title": "[티저] 2027 첫 드라마? 난 여기서 은퇴요원 관리팀이라는 선택을 해버려 #은퇴요원관리팀",
+          "publishedAt": "2026-12-10T02:30:22.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=HAIxk8rcKEw"
+        },
+        {
+          "videoId": "cb2LV-IbhH4",
+          "title": "[관리팀 티저] 좌천 당한 김도훈, 아저씨 아니 대선배 차승원의 손을 잡다!🫱🏻‍🫲🏼 난이도 최상 팀플 스타트🚨 #은퇴요원+관리팀 EP.0",
+          "publishedAt": "2026-12-09T23:00:13.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=cb2LV-IbhH4"
+        },
+        {
+          "videoId": "7BgxlGOzS6M",
+          "title": "[은퇴요원+관리팀] 잘(?) 어울리는 차승원X김도훈의 환장의 공조가 시작된다! | 은퇴요원 티저 | 웨이브",
+          "publishedAt": "2026-12-08T01:00:09.000Z",
+          "channel": "wavve",
+          "url": "https://www.youtube.com/watch?v=7BgxlGOzS6M"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 8
     },
     {
       "key": "각성",
@@ -221,71 +292,6 @@
       "score": 8
     },
     {
-      "key": "은퇴요원관리팀",
-      "title": "은퇴요원+관리팀",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 4,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-06T13:49:39.000Z",
-      "latestAt": "2026-12-10T01:33:15.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "차승원·김도훈, tvN '은퇴요원+관리팀' 티저 공개…내년 1월 4일 첫 방송 - 스페셜타임스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qSGp3cUVTNTdwenVlZUtZYVp2RkFJa1BQQmlaOV9selk2Z3NDZEtGcnZXbl9TY3ZRNFF3bHhZR3hpRTNYWVhGd1N0dm01alBKMnF3QkdRcExOajkyRXVMd1J1eXZLUFFjbHZHRXExcDdHZw?oc=5",
-          "publishedAt": "2026-12-10T01:33:15.000Z",
-          "source": "스페셜타임스"
-        },
-        {
-          "title": "차승원·김도훈, 국정원 전현직 요원의 공조…'은퇴요원+관리팀' 티저 공개 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pa05pb2NGZGlFT2p0OXpvMFJhS2lWT2dpRHB1TFlqSmh1RThYYWlSTDFWRkNTVUwtUlR3Z01QZFlrWlZwdUVCYWJ0aTJiUlhpS25mb05FQS1Dc0ZO?oc=5",
-          "publishedAt": "2026-12-10T00:30:00.000Z",
-          "source": "뉴스핌"
-        },
-        {
-          "title": "\"세차장 아저씨 차승원X좌천된 에이스 김도훈\"… '은퇴요원+관리팀', 능력치 포스터 공개 - 뉴스버즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FSFdZSGlQMGRGUTNRRVRLYWxXODlrRzltS1RJOFl3aXZraVZ2alA1M3FyRXpsOWZqck1DV1BqQ1Rta2JjRGlZOHdRckhqeUJod205UmVURHdIU0pNakVOeTQ2QkpGZHZlaExuRw?oc=5",
-          "publishedAt": "2026-12-08T23:20:51.000Z",
-          "source": "뉴스버즈"
-        },
-        {
-          "title": "‘은퇴요원+관리팀’ 차승원·김도훈 능력치 포스터 공개 - 톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpc3JtRHJiT1J3ODBxU1g4VWlhRi0zYkU5ZFk1QXpVTHZkTGEzenc1Nk43alNoTklrRGFCaFRMLWxuOE85QlF0aVpJZF8yRTRHVG1pSTJLaWpNTzlQZXJteWk1NDk2Sm5NallfSEExdWhxdw?oc=5",
-          "publishedAt": "2026-12-08T23:13:15.000Z",
-          "source": "톱스타뉴스"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "HAIxk8rcKEw",
-          "title": "[티저] 2027 첫 드라마? 난 여기서 은퇴요원 관리팀이라는 선택을 해버려 #은퇴요원관리팀",
-          "publishedAt": "2026-12-10T02:30:22.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=HAIxk8rcKEw"
-        },
-        {
-          "videoId": "cb2LV-IbhH4",
-          "title": "[관리팀 티저] 좌천 당한 김도훈, 아저씨 아니 대선배 차승원의 손을 잡다!🫱🏻‍🫲🏼 난이도 최상 팀플 스타트🚨 #은퇴요원+관리팀 EP.0",
-          "publishedAt": "2026-12-09T23:00:13.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=cb2LV-IbhH4"
-        },
-        {
-          "videoId": "7BgxlGOzS6M",
-          "title": "[은퇴요원+관리팀] 잘(?) 어울리는 차승원X김도훈의 환장의 공조가 시작된다! | 은퇴요원 티저 | 웨이브",
-          "publishedAt": "2026-12-08T01:00:09.000Z",
-          "channel": "wavve",
-          "url": "https://www.youtube.com/watch?v=7BgxlGOzS6M"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 7
-    },
-    {
       "key": "너의그라운드",
       "title": "너의 그라운드",
       "events": [
@@ -372,7 +378,7 @@
         },
         {
           "title": "‘수퍼 소닉4’, 2027년 3월 개봉 확정..메탈 포스터·2차 예고편 공개 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9VWTdGN1k3MC1RWi1SSEdpQXBFWGZfS19DaS1pT1ZuUEZMR3QwZDcxWFpxODJtV0FYeW9NelJmQzQzdw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE00YTN4eXR3SzAwd000LVIzb3hCcHpxdnZhMXNPXy0zZVFOcEVDNXk4OElIeDJoa21sX3U1QkJDcFZETTVZbENEcg?oc=5",
           "publishedAt": "2026-12-10T04:41:00.000Z",
           "source": "브레이크뉴스"
         },
@@ -650,6 +656,36 @@
       "score": 5
     },
     {
+      "key": "돌아온취사병",
+      "title": "돌아온 취사병",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-10T04:04:25.000Z",
+      "latestAt": "2026-12-10T06:11:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'레바논 파병 취사병 출신' 윤남노, '돌아온 취사병' 출연 확정 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFQU5sMFEzak4ya0NVZWl4Z2U5bmZRTWtvSGc1Yi1iWVJJNThpSVJ0bFlXZGlRRE5OSGIzNmUwZHUzekxVeWM2Wm5UeWNpeVE?oc=5",
+          "publishedAt": "2026-12-10T06:11:00.000Z",
+          "source": "조이뉴스24"
+        },
+        {
+          "title": "'돌아온 취사병' 윤남노 출연 확정, 내년 3월 첫 방송 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hejV0eTh5RFFvTV9QY3V2ei1pNjVlbVBlVXhkRHU3VHZSSDl1amwwU2pNeGZEUWtQMjN5MmZwUzdHei1Wd2pEeEhzbWdtdVFTQmNtam9uWDM0TldpUHNPRHlxNkI?oc=5",
+          "publishedAt": "2026-12-10T04:04:25.000Z",
+          "source": "bnt뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "낫얼론",
       "title": "낫 얼론",
       "events": [
@@ -727,7 +763,7 @@
       "articles": [
         {
           "title": "'국제시장2' 이성민 X 강하늘, 새로운 ‘국민부자’(父子) 탄생! 2027년 1월 개봉 확정! 티저 예고편 공개! - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0aEp2QXM2WHVZWlo2UjdmSjhJQWh5QUM2Z1MzbUJMUk9iTmx1VVR4WE1La3g2ek81TXh2a1FJOWtnOU5TeWVzY054QXlFWWtYcm1haWpJX3ptWlpPakNJVjJR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yZzZUX1ZwZHpnS3kyVkdfNHd2U3VzeEd2YVN6NkZMNVdWeDRlMnpQMDRRQUxnZXR0RFpPV2hKUWVzTmJqVjAzNndFSERYTHZpUlpvdXhhRHo5dEFMMW5ZTG5BVQ?oc=5",
           "publishedAt": "2026-12-10T03:03:07.000Z",
           "source": "RNX뉴스"
         },
@@ -835,30 +871,6 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
-    },
-    {
-      "key": "돌아온취사병",
-      "title": "돌아온 취사병",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-10T04:04:25.000Z",
-      "latestAt": "2026-12-10T04:04:25.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "'돌아온 취사병' 윤남노 출연 확정, 내년 3월 첫 방송 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hejV0eTh5RFFvTV9QY3V2ei1pNjVlbVBlVXhkRHU3VHZSSDl1amwwU2pNeGZEUWtQMjN5MmZwUzdHei1Wd2pEeEhzbWdtdVFTQmNtam9uWDM0TldpUHNPRHlxNkI?oc=5",
-          "publishedAt": "2026-12-10T04:04:25.000Z",
-          "source": "bnt뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
     },
     {
       "key": "전지적차애시점",
@@ -1523,34 +1535,34 @@
     "winter": "2026-12-09T03:45:45.000Z",
     "밤을기다리는사람들": "2026-12-09T04:07:04.000Z",
     "포켓몬스터와일드카드": "2026-12-09T04:13:02.000Z",
+    "묘한미소": "2026-12-09T04:14:43.000Z",
     "한강": "2026-12-09T06:13:14.000Z",
+    "나인투식스": "2026-12-09T06:30:30.000Z",
     "흑백요리사3": "2026-12-09T08:09:32.000Z",
     "청어": "2026-12-09T08:24:07.000Z",
     "옐로우레터스발신인미상": "2026-12-09T08:28:15.000Z",
     "로즈오브워": "2026-12-09T09:38:51.000Z",
-    "국제시장2": "2026-12-09T23:02:54.000Z",
+    "약제사일기": "2026-12-09T20:12:06.000Z",
     "수퍼소닉4": "2026-12-09T22:00:00.000Z",
-    "크로스2": "2026-12-10T00:13:24.000Z",
-    "나의트로이카": "2026-12-10T00:01:23.000Z",
-    "나인투식스": "2026-12-09T06:30:30.000Z",
-    "낫얼론": "2026-12-10T02:53:45.000Z",
+    "국제시장2": "2026-12-09T23:02:54.000Z",
     "두근두근크루즈": "2026-12-09T23:44:18.000Z",
     "국민부자": "2026-12-09T23:54:10.000Z",
-    "돌아온취사병": "2026-12-10T04:04:25.000Z",
-    "전지적차애시점": "2026-12-10T01:45:49.000Z",
-    "아부지는그래살아야하는줄알았다": "2026-12-10T01:43:56.000Z",
-    "쥬만지오픈월드": "2026-12-10T00:55:00.000Z",
-    "고딩형사": "2026-12-10T00:14:54.000Z",
     "소닉더헤지혹": "2026-12-09T23:58:02.000Z",
-    "약제사일기": "2026-12-09T20:12:06.000Z",
-    "묘한미소": "2026-12-09T04:14:43.000Z"
+    "나의트로이카": "2026-12-10T00:01:23.000Z",
+    "크로스2": "2026-12-10T00:13:24.000Z",
+    "고딩형사": "2026-12-10T00:14:54.000Z",
+    "쥬만지오픈월드": "2026-12-10T00:55:00.000Z",
+    "아부지는그래살아야하는줄알았다": "2026-12-10T01:43:56.000Z",
+    "전지적차애시점": "2026-12-10T01:45:49.000Z",
+    "낫얼론": "2026-12-10T02:53:45.000Z",
+    "돌아온취사병": "2026-12-10T04:04:25.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
     "수리남": "2026-12-08T10:49:52.214Z",
-    "은퇴요원관리팀": "2026-12-10T06:03:19.542Z",
-    "금지된여자": "2026-12-10T06:03:19.542Z",
-    "너의그라운드": "2026-12-10T06:03:19.542Z",
+    "은퇴요원관리팀": "2026-12-10T06:45:15.061Z",
+    "금지된여자": "2026-12-10T06:45:15.061Z",
+    "너의그라운드": "2026-12-10T06:45:15.061Z",
     "신병더무비": "2026-12-09T11:07:08.699Z",
     "현혹": "2026-12-08T10:49:52.214Z",
     "꽃은미끼야": "2026-12-09T11:07:08.699Z",
@@ -1570,52 +1582,52 @@
     "트랜스포머4": "2026-12-09T11:07:08.699Z",
     "비상": "2026-12-08T10:49:52.214Z",
     "격동의시대": "2026-12-09T11:07:08.699Z",
-    "스파이더맨비욘드더유니버스": "2026-12-10T06:03:19.542Z",
+    "스파이더맨비욘드더유니버스": "2026-12-10T06:45:15.061Z",
     "니돈내산": "2026-12-09T11:07:08.699Z",
-    "하얀스캔들": "2026-12-10T06:03:19.542Z",
-    "2026kbs연기대상": "2026-12-10T06:03:19.542Z",
+    "하얀스캔들": "2026-12-10T06:45:15.061Z",
+    "2026kbs연기대상": "2026-12-10T06:45:15.061Z",
     "무현두도시이야기": "2026-12-09T11:07:08.699Z",
     "흑백요리사": "2026-12-09T11:07:08.699Z",
     "약사의혼잣말망비의비보": "2026-12-09T11:07:08.699Z",
     "언더커버지훈쌤": "2026-12-08T10:49:52.214Z",
-    "스파이더맨비욘드더스파이더버스": "2026-12-10T06:03:19.542Z",
-    "해리포터": "2026-12-10T06:03:19.542Z",
-    "허깨비": "2026-12-10T06:03:19.542Z",
-    "송강호동생": "2026-12-10T06:03:19.542Z",
-    "파괴지황": "2026-12-10T06:03:19.542Z",
-    "송강호와의첫연기호흡": "2026-12-10T06:03:19.542Z",
-    "고질라x콩슈퍼노바": "2026-12-10T06:03:19.542Z",
-    "각성": "2026-12-10T06:03:19.542Z",
+    "스파이더맨비욘드더스파이더버스": "2026-12-10T06:45:15.061Z",
+    "해리포터": "2026-12-10T06:45:15.061Z",
+    "허깨비": "2026-12-10T06:45:15.061Z",
+    "송강호동생": "2026-12-10T06:45:15.061Z",
+    "파괴지황": "2026-12-10T06:45:15.061Z",
+    "송강호와의첫연기호흡": "2026-12-10T06:45:15.061Z",
+    "고질라x콩슈퍼노바": "2026-12-10T06:45:15.061Z",
+    "각성": "2026-12-10T06:45:15.061Z",
     "천천히강렬하게": "2026-12-09T11:07:08.699Z",
-    "스마일클리닉": "2026-12-10T06:03:19.542Z",
-    "와일드카드": "2026-12-10T06:03:19.542Z",
-    "구미호뎐1938": "2026-12-10T06:03:19.542Z",
-    "고질라x콩수퍼노바": "2026-12-10T06:03:19.542Z",
-    "파더랜드": "2026-12-10T06:03:19.542Z",
-    "페인터": "2026-12-10T06:03:19.542Z",
-    "winter": "2026-12-10T06:03:19.542Z",
-    "밤을기다리는사람들": "2026-12-10T06:03:19.542Z",
-    "포켓몬스터와일드카드": "2026-12-10T06:03:19.542Z",
-    "한강": "2026-12-10T06:03:19.542Z",
-    "흑백요리사3": "2026-12-10T06:03:19.542Z",
-    "청어": "2026-12-10T06:03:19.542Z",
-    "옐로우레터스발신인미상": "2026-12-10T06:03:19.542Z",
-    "로즈오브워": "2026-12-10T06:03:19.542Z",
-    "국제시장2": "2026-12-10T06:03:19.542Z",
-    "수퍼소닉4": "2026-12-10T06:03:19.542Z",
-    "크로스2": "2026-12-10T06:03:19.542Z",
-    "나의트로이카": "2026-12-10T06:03:19.542Z",
-    "나인투식스": "2026-12-10T06:03:19.542Z",
-    "낫얼론": "2026-12-10T06:03:19.542Z",
-    "두근두근크루즈": "2026-12-10T06:03:19.542Z",
-    "국민부자": "2026-12-10T06:03:19.542Z",
-    "돌아온취사병": "2026-12-10T06:03:19.542Z",
-    "전지적차애시점": "2026-12-10T06:03:19.542Z",
-    "아부지는그래살아야하는줄알았다": "2026-12-10T06:03:19.542Z",
-    "쥬만지오픈월드": "2026-12-10T06:03:19.542Z",
-    "고딩형사": "2026-12-10T06:03:19.542Z",
-    "소닉더헤지혹": "2026-12-10T06:03:19.542Z",
-    "약제사일기": "2026-12-10T06:03:19.542Z",
-    "묘한미소": "2026-12-10T06:03:19.542Z"
+    "스마일클리닉": "2026-12-10T06:45:15.061Z",
+    "와일드카드": "2026-12-10T06:45:15.061Z",
+    "구미호뎐1938": "2026-12-10T06:45:15.061Z",
+    "고질라x콩수퍼노바": "2026-12-10T06:45:15.061Z",
+    "파더랜드": "2026-12-10T06:45:15.061Z",
+    "페인터": "2026-12-10T06:45:15.061Z",
+    "winter": "2026-12-10T06:45:15.061Z",
+    "밤을기다리는사람들": "2026-12-10T06:45:15.061Z",
+    "포켓몬스터와일드카드": "2026-12-10T06:45:15.061Z",
+    "묘한미소": "2026-12-10T06:45:15.061Z",
+    "한강": "2026-12-10T06:45:15.061Z",
+    "나인투식스": "2026-12-10T06:45:15.061Z",
+    "흑백요리사3": "2026-12-10T06:45:15.061Z",
+    "청어": "2026-12-10T06:45:15.061Z",
+    "옐로우레터스발신인미상": "2026-12-10T06:45:15.061Z",
+    "로즈오브워": "2026-12-10T06:45:15.061Z",
+    "약제사일기": "2026-12-10T06:45:15.061Z",
+    "수퍼소닉4": "2026-12-10T06:45:15.061Z",
+    "국제시장2": "2026-12-10T06:45:15.061Z",
+    "두근두근크루즈": "2026-12-10T06:45:15.061Z",
+    "국민부자": "2026-12-10T06:45:15.061Z",
+    "소닉더헤지혹": "2026-12-10T06:45:15.061Z",
+    "나의트로이카": "2026-12-10T06:45:15.061Z",
+    "크로스2": "2026-12-10T06:45:15.061Z",
+    "고딩형사": "2026-12-10T06:45:15.061Z",
+    "쥬만지오픈월드": "2026-12-10T06:45:15.061Z",
+    "아부지는그래살아야하는줄알았다": "2026-12-10T06:45:15.061Z",
+    "전지적차애시점": "2026-12-10T06:45:15.061Z",
+    "낫얼론": "2026-12-10T06:45:15.061Z",
+    "돌아온취사병": "2026-12-10T06:45:15.061Z"
   }
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T06:03:19.542Z",
+  "updatedAt": "2026-12-10T06:45:15.061Z",
   "works": [
     {
       "key": "국제시장2",
@@ -9,7 +9,7 @@
         "trailer",
         "release"
       ],
-      "sourceCount": 5,
+      "sourceCount": 14,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-09T23:02:54.000Z",
@@ -72,7 +72,7 @@
           "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
         }
       ],
-      "score": 7
+      "score": 16
     },
     {
       "key": "너의그라운드",
@@ -154,7 +154,7 @@
         },
         {
           "title": "‘수퍼 소닉4’, 2027년 3월 개봉 확정..메탈 포스터·2차 예고편 공개 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9VWTdGN1k3MC1RWi1SSEdpQXBFWGZfS19DaS1pT1ZuUEZMR3QwZDcxWFpxODJtV0FYeW9NelJmQzQzdw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE00YTN4eXR3SzAwd000LVIzb3hCcHpxdnZhMXNPXy0zZVFOcEVDNXk4OElIeDJoa21sX3U1QkJDcFZETTVZbENEcg?oc=5",
           "publishedAt": "2026-12-10T04:41:00.000Z",
           "source": "브레이크뉴스"
         },
@@ -226,6 +226,57 @@
       "score": 5
     },
     {
+      "key": "은퇴요원관리팀",
+      "title": "은퇴요원+관리팀",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T13:49:39.000Z",
+      "latestAt": "2026-12-10T06:07:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘은퇴요원+관리팀’ 김도훈 앞에 특A급 은퇴요원 차승원 등장..관리팀 티저 공개 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FUmNYblB0T2xrbGFtb2J6MlNSdUctanlXcHBXSDhUZTlFNWJ2VTUxUG02YWh4QzdxZDNkYXo3RXVVckxEeWkw?oc=5",
+          "publishedAt": "2026-12-10T06:07:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "차승원·김도훈, tvN '은퇴요원+관리팀' 티저 공개…내년 1월 4일 첫 방송 - 스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qSGp3cUVTNTdwenVlZUtZYVp2RkFJa1BQQmlaOV9selk2Z3NDZEtGcnZXbl9TY3ZRNFF3bHhZR3hpRTNYWVhGd1N0dm01alBKMnF3QkdRcExOajkyRXVMd1J1eXZLUFFjbHZHRXExcDdHZw?oc=5",
+          "publishedAt": "2026-12-10T01:33:15.000Z",
+          "source": "스페셜타임스"
+        },
+        {
+          "title": "차승원·김도훈, 국정원 전현직 요원의 공조…'은퇴요원+관리팀' 티저 공개 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pa05pb2NGZGlFT2p0OXpvMFJhS2lWT2dpRHB1TFlqSmh1RThYYWlSTDFWRkNTVUwtUlR3Z01QZFlrWlZwdUVCYWJ0aTJiUlhpS25mb05FQS1Dc0ZO?oc=5",
+          "publishedAt": "2026-12-10T00:30:00.000Z",
+          "source": "뉴스핌"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "HAIxk8rcKEw",
+          "title": "[티저] 2027 첫 드라마? 난 여기서 은퇴요원 관리팀이라는 선택을 해버려 #은퇴요원관리팀",
+          "publishedAt": "2026-12-10T02:30:22.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=HAIxk8rcKEw"
+        },
+        {
+          "videoId": "cb2LV-IbhH4",
+          "title": "[관리팀 티저] 좌천 당한 김도훈, 아저씨 아니 대선배 차승원의 손을 잡다!🫱🏻‍🫲🏼 난이도 최상 팀플 스타트🚨 #은퇴요원+관리팀 EP.0",
+          "publishedAt": "2026-12-09T23:00:13.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=cb2LV-IbhH4"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 5
+    },
+    {
       "key": "크로스2",
       "title": "크로스 2",
       "events": [
@@ -277,51 +328,6 @@
       "score": 5
     },
     {
-      "key": "은퇴요원관리팀",
-      "title": "은퇴요원+관리팀",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-06T13:49:39.000Z",
-      "latestAt": "2026-12-10T01:33:15.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "차승원·김도훈, tvN '은퇴요원+관리팀' 티저 공개…내년 1월 4일 첫 방송 - 스페셜타임스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qSGp3cUVTNTdwenVlZUtZYVp2RkFJa1BQQmlaOV9selk2Z3NDZEtGcnZXbl9TY3ZRNFF3bHhZR3hpRTNYWVhGd1N0dm01alBKMnF3QkdRcExOajkyRXVMd1J1eXZLUFFjbHZHRXExcDdHZw?oc=5",
-          "publishedAt": "2026-12-10T01:33:15.000Z",
-          "source": "스페셜타임스"
-        },
-        {
-          "title": "차승원·김도훈, 국정원 전현직 요원의 공조…'은퇴요원+관리팀' 티저 공개 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pa05pb2NGZGlFT2p0OXpvMFJhS2lWT2dpRHB1TFlqSmh1RThYYWlSTDFWRkNTVUwtUlR3Z01QZFlrWlZwdUVCYWJ0aTJiUlhpS25mb05FQS1Dc0ZO?oc=5",
-          "publishedAt": "2026-12-10T00:30:00.000Z",
-          "source": "뉴스핌"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "HAIxk8rcKEw",
-          "title": "[티저] 2027 첫 드라마? 난 여기서 은퇴요원 관리팀이라는 선택을 해버려 #은퇴요원관리팀",
-          "publishedAt": "2026-12-10T02:30:22.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=HAIxk8rcKEw"
-        },
-        {
-          "videoId": "cb2LV-IbhH4",
-          "title": "[관리팀 티저] 좌천 당한 김도훈, 아저씨 아니 대선배 차승원의 손을 잡다!🫱🏻‍🫲🏼 난이도 최상 팀플 스타트🚨 #은퇴요원+관리팀 EP.0",
-          "publishedAt": "2026-12-09T23:00:13.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=cb2LV-IbhH4"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 4
-    },
-    {
       "key": "국민부자",
       "title": "국민부자",
       "events": [
@@ -337,7 +343,7 @@
       "articles": [
         {
           "title": "'국제시장2' 이성민 X 강하늘, 새로운 ‘국민부자’(父子) 탄생! 2027년 1월 개봉 확정! 티저 예고편 공개! - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0aEp2QXM2WHVZWlo2UjdmSjhJQWh5QUM2Z1MzbUJMUk9iTmx1VVR4WE1La3g2ek81TXh2a1FJOWtnOU5TeWVzY054QXlFWWtYcm1haWpJX3ptWlpPakNJVjJR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yZzZUX1ZwZHpnS3kyVkdfNHd2U3VzeEd2YVN6NkZMNVdWeDRlMnpQMDRRQUxnZXR0RFpPV2hKUWVzTmJqVjAzNndFSERYTHZpUlpvdXhhRHo5dEFMMW5ZTG5BVQ?oc=5",
           "publishedAt": "2026-12-10T03:03:07.000Z",
           "source": "RNX뉴스"
         },
@@ -378,6 +384,36 @@
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoSGZBS0JwblJrNnBpRUI0QXVxQTNQczRjVGRWZ3ZGbXQyazBDZVBRVkhuTVBqSXIwaDc4RnRwVF9XR2hwMFFhbXEyMlV0TEQtUkpwN1ZsbEpaR0FJSHh4OXZn?oc=5",
           "publishedAt": "2026-12-10T02:53:45.000Z",
           "source": "RNX뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "돌아온취사병",
+      "title": "돌아온 취사병",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-10T04:04:25.000Z",
+      "latestAt": "2026-12-10T06:11:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'레바논 파병 취사병 출신' 윤남노, '돌아온 취사병' 출연 확정 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFQU5sMFEzak4ya0NVZWl4Z2U5bmZRTWtvSGc1Yi1iWVJJNThpSVJ0bFlXZGlRRE5OSGIzNmUwZHUzekxVeWM2Wm5UeWNpeVE?oc=5",
+          "publishedAt": "2026-12-10T06:11:00.000Z",
+          "source": "조이뉴스24"
+        },
+        {
+          "title": "'돌아온 취사병' 윤남노 출연 확정, 내년 3월 첫 방송 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hejV0eTh5RFFvTV9QY3V2ei1pNjVlbVBlVXhkRHU3VHZSSDl1amwwU2pNeGZEUWtQMjN5MmZwUzdHei1Wd2pEeEhzbWdtdVFTQmNtam9uWDM0TldpUHNPRHlxNkI?oc=5",
+          "publishedAt": "2026-12-10T04:04:25.000Z",
+          "source": "bnt뉴스"
         }
       ],
       "officialVideos": [],
@@ -456,30 +492,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsajhtenJ2TVkzUjlZa2xzZVhxS3ZLMW1BUGM0R2FzWERpWDZ3dWk4RGpTZTJfdHhPM1pwN3YyT2pMMjdSVTE1Wk5hMXl3U280SEFhbzd3RmI4TS1MQy1iaS16LWxuVFFuNy1MUEl3?oc=5",
           "publishedAt": "2026-12-10T00:14:54.000Z",
           "source": "https://www.frame-less.co.kr/"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "돌아온취사병",
-      "title": "돌아온 취사병",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-10T04:04:25.000Z",
-      "latestAt": "2026-12-10T04:04:25.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "'돌아온 취사병' 윤남노 출연 확정, 내년 3월 첫 방송 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hejV0eTh5RFFvTV9QY3V2ei1pNjVlbVBlVXhkRHU3VHZSSDl1amwwU2pNeGZEUWtQMjN5MmZwUzdHei1Wd2pEeEhzbWdtdVFTQmNtam9uWDM0TldpUHNPRHlxNkI?oc=5",
-          "publishedAt": "2026-12-10T04:04:25.000Z",
-          "source": "bnt뉴스"
         }
       ],
       "officialVideos": [],

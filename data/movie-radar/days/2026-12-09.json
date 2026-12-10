@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-10T06:03:19.542Z",
+  "updatedAt": "2026-12-10T06:45:15.061Z",
   "works": [
     {
       "key": "허깨비",
@@ -8,7 +8,7 @@
       "events": [
         "casting"
       ],
-      "sourceCount": 5,
+      "sourceCount": 7,
       "official": true,
       "kind": "film",
       "firstSeenAt": "2026-12-08T23:17:58.000Z",
@@ -44,6 +44,104 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxSmJSR1FEQmdBOUIwRWNmUTFlMjE3SllPWTV2UEJJR1VkaHMteVhiSkNpLW1RZG9IOE04OTF4U0ZibTE3Znk4TjdZVkRHcWdsSUlR?oc=5",
           "publishedAt": "2026-12-09T00:35:24.000Z",
           "source": "entersia.net"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 9
+    },
+    {
+      "key": "파괴지황",
+      "title": "파괴지황",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 6,
+      "official": true,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-08T23:31:53.000Z",
+      "latestAt": "2026-12-09T00:13:50.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "이도현, 신변 보호 전담팀 형사 된다…MBC 새 드라마 \\'파괴지황\\' 출연 확정 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2amQxZWl1cGt0d3ZSZFZnZUVHR09BS2dTcjNpZXVPMDZHZ2M4Tm9ESkVxVVlSNWE4dDNFdk1qV1ZKbmh0dzh4MFpsSlkzcDR2UENHRUxsTFVBTDV5TVk4WjY5WU45WllNbmVJ?oc=5",
+          "publishedAt": "2026-12-09T00:13:50.000Z",
+          "source": "티브이데일리"
+        },
+        {
+          "title": "이도현·전소니, MBC ‘파괴지황’ 캐스팅 확정 - 뉴스인사이드",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XcW44alhDeDE4SGp0eEJXQmZlMDdEeGplczZwRjFBZlBxMm9lNFVXSXNvdkhweDZyZ2lsRi1uc3ZxcDhlRFJYWVlCakNfb1o1cFhpS082T1U5eWJrOWoxRzdaY3EzQVRid1N5T0xB?oc=5",
+          "publishedAt": "2026-12-08T23:58:55.000Z",
+          "source": "뉴스인사이드"
+        },
+        {
+          "title": "이도현·전소니, MBC 새 범죄극 ‘파괴지황’ 캐스팅 확정…조폭 출신 형사X원칙주의 경위 공조 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9idERHRTVIU2V2M0pyM3V3bFM4dXB4YjhleUtOV0dhOUE0SGpMUFpvRXQwbnhNTlpvai1TNmd1N21ZVERJRWRRT0pLTkJzaUVoYkFhS3E4NTh3eGtNZnpxN3owT2xscWNwcldyRTR3?oc=5",
+          "publishedAt": "2026-12-08T23:50:00.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        },
+        {
+          "title": "이도현, 전소니 만났다…MBC \\'파괴지황\\' 출연 확정 [공식] - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zSWRpTlFMYUtfdnRzZEdTOW1QSWRzc2Izb2hTTUlfMkltZlBJc190cTJOMzc5ZnlBY1BNMURnUDhPS0N0eEJkY2tyeExDbVRLcGw2aGJiWFc4TUV3VXEzS3ZSTmxaM2g1QVJr?oc=5",
+          "publishedAt": "2026-12-08T23:45:26.000Z",
+          "source": "티브이데일리"
+        },
+        {
+          "title": "[공식] 이도현, 전소니와 호흡…‘파괴지황’ 출연 확정 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRR01ZMU82d2lqTmtRUWVOdDR6UlVVdWhvNVhQLWs0Q1BLRDItTGNRdEZKbmh5M2l5ZEJNUjFhUnc1WFNXMndHZUUtZDN4ZERkWnpHRkhJWkNCd0loWWfSAWNBVV95cUxPb2NTcjdhaTlNaHNRQmljWFVJM0Q0WFFLMU45elAwUWRFSWxuZF9zTHpleXE0RXNLenRya0V5Z3BJTlFTc2h2cmNWQ3d2U1llLTg3S2toSEF3blVQdnNENHZvSXM?oc=5",
+          "publishedAt": "2026-12-08T23:45:00.000Z",
+          "source": "스포츠경향"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 8
+    },
+    {
+      "key": "각성",
+      "title": "각성",
+      "events": [
+        "casting",
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 7,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T00:04:45.000Z",
+      "latestAt": "2026-12-09T06:23:15.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "오예주, SBS 새 금토극 '각성' 출연 확정…서울대 의대 지망생 역 - 스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zZlBGZ2cxbmFGNzJJeWg4Z2tNbDkzZ1dpMlg1Y0FPenpRc2VEdU5EYkVoQlhzM1U0UWJoYlJaMm1HMTdvTkZyaFp0QnNUSnlyQXozWU9pZElTV0tMOXVEWWpQRWYwb3RIMElFSnVKYlgydw?oc=5",
+          "publishedAt": "2026-12-09T06:23:15.000Z",
+          "source": "스페셜타임스"
+        },
+        {
+          "title": "오예주, ‘각성’ 출연 확정…이준혁·윤세아와 호흡 - 스포츠월드",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91aVVNSFNJUjVBMTU1dDJ1aHFmRWJmT25DRmcyekpjMFFqc0hmRkRTVkJoVG9kOXRXVDVsVHFlZkxBNW9hSkFHSTNsVXhnbmpvMmRIM1JsQnd2WEtmSEx0bnBR?oc=5",
+          "publishedAt": "2026-12-09T06:06:27.000Z",
+          "source": "스포츠월드"
+        },
+        {
+          "title": "오예주, SBS 새 금토드라마 ‘각성’ 출연 확정…2027년 활동 본격화 - 뉴스플릭스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WLURsN2ptTkdRbmMxcW1iRUJ5Vk81UnF3SXRZU2R0ai11SUtrYW9adVBUU1g3VFU4V3JTSFB3ck4zTGlza0wtTEZNZkluSmZnYVlJM3gxUmlBUFpPODQ3UmxZejJuYXlKTzZCRA?oc=5",
+          "publishedAt": "2026-12-09T05:44:55.000Z",
+          "source": "뉴스플릭스"
+        },
+        {
+          "title": "오예주, '서울대 의대 지망생' 된다…이준혁·윤세아 주연 SBS '각성' 캐스팅 확정 - OSEN",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ha2w1MnZXZFFZb0ZsdGxscVpNc0dfRlIwYl9fT0lPekgxLWtyejFCdzRiQWs4R3pmZFpCNjlZWDJRbU5KbkN2ZnhZdHVicEhCelhtUw?oc=5",
+          "publishedAt": "2026-12-09T02:05:00.000Z",
+          "source": "OSEN"
+        },
+        {
+          "title": "이준혁, 묵주 들고 입시지옥으로…SBS ‘각성’ 첫 포스터 공개 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCaFhpekxaOGktbGNZZDJJa2lhMldfbnRxMEhoVU9KZDhwS0t5SERYSmVmcjdRUTU5SlI1QVFEZ1J0OXlNNnphTDhqZWRFdGdlUzBhZmw1eGtsYmRBVGd4MUxlcUcwaVotdzU3ME93?oc=5",
+          "publishedAt": "2026-12-09T00:33:53.000Z",
+          "source": "https://www.frame-less.co.kr/"
         }
       ],
       "officialVideos": [],
@@ -98,103 +196,6 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 6
-    },
-    {
-      "key": "파괴지황",
-      "title": "파괴지황",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 4,
-      "official": true,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-08T23:31:53.000Z",
-      "latestAt": "2026-12-09T00:13:50.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "이도현, 신변 보호 전담팀 형사 된다…MBC 새 드라마 \\'파괴지황\\' 출연 확정 - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2amQxZWl1cGt0d3ZSZFZnZUVHR09BS2dTcjNpZXVPMDZHZ2M4Tm9ESkVxVVlSNWE4dDNFdk1qV1ZKbmh0dzh4MFpsSlkzcDR2UENHRUxsTFVBTDV5TVk4WjY5WU45WllNbmVJ?oc=5",
-          "publishedAt": "2026-12-09T00:13:50.000Z",
-          "source": "티브이데일리"
-        },
-        {
-          "title": "이도현·전소니, MBC ‘파괴지황’ 캐스팅 확정 - 뉴스인사이드",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XcW44alhDeDE4SGp0eEJXQmZlMDdEeGplczZwRjFBZlBxMm9lNFVXSXNvdkhweDZyZ2lsRi1uc3ZxcDhlRFJYWVlCakNfb1o1cFhpS082T1U5eWJrOWoxRzdaY3EzQVRid1N5T0xB?oc=5",
-          "publishedAt": "2026-12-08T23:58:55.000Z",
-          "source": "뉴스인사이드"
-        },
-        {
-          "title": "이도현·전소니, MBC 새 범죄극 ‘파괴지황’ 캐스팅 확정…조폭 출신 형사X원칙주의 경위 공조 - https://www.frame-less.co.kr/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9idERHRTVIU2V2M0pyM3V3bFM4dXB4YjhleUtOV0dhOUE0SGpMUFpvRXQwbnhNTlpvai1TNmd1N21ZVERJRWRRT0pLTkJzaUVoYkFhS3E4NTh3eGtNZnpxN3owT2xscWNwcldyRTR3?oc=5",
-          "publishedAt": "2026-12-08T23:50:00.000Z",
-          "source": "https://www.frame-less.co.kr/"
-        },
-        {
-          "title": "이도현, 전소니 만났다…MBC \\'파괴지황\\' 출연 확정 [공식] - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zSWRpTlFMYUtfdnRzZEdTOW1QSWRzc2Izb2hTTUlfMkltZlBJc190cTJOMzc5ZnlBY1BNMURnUDhPS0N0eEJkY2tyeExDbVRLcGw2aGJiWFc4TUV3VXEzS3ZSTmxaM2g1QVJr?oc=5",
-          "publishedAt": "2026-12-08T23:45:26.000Z",
-          "source": "티브이데일리"
-        },
-        {
-          "title": "[공식] 이도현, 전소니와 호흡…‘파괴지황’ 출연 확정 - 스포츠경향",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRR01ZMU82d2lqTmtRUWVOdDR6UlVVdWhvNVhQLWs0Q1BLRDItTGNRdEZKbmh5M2l5ZEJNUjFhUnc1WFNXMndHZUUtZDN4ZERkWnpHRkhJWkNCd0loWWfSAWNBVV95cUxPb2NTcjdhaTlNaHNRQmljWFVJM0Q0WFFLMU45elAwUWRFSWxuZF9zTHpleXE0RXNLenRya0V5Z3BJTlFTc2h2cmNWQ3d2U1llLTg3S2toSEF3blVQdnNENHZvSXM?oc=5",
-          "publishedAt": "2026-12-08T23:45:00.000Z",
-          "source": "스포츠경향"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 6
-    },
-    {
-      "key": "각성",
-      "title": "각성",
-      "events": [
-        "casting",
-        "poster"
-      ],
-      "sourceCount": 5,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-09T00:04:45.000Z",
-      "latestAt": "2026-12-09T06:23:15.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "오예주, SBS 새 금토극 '각성' 출연 확정…서울대 의대 지망생 역 - 스페셜타임스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zZlBGZ2cxbmFGNzJJeWg4Z2tNbDkzZ1dpMlg1Y0FPenpRc2VEdU5EYkVoQlhzM1U0UWJoYlJaMm1HMTdvTkZyaFp0QnNUSnlyQXozWU9pZElTV0tMOXVEWWpQRWYwb3RIMElFSnVKYlgydw?oc=5",
-          "publishedAt": "2026-12-09T06:23:15.000Z",
-          "source": "스페셜타임스"
-        },
-        {
-          "title": "오예주, ‘각성’ 출연 확정…이준혁·윤세아와 호흡 - 스포츠월드",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91aVVNSFNJUjVBMTU1dDJ1aHFmRWJmT25DRmcyekpjMFFqc0hmRkRTVkJoVG9kOXRXVDVsVHFlZkxBNW9hSkFHSTNsVXhnbmpvMmRIM1JsQnd2WEtmSEx0bnBR?oc=5",
-          "publishedAt": "2026-12-09T06:06:27.000Z",
-          "source": "스포츠월드"
-        },
-        {
-          "title": "오예주, SBS 새 금토드라마 ‘각성’ 출연 확정…2027년 활동 본격화 - 뉴스플릭스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WLURsN2ptTkdRbmMxcW1iRUJ5Vk81UnF3SXRZU2R0ai11SUtrYW9adVBUU1g3VFU4V3JTSFB3ck4zTGlza0wtTEZNZkluSmZnYVlJM3gxUmlBUFpPODQ3UmxZejJuYXlKTzZCRA?oc=5",
-          "publishedAt": "2026-12-09T05:44:55.000Z",
-          "source": "뉴스플릭스"
-        },
-        {
-          "title": "오예주, '서울대 의대 지망생' 된다…이준혁·윤세아 주연 SBS '각성' 캐스팅 확정 - OSEN",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ha2w1MnZXZFFZb0ZsdGxscVpNc0dfRlIwYl9fT0lPekgxLWtyejFCdzRiQWs4R3pmZFpCNjlZWDJRbU5KbkN2ZnhZdHVicEhCelhtUw?oc=5",
-          "publishedAt": "2026-12-09T02:05:00.000Z",
-          "source": "OSEN"
-        },
-        {
-          "title": "이준혁, 묵주 들고 입시지옥으로…SBS ‘각성’ 첫 포스터 공개 - https://www.frame-less.co.kr/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCaFhpekxaOGktbGNZZDJJa2lhMldfbnRxMEhoVU9KZDhwS0t5SERYSmVmcjdRUTU5SlI1QVFEZ1J0OXlNNnphTDhqZWRFdGdlUzBhZmw1eGtsYmRBVGd4MUxlcUcwaVotdzU3ME93?oc=5",
-          "publishedAt": "2026-12-09T00:33:53.000Z",
-          "source": "https://www.frame-less.co.kr/"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 5
     },
     {
       "key": "나인투식스",
@@ -609,13 +610,13 @@
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-07T22:38:31.000Z",
-      "latestAt": "2026-12-08T22:08:34.000Z",
+      "latestAt": "2026-12-09T09:09:03.000Z",
       "fresh": false,
       "articles": [
         {
           "title": "'스파이더맨: 비욘드 더 유니버스' 2027년 6월 개봉 확정! 티저 포스터&예고편 전격 공개! 화려한 컴백을 확인하라!:내외신문 - 내외신문",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zLWo4OGdSWTZRNXVOclBYYllEbmFEV1VRYTNLaXBTWG9zNkNFMkVrUHJlWUhQd3c1cVQ0TzBoSnNXQ1QwdXZsS1RSSVZhZDVrSkRMclpWTnFNbW9BTEV4bjgxOUPSAWRBVV95cUxNcy1qODhnUlk2UTV1TnJQWGJZRG5hRFdVUWEzS2lwU1hvczZDRTJFa1ByZVlIUHd3NXFUNE8waEpzV0NUMHV2bEtUUklWYWQ1a0pETHJaVk5xTW1vQUxFeG44MTlD?oc=5",
-          "publishedAt": "2026-12-08T22:08:34.000Z",
+          "publishedAt": "2026-12-09T09:09:03.000Z",
           "source": "내외신문"
         }
       ],
@@ -681,13 +682,13 @@
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-09T08:24:07.000Z",
-      "latestAt": "2026-12-09T08:24:07.000Z",
+      "latestAt": "2026-12-09T08:43:42.000Z",
       "fresh": true,
       "articles": [
         {
           "title": "네티즌 8.0·평론가 호평…5개국 개봉 확정→오늘(9) 개봉한 韓 영화 (‘청어’) - MHN스포츠",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nRGlTaTQ4RXVTNkl3NE9CR1ZCUjBZUGhZcUtuY0RVcmNLYjZTcllLMzF6RmFpTENLVVVuSjdrbHhJMy1fUWdGQkFGbm1wdDhQUnZaSThqMU9LSXhBaGxuZ21mRQ?oc=5",
-          "publishedAt": "2026-12-09T08:24:07.000Z",
+          "publishedAt": "2026-12-09T08:43:42.000Z",
           "source": "MHN스포츠"
         }
       ],
