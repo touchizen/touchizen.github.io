@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T06:45:15.061Z",
+  "updatedAt": "2026-12-10T09:07:33.017Z",
   "works": [
     {
       "key": "국제시장2",
@@ -36,7 +36,7 @@
         },
         {
           "title": "이성민·강하늘 ‘국제시장2’, 내년 1월 개봉 확정..티저 예고편 공개 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01RUFGOFVESmQzWmtzVmFXdXlDa0ZJR25RWGxsR3lqSk9hZWYxeXJ1NHhucW9Tb0VsbUZhMXNpNWFEQ1hLb1M1TQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBNbUt5RTF1b05TNFJhTEVnVC1oQmRjZ3RIR256eV9vY1loVFNhMWNaZkU1ZG5COHNJeFlFM2IyV1NHc1M5Z0dv?oc=5",
           "publishedAt": "2026-12-10T01:29:00.000Z",
           "source": "브레이크뉴스"
         },
@@ -75,6 +75,48 @@
       "score": 16
     },
     {
+      "key": "나의트로이카",
+      "title": "나의 트로이카",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 4,
+      "official": true,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-10T00:01:23.000Z",
+      "latestAt": "2026-12-10T06:45:40.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "차주영, '나의 트로이카' 출연 확정…유연석과 호흡 - 비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiNE9ZUmhNLWNlLU8xVXM5bWNUcDZ5RnpvV3VEcUJ6LWozeW1Rc3hISm4wVzU0NWFhc0hxb3lFMHJUbll3SnpfbE90QVRPQk5XRVR5ZW93?oc=5",
+          "publishedAt": "2026-12-10T06:45:40.000Z",
+          "source": "비즈엔터"
+        },
+        {
+          "title": "차주영·유연석, ‘나의 트로이카’ 캐스팅 확정..50년 시차 뛰어넘는 로맨스 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBWZlRVa2x5dGt0dWkwZWtiUlBJS1c3c0U4cFkwS2Y0MVZrUVNNNHhQM1RqSWxKY2l5RFp4aFU5YjkwQQ?oc=5",
+          "publishedAt": "2026-12-10T03:34:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "[공식] 차주영x유연석, 50년 뛰어넘는 파격 로맨스 호흡…ENA '나의 트로이카' 출연 확정 - 엑스포츠뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EZUVETnl2ODl5Vlp0YnB0aDNaaDlrVjNaa3NnYTExQ1pZem5kV2JDbGppUGZ6azE3cW5DOFJzaDNsQXU1a1p1Y1dLbEIzY3BVT0t1bg?oc=5",
+          "publishedAt": "2026-12-10T01:34:03.000Z",
+          "source": "엑스포츠뉴스"
+        },
+        {
+          "title": "차주영·유연석, '나의 트로이카' 출연 확정…50년 뛰어넘는 로맨스 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xN3dkVDVVWllRYlAzWFBCZjc4YUVxUzVRQzlXZUxfbVk3aE90WFl3TE81QlJpaWUxY21QXzI4R2xhNEZQQXFsY0hzME5hOElTLWJhMFAzS1cxa1pHUmNRZlRLeXQzZw?oc=5",
+          "publishedAt": "2026-12-10T00:01:23.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 6
+    },
+    {
       "key": "너의그라운드",
       "title": "너의 그라운드",
       "events": [
@@ -89,7 +131,7 @@
       "articles": [
         {
           "title": "한효주·공명 '너의 그라운드' 2차 티저 공개…25일 첫 방송 - 스페셜타임스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wRFJYbjFhb3pKa25FWkNHb19NS2hrWnI0WlJMRVpEa2pnbFZMR3RraERETWh4UGx0RmZ3ampvVGZZcXZtZFdkZkt0WTFGU1ZQMXJER0Z3aXZmYzFjbkVzSlpwOWU1OVRQc19qblhkNTUyMTQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45SUwyMnBMdWg1SDFKSWR6NGZ5RkNCWlp5RGVNdjUxcEtDV25PVGlYa29RVElvUGw1ZU1uOVM2a3FaS25DcDZOZnUyZ0ZwWmwtX1A4LTFjc1BPcnZ4TEs2STBDWmIwQkVHTGdOeGxyS2gzZw?oc=5",
           "publishedAt": "2026-12-10T01:31:42.000Z",
           "source": "스페셜타임스"
         },
@@ -154,7 +196,7 @@
         },
         {
           "title": "‘수퍼 소닉4’, 2027년 3월 개봉 확정..메탈 포스터·2차 예고편 공개 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE00YTN4eXR3SzAwd000LVIzb3hCcHpxdnZhMXNPXy0zZVFOcEVDNXk4OElIeDJoa21sX3U1QkJDcFZETTVZbENEcg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9VWTdGN1k3MC1RWi1SSEdpQXBFWGZfS19DaS1pT1ZuUEZMR3QwZDcxWFpxODJtV0FYeW9NelJmQzQzdw?oc=5",
           "publishedAt": "2026-12-10T04:41:00.000Z",
           "source": "브레이크뉴스"
         },
@@ -188,42 +230,6 @@
       ],
       "competitorVideos": [],
       "score": 6
-    },
-    {
-      "key": "나의트로이카",
-      "title": "나의 트로이카",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 3,
-      "official": true,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-10T00:01:23.000Z",
-      "latestAt": "2026-12-10T03:34:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "차주영·유연석, ‘나의 트로이카’ 캐스팅 확정..50년 시차 뛰어넘는 로맨스 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBWZlRVa2x5dGt0dWkwZWtiUlBJS1c3c0U4cFkwS2Y0MVZrUVNNNHhQM1RqSWxKY2l5RFp4aFU5YjkwQQ?oc=5",
-          "publishedAt": "2026-12-10T03:34:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "[공식] 차주영x유연석, 50년 뛰어넘는 파격 로맨스 호흡…ENA '나의 트로이카' 출연 확정 - 엑스포츠뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EZUVETnl2ODl5Vlp0YnB0aDNaaDlrVjNaa3NnYTExQ1pZem5kV2JDbGppUGZ6azE3cW5DOFJzaDNsQXU1a1p1Y1dLbEIzY3BVT0t1bg?oc=5",
-          "publishedAt": "2026-12-10T01:34:03.000Z",
-          "source": "엑스포츠뉴스"
-        },
-        {
-          "title": "차주영·유연석, '나의 트로이카' 출연 확정…50년 뛰어넘는 로맨스 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xN3dkVDVVWllRYlAzWFBCZjc4YUVxUzVRQzlXZUxfbVk3aE90WFl3TE81QlJpaWUxY21QXzI4R2xhNEZQQXFsY0hzME5hOElTLWJhMFAzS1cxa1pHUmNRZlRLeXQzZw?oc=5",
-          "publishedAt": "2026-12-10T00:01:23.000Z",
-          "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 5
     },
     {
       "key": "은퇴요원관리팀",
@@ -362,28 +368,26 @@
       "key": "낫얼론",
       "title": "낫 얼론",
       "events": [
-        "poster",
-        "trailer",
         "release"
       ],
       "sourceCount": 2,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-10T02:53:45.000Z",
-      "latestAt": "2026-12-10T05:18:10.000Z",
+      "latestAt": "2026-12-10T06:46:50.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "일루미네이션 '낫 얼론' 5월 5일 개봉 확정 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvX3JQcUFZT2VzaU9pdFFJOVZtY1FpdGRkcXZib1JxLVF4bmlsOS1IVllXOUpFS0RiUDVZM1E2ZEN4LWYxaHdqMHNsdFpqUHNGSWg0eXRZaDlRMDJRYXlxcWRNRjZBNHJ5d1FJ0gFvQVVfeXFMUExCaVNUZi1rNFlINmpfVFJtYmpHcWEtdmN1amVLQ2VKT0RlTFU0X3lSRWdiams3TmdjOUU2VlZPVEZDek56Zzc3Q3g4SmNNMTVJMUYtYnYteVQ0N21nSFpCVXh6Q2F1Z2hOejctTTFN?oc=5",
+          "publishedAt": "2026-12-10T06:46:50.000Z",
+          "source": "한스경제"
+        },
         {
           "title": "티모시 샬라메x셀레나 고메즈 ‘ 낫 얼론’, 내년 5월5일 극장 개봉 확정 - 맥스무비",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yb0xlckd3U2NKNEtlaU5nWmpDRWt4b3hpazhKUFJ5emdDWXVQcDAwdlRkb1hUOEVCVVBSX20wa2w1S2Y3SnNzcU5WUWNlcEtkbHVwUkpBaU96ZWVyR1E4WHdPZDN2MHVBX2t3?oc=5",
           "publishedAt": "2026-12-10T05:18:10.000Z",
           "source": "맥스무비"
-        },
-        {
-          "title": "일루미네이션의 오리지널 신작 '낫 얼론', 2차 포스터 및 2차 예고편 공개! 2027년 5월 5일 극장 개봉 확정! - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoSGZBS0JwblJrNnBpRUI0QXVxQTNQczRjVGRWZ3ZGbXQyazBDZVBRVkhuTVBqSXIwaDc4RnRwVF9XR2hwMFFhbXEyMlV0TEQtUkpwN1ZsbEpaR0FJSHh4OXZn?oc=5",
-          "publishedAt": "2026-12-10T02:53:45.000Z",
-          "source": "RNX뉴스"
         }
       ],
       "officialVideos": [],
@@ -499,6 +503,54 @@
       "score": 1
     },
     {
+      "key": "고질라x콩슈퍼노바",
+      "title": "고질라 X 콩: 슈퍼노바",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-08T23:55:53.000Z",
+      "latestAt": "2026-12-10T08:39:42.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "흥행 신화 재현할까...‘고질라 X 콩: 슈퍼노바’ 2027년 3월 개봉 확정 - 인사이트",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rRm1UazVSMHpFSm9PS3c2eFAyZmIzUUZGSGFrNHBjX3FfV3RXQmR2ZEZMNDJ4Zmw5SnhOQ05pRmdIOGFMZG1JeFlwMmtHdw?oc=5",
+          "publishedAt": "2026-12-10T08:39:42.000Z",
+          "source": "인사이트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "구미호뎐",
+      "title": "구미호뎐",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T05:20:57.000Z",
+      "latestAt": "2026-12-10T05:20:57.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[단독]‘구미호뎐’, 시즌 제작 확정… \"여주인공 바뀐다\" - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaQVpMLWdSaS1kX3R0bEJDTGpQVURZN21MV19LRGdOS0p5MkRHSlNkeUk0N1ZsTFZBaXRkWGdiY2R3cjdQR25UV1lkTzNDRFhUSURLMw?oc=5",
+          "publishedAt": "2026-12-10T05:20:57.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "소닉더헤지혹",
       "title": "소닉 더 헤지혹",
       "events": [
@@ -547,6 +599,30 @@
       "score": 1
     },
     {
+      "key": "앵그리버드3",
+      "title": "앵그리버드 3",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T06:39:45.000Z",
+      "latestAt": "2026-12-10T06:39:45.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘앵그리버드 3’, 새 포스터 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tazd0bnNuNjFsREZWb1ZXYWZIRDh5U2hXdC1xZmFkTE1qeFR1XzhXS0c4UHRuZEgwYm1IQk5rRkhDMEMtZXFiLU4ycmVvYlhlWUgwcWo5MGtGNEtGaGhRcjQ3YzlmaTNaTFAyStIBb0FVX3lxTFB3SFE2RlExaUhGR2hCMTNodVhVZXRJTWZwdXVodnYtMC1CQjZaNENqVnFMT2xXOWMyZ1RlRUhqcXN5dUV4dXNmLW55eks0N09FaFpCRGFwaVdZOFltMGE4eEQ4R3M5VG5IRmtHZDNodw?oc=5",
+          "publishedAt": "2026-12-10T06:39:45.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "약제사일기",
       "title": "약제사 일기",
       "events": [
@@ -572,6 +648,30 @@
       "score": 1
     },
     {
+      "key": "언더커버블랙에이전트",
+      "title": "언더커버: 블랙 에이전트",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T06:37:40.000Z",
+      "latestAt": "2026-12-10T06:37:40.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'언더커버: 블랙 에이전트' 12월 23일 개봉 확정 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BdEdfYjg0WHBLNU5KV1ZNV3U3SkRQSElyd3doam1IazFtT1ZxQk55NDdYbTFxdGRqcDIySFQzYnBzdGxnZUw4TFBweWFMSDB2NWRjY3l2SnVCZzNQSmFnWHdkXzVwbnJaU25aRtIBb0FVX3lxTE80UTdMLV93Y2hJTXBxcnp1V0I1TkdZSEdiTGh5YTliR2ViS215cDFDVkFZRUR2ejFrTlZJQ3M1cXF1aV9EbkFEWmxwaVZSNkdITWZiLXBOczJkb1FlVEZPLU4zd2hOZjAwTDhLOVhfWQ?oc=5",
+          "publishedAt": "2026-12-10T06:37:40.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "전지적차애시점",
       "title": "전지적 차애시점",
       "events": [
@@ -589,6 +689,30 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1POWowOTgydGhXNGhnSHF0MEJqNmk2elVpR3lzZVpuOG5ZTFhtb01kX0pmRDZfTk80d2pZR29yXzY0amFpeEtZcmpGNU9lY2NvWjU0N0huTHJVNzR1SEVVUA?oc=5",
           "publishedAt": "2026-12-10T01:45:49.000Z",
           "source": "메트로신문"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "정가네",
+      "title": "정가네",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T07:33:35.000Z",
+      "latestAt": "2026-12-10T07:33:35.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "영화 ‘정가네’ 티저 117만 돌파…5년 기다림 통할까 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOX1BtTlR2Q2FCenpVTWtJVEVfbUpPazQybG85UTRMNUR0MDBMZFJZNzQ5NUItUkI2OVBBbmpsQzNXMkZmc3hLTjRpS2swS3JlT0JMVVF1dG1LR2ZKSHN3YU92YmZhRUVSRTVaRDhfcWVtUQ?oc=5",
+          "publishedAt": "2026-12-10T07:33:35.000Z",
+          "source": "톱스타뉴스"
         }
       ],
       "officialVideos": [],
