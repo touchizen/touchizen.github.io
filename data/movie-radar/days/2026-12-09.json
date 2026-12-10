@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-10T09:07:33.017Z",
+  "updatedAt": "2026-12-10T14:19:41.893Z",
   "works": [
     {
       "key": "허깨비",
@@ -8,7 +8,7 @@
       "events": [
         "casting"
       ],
-      "sourceCount": 7,
+      "sourceCount": 8,
       "official": true,
       "kind": "film",
       "firstSeenAt": "2026-12-08T23:17:58.000Z",
@@ -40,15 +40,15 @@
           "source": "YTN"
         },
         {
-          "title": "이민호, 영화 '허깨비' 출연 확정…송강호와 형제 호흡 - entersia.net",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxSmJSR1FEQmdBOUIwRWNmUTFlMjE3SllPWTV2UEJJR1VkaHMteVhiSkNpLW1RZG9IOE04OTF4U0ZibTE3Znk4TjdZVkRHcWdsSUlR?oc=5",
-          "publishedAt": "2026-12-09T00:35:24.000Z",
-          "source": "entersia.net"
+          "title": "이민호, 송강호 동생된다…영화 ‘허깨비’ 캐스팅 확정 - YTN star",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZYTdNaEFrM3VYZmo1XzV0WVV6YmNFTTBfSUxJRlczb0xCV1NFS3Jrd1A1UmxBdUM4cGs3REFiUjFYQTRsdW8xRFVjUGlIT2JLaE9Rb2o4Sll3RXhrd0xhc3hrU0hMQThxc0REZ2VUdmg1QThfcjhmWlpnRQ?oc=5",
+          "publishedAt": "2026-12-09T00:54:00.000Z",
+          "source": "YTN star"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 9
+      "score": 10
     },
     {
       "key": "파괴지황",
@@ -658,9 +658,15 @@
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-09T00:30:00.000Z",
-      "latestAt": "2026-12-09T00:30:00.000Z",
+      "latestAt": "2026-12-09T00:32:03.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "7년 만에 돌아오는 포켓몬 극장판…‘와일드카드’ 예고편 공개 | - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qRXl6TjlOVDJ3blh1cERObXJpelJ2WFpiZ3VEb3R0WUR3dUwzaTJDWXdvQlVBRlBfSnF3LW9yc25nYS1SNnBmWTVlTFdRYzZBZHN4ekJES1Y4WW5kNkR2N2ZEVDN5QzFmVFI5Yi1VUQ?oc=5",
+          "publishedAt": "2026-12-09T00:32:03.000Z",
+          "source": "한스경제"
+        },
         {
           "title": "7년 만에 돌아오는 포켓몬 극장판…‘와일드카드’ 예고편 공개 - 한스경제",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5acE9IMmI3aDhxb25pT0oyVy01NXJvTUtGaHFYYXRoLXcxNENQRVRoZ2Ezbm9Odm4ybG41Rm1EUlU3RV9NVWo5X2NEUXZYVGl3R095enJXVzZyajVXM0haOWtCN2lNbzlic2x3?oc=5",

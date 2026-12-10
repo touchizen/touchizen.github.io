@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T09:07:33.017Z",
+  "updatedAt": "2026-12-10T14:19:41.893Z",
   "works": [
     {
       "key": "국제시장2",
@@ -84,9 +84,15 @@
       "official": true,
       "kind": "drama",
       "firstSeenAt": "2026-12-10T00:01:23.000Z",
-      "latestAt": "2026-12-10T06:45:40.000Z",
+      "latestAt": "2026-12-10T08:59:32.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "유연석, \\'나의 트로이카\\' 캐스팅 확정…경호원 민사준 역 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaNGRsQzA2S0Y0a3BQQkJVOHhDUW5PZDBiQm5TWEZCemhKQW13MlU5eDgwdTA5eGpBX1RpRUlvaHFLWml3c2ZVcVpwLURQeE9wQmxhaENkOHlZU3MxblB3emxYNnBtMXNtRGZF?oc=5",
+          "publishedAt": "2026-12-10T08:59:32.000Z",
+          "source": "티브이데일리"
+        },
         {
           "title": "차주영, '나의 트로이카' 출연 확정…유연석과 호흡 - 비즈엔터",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiNE9ZUmhNLWNlLU8xVXM5bWNUcDZ5RnpvV3VEcUJ6LWozeW1Rc3hISm4wVzU0NWFhc0hxb3lFMHJUbll3SnpfbE90QVRPQk5XRVR5ZW93?oc=5",
@@ -104,12 +110,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EZUVETnl2ODl5Vlp0YnB0aDNaaDlrVjNaa3NnYTExQ1pZem5kV2JDbGppUGZ6azE3cW5DOFJzaDNsQXU1a1p1Y1dLbEIzY3BVT0t1bg?oc=5",
           "publishedAt": "2026-12-10T01:34:03.000Z",
           "source": "엑스포츠뉴스"
-        },
-        {
-          "title": "차주영·유연석, '나의 트로이카' 출연 확정…50년 뛰어넘는 로맨스 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xN3dkVDVVWllRYlAzWFBCZjc4YUVxUzVRQzlXZUxfbVk3aE90WFl3TE81QlJpaWUxY21QXzI4R2xhNEZQQXFsY0hzME5hOElTLWJhMFAzS1cxa1pHUmNRZlRLeXQzZw?oc=5",
-          "publishedAt": "2026-12-10T00:01:23.000Z",
-          "source": "싱글리스트"
         }
       ],
       "officialVideos": [],
@@ -334,6 +334,50 @@
       "score": 5
     },
     {
+      "key": "낫얼론",
+      "title": "낫 얼론",
+      "events": [
+        "poster",
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 4,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:35:11.000Z",
+      "latestAt": "2026-12-10T09:13:24.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘낫 얼론’ 2027년 5월 5일 개봉 확정! 애니메이션 원탑 스튜디오 일루미네이션의 신작! - 씨네플레이",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTUkFrZTJ5aHUxSGNxNWFnblJHdkNoTWROUmtsT0JybjNwVklXbDk1S0o3cXBydDhYVmhNbXFCRmNCLUFnVUkyR2VYZUZUeElCZVRsRWNxU1RWU0k?oc=5",
+          "publishedAt": "2026-12-10T09:13:24.000Z",
+          "source": "씨네플레이"
+        },
+        {
+          "title": "일루미네이션 '낫 얼론' 5월 5일 개봉 확정 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvX3JQcUFZT2VzaU9pdFFJOVZtY1FpdGRkcXZib1JxLVF4bmlsOS1IVllXOUpFS0RiUDVZM1E2ZEN4LWYxaHdqMHNsdFpqUHNGSWg0eXRZaDlRMDJRYXlxcWRNRjZBNHJ5d1FJ0gFvQVVfeXFMUExCaVNUZi1rNFlINmpfVFJtYmpHcWEtdmN1amVLQ2VKT0RlTFU0X3lSRWdiams3TmdjOUU2VlZPVEZDek56Zzc3Q3g4SmNNMTVJMUYtYnYteVQ0N21nSFpCVXh6Q2F1Z2hOejctTTFN?oc=5",
+          "publishedAt": "2026-12-10T06:46:50.000Z",
+          "source": "한스경제"
+        },
+        {
+          "title": "일루미네이션의 오리지널 신작 '낫 얼론', 2차 포스터 및 2차 예고편 공개! 2027년 5월 5일 극장 개봉 확정! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhS3MtQk1Ea1Nfald5LXNJS0h0akVNZ3hXVFZDLVpYUUc5dTd2SmJVclJVMkJJaUZmR29JRzNnZUVzbFIyYWNJNENwTGFlUW1YVVNaemtMb2ZyUi0xcUt4amhGUQ?oc=5",
+          "publishedAt": "2026-12-10T02:53:45.000Z",
+          "source": "RNX뉴스"
+        },
+        {
+          "title": "티모시 샬라메x셀레나 고메즈 ‘ 낫 얼론’, 내년 5월5일 극장 개봉 확정 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yb0xlckd3U2NKNEtlaU5nWmpDRWt4b3hpazhKUFJ5emdDWXVQcDAwdlRkb1hUOEVCVVBSX20wa2w1S2Y3SnNzcU5WUWNlcEtkbHVwUkpBaU96ZWVyR1E4WHdPZDN2MHVBX2t3?oc=5",
+          "publishedAt": "2026-12-09T23:35:11.000Z",
+          "source": "맥스무비"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 4
+    },
+    {
       "key": "국민부자",
       "title": "국민부자",
       "events": [
@@ -358,36 +402,6 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fZ3RXM0dTNTVVUFdpSHgyV09abjlFNk1IZ1R5NXdUaDBTRmlCdmRSNkREZTdkZG1sQ0RYdERjZTNuQXg3WnJOemNNNUpFQm1VQ0Jxb0RMQS1hdDBac0NqOS1QODcxdnlWYkR5VjdnTmJmVC1rcmlrSHpULS0?oc=5",
           "publishedAt": "2026-12-09T23:54:10.000Z",
           "source": "비욘드포스트"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 2
-    },
-    {
-      "key": "낫얼론",
-      "title": "낫 얼론",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-10T02:53:45.000Z",
-      "latestAt": "2026-12-10T06:46:50.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "일루미네이션 '낫 얼론' 5월 5일 개봉 확정 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvX3JQcUFZT2VzaU9pdFFJOVZtY1FpdGRkcXZib1JxLVF4bmlsOS1IVllXOUpFS0RiUDVZM1E2ZEN4LWYxaHdqMHNsdFpqUHNGSWg0eXRZaDlRMDJRYXlxcWRNRjZBNHJ5d1FJ0gFvQVVfeXFMUExCaVNUZi1rNFlINmpfVFJtYmpHcWEtdmN1amVLQ2VKT0RlTFU0X3lSRWdiams3TmdjOUU2VlZPVEZDek56Zzc3Q3g4SmNNMTVJMUYtYnYteVQ0N21nSFpCVXh6Q2F1Z2hOejctTTFN?oc=5",
-          "publishedAt": "2026-12-10T06:46:50.000Z",
-          "source": "한스경제"
-        },
-        {
-          "title": "티모시 샬라메x셀레나 고메즈 ‘ 낫 얼론’, 내년 5월5일 극장 개봉 확정 - 맥스무비",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yb0xlckd3U2NKNEtlaU5nWmpDRWt4b3hpazhKUFJ5emdDWXVQcDAwdlRkb1hUOEVCVVBSX20wa2w1S2Y3SnNzcU5WUWNlcEtkbHVwUkpBaU96ZWVyR1E4WHdPZDN2MHVBX2t3?oc=5",
-          "publishedAt": "2026-12-10T05:18:10.000Z",
-          "source": "맥스무비"
         }
       ],
       "officialVideos": [],
@@ -464,13 +478,13 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-09T00:04:45.000Z",
-      "latestAt": "2026-12-10T03:23:35.000Z",
+      "latestAt": "2026-12-10T07:47:30.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "오예주, SBS 새 금토드라마 ‘각성’ 출연 확정…서울대 의대 꿈꾸는 전학생 활약 - MHN스포츠",
+          "title": "오예주, SBS 새 금토드라마 ‘각성’ 출연 확정…의대 꿈꾸는 전학생 활약 - MHN스포츠",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZRjFETi1TQTQ0Tk5MNmdCaDNKTV9sb1VSUzh4bWlVQWgxQUgtcmtDZzdRdThXZFNFUWRUZnY4MTZCcmFmWnhpQ0RfQUtwTlR4UmNOcjVjRC1BRHBJYkEtY3ZMQQ?oc=5",
-          "publishedAt": "2026-12-10T03:23:35.000Z",
+          "publishedAt": "2026-12-10T07:47:30.000Z",
           "source": "MHN스포츠"
         }
       ],
@@ -737,6 +751,30 @@
           "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE12RTE0UU1qSzhFMUpoVkFZVUh0akRpeF8taDlKQ1dKRUNKQjd3OWNKUFo4dDh2bEx2UHo3VWp6NUVBZw?oc=5",
           "publishedAt": "2026-12-10T00:55:00.000Z",
           "source": "브레이크뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "타이난하오영카운트다운",
+      "title": "타이난 하오영 카운트다운",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T04:44:37.000Z",
+      "latestAt": "2026-12-10T04:44:37.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "신원호, '타이난 하오영 카운트다운' 출연 확정 - 데일리포스트",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RTVlYUVZzMEE5MGFTVnlfbkdfQzZ0dERITHZraUtHWEpQYXU1SmVIc0ZiVzdhZnBNWE1qd0RUNlRGVHZTNUxNNHUxWUo5bnNBUEpwdDVYS0ZzSERmUUFRRDVVOTlQQU9LQUZhWDRhd9IBc0FVX3lxTE5PX2VxRHlmRVYyeWl3LWtCbXd3TDFMbmEyOHFPZ000X01hVGlycXd5OHEyaE1TNDVLYzRMQTU1Y3gzczRPS2xHRjVUTHhqaWg5Uko2aFdEZWo2U0VIaUwxdmZHcDU0a1dld2FEVUFxaV8tNnM?oc=5",
+          "publishedAt": "2026-12-10T04:44:37.000Z",
+          "source": "데일리포스트"
         }
       ],
       "officialVideos": [],
