@@ -756,7 +756,7 @@
   "language": "Python"
  },
  "EL4CTEO/fast-anything": {
-  "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+  "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
   "language": "Rust"
  },
  "Ebony-Vinyl/dsh-our-free-model": {
@@ -1111,6 +1111,10 @@
   "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
   "language": "Python"
  },
+ "HKUDS/Game-Anything": {
+  "description": "Game-Anything: Play Games. Learn Anything",
+  "language": "JavaScript"
+ },
  "HKUDS/LightRAG": {
   "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
   "language": "Python"
@@ -1380,7 +1384,7 @@
   "language": "Python"
  },
  "KKKKhazix/khazix-skills": {
-  "description": "数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents",
+  "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
   "language": "Python"
  },
  "KRTirtho/spotube": {
@@ -2528,7 +2532,7 @@
   "language": "C"
  },
  "VUILabsAI/Luna-Translator": {
-  "description": "Self-hosted real-time simultaneous interpreting app (Web & iOS) and solutions for meetings, lectures, livestreams & calls. BYOK OpenAI Realtime or Luna API.",
+  "description": "Open-source real-time speech-to-speech translator & live translate app (Web, iOS, macOS, Android) with live bilingual captions & translated audio. Self-host via Docker (BYOK OpenAI Realtime or Luna API).",
   "language": "TypeScript"
  },
  "ValueCell-ai/ClawX": {
@@ -5352,7 +5356,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
+  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
@@ -6688,7 +6692,7 @@
   "language": "Jupyter Notebook"
  },
  "microsoft/FreeHand": {
-  "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+  "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
   "language": "Python"
  },
  "microsoft/JARVIS": {
@@ -9098,6 +9102,10 @@
  "trycompai/crm": {
   "description": "Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM.",
   "language": "TypeScript"
+ },
+ "trycua/cua": {
+  "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+  "language": "Rust"
  },
  "tt-a1i/archify": {
   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
