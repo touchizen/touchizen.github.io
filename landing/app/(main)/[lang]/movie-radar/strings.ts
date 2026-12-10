@@ -22,7 +22,7 @@ export const strings: Record<Language, Strings> = {
     dayError: '이 날짜를 불러오지 못했어. 접었다 다시 펼치면 다시 시도해.', day: date => { const { m, d, w } = dayParts(date); return `${m}월 ${d}일 (${'일월화수목금토'[w]})`; }, count: n => `${n}편`, groups: { film: '영화', drama: '드라마', other: '기타' },
     kinds: { film: '영화', drama: '드라마' },
     events: { casting: '캐스팅', filming: '크랭크인', production: '제작 확정', still: '스틸', poster: '포스터', trailer: '티저/예고편', release: '공개일' },
-    method: '하루 두 번 · 최근 48시간 뉴스 · 공식 영상 7일 · 경쟁 채널 30일. 제목 기준 자동 분류라 누락·오분류가 있을 수 있어. 영상 피드는 채널의 최근 업로드만 제공해. 처음 뜬 시각은 수집으로 확인한 가장 이른 기사 시각이야.',
+    method: '하루 두 번 · 최근 48시간 뉴스 · 날짜마다 그날 나온 기사·공식 영상만 · 경쟁 채널 30일. 제목 기준 자동 분류라 누락·오분류가 있을 수 있어. 영상 피드는 채널의 최근 업로드만 제공해. 처음 뜬 시각은 수집으로 확인한 가장 이른 기사 시각이야.',
   },
   en: {
     title: 'Upcoming Release Radar', subtitle: 'Upcoming Korean films and dramas to consider for your next video.',
@@ -32,7 +32,7 @@ export const strings: Record<Language, Strings> = {
     dayError: 'Could not load this day. Close and reopen the section to try again.', day: date => { const { m, d, w } = dayParts(date); return `${['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][w]}, ${EN_MONTHS[m - 1]} ${d}`; }, count: n => `${n} works`, groups: { film: 'Film', drama: 'Series', other: 'Other' },
     kinds: { film: 'Film', drama: 'Series' },
     events: { casting: 'Casting', filming: 'Filming', production: 'Production confirmed', still: 'Stills', poster: 'Poster', trailer: 'Teaser/trailer', release: 'Release date' },
-    method: 'Twice daily · 48-hour news · 7-day official videos · 30-day competitor videos. Title-based matching can miss or misclassify works. Video feeds only include recent channel uploads. First seen means the earliest article observed by this collector.',
+    method: 'Twice daily · 48-hour news · each date lists only articles and official videos from that day · 30-day competitor videos. Title-based matching can miss or misclassify works. Video feeds only include recent channel uploads. First seen means the earliest article observed by this collector.',
   },
   ja: {
     title: '期待作レーダー', subtitle: '次の動画で紹介したい、公開予定の韓国映画・ドラマ。',
@@ -42,7 +42,7 @@ export const strings: Record<Language, Strings> = {
     dayError: 'この日の情報を取得できませんでした。閉じてもう一度開くと再試行します。', day: date => { const { m, d, w } = dayParts(date); return `${m}月${d}日(${'日月火水木金土'[w]})`; }, count: n => `${n}件`, groups: { film: '映画', drama: 'ドラマ', other: 'その他' },
     kinds: { film: '映画', drama: 'ドラマ' },
     events: { casting: 'キャスティング', filming: '撮影開始', production: '制作決定', still: 'スチール', poster: 'ポスター', trailer: 'ティザー・予告編', release: '公開日' },
-    method: '1日2回 · ニュース48時間 · 公式動画7日 · 競合動画30日。タイトルによる分類には漏れや誤りがあります。動画フィードは直近の投稿のみ。初出は収集できた最も古い記事の日時です。',
+    method: '1日2回 · ニュース48時間 · 日付ごとにその日の記事・公式動画のみ · 競合動画30日。タイトルによる分類には漏れや誤りがあります。動画フィードは直近の投稿のみ。初出は収集できた最も古い記事の日時です。',
   },
   de: {
     title: 'Film- und Serienradar', subtitle: 'Kommende koreanische Filme und Serien für dein nächstes Video.',
@@ -52,6 +52,6 @@ export const strings: Record<Language, Strings> = {
     dayError: 'Dieser Tag konnte nicht geladen werden. Zum erneuten Versuch den Abschnitt schließen und wieder öffnen.', day: date => { const { m, d, w } = dayParts(date); return `${['So.', 'Mo.', 'Di.', 'Mi.', 'Do.', 'Fr.', 'Sa.'][w]}, ${d}. ${DE_MONTHS[m - 1]}`; }, count: n => `${n} Titel`, groups: { film: 'Film', drama: 'Serie', other: 'Sonstige' },
     kinds: { film: 'Film', drama: 'Serie' },
     events: { casting: 'Besetzung', filming: 'Drehbeginn', production: 'Produktion bestätigt', still: 'Szenenbilder', poster: 'Plakat', trailer: 'Teaser/Trailer', release: 'Veröffentlichung' },
-    method: 'Zweimal täglich · Nachrichten: 48 Stunden · offizielle Videos: 7 Tage · Konkurrenz: 30 Tage. Die Titelzuordnung kann Werke übersehen oder falsch einordnen. Video-Feeds enthalten nur die neuesten Uploads. Erstmals gesehen bezeichnet den frühesten erfassten Artikel.',
+    method: 'Zweimal täglich · Nachrichten: 48 Stunden · pro Datum nur Artikel und offizielle Videos dieses Tages · Konkurrenz: 30 Tage. Die Titelzuordnung kann Werke übersehen oder falsch einordnen. Video-Feeds enthalten nur die neuesten Uploads. Erstmals gesehen bezeichnet den frühesten erfassten Artikel.',
   },
 };

@@ -206,3 +206,13 @@ describe('date groups', () => {
     expect(renderToStaticMarkup(createElement(RadarContent, { ...props({}), index: { updatedAt: now, dates: [] } }))).toContain(strings.ko.empty);
   });
 });
+
+it.each([
+  ['ko', '날짜마다 그날 나온 기사·공식 영상만'],
+  ['en', 'each date lists only articles and official videos from that day'],
+  ['ja', '日付ごとにその日の記事・公式動画のみ'],
+  ['de', 'pro Datum nur Artikel und offizielle Videos dieses Tages'],
+] as const)('explains in %s that each date lists only that day\'s articles and official videos', (lang, phrase) => {
+  expect(strings[lang].method).toContain(phrase);
+  expect(strings[lang].method).not.toMatch(/7\s*(?:일|-day|日|Tage)/);
+});
