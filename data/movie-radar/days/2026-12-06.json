@@ -34,9 +34,10 @@
       ],
       "sourceCount": 1,
       "official": false,
+      "kind": "drama",
       "firstSeenAt": "2026-12-06T13:49:39.000Z",
       "latestAt": "2026-12-06T13:49:39.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "임철수, ‘은퇴요원+관리팀’ 출연 확정…김도훈 선임 ‘표범석’으로 변신 - 케이트렌디뉴스",
@@ -47,8 +48,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 1,
-      "kind": "unknown"
+      "score": 1
     }
   ]
 }

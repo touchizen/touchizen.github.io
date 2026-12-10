@@ -9,7 +9,7 @@
         "trailer",
         "release"
       ],
-      "sourceCount": 14,
+      "sourceCount": 5,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-09T23:02:54.000Z",
@@ -72,55 +72,7 @@
           "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
         }
       ],
-      "score": 16
-    },
-    {
-      "key": "허깨비",
-      "title": "허깨비",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 8,
-      "official": true,
-      "kind": "film",
-      "firstSeenAt": "2026-12-08T23:17:58.000Z",
-      "latestAt": "2026-12-10T00:12:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "이민호, 송강호와 형제 호흡..영화 ‘허깨비’ 출연 확정 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9EQmc0cXBPY0hjZ0JPSVBTVUs1UDB4dy14ZUt3cTJzWWtDVHMtU3VsVmJjVkVOUVZ4ZUlDa04zMTZWdw?oc=5",
-          "publishedAt": "2026-12-10T00:12:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "이민호, 송강호와 형제 호흡..영화 ‘허깨비’ 출연 확정 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jaDZJQWRVSTJ3cDlpd2JnSUZINHhET0pKTU9CZ2hodDYtYnktTzNxTERVWERvcTRsMFZlLVBfOHpKRFVkcDNqcg?oc=5",
-          "publishedAt": "2026-12-10T00:12:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "이민호, 영화 ‘허깨비’ 출연 확정…송강호와 산골 촌부 형제로 호흡 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sMkJJYl9FTUpnTlZkam5YSlZsSV9aWHByU21uLU5BdTNNV0pyZ2R2T1FLZjlabDBuTzFQNDVQV0VQTkczRDU3V0VHUlQxdmFJdnp2NQ?oc=5",
-          "publishedAt": "2026-12-09T07:25:00.000Z",
-          "source": "이투데이"
-        },
-        {
-          "title": "이민호, 송강호 동생 된다…영화 '허깨비' 출연 확정[공식] - SPOTV NEWS",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yM2x1WVJJSlR0SmVEaC1sQzVSVHRDRHVhY0llcHdRNHdERlRrb3RGMXRzV29ONkJwbVRnVWdTcjhfeHo3a01uSEI3b2xnRnQwRmRDS3p1b1Z3dkpSdjJWcTJjaXhRVmp2QU54b3NVLXY?oc=5",
-          "publishedAt": "2026-12-09T07:07:46.000Z",
-          "source": "SPOTV NEWS"
-        },
-        {
-          "title": "글로벌 스타 이민호의 새 얼굴…영화 '허깨비' 출연 확정 - iMBC 연예",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SdjBkaFpMQVluMHp6ZXhReEpOWjlUbTdrWGdhdWVEVUoxM2xIVGE5eE1fVU1fdDkwWFluLVpxWDI1bElnbldOYXZ4UGZVa0E?oc=5",
-          "publishedAt": "2026-12-09T04:28:00.000Z",
-          "source": "iMBC 연예"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 10
+      "score": 7
     },
     {
       "key": "너의그라운드",
@@ -174,160 +126,10 @@
           "publishedAt": "2026-12-09T23:00:06.000Z",
           "channel": "MBCdrama",
           "url": "https://www.youtube.com/watch?v=jH-LfYk7DNU"
-        },
-        {
-          "videoId": "u4ZuVvSe39Q",
-          "title": "[너의 그라운드 오프닝타이틀] 크리스마스에 찾아오는 그라운드 힐링로맨스!, MBC 261225 방송",
-          "publishedAt": "2026-12-09T05:00:22.000Z",
-          "channel": "MBCdrama",
-          "url": "https://www.youtube.com/watch?v=u4ZuVvSe39Q"
-        },
-        {
-          "videoId": "UvPicJFpbgA",
-          "title": "[너의 그라운드 프리미어1] 인물소개편, 그라운드의 주역들을 소개합니다, MBC 261225 방송",
-          "publishedAt": "2026-12-07T05:00:32.000Z",
-          "channel": "MBCdrama",
-          "url": "https://www.youtube.com/watch?v=UvPicJFpbgA"
-        },
-        {
-          "videoId": "ClrVCO_0PV8",
-          "title": "[너의 그라운드 프리미어2] 관전포인트편, 여기에 주목하세요!, MBC 261225 방송",
-          "publishedAt": "2026-12-07T05:00:27.000Z",
-          "channel": "MBCdrama",
-          "url": "https://www.youtube.com/watch?v=ClrVCO_0PV8"
         }
       ],
       "competitorVideos": [],
-      "score": 9
-    },
-    {
-      "key": "은퇴요원관리팀",
-      "title": "은퇴요원+관리팀",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 4,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-06T13:49:39.000Z",
-      "latestAt": "2026-12-10T01:33:15.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "차승원·김도훈, tvN '은퇴요원+관리팀' 티저 공개…내년 1월 4일 첫 방송 - 스페셜타임스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qSGp3cUVTNTdwenVlZUtZYVp2RkFJa1BQQmlaOV9selk2Z3NDZEtGcnZXbl9TY3ZRNFF3bHhZR3hpRTNYWVhGd1N0dm01alBKMnF3QkdRcExOajkyRXVMd1J1eXZLUFFjbHZHRXExcDdHZw?oc=5",
-          "publishedAt": "2026-12-10T01:33:15.000Z",
-          "source": "스페셜타임스"
-        },
-        {
-          "title": "차승원·김도훈, 국정원 전현직 요원의 공조…'은퇴요원+관리팀' 티저 공개 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pa05pb2NGZGlFT2p0OXpvMFJhS2lWT2dpRHB1TFlqSmh1RThYYWlSTDFWRkNTVUwtUlR3Z01QZFlrWlZwdUVCYWJ0aTJiUlhpS25mb05FQS1Dc0ZO?oc=5",
-          "publishedAt": "2026-12-10T00:30:00.000Z",
-          "source": "뉴스핌"
-        },
-        {
-          "title": "\"세차장 아저씨 차승원X좌천된 에이스 김도훈\"… '은퇴요원+관리팀', 능력치 포스터 공개 - 뉴스버즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FSFdZSGlQMGRGUTNRRVRLYWxXODlrRzltS1RJOFl3aXZraVZ2alA1M3FyRXpsOWZqck1DV1BqQ1Rta2JjRGlZOHdRckhqeUJod205UmVURHdIU0pNakVOeTQ2QkpGZHZlaExuRw?oc=5",
-          "publishedAt": "2026-12-08T23:20:51.000Z",
-          "source": "뉴스버즈"
-        },
-        {
-          "title": "‘은퇴요원+관리팀’ 차승원·김도훈 능력치 포스터 공개 - 톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpc3JtRHJiT1J3ODBxU1g4VWlhRi0zYkU5ZFk1QXpVTHZkTGEzenc1Nk43alNoTklrRGFCaFRMLWxuOE85QlF0aVpJZF8yRTRHVG1pSTJLaWpNTzlQZXJteWk1NDk2Sm5NallfSEExdWhxdw?oc=5",
-          "publishedAt": "2026-12-08T23:13:15.000Z",
-          "source": "톱스타뉴스"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "HAIxk8rcKEw",
-          "title": "[티저] 2027 첫 드라마? 난 여기서 은퇴요원 관리팀이라는 선택을 해버려 #은퇴요원관리팀",
-          "publishedAt": "2026-12-10T02:30:22.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=HAIxk8rcKEw"
-        },
-        {
-          "videoId": "cb2LV-IbhH4",
-          "title": "[관리팀 티저] 좌천 당한 김도훈, 아저씨 아니 대선배 차승원의 손을 잡다!🫱🏻‍🫲🏼 난이도 최상 팀플 스타트🚨 #은퇴요원+관리팀 EP.0",
-          "publishedAt": "2026-12-09T23:00:13.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=cb2LV-IbhH4"
-        },
-        {
-          "videoId": "UC2bk8rgbew",
-          "title": "[대본리딩] 차승원X김도훈 티키타카 케미는 차원이 달라병이 아니라 실제로 차원이 다름🤟🥴 #은퇴요원관리팀",
-          "publishedAt": "2026-12-08T08:45:40.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=UC2bk8rgbew"
-        },
-        {
-          "videoId": "7BgxlGOzS6M",
-          "title": "[은퇴요원+관리팀] 잘(?) 어울리는 차승원X김도훈의 환장의 공조가 시작된다! | 은퇴요원 티저 | 웨이브",
-          "publishedAt": "2026-12-08T01:00:09.000Z",
-          "channel": "wavve",
-          "url": "https://www.youtube.com/watch?v=7BgxlGOzS6M"
-        },
-        {
-          "videoId": "XEpDLuaxcM8",
-          "title": "[메이킹] 유치뽕짝 두 남자의 묘하게 귀여운 케미🧑🏻‍❤️‍🧑🏼 차승원X김도훈 액션 브로맨스 커밍쑨🔥 #은퇴요원+관리팀 EP.0",
-          "publishedAt": "2026-12-08T00:00:37.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=XEpDLuaxcM8"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 9
-    },
-    {
-      "key": "각성",
-      "title": "각성",
-      "events": [
-        "casting",
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 8,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-09T00:04:45.000Z",
-      "latestAt": "2026-12-10T03:23:35.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "오예주, SBS 새 금토드라마 ‘각성’ 출연 확정…서울대 의대 꿈꾸는 전학생 활약 - MHN스포츠",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZRjFETi1TQTQ0Tk5MNmdCaDNKTV9sb1VSUzh4bWlVQWgxQUgtcmtDZzdRdThXZFNFUWRUZnY4MTZCcmFmWnhpQ0RfQUtwTlR4UmNOcjVjRC1BRHBJYkEtY3ZMQQ?oc=5",
-          "publishedAt": "2026-12-10T03:23:35.000Z",
-          "source": "MHN스포츠"
-        },
-        {
-          "title": "오예주, SBS 새 금토극 '각성' 출연 확정…서울대 의대 지망생 역 - 스페셜타임스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zZlBGZ2cxbmFGNzJJeWg4Z2tNbDkzZ1dpMlg1Y0FPenpRc2VEdU5EYkVoQlhzM1U0UWJoYlJaMm1HMTdvTkZyaFp0QnNUSnlyQXozWU9pZElTV0tMOXVEWWpQRWYwb3RIMElFSnVKYlgydw?oc=5",
-          "publishedAt": "2026-12-09T06:23:15.000Z",
-          "source": "스페셜타임스"
-        },
-        {
-          "title": "오예주, ‘각성’ 출연 확정…이준혁·윤세아와 호흡 - 스포츠월드",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91aVVNSFNJUjVBMTU1dDJ1aHFmRWJmT25DRmcyekpjMFFqc0hmRkRTVkJoVG9kOXRXVDVsVHFlZkxBNW9hSkFHSTNsVXhnbmpvMmRIM1JsQnd2WEtmSEx0bnBR?oc=5",
-          "publishedAt": "2026-12-09T06:06:27.000Z",
-          "source": "스포츠월드"
-        },
-        {
-          "title": "오예주, SBS 새 금토드라마 ‘각성’ 출연 확정…2027년 활동 본격화 - 뉴스플릭스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WLURsN2ptTkdRbmMxcW1iRUJ5Vk81UnF3SXRZU2R0ai11SUtrYW9adVBUU1g3VFU4V3JTSFB3ck4zTGlza0wtTEZNZkluSmZnYVlJM3gxUmlBUFpPODQ3UmxZejJuYXlKTzZCRA?oc=5",
-          "publishedAt": "2026-12-09T05:44:55.000Z",
-          "source": "뉴스플릭스"
-        },
-        {
-          "title": "오예주, '서울대 의대 지망생' 된다…이준혁·윤세아 주연 SBS '각성' 캐스팅 확정 - OSEN",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ha2w1MnZXZFFZb0ZsdGxscVpNc0dfRlIwYl9fT0lPekgxLWtyejFCdzRiQWs4R3pmZFpCNjlZWDJRbU5KbkN2ZnhZdHVicEhCelhtUw?oc=5",
-          "publishedAt": "2026-12-09T02:05:00.000Z",
-          "source": "OSEN"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 8
+      "score": 6
     },
     {
       "key": "수퍼소닉4",
@@ -475,6 +277,51 @@
       "score": 5
     },
     {
+      "key": "은퇴요원관리팀",
+      "title": "은퇴요원+관리팀",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T13:49:39.000Z",
+      "latestAt": "2026-12-10T01:33:15.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "차승원·김도훈, tvN '은퇴요원+관리팀' 티저 공개…내년 1월 4일 첫 방송 - 스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qSGp3cUVTNTdwenVlZUtZYVp2RkFJa1BQQmlaOV9selk2Z3NDZEtGcnZXbl9TY3ZRNFF3bHhZR3hpRTNYWVhGd1N0dm01alBKMnF3QkdRcExOajkyRXVMd1J1eXZLUFFjbHZHRXExcDdHZw?oc=5",
+          "publishedAt": "2026-12-10T01:33:15.000Z",
+          "source": "스페셜타임스"
+        },
+        {
+          "title": "차승원·김도훈, 국정원 전현직 요원의 공조…'은퇴요원+관리팀' 티저 공개 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pa05pb2NGZGlFT2p0OXpvMFJhS2lWT2dpRHB1TFlqSmh1RThYYWlSTDFWRkNTVUwtUlR3Z01QZFlrWlZwdUVCYWJ0aTJiUlhpS25mb05FQS1Dc0ZO?oc=5",
+          "publishedAt": "2026-12-10T00:30:00.000Z",
+          "source": "뉴스핌"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "HAIxk8rcKEw",
+          "title": "[티저] 2027 첫 드라마? 난 여기서 은퇴요원 관리팀이라는 선택을 해버려 #은퇴요원관리팀",
+          "publishedAt": "2026-12-10T02:30:22.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=HAIxk8rcKEw"
+        },
+        {
+          "videoId": "cb2LV-IbhH4",
+          "title": "[관리팀 티저] 좌천 당한 김도훈, 아저씨 아니 대선배 차승원의 손을 잡다!🫱🏻‍🫲🏼 난이도 최상 팀플 스타트🚨 #은퇴요원+관리팀 EP.0",
+          "publishedAt": "2026-12-09T23:00:13.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=cb2LV-IbhH4"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 4
+    },
+    {
       "key": "국민부자",
       "title": "국민부자",
       "events": [
@@ -566,6 +413,30 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "각성",
+      "title": "각성",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T00:04:45.000Z",
+      "latestAt": "2026-12-10T03:23:35.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "오예주, SBS 새 금토드라마 ‘각성’ 출연 확정…서울대 의대 꿈꾸는 전학생 활약 - MHN스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZRjFETi1TQTQ0Tk5MNmdCaDNKTV9sb1VSUzh4bWlVQWgxQUgtcmtDZzdRdThXZFNFUWRUZnY4MTZCcmFmWnhpQ0RfQUtwTlR4UmNOcjVjRC1BRHBJYkEtY3ZMQQ?oc=5",
+          "publishedAt": "2026-12-10T03:23:35.000Z",
+          "source": "MHN스포츠"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "고딩형사",
@@ -729,6 +600,30 @@
           "title": "‘쥬만지: 오픈 월드’, 내년 1월 13일 개봉 확정..김민·정상훈 한국어 더빙 참여 - 브레이크뉴스",
           "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE12RTE0UU1qSzhFMUpoVkFZVUh0akRpeF8taDlKQ1dKRUNKQjd3OWNKUFo4dDh2bEx2UHo3VWp6NUVBZw?oc=5",
           "publishedAt": "2026-12-10T00:55:00.000Z",
+          "source": "브레이크뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "허깨비",
+      "title": "허깨비",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-08T23:17:58.000Z",
+      "latestAt": "2026-12-10T00:12:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "이민호, 송강호와 형제 호흡..영화 ‘허깨비’ 출연 확정 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9EQmc0cXBPY0hjZ0JPSVBTVUs1UDB4dy14ZUt3cTJzWWtDVHMtU3VsVmJjVkVOUVZ4ZUlDa04zMTZWdw?oc=5",
+          "publishedAt": "2026-12-10T00:12:00.000Z",
           "source": "브레이크뉴스"
         }
       ],
