@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T09:07:32.915Z",
+  "updatedAt": "2026-12-11T14:55:50.054Z",
   "works": [
     {
       "key": "찰나의스토커",
@@ -25,7 +25,7 @@
         {
           "title": "레드벨벳 조이, '찰나의 스토커' 출연 확정 - 조선일보",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcEdSemdaUHhJeG95RzVPQno3ZXlyOVlQTTlhOTB3MXI5bUZMME5nZm9lRmM2YWdtTTZ5eEFoTmdlMmFwSVYyMTRab3hWWFliQXRsR2FBRmk4WDljakpXTXhGV2JLem9lbFpVRGFkSVJSTG1rcFdrd1hodk5GTFp5dDVnNmxnMUl3TzlSSk9EeThpbUwt?oc=5",
-          "publishedAt": "2026-12-11T03:39:00.000Z",
+          "publishedAt": "2026-12-11T03:40:00.000Z",
           "source": "조선일보"
         },
         {
@@ -227,6 +227,30 @@
       "score": 1
     },
     {
+      "key": "구미호뎐",
+      "title": "구미호뎐",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T05:20:57.000Z",
+      "latestAt": "2026-12-11T07:23:16.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[단독]‘구미호뎐’, 시즌 제작 확정… \"여주인공 바뀐다\" - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaQVpMLWdSaS1kX3R0bEJDTGpQVURZN21MV19LRGdOS0p5MkRHSlNkeUk0N1ZsTFZBaXRkWGdiY2R3cjdQR25UV1lkTzNDRFhUSURLMw?oc=5",
+          "publishedAt": "2026-12-11T07:23:16.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "나의트로이카",
       "title": "나의 트로이카",
       "events": [
@@ -244,6 +268,30 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByZzFqT3dURVpWMHhfM3UwR0dPYXd4SXBzQzJVZC05MXBHdnlEV3M5YUhudTZIOHZZRGpaaUhqNjhwTXcxNXhBLWUyQlo5c0pPa1FvdkJIeVRyejk3eGtXb3VkRloyMmgtOFNqX1ZVdDBMQQ?oc=5",
           "publishedAt": "2026-12-11T01:59:19.000Z",
           "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "녹비홍수",
+      "title": "녹비홍수",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-11T01:30:02.000Z",
+      "latestAt": "2026-12-11T01:30:02.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "제2의 '녹비홍수'로 기대를 모으는 대형 사극, 캐스팅에 인기 여배우들 잇따라 부상 - Record China",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBneDczdVZvX3AtbWxWYmN6TmRVbGQzYlNGWHNuMGJqR0VEbG9GbFp1Ykx0SS1FUmFmRlU3WHB4NDFkNFN2T0lvNHNSRzJNUUc2dE54ZEhHMkQ0WHFLajJIZlFWVk5JWVMwWG1Iag?oc=5",
+          "publishedAt": "2026-12-11T01:30:02.000Z",
+          "source": "Record China"
         }
       ],
       "officialVideos": [],

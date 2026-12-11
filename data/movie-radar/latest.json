@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:07:32.915Z",
+  "generatedAt": "2026-12-11T14:55:50.054Z",
   "windowHours": 48,
   "works": [
     {
@@ -228,7 +228,7 @@
         {
           "title": "레드벨벳 조이, '찰나의 스토커' 출연 확정 - 조선일보",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcEdSemdaUHhJeG95RzVPQno3ZXlyOVlQTTlhOTB3MXI5bUZMME5nZm9lRmM2YWdtTTZ5eEFoTmdlMmFwSVYyMTRab3hWWFliQXRsR2FBRmk4WDljakpXTXhGV2JLem9lbFpVRGFkSVJSTG1rcFdrd1hodk5GTFp5dDVnNmxnMUl3TzlSSk9EeThpbUwt?oc=5",
-          "publishedAt": "2026-12-11T03:39:00.000Z",
+          "publishedAt": "2026-12-11T03:40:00.000Z",
           "source": "조선일보"
         },
         {
@@ -299,55 +299,91 @@
       "score": 5
     },
     {
-      "key": "은퇴요원관리팀",
-      "title": "은퇴요원+관리팀",
+      "key": "나의트로이카",
+      "title": "나의 트로이카",
       "events": [
-        "poster",
-        "trailer"
+        "casting",
+        "release"
       ],
       "sourceCount": 4,
       "official": false,
       "kind": "drama",
-      "firstSeenAt": "2026-12-06T13:49:39.000Z",
-      "latestAt": "2026-12-10T22:59:00.000Z",
-      "fresh": false,
+      "firstSeenAt": "2026-12-10T00:01:23.000Z",
+      "latestAt": "2026-12-11T01:59:19.000Z",
+      "fresh": true,
       "articles": [
         {
-          "title": "차승원·김도훈 ‘은퇴요원+관리팀’ 포스터 2종 공개 - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Fc3pDM2JOeDBTQWtERHVlYzExTDd0MTUxd3l1QVpPRHdpYTNfUzVwTzcydXBIbXh5SlI5WDBGcllRYldOV0FCNzF1Zw?oc=5",
-          "publishedAt": "2026-12-10T22:59:00.000Z",
-          "source": "재경일보"
+          "title": "차주영ㆍ유연석, ‘나의 트로이카’ ENA 편성 확정 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByZzFqT3dURVpWMHhfM3UwR0dPYXd4SXBzQzJVZC05MXBHdnlEV3M5YUhudTZIOHZZRGpaaUhqNjhwTXcxNXhBLWUyQlo5c0pPa1FvdkJIeVRyejk3eGtXb3VkRloyMmgtOFNqX1ZVdDBMQQ?oc=5",
+          "publishedAt": "2026-12-11T01:59:19.000Z",
+          "source": "톱스타뉴스"
         },
         {
-          "title": "'은퇴요원+관리팀', 에이스 김도훈·특A급 은퇴요원 차승원 파트너로…관리팀 티저 영상 공개 - entersia.net",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CekFQZ2RRSGZDcVdlUUVIX0F6Yk5OTnlXR3BQVm9kb2FiNkFyaEZKanJpYU1jREgzd1JVOXNqNnRyaHQ3YWtqaF9JM1ZpcHpWb3JZ?oc=5",
-          "publishedAt": "2026-12-10T04:59:12.000Z",
-          "source": "entersia.net"
+          "title": "유연석, \\'나의 트로이카\\' 캐스팅 확정…경호원 민사준 역 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01WkpXYU1aZEtFWGVxQVd1YThXWG4xYVNDdkhud3BhYk1OdmZBUjYwaXQxS1lVQ0g0TkFZSFVQSEtsVzRJbk5adGZCaWVPMVBRaUFJeDZXYWMzRDZWUnlQOW9waFBIbERzMFlZ?oc=5",
+          "publishedAt": "2026-12-10T08:59:32.000Z",
+          "source": "티브이데일리"
         },
         {
-          "title": "차승원·김도훈, tvN '은퇴요원+관리팀' 티저 공개…내년 1월 4일 첫 방송 - 스페셜타임스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qSGp3cUVTNTdwenVlZUtZYVp2RkFJa1BQQmlaOV9selk2Z3NDZEtGcnZXbl9TY3ZRNFF3bHhZR3hpRTNYWVhGd1N0dm01alBKMnF3QkdRcExOajkyRXVMd1J1eXZLUFFjbHZHRXExcDdHZw?oc=5",
-          "publishedAt": "2026-12-10T01:33:15.000Z",
-          "source": "스페셜타임스"
+          "title": "차주영, '나의 트로이카' 출연 확정…유연석과 호흡 - 비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiNE9ZUmhNLWNlLU8xVXM5bWNUcDZ5RnpvV3VEcUJ6LWozeW1Rc3hISm4wVzU0NWFhc0hxb3lFMHJUbll3SnpfbE90QVRPQk5XRVR5ZW93?oc=5",
+          "publishedAt": "2026-12-10T06:45:40.000Z",
+          "source": "비즈엔터"
         },
         {
-          "title": "차승원·김도훈, 국정원 전현직 요원의 공조…'은퇴요원+관리팀' 티저 공개 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pa05pb2NGZGlFT2p0OXpvMFJhS2lWT2dpRHB1TFlqSmh1RThYYWlSTDFWRkNTVUwtUlR3Z01QZFlrWlZwdUVCYWJ0aTJiUlhpS25mb05FQS1Dc0ZO?oc=5",
-          "publishedAt": "2026-12-10T00:30:00.000Z",
-          "source": "뉴스핌"
+          "title": "차주영·유연석, ‘나의 트로이카’ 캐스팅 확정..50년 시차 뛰어넘는 로맨스 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9DeHBjRDRZcUx4TGdhVWVYaDN4NE1jYVJiX3FOSTJtRlFuUDZnVkVfMGxTRDNmaDF5NGxVdUViaDhGcDRMVmw3SA?oc=5",
+          "publishedAt": "2026-12-10T03:34:00.000Z",
+          "source": "브레이크뉴스"
         }
       ],
-      "officialVideos": [
-        {
-          "videoId": "7BgxlGOzS6M",
-          "title": "[은퇴요원+관리팀] 잘(?) 어울리는 차승원X김도훈의 환장의 공조가 시작된다! | 은퇴요원 티저 | 웨이브",
-          "publishedAt": "2026-12-08T01:00:09.000Z",
-          "channel": "wavve",
-          "url": "https://www.youtube.com/watch?v=7BgxlGOzS6M"
-        }
-      ],
+      "officialVideos": [],
       "competitorVideos": [],
-      "score": 5
+      "score": 4
+    },
+    {
+      "key": "낫얼론",
+      "title": "낫 얼론",
+      "events": [
+        "poster",
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 4,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:35:11.000Z",
+      "latestAt": "2026-12-10T09:13:24.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘낫 얼론’ 2027년 5월 5일 개봉 확정! 애니메이션 원탑 스튜디오 일루미네이션의 신작! - 씨네플레이",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTUkFrZTJ5aHUxSGNxNWFnblJHdkNoTWROUmtsT0JybjNwVklXbDk1S0o3cXBydDhYVmhNbXFCRmNCLUFnVUkyR2VYZUZUeElCZVRsRWNxU1RWU0k?oc=5",
+          "publishedAt": "2026-12-10T09:13:24.000Z",
+          "source": "씨네플레이"
+        },
+        {
+          "title": "일루미네이션 '낫 얼론' 5월 5일 개봉 확정 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMQmlTVGYtazRZSDZqX1RSbWJqR3FhLXZjdWplS0NlSk9EZUxVNF95UkVnYmprN05nYzlFNlZWT1RGQ3pOemc3N0N4OEpjTTE1STFGLWJ2LXlUNDdtZ0haQlV4ekNhdWdoTno3LU0xTdIBb0FVX3lxTFBMQmlTVGYtazRZSDZqX1RSbWJqR3FhLXZjdWplS0NlSk9EZUxVNF95UkVnYmprN05nYzlFNlZWT1RGQ3pOemc3N0N4OEpjTTE1STFGLWJ2LXlUNDdtZ0haQlV4ekNhdWdoTno3LU0xTQ?oc=5",
+          "publishedAt": "2026-12-10T06:53:21.000Z",
+          "source": "한스경제"
+        },
+        {
+          "title": "일루미네이션의 오리지널 신작 '낫 얼론', 2차 포스터 및 2차 예고편 공개! 2027년 5월 5일 극장 개봉 확정! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhS3MtQk1Ea1Nfald5LXNJS0h0akVNZ3hXVFZDLVpYUUc5dTd2SmJVclJVMkJJaUZmR29JRzNnZUVzbFIyYWNJNENwTGFlUW1YVVNaemtMb2ZyUi0xcUt4amhGUQ?oc=5",
+          "publishedAt": "2026-12-10T02:53:45.000Z",
+          "source": "RNX뉴스"
+        },
+        {
+          "title": "티모시 샬라메x셀레나 고메즈 ‘ 낫 얼론’, 내년 5월5일 극장 개봉 확정 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yb0xlckd3U2NKNEtlaU5nWmpDRWt4b3hpazhKUFJ5emdDWXVQcDAwdlRkb1hUOEVCVVBSX20wa2w1S2Y3SnNzcU5WUWNlcEtkbHVwUkpBaU96ZWVyR1E4WHdPZDN2MHVBX2t3?oc=5",
+          "publishedAt": "2026-12-09T23:35:11.000Z",
+          "source": "맥스무비"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 4
     },
     {
       "key": "수퍼소닉4",
@@ -355,19 +391,13 @@
       "events": [
         "trailer"
       ],
-      "sourceCount": 4,
+      "sourceCount": 3,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-09T22:00:00.000Z",
-      "latestAt": "2026-12-10T04:52:54.000Z",
+      "latestAt": "2026-12-10T03:56:37.000Z",
       "fresh": true,
       "articles": [
-        {
-          "title": "짐 캐리 돌아온다, '수퍼 소닉4' 예고편 공개 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHRjlBTnJseVEwQXNyRVUyQk91QzBrUk9MZGNtUk9MNXNHTHp5eXY5UXNBdWZsT1gtM29VZFAxRGdHZmN4d2k4WEdaWjdjRjVUVnJkVmdNaG5MNXR4T21CUHl2cW0?oc=5",
-          "publishedAt": "2026-12-10T04:52:54.000Z",
-          "source": "bnt뉴스"
-        },
         {
           "title": "[Ent+] 시간 여행으로 역사를 바꾸려는 로보트닉, '수퍼 소닉4' 2차 예고편 공개 - 인벤",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96UUZmaTJyTVRJTWFCc0hEQTM5b3JhWDdCYXV5a3Z6N25ocGZaanVDRXpyV0lpRjMzX2Yzd1ctZkhmSUVlTDRfMllncGdfdUZ2WXd1NVVZbkRDRUV3V1E?oc=5",
@@ -396,151 +426,6 @@
           "url": "https://www.youtube.com/watch?v=zlMRrl6kKlU"
         }
       ],
-      "competitorVideos": [],
-      "score": 5
-    },
-    {
-      "key": "크로스2",
-      "title": "크로스 2",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 4,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-10T00:13:24.000Z",
-      "latestAt": "2026-12-10T04:05:53.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "황정민·염정아 ‘크로스 2’, 메인 포스터·예고편 공개…25일 넷플릭스 출격 - 뉴스플릭스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50ZWhYTmlVM3Z3dURER1N6S1g4U0I3YU5jdWJVVlVhTmdWRFRtMjRnLW5UWnBhVjBIdEpFNjRYZU9mbTdnOFFGUkQxRlZTdGZXUHF4ZGFDMjQyeVRyenNEbkQ5d1dLbmZQX2F4Zg?oc=5",
-          "publishedAt": "2026-12-10T04:05:53.000Z",
-          "source": "뉴스플릭스"
-        },
-        {
-          "title": "황정민·염정아 ‘크로스 2’, 메인 포스터·예고편 공개..“더 커진 판” - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aNS1KZWhSTDV1YWFHdVlUaFgxdUxSWDdFcFpkNXVDZlFBenBYUWFlQ2wxS0VQVDlsal9MZF91ajQwQVBwd0R3?oc=5",
-          "publishedAt": "2026-12-10T03:34:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "더 강해진 부부, 더 커진 팀, 더 큰 판이 열렸다! 영화 '크로스 2', 메인 포스터 & 예고편 공개! - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xNXZGSUQ5TTFDMVRUUjJTOHFPanB6dGlQUDRvM3Y2SUZLMVZJZHU5bnpsX3RkQkN2Tnlxb2ZUaE4xVUFkay1vV2loa0FmNE5xNjVFcmtfOWxxOE5IaEdoYlNwdw?oc=5",
-          "publishedAt": "2026-12-10T01:26:02.000Z",
-          "source": "RNX뉴스"
-        },
-        {
-          "title": "황정민X염정아 '크로스2', 메인 포스터·예고편 공개 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsV0ZaTU9WNTcwczF4eldxRGFuUGtTTlJaRFhrbHpUWDVVdmItOVRZSG1ia3pmTkRwcTFLUTNjRmw4SngzRXFyOGM5M21oa2stYU45Y3dieDB6VGpqbHFlQmpBQ3U?oc=5",
-          "publishedAt": "2026-12-10T00:13:24.000Z",
-          "source": "bnt뉴스"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "KtoOnubCMWg",
-          "title": "크로스 2 | 공식 예고편 | 넷플릭스",
-          "publishedAt": "2026-12-10T00:00:00.000Z",
-          "channel": "Netflix Korea",
-          "url": "https://www.youtube.com/watch?v=KtoOnubCMWg"
-        }
-      ],
-      "competitorVideos": [
-        {
-          "videoId": "KMM8eh6fxo8",
-          "title": "🔥볼트론 실사화, '고질라X콩' 지리네ㄷㄷ🔥 스케일 진짜 미쳐버렸다는 《해외 블록버스터 라인업》 + 연말 개봉하는 '크로스 2'까지!",
-          "publishedAt": "2026-12-11T08:20:10.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=KMM8eh6fxo8"
-        }
-      ],
-      "score": 5
-    },
-    {
-      "key": "낫얼론",
-      "title": "낫 얼론",
-      "events": [
-        "poster",
-        "trailer",
-        "release"
-      ],
-      "sourceCount": 4,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-09T23:35:11.000Z",
-      "latestAt": "2026-12-10T09:13:24.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "‘낫 얼론’ 2027년 5월 5일 개봉 확정! 애니메이션 원탑 스튜디오 일루미네이션의 신작! - 씨네플레이",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTUkFrZTJ5aHUxSGNxNWFnblJHdkNoTWROUmtsT0JybjNwVklXbDk1S0o3cXBydDhYVmhNbXFCRmNCLUFnVUkyR2VYZUZUeElCZVRsRWNxU1RWU0k?oc=5",
-          "publishedAt": "2026-12-10T09:13:24.000Z",
-          "source": "씨네플레이"
-        },
-        {
-          "title": "일루미네이션 '낫 얼론' 5월 5일 개봉 확정 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvX3JQcUFZT2VzaU9pdFFJOVZtY1FpdGRkcXZib1JxLVF4bmlsOS1IVllXOUpFS0RiUDVZM1E2ZEN4LWYxaHdqMHNsdFpqUHNGSWg0eXRZaDlRMDJRYXlxcWRNRjZBNHJ5d1FJ0gFvQVVfeXFMUExCaVNUZi1rNFlINmpfVFJtYmpHcWEtdmN1amVLQ2VKT0RlTFU0X3lSRWdiams3TmdjOUU2VlZPVEZDek56Zzc3Q3g4SmNNMTVJMUYtYnYteVQ0N21nSFpCVXh6Q2F1Z2hOejctTTFN?oc=5",
-          "publishedAt": "2026-12-10T06:46:50.000Z",
-          "source": "한스경제"
-        },
-        {
-          "title": "일루미네이션의 오리지널 신작 '낫 얼론', 2차 포스터 및 2차 예고편 공개! 2027년 5월 5일 극장 개봉 확정! - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhS3MtQk1Ea1Nfald5LXNJS0h0akVNZ3hXVFZDLVpYUUc5dTd2SmJVclJVMkJJaUZmR29JRzNnZUVzbFIyYWNJNENwTGFlUW1YVVNaemtMb2ZyUi0xcUt4amhGUQ?oc=5",
-          "publishedAt": "2026-12-10T02:53:45.000Z",
-          "source": "RNX뉴스"
-        },
-        {
-          "title": "티모시 샬라메x셀레나 고메즈 ‘ 낫 얼론’, 내년 5월5일 극장 개봉 확정 - 맥스무비",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yb0xlckd3U2NKNEtlaU5nWmpDRWt4b3hpazhKUFJ5emdDWXVQcDAwdlRkb1hUOEVCVVBSX20wa2w1S2Y3SnNzcU5WUWNlcEtkbHVwUkpBaU96ZWVyR1E4WHdPZDN2MHVBX2t3?oc=5",
-          "publishedAt": "2026-12-09T23:35:11.000Z",
-          "source": "맥스무비"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 4
-    },
-    {
-      "key": "고질라x콩슈퍼노바",
-      "title": "고질라 X 콩: 슈퍼노바",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 4,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-08T23:55:53.000Z",
-      "latestAt": "2026-12-10T09:05:58.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "'고질라 X 콩: 슈퍼노바', 2027년 3월 극장 개봉 확정 - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OWEpHcnNMdjREVEFUMVVIUF9ITzVPQkIwSWpNM25vSk94ckp4RF9HNzJNYUFYTE51UWhQRFI0bUpsV3ZIUWdSV0x4bU9PSU0zTVp3SUdLNA?oc=5",
-          "publishedAt": "2026-12-10T09:05:58.000Z",
-          "source": "뉴스1"
-        },
-        {
-          "title": "흥행 신화 재현할까...‘고질라 X 콩: 슈퍼노바’ 2027년 3월 개봉 확정 - 인사이트",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rRm1UazVSMHpFSm9PS3c2eFAyZmIzUUZGSGFrNHBjX3FfV3RXQmR2ZEZMNDJ4Zmw5SnhOQ05pRmdIOGFMZG1JeFlwMmtHdw?oc=5",
-          "publishedAt": "2026-12-10T08:39:42.000Z",
-          "source": "인사이트"
-        },
-        {
-          "title": "‘몬스터버스’ 메가 블록버스터 '고질라 X 콩: 슈퍼노바' 2027년 3월 극장 개봉 확정! - 연예투데이뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9COE5CdjBURDYzZGdYNWY0SjEwYnZ4Y2V2Ql9GQ2xPRzFpOFR4cGVkenZtZ1ZEUlZpZlNWMXVySWdHVzczMUl5NmVpdVNqZDdWWXpKQnlKWmh4N1pZdWgwZlI4cE5OZlnSAWtBVV95cUxPVENGdXNvejZONGZkTlhLOVRPRUNCUzVJa0dZX3pnXzU2bnhqRWdBb0w4cXJUbWJrbDFGclJEZXMxZ3lKMUVXUjZpakVreEVNTEhfeC1IRFFlRG9Ma2JxWnBmWHB5RlBVM2J6TQ?oc=5",
-          "publishedAt": "2026-12-09T11:47:00.000Z",
-          "source": "연예투데이뉴스"
-        },
-        {
-          "title": "'고질라 X 콩: 슈퍼노바', 2027년 3월 개봉 확정…스페이스고질라 등장 예고 - Queen 이코노미퀸",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wckRXMjBZMlY1RjNHSmtCVUVyLVBLT0RBR2wyUDUxRGpIMTJWVy15NjQ4X1JVR3NiekFvanJORXZlTHdrMWxBWUdoNlBTRE5VYnk3UUxjdlBfbHVrTUVaSURETzZJOWti?oc=5",
-          "publishedAt": "2026-12-09T11:24:05.000Z",
-          "source": "Queen 이코노미퀸"
-        }
-      ],
-      "officialVideos": [],
       "competitorVideos": [],
       "score": 4
     },
@@ -619,43 +504,6 @@
       "score": 3
     },
     {
-      "key": "나의트로이카",
-      "title": "나의 트로이카",
-      "events": [
-        "casting",
-        "release"
-      ],
-      "sourceCount": 3,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-10T00:01:23.000Z",
-      "latestAt": "2026-12-11T01:59:19.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "차주영ㆍ유연석, ‘나의 트로이카’ ENA 편성 확정 - 톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByZzFqT3dURVpWMHhfM3UwR0dPYXd4SXBzQzJVZC05MXBHdnlEV3M5YUhudTZIOHZZRGpaaUhqNjhwTXcxNXhBLWUyQlo5c0pPa1FvdkJIeVRyejk3eGtXb3VkRloyMmgtOFNqX1ZVdDBMQQ?oc=5",
-          "publishedAt": "2026-12-11T01:59:19.000Z",
-          "source": "톱스타뉴스"
-        },
-        {
-          "title": "유연석, \\'나의 트로이카\\' 캐스팅 확정…경호원 민사준 역 - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01WkpXYU1aZEtFWGVxQVd1YThXWG4xYVNDdkhud3BhYk1OdmZBUjYwaXQxS1lVQ0g0TkFZSFVQSEtsVzRJbk5adGZCaWVPMVBRaUFJeDZXYWMzRDZWUnlQOW9waFBIbERzMFlZ?oc=5",
-          "publishedAt": "2026-12-10T08:59:32.000Z",
-          "source": "티브이데일리"
-        },
-        {
-          "title": "차주영, '나의 트로이카' 출연 확정…유연석과 호흡 - 비즈엔터",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiNE9ZUmhNLWNlLU8xVXM5bWNUcDZ5RnpvV3VEcUJ6LWozeW1Rc3hISm4wVzU0NWFhc0hxb3lFMHJUbll3SnpfbE90QVRPQk5XRVR5ZW93?oc=5",
-          "publishedAt": "2026-12-10T06:45:40.000Z",
-          "source": "비즈엔터"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 3
-    },
-    {
       "key": "돌아온취사병",
       "title": "돌아온 취사병",
       "events": [
@@ -692,6 +540,109 @@
       "score": 3
     },
     {
+      "key": "고질라x콩슈퍼노바",
+      "title": "고질라 X 콩: 슈퍼노바",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-08T23:55:53.000Z",
+      "latestAt": "2026-12-10T09:05:58.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'고질라 X 콩: 슈퍼노바', 2027년 3월 극장 개봉 확정 - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OWEpHcnNMdjREVEFUMVVIUF9ITzVPQkIwSWpNM25vSk94ckp4RF9HNzJNYUFYTE51UWhQRFI0bUpsV3ZIUWdSV0x4bU9PSU0zTVp3SUdLNA?oc=5",
+          "publishedAt": "2026-12-10T09:05:58.000Z",
+          "source": "뉴스1"
+        },
+        {
+          "title": "흥행 신화 재현할까...‘고질라 X 콩: 슈퍼노바’ 2027년 3월 개봉 확정 - 인사이트",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rRm1UazVSMHpFSm9PS3c2eFAyZmIzUUZGSGFrNHBjX3FfV3RXQmR2ZEZMNDJ4Zmw5SnhOQ05pRmdIOGFMZG1JeFlwMmtHdw?oc=5",
+          "publishedAt": "2026-12-10T08:39:42.000Z",
+          "source": "인사이트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "정가네",
+      "title": "정가네",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T07:33:35.000Z",
+      "latestAt": "2026-12-10T07:33:35.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "영화 ‘정가네’ 티저 117만 돌파…5년 기다림 통할까 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOX1BtTlR2Q2FCenpVTWtJVEVfbUpPazQybG85UTRMNUR0MDBMZFJZNzQ5NUItUkI2OVBBbmpsQzNXMkZmc3hLTjRpS2swS3JlT0JMVVF1dG1LR2ZKSHN3YU92YmZhRUVSRTVaRDhfcWVtUQ?oc=5",
+          "publishedAt": "2026-12-10T07:33:35.000Z",
+          "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "9Sh-o0G0jwA",
+          "title": "[정가네] 정가네 '소'개합니다 🐮",
+          "publishedAt": "2026-12-11T09:00:19.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=9Sh-o0G0jwA"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "크로스2",
+      "title": "크로스 2",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T00:13:24.000Z",
+      "latestAt": "2026-12-10T04:05:53.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "황정민·염정아 ‘크로스 2’, 메인 포스터·예고편 공개…25일 넷플릭스 출격 - 뉴스플릭스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50ZWhYTmlVM3Z3dURER1N6S1g4U0I3YU5jdWJVVlVhTmdWRFRtMjRnLW5UWnBhVjBIdEpFNjRYZU9mbTdnOFFGUkQxRlZTdGZXUHF4ZGFDMjQyeVRyenNEbkQ5d1dLbmZQX2F4Zg?oc=5",
+          "publishedAt": "2026-12-10T04:05:53.000Z",
+          "source": "뉴스플릭스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "KtoOnubCMWg",
+          "title": "크로스 2 | 공식 예고편 | 넷플릭스",
+          "publishedAt": "2026-12-10T00:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=KtoOnubCMWg"
+        }
+      ],
+      "competitorVideos": [
+        {
+          "videoId": "KMM8eh6fxo8",
+          "title": "🔥볼트론 실사화, '고질라X콩' 지리네ㄷㄷ🔥 스케일 진짜 미쳐버렸다는 《해외 블록버스터 라인업》 + 연말 개봉하는 '크로스 2'까지!",
+          "publishedAt": "2026-12-11T08:20:10.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=KMM8eh6fxo8"
+        }
+      ],
+      "score": 2
+    },
+    {
       "key": "두근두근크루즈",
       "title": "두근두근 크루즈",
       "events": [
@@ -720,6 +671,30 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "구미호뎐",
+      "title": "구미호뎐",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T05:20:57.000Z",
+      "latestAt": "2026-12-11T07:23:16.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[단독]‘구미호뎐’, 시즌 제작 확정… \"여주인공 바뀐다\" - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaQVpMLWdSaS1kX3R0bEJDTGpQVURZN21MV19LRGdOS0p5MkRHSlNkeUk0N1ZsTFZBaXRkWGdiY2R3cjdQR25UV1lkTzNDRFhUSURLMw?oc=5",
+          "publishedAt": "2026-12-11T07:23:16.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "1984년의영광fightfor",
@@ -842,23 +817,47 @@
       "score": 1
     },
     {
-      "key": "정가네",
-      "title": "정가네",
+      "key": "녹비홍수",
+      "title": "녹비홍수",
       "events": [
-        "trailer"
+        "casting"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-10T07:33:35.000Z",
-      "latestAt": "2026-12-10T07:33:35.000Z",
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-11T01:30:02.000Z",
+      "latestAt": "2026-12-11T01:30:02.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "영화 ‘정가네’ 티저 117만 돌파…5년 기다림 통할까 - 톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOX1BtTlR2Q2FCenpVTWtJVEVfbUpPazQybG85UTRMNUR0MDBMZFJZNzQ5NUItUkI2OVBBbmpsQzNXMkZmc3hLTjRpS2swS3JlT0JMVVF1dG1LR2ZKSHN3YU92YmZhRUVSRTVaRDhfcWVtUQ?oc=5",
-          "publishedAt": "2026-12-10T07:33:35.000Z",
-          "source": "톱스타뉴스"
+          "title": "제2의 '녹비홍수'로 기대를 모으는 대형 사극, 캐스팅에 인기 여배우들 잇따라 부상 - Record China",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBneDczdVZvX3AtbWxWYmN6TmRVbGQzYlNGWHNuMGJqR0VEbG9GbFp1Ykx0SS1FUmFmRlU3WHB4NDFkNFN2T0lvNHNSRzJNUUc2dE54ZEhHMkQ0WHFLajJIZlFWVk5JWVMwWG1Iag?oc=5",
+          "publishedAt": "2026-12-11T01:30:02.000Z",
+          "source": "Record China"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "해리포터",
+      "title": "해리포터",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-08T20:38:06.000Z",
+      "latestAt": "2026-12-10T06:49:42.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "HBO '해리포터', 크리스마스 공개 확정…쿠팡플레이 국내 일정은? - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jN1pFUGRwdW1UckhKT1NGYzVaQlN2cU1PbFg3THFSdDk4R0xmQnlqM3JJamZHeXBCRjY3REVuc01nTG8xQ3JfaHlFSFE5bkt2WmFMa3FDNEVkUEhGX2hBVUtuaVNudw?oc=5",
+          "publishedAt": "2026-12-10T06:49:42.000Z",
+          "source": "싱글리스트"
         }
       ],
       "officialVideos": [],
@@ -907,6 +906,30 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RTVlYUVZzMEE5MGFTVnlfbkdfQzZ0dERITHZraUtHWEpQYXU1SmVIc0ZiVzdhZnBNWE1qd0RUNlRGVHZTNUxNNHUxWUo5bnNBUEpwdDVYS0ZzSERmUUFRRDVVOTlQQU9LQUZhWDRhd9IBc0FVX3lxTE5PX2VxRHlmRVYyeWl3LWtCbXd3TDFMbmEyOHFPZ000X01hVGlycXd5OHEyaE1TNDVLYzRMQTU1Y3gzczRPS2xHRjVUTHhqaWg5Uko2aFdEZWo2U0VIaUwxdmZHcDU0a1dld2FEVUFxaV8tNnM?oc=5",
           "publishedAt": "2026-12-10T04:44:37.000Z",
           "source": "데일리포스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "상상을초월한다",
+      "title": "상상을 초월한다",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T04:00:00.000Z",
+      "latestAt": "2026-12-10T04:00:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "로버트 패틴슨, 제임스 본드 캐스팅에 “상상을 초월한다”…드니 빌뇌브와의 007이 기다려지는 이유 - Martin Cid Magazine",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaXJkZUdjYlJGOVZ2alFiUWtfV0JqeTJGeDJoaDVQMnhyalpPamp2a3A0WTZmOXp4YUxwTGt3RldMaTVocWs1VXEtYm1oNUtvY18wTWF4czE3RGhVcklGY054c1VTVGtyZTFlV1pjTnA2bUJvYmVBRko0VmxrWkRBZnBaYi1PQQ?oc=5",
+          "publishedAt": "2026-12-10T04:00:00.000Z",
+          "source": "Martin Cid Magazine"
         }
       ],
       "officialVideos": [],
@@ -963,30 +986,6 @@
       "score": 1
     },
     {
-      "key": "전지적차애시점",
-      "title": "전지적 차애시점",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-10T01:45:49.000Z",
-      "latestAt": "2026-12-10T01:45:49.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "클로즈 유어 아이즈 전민욱·장여준·김성민·서경배, 마이크로드라마 ‘전지적 차애시점’ 캐스팅 - 메트로신문",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1POWowOTgydGhXNGhnSHF0MEJqNmk2elVpR3lzZVpuOG5ZTFhtb01kX0pmRDZfTk80d2pZR29yXzY0amFpeEtZcmpGNU9lY2NvWjU0N0huTHJVNzR1SEVVUA?oc=5",
-          "publishedAt": "2026-12-10T01:45:49.000Z",
-          "source": "메트로신문"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "아부지는그래살아야하는줄알았다",
       "title": "아부지는 그래 살아야 하는 줄 알았다",
       "events": [
@@ -1004,6 +1003,30 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56NzkwamxXd1BvMEp2SmtiRGFvazJWaVpGdEpRQXZ4NWh4MjA0TVE4Z214S0l1VkIyNnUtNVlmVkZoXy1BZWw4S3dEdjl2RmxvdmfSAVNBVV95cUxNdVJ4U0tXQWRCcXhFNkdiLUZWQmNTRFVnbHlMalNSMEw5Si1MdmN1cHhqenFLcTFPRG5ydEdncUlmRFIxSGY3MUZjcFRFM1B2OU5maw?oc=5",
           "publishedAt": "2026-12-10T01:43:56.000Z",
           "source": "서울경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "은퇴요원관리팀",
+      "title": "은퇴요원+관리팀",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T13:49:39.000Z",
+      "latestAt": "2026-12-10T01:33:15.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "차승원·김도훈, tvN '은퇴요원+관리팀' 티저 공개…내년 1월 4일 첫 방송 - 스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qSGp3cUVTNTdwenVlZUtZYVp2RkFJa1BQQmlaOV9selk2Z3NDZEtGcnZXbl9TY3ZRNFF3bHhZR3hpRTNYWVhGd1N0dm01alBKMnF3QkdRcExOajkyRXVMd1J1eXZLUFFjbHZHRXExcDdHZw?oc=5",
+          "publishedAt": "2026-12-10T01:33:15.000Z",
+          "source": "스페셜타임스"
         }
       ],
       "officialVideos": [],
@@ -1077,56 +1100,6 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQajFrUjYtZENBLTlNcVFITFpNV1lEZjBUaVNIZ2lqMEJKYmxZUjkyNXlDQWYtN0FNOEU2aWVkR1B6UlZ6WG1MN1E4NmdRTTdSOGxuSEk4bG9MdXlQNUdIaGR5clZ0QVhkNVVsQnJDZkdkMlgweTlucTVtUm51dnFpb29rM2tWMkctNU55TEdFQVZzWDMta0cwY1M5WmwxRW9PT2JxVG5KdmVVbjEtcU9yZ2ZtRkVwWmdMNm5NcVFjdHYyZ2FV?oc=5",
           "publishedAt": "2026-12-09T20:12:06.000Z",
           "source": "Animation Magazine"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "로즈오브워",
-      "title": "로즈 오브 워",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-09T09:38:51.000Z",
-      "latestAt": "2026-12-09T09:38:51.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "영화 '로즈 오브 워' 공식 예고편, 니콜라스 케이지와 빌 스카스가드의 대결 - Hypebeast.KR",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZjQ3UTdtQ3o1RmxZYUxGRFZIUmlFbTJEdTREanVDN1I1NmtqOU5oY3VDdWJ6NHBNMHF5SUNtdUVDdzgxVXkxOVJ3QzFRS3dNLUY0MnZxZ194Z3ZWdjYxYkVQWndJZnJRSXNBeENwTDQwLWZ2RmZfR1cxNTZHUWMzUWh2M3NjeERxV3hBeGNqUGFsaUxaRS1fNVhfV2ZqWXZO?oc=5",
-          "publishedAt": "2026-12-09T09:38:51.000Z",
-          "source": "Hypebeast.KR"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "스파이더맨비욘드더유니버스",
-      "title": "스파이더맨: 비욘드 더 유니버스",
-      "events": [
-        "poster",
-        "trailer",
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-07T22:38:31.000Z",
-      "latestAt": "2026-12-09T09:09:03.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "'스파이더맨: 비욘드 더 유니버스' 2027년 6월 개봉 확정! 티저 포스터&예고편 전격 공개! 화려한 컴백을 확인하라!:내외신문 - 내외신문",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zLWo4OGdSWTZRNXVOclBYYllEbmFEV1VRYTNLaXBTWG9zNkNFMkVrUHJlWUhQd3c1cVQ0TzBoSnNXQ1QwdXZsS1RSSVZhZDVrSkRMclpWTnFNbW9BTEV4bjgxOUPSAWRBVV95cUxNcy1qODhnUlk2UTV1TnJQWGJZRG5hRFdVUWEzS2lwU1hvczZDRTJFa1ByZVlIUHd3NXFUNE8waEpzV0NUMHV2bEtUUklWYWQ1a0pETHJaVk5xTW1vQUxFeG44MTlD?oc=5",
-          "publishedAt": "2026-12-09T09:09:03.000Z",
-          "source": "내외신문"
         }
       ],
       "officialVideos": [],
@@ -1216,6 +1189,7 @@
     "쥬만지오픈월드": "2026-12-10T00:55:00.000Z",
     "아부지는그래살아야하는줄알았다": "2026-12-10T01:43:56.000Z",
     "전지적차애시점": "2026-12-10T01:45:49.000Z",
+    "넷플릭스1위": "2026-12-10T03:05:00.000Z",
     "돌아온취사병": "2026-12-10T04:04:25.000Z",
     "타이난하오영카운트다운": "2026-12-10T04:44:37.000Z",
     "구미호뎐": "2026-12-10T05:20:57.000Z",
@@ -1225,19 +1199,20 @@
     "찰나의스토커": "2026-12-10T23:07:00.000Z",
     "드래곤길들이기2": "2026-12-10T23:45:14.000Z",
     "블루록": "2026-12-11T00:30:21.000Z",
-    "1984년의영광fightfor": "2026-12-11T06:16:35.000Z",
-    "더보이즈": "2026-12-11T05:59:19.000Z",
-    "youarehere": "2026-12-11T04:00:00.000Z",
-    "더위쳐4": "2026-12-11T03:34:50.000Z",
     "연기대상": "2026-12-11T02:22:24.000Z",
-    "넷플릭스1위": "2026-12-10T03:05:00.000Z"
+    "더위쳐4": "2026-12-11T03:34:50.000Z",
+    "youarehere": "2026-12-11T04:00:00.000Z",
+    "더보이즈": "2026-12-11T05:59:19.000Z",
+    "1984년의영광fightfor": "2026-12-11T06:16:35.000Z",
+    "녹비홍수": "2026-12-11T01:30:02.000Z",
+    "상상을초월한다": "2026-12-10T04:00:00.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
     "수리남": "2026-12-08T10:49:52.214Z",
-    "은퇴요원관리팀": "2026-12-11T09:07:32.915Z",
+    "은퇴요원관리팀": "2026-12-11T14:55:50.054Z",
     "금지된여자": "2026-12-10T14:19:41.893Z",
-    "너의그라운드": "2026-12-11T09:07:32.915Z",
+    "너의그라운드": "2026-12-11T14:55:50.054Z",
     "신병더무비": "2026-12-09T11:07:08.699Z",
     "현혹": "2026-12-08T10:49:52.214Z",
     "꽃은미끼야": "2026-12-09T11:07:08.699Z",
@@ -1266,13 +1241,13 @@
     "약사의혼잣말망비의비보": "2026-12-09T11:07:08.699Z",
     "언더커버지훈쌤": "2026-12-08T10:49:52.214Z",
     "스파이더맨비욘드더스파이더버스": "2026-12-10T09:07:33.017Z",
-    "해리포터": "2026-12-11T00:07:28.335Z",
+    "해리포터": "2026-12-11T14:55:50.054Z",
     "허깨비": "2026-12-11T00:07:28.335Z",
     "송강호동생": "2026-12-10T14:19:41.893Z",
     "파괴지황": "2026-12-11T00:07:28.335Z",
     "송강호와의첫연기호흡": "2026-12-10T14:19:41.893Z",
-    "고질라x콩슈퍼노바": "2026-12-11T09:07:32.915Z",
-    "각성": "2026-12-11T09:07:32.915Z",
+    "고질라x콩슈퍼노바": "2026-12-11T14:55:50.054Z",
+    "각성": "2026-12-11T14:55:50.054Z",
     "천천히강렬하게": "2026-12-09T11:07:08.699Z",
     "스마일클리닉": "2026-12-10T14:19:41.893Z",
     "와일드카드": "2026-12-11T00:07:28.335Z",
@@ -1291,33 +1266,35 @@
     "청어": "2026-12-11T00:07:28.335Z",
     "옐로우레터스발신인미상": "2026-12-11T00:07:28.335Z",
     "로즈오브워": "2026-12-11T09:07:32.915Z",
-    "약제사일기": "2026-12-11T09:07:32.915Z",
-    "수퍼소닉4": "2026-12-11T09:07:32.915Z",
-    "국제시장2": "2026-12-11T09:07:32.915Z",
-    "낫얼론": "2026-12-11T09:07:32.915Z",
-    "두근두근크루즈": "2026-12-11T09:07:32.915Z",
-    "국민부자": "2026-12-11T09:07:32.915Z",
-    "소닉더헤지혹": "2026-12-11T09:07:32.915Z",
-    "나의트로이카": "2026-12-11T09:07:32.915Z",
-    "크로스2": "2026-12-11T09:07:32.915Z",
-    "고딩형사": "2026-12-11T09:07:32.915Z",
+    "약제사일기": "2026-12-11T14:55:50.054Z",
+    "수퍼소닉4": "2026-12-11T14:55:50.054Z",
+    "국제시장2": "2026-12-11T14:55:50.054Z",
+    "낫얼론": "2026-12-11T14:55:50.054Z",
+    "두근두근크루즈": "2026-12-11T14:55:50.054Z",
+    "국민부자": "2026-12-11T14:55:50.054Z",
+    "소닉더헤지혹": "2026-12-11T14:55:50.054Z",
+    "나의트로이카": "2026-12-11T14:55:50.054Z",
+    "크로스2": "2026-12-11T14:55:50.054Z",
+    "고딩형사": "2026-12-11T14:55:50.054Z",
     "쥬만지오픈월드": "2026-12-10T14:19:41.893Z",
-    "아부지는그래살아야하는줄알았다": "2026-12-11T09:07:32.915Z",
+    "아부지는그래살아야하는줄알았다": "2026-12-11T14:55:50.054Z",
     "전지적차애시점": "2026-12-11T09:07:32.915Z",
-    "돌아온취사병": "2026-12-11T09:07:32.915Z",
-    "타이난하오영카운트다운": "2026-12-11T09:07:32.915Z",
-    "구미호뎐": "2026-12-10T14:19:41.893Z",
-    "언더커버블랙에이전트": "2026-12-11T09:07:32.915Z",
-    "앵그리버드3": "2026-12-11T09:07:32.915Z",
-    "정가네": "2026-12-11T09:07:32.915Z",
-    "찰나의스토커": "2026-12-11T09:07:32.915Z",
-    "드래곤길들이기2": "2026-12-11T09:07:32.915Z",
-    "블루록": "2026-12-11T09:07:32.915Z",
-    "1984년의영광fightfor": "2026-12-11T09:07:32.915Z",
-    "더보이즈": "2026-12-11T09:07:32.915Z",
-    "youarehere": "2026-12-11T09:07:32.915Z",
-    "더위쳐4": "2026-12-11T09:07:32.915Z",
-    "연기대상": "2026-12-11T09:07:32.915Z",
-    "넷플릭스1위": "2026-12-11T09:07:32.915Z"
+    "넷플릭스1위": "2026-12-11T14:55:50.054Z",
+    "돌아온취사병": "2026-12-11T14:55:50.054Z",
+    "타이난하오영카운트다운": "2026-12-11T14:55:50.054Z",
+    "구미호뎐": "2026-12-11T14:55:50.054Z",
+    "언더커버블랙에이전트": "2026-12-11T14:55:50.054Z",
+    "앵그리버드3": "2026-12-11T14:55:50.054Z",
+    "정가네": "2026-12-11T14:55:50.054Z",
+    "찰나의스토커": "2026-12-11T14:55:50.054Z",
+    "드래곤길들이기2": "2026-12-11T14:55:50.054Z",
+    "블루록": "2026-12-11T14:55:50.054Z",
+    "연기대상": "2026-12-11T14:55:50.054Z",
+    "더위쳐4": "2026-12-11T14:55:50.054Z",
+    "youarehere": "2026-12-11T14:55:50.054Z",
+    "더보이즈": "2026-12-11T14:55:50.054Z",
+    "1984년의영광fightfor": "2026-12-11T14:55:50.054Z",
+    "녹비홍수": "2026-12-11T14:55:50.054Z",
+    "상상을초월한다": "2026-12-11T14:55:50.054Z"
   }
 }

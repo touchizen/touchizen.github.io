@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-11T09:07:32.915Z",
+  "updatedAt": "2026-12-11T14:55:50.054Z",
   "works": [
     {
       "key": "국제시장2",
@@ -364,8 +364,8 @@
         },
         {
           "title": "일루미네이션 '낫 얼론' 5월 5일 개봉 확정 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvX3JQcUFZT2VzaU9pdFFJOVZtY1FpdGRkcXZib1JxLVF4bmlsOS1IVllXOUpFS0RiUDVZM1E2ZEN4LWYxaHdqMHNsdFpqUHNGSWg0eXRZaDlRMDJRYXlxcWRNRjZBNHJ5d1FJ0gFvQVVfeXFMUExCaVNUZi1rNFlINmpfVFJtYmpHcWEtdmN1amVLQ2VKT0RlTFU0X3lSRWdiams3TmdjOUU2VlZPVEZDek56Zzc3Q3g4SmNNMTVJMUYtYnYteVQ0N21nSFpCVXh6Q2F1Z2hOejctTTFN?oc=5",
-          "publishedAt": "2026-12-10T06:46:50.000Z",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMQmlTVGYtazRZSDZqX1RSbWJqR3FhLXZjdWplS0NlSk9EZUxVNF95UkVnYmprN05nYzlFNlZWT1RGQ3pOemc3N0N4OEpjTTE1STFGLWJ2LXlUNDdtZ0haQlV4ekNhdWdoTno3LU0xTdIBb0FVX3lxTFBMQmlTVGYtazRZSDZqX1RSbWJqR3FhLXZjdWplS0NlSk9EZUxVNF95UkVnYmprN05nYzlFNlZWT1RGQ3pOemc3N0N4OEpjTTE1STFGLWJ2LXlUNDdtZ0haQlV4ekNhdWdoTno3LU0xTQ?oc=5",
+          "publishedAt": "2026-12-10T06:53:21.000Z",
           "source": "한스경제"
         },
         {
@@ -596,6 +596,30 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nOWJKR3VVYTVESFYyQjQ0T2pmbDE1aWtjWENvRVRVSlNKclJmY1BvYU1memtKWmdaMnRYTnJMcHNUakRIXzdiVWx5VUlEaGlNaWxIaHpB?oc=5",
           "publishedAt": "2026-12-10T03:05:00.000Z",
           "source": "위키트리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "상상을초월한다",
+      "title": "상상을 초월한다",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T04:00:00.000Z",
+      "latestAt": "2026-12-10T04:00:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "로버트 패틴슨, 제임스 본드 캐스팅에 “상상을 초월한다”…드니 빌뇌브와의 007이 기다려지는 이유 - Martin Cid Magazine",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaXJkZUdjYlJGOVZ2alFiUWtfV0JqeTJGeDJoaDVQMnhyalpPamp2a3A0WTZmOXp4YUxwTGt3RldMaTVocWs1VXEtYm1oNUtvY18wTWF4czE3RGhVcklGY054c1VTVGtyZTFlV1pjTnA2bUJvYmVBRko0VmxrWkRBZnBaYi1PQQ?oc=5",
+          "publishedAt": "2026-12-10T04:00:00.000Z",
+          "source": "Martin Cid Magazine"
         }
       ],
       "officialVideos": [],
