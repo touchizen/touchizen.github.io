@@ -68,7 +68,7 @@
   "language": "Shell"
  },
  "3441293738/creatorhub": {
-  "description": "多平台内容监控·采集·搬运 一个 Web 面板管起抖音 / 小红书 / 快手 / 视频号 / TikTok / 哔哩哔哩 / Instagram / 海外小红书(rednote) / X(Twitter) / Facebook / YouTube",
+  "description": "本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio",
   "language": "Python"
  },
  "3b1b/manim": {
@@ -2164,7 +2164,7 @@
   "language": "Python"
  },
  "RocketChat/Rocket.Chat": {
-  "description": "Interoperable by design. Governed by you. Open-source, secure platform for messaging, voice, video and governed AI, built for defense and government.",
+  "description": "Open-source, secure collaboration for defense and government.",
   "language": "TypeScript"
  },
  "RoutineMiku/apkstart": {
@@ -2536,7 +2536,7 @@
   "language": "C"
  },
  "VUILabsAI/Luna-Translator": {
-  "description": "Open-source real-time speech-to-speech translator & live translate app (Web, iOS, macOS, Android) with live bilingual captions & translated audio. Self-host via Docker (BYOK OpenAI Realtime, Gemini Live or Luna API).",
+  "description": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).",
   "language": "TypeScript"
  },
  "ValueCell-ai/ClawX": {
@@ -4092,7 +4092,7 @@
   "language": "C++"
  },
  "crynta/terax-ai": {
-  "description": "Lightweight (7MB) terminal-first AI-native development environment",
+  "description": "Lightweight (7MB) terminal-first agentic development environment",
   "language": "TypeScript"
  },
  "curl/curl": {
@@ -5364,7 +5364,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
+  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
@@ -5538,6 +5538,10 @@
  "huangruiteng/loopx": {
   "description": "Long-horizon agent control plane for durable, governed work across Codex, Claude Code, and other harnesses.",
   "language": "Python"
+ },
+ "huaotem-bot/GeZi-downloader": {
+  "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
+  "language": "C#"
  },
  "huggingface/agents-course": {
   "description": "This repository contains the Hugging Face Agents Course. ",
@@ -6296,7 +6300,7 @@
   "language": "TeX"
  },
  "libracoder/kiri": {
-  "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
+  "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers ",
   "language": "Rust"
  },
  "libukai/awesome-agent-skills": {
@@ -6608,7 +6612,7 @@
   "language": null
  },
  "mcncarl/yichen-skills": {
-  "description": "",
+  "description": "Practical Agent Skills suite for Claude Code, Codex, and Antigravity: web research, X & WeChat workflows, local data vaults, ASR, and 3D production.",
   "language": "Python"
  },
  "mdiri-ai/SoduWork": {
@@ -8441,7 +8445,7 @@
  },
  "shinyobjectz/raea": {
   "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-  "language": "TypeScript"
+  "language": "Rust"
  },
  "shitagaki-lab/see-through": {
   "description": "\"Single-image Layer Decomposition for Anime Characters\" (SIGGRAPH 2026 Conference Paper)",
@@ -8576,7 +8580,7 @@
   "language": "Rust"
  },
  "spacering-net/codeg": {
-  "description": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok Build, etc. Desktop app, self-hosted server, or Docker.",
+  "description": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok, Antigravity, etc. Desktop app, self-hosted server, or Docker.",
   "language": "Rust"
  },
  "spf13/cobra": {
