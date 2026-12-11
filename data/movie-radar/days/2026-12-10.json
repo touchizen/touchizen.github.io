@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T14:19:41.893Z",
+  "updatedAt": "2026-12-11T00:07:28.335Z",
   "works": [
     {
       "key": "국제시장2",
@@ -479,7 +479,7 @@
       "kind": "drama",
       "firstSeenAt": "2026-12-09T00:04:45.000Z",
       "latestAt": "2026-12-10T07:47:30.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "오예주, SBS 새 금토드라마 ‘각성’ 출연 확정…의대 꿈꾸는 전학생 활약 - MHN스포츠",
@@ -527,7 +527,7 @@
       "kind": "film",
       "firstSeenAt": "2026-12-08T23:55:53.000Z",
       "latestAt": "2026-12-10T08:39:42.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "흥행 신화 재현할까...‘고질라 X 콩: 슈퍼노바’ 2027년 3월 개봉 확정 - 인사이트",
@@ -775,6 +775,30 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RTVlYUVZzMEE5MGFTVnlfbkdfQzZ0dERITHZraUtHWEpQYXU1SmVIc0ZiVzdhZnBNWE1qd0RUNlRGVHZTNUxNNHUxWUo5bnNBUEpwdDVYS0ZzSERmUUFRRDVVOTlQQU9LQUZhWDRhd9IBc0FVX3lxTE5PX2VxRHlmRVYyeWl3LWtCbXd3TDFMbmEyOHFPZ000X01hVGlycXd5OHEyaE1TNDVLYzRMQTU1Y3gzczRPS2xHRjVUTHhqaWg5Uko2aFdEZWo2U0VIaUwxdmZHcDU0a1dld2FEVUFxaV8tNnM?oc=5",
           "publishedAt": "2026-12-10T04:44:37.000Z",
           "source": "데일리포스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "해리포터",
+      "title": "해리포터",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-08T20:38:06.000Z",
+      "latestAt": "2026-12-10T06:49:42.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "HBO '해리포터', 크리스마스 공개 확정…쿠팡플레이 국내 일정은? - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jN1pFUGRwdW1UckhKT1NGYzVaQlN2cU1PbFg3THFSdDk4R0xmQnlqM3JJamZHeXBCRjY3REVuc01nTG8xQ3JfaHlFSFE5bkt2WmFMa3FDNEVkUEhGX2hBVUtuaVNudw?oc=5",
+          "publishedAt": "2026-12-10T06:49:42.000Z",
+          "source": "싱글리스트"
         }
       ],
       "officialVideos": [],

@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-11T00:07:28.335Z",
+  "works": [
+    {
+      "key": "국제시장2",
+      "title": "국제시장2",
+      "events": [
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:02:54.000Z",
+      "latestAt": "2026-12-10T23:26:16.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "이성민x강하늘 ‘국제시장2’ 내년 1월 개봉 확정…티저 첫 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lXzhvQ1hWLVJaUmNkcDdfVUtmWnNWaHNaRmxjQTJsY2o4X2lPbzNhOWF2eDhHaTFzbHoxTm9SNk8tSVlKaTFJbFRRZjJEV3ZnSzRwX3ZFcUwyT05PYlNWNDRza3RMNWdFX2M0?oc=5",
+          "publishedAt": "2026-12-10T23:26:16.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "윤제균 감독 ‘국제시장2’, 내년 1월 개봉 확정, 이성민·강하늘 부자 호흡 티저 예고편 공개 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qRExLYXY1aU96aF85ZTNQVWQ1eWlRaDNRbEZma25oTW93NG1ZRUxVa3FGTzZfbW42di1MVElDbmw0NmhyZ2ZIOWRjcC1EUjN3akh0T1lXLW56WVZuaXN0R1NpdmlkTHpZNGZGZ2NB?oc=5",
+          "publishedAt": "2026-12-10T16:35:28.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "key": "돌아온취사병",
+      "title": "돌아온 취사병",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-10T04:04:25.000Z",
+      "latestAt": "2026-12-10T19:34:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "윤남노, JTBC ‘돌아온 취사병’ 출연 확정…2027년 3월 첫 방송 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5URDJLOWJiMTNQT2ZZeU5sR2tkekI5clNkM0FRakdZWDF2anpGSlNLNzdzMks3a2JlYnZfNHlCT2lHYXd3Mk5EN1VfUQ?oc=5",
+          "publishedAt": "2026-12-10T19:34:00.000Z",
+          "source": "재경일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "드래곤길들이기2",
+      "title": "드래곤 길들이기 2",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T23:45:14.000Z",
+      "latestAt": "2026-12-10T23:45:14.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'드래곤 길들이기 2', 2027년 실사 영화 개봉 확정…히컵 엄마 등장 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GNjBJTmJVS0ZkQnJpR1JmZDRGVnJVV3BfRnpROGRvRElDM2x1M2NJTVpLZjRua25NVXRidllCbHZnMi1haGZicjltclc1TDFSeElHdm9NeTFkb2F4c3lLeklQSkdZQQ?oc=5",
+          "publishedAt": "2026-12-10T23:45:14.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "은퇴요원관리팀",
+      "title": "은퇴요원+관리팀",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T13:49:39.000Z",
+      "latestAt": "2026-12-10T22:59:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "차승원·김도훈 ‘은퇴요원+관리팀’ 포스터 2종 공개 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Fc3pDM2JOeDBTQWtERHVlYzExTDd0MTUxd3l1QVpPRHdpYTNfUzVwTzcydXBIbXh5SlI5WDBGcllRYldOV0FCNzF1Zw?oc=5",
+          "publishedAt": "2026-12-10T22:59:00.000Z",
+          "source": "재경일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "찰나의스토커",
+      "title": "찰나의 스토커",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T23:07:00.000Z",
+      "latestAt": "2026-12-10T23:07:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "레드벨벳 조이ㆍ피원하모니 인탁, '찰나의 스토커' 주연 확정⋯이달 촬영 돌입 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wa3NJeGd0cG05cHNWVXNoQkVVaFZocFBwOEVyLUNNX0prUENienhkbHBwU3ZhWFJEUmY0MTFYWmVSYUhyaGI1c3JwYTcyVGRTSlgzUg?oc=5",
+          "publishedAt": "2026-12-10T23:07:00.000Z",
+          "source": "이투데이"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}

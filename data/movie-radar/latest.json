@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:19:41.893Z",
+  "generatedAt": "2026-12-11T00:07:28.335Z",
   "windowHours": 48,
   "works": [
     {
@@ -13,9 +13,21 @@
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-09T23:02:54.000Z",
-      "latestAt": "2026-12-10T05:13:51.000Z",
+      "latestAt": "2026-12-10T23:26:16.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "이성민x강하늘 ‘국제시장2’ 내년 1월 개봉 확정…티저 첫 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lXzhvQ1hWLVJaUmNkcDdfVUtmWnNWaHNaRmxjQTJsY2o4X2lPbzNhOWF2eDhHaTFzbHoxTm9SNk8tSVlKaTFJbFRRZjJEV3ZnSzRwX3ZFcUwyT05PYlNWNDRza3RMNWdFX2M0?oc=5",
+          "publishedAt": "2026-12-10T23:26:16.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "윤제균 감독 ‘국제시장2’, 내년 1월 개봉 확정, 이성민·강하늘 부자 호흡 티저 예고편 공개 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qRExLYXY1aU96aF85ZTNQVWQ1eWlRaDNRbEZma25oTW93NG1ZRUxVa3FGTzZfbW42di1MVElDbmw0NmhyZ2ZIOWRjcC1EUjN3akh0T1lXLW56WVZuaXN0R1NpdmlkTHpZNGZGZ2NB?oc=5",
+          "publishedAt": "2026-12-10T16:35:28.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        },
         {
           "title": "부자로 재회한 이성민X강하늘... ‘국제시장2’ 내년 1월 개봉 확정 - 인사이트",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MUTlVZlFVUGMzc2x6RE5heEFmS3ZybnNJaUpxZVo2NG1zenQ1aVVMTnBWRVBnOTlxU1hjdGdsWURYLWlYV2tITVZ2Z2gzdw?oc=5",
@@ -33,18 +45,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01ZFRDR1lVSndGLVBOOEVkT2JLZGdaSDRqTHNkb2RfeUJzcS13YXkxcXRNeHQxdHROdW5oeS1yb1loeEhna3ZyZGpRVlN4X011eC00eA?oc=5",
           "publishedAt": "2026-12-10T02:03:00.000Z",
           "source": "iMBC 연예"
-        },
-        {
-          "title": "이성민·강하늘 ‘국제시장2’, 내년 1월 개봉 확정..티저 예고편 공개 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBNbUt5RTF1b05TNFJhTEVnVC1oQmRjZ3RIR256eV9vY1loVFNhMWNaZkU1ZG5COHNJeFlFM2IyV1NHc1M5Z0dv?oc=5",
-          "publishedAt": "2026-12-10T01:29:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "‘국제시장2’, 내년 1월 개봉 확정…이성민·강하늘 ‘국민부자’ 재회 - 쿠키뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xbW9yX2N3UENlQ1ppZm45aVRFYnktQXJLX211MEZtYWl3Vzg1WUpJZmlzbE43cUxkODdqamRnVG4yNjFjNkJLYXUwNU8xNUZaYlM0MUZxdVZZMTZ2eGlvS0puNA?oc=5",
-          "publishedAt": "2026-12-10T01:24:26.000Z",
-          "source": "쿠키뉴스"
         }
       ],
       "officialVideos": [
@@ -75,67 +75,18 @@
       "score": 15
     },
     {
-      "key": "허깨비",
-      "title": "허깨비",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 9,
-      "official": true,
-      "kind": "film",
-      "firstSeenAt": "2026-12-08T23:17:58.000Z",
-      "latestAt": "2026-12-10T00:12:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "이민호, 송강호와 형제 호흡..영화 ‘허깨비’ 출연 확정 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9EQmc0cXBPY0hjZ0JPSVBTVUs1UDB4dy14ZUt3cTJzWWtDVHMtU3VsVmJjVkVOUVZ4ZUlDa04zMTZWdw?oc=5",
-          "publishedAt": "2026-12-10T00:12:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "이민호, 영화 ‘허깨비’ 출연 확정…송강호와 산골 촌부 형제로 호흡 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sMkJJYl9FTUpnTlZkam5YSlZsSV9aWHByU21uLU5BdTNNV0pyZ2R2T1FLZjlabDBuTzFQNDVQV0VQTkczRDU3V0VHUlQxdmFJdnp2NQ?oc=5",
-          "publishedAt": "2026-12-09T07:25:00.000Z",
-          "source": "이투데이"
-        },
-        {
-          "title": "이민호, 송강호 동생 된다…영화 '허깨비' 출연 확정[공식] - SPOTV NEWS",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yM2x1WVJJSlR0SmVEaC1sQzVSVHRDRHVhY0llcHdRNHdERlRrb3RGMXRzV29ONkJwbVRnVWdTcjhfeHo3a01uSEI3b2xnRnQwRmRDS3p1b1Z3dkpSdjJWcTJjaXhRVmp2QU54b3NVLXY?oc=5",
-          "publishedAt": "2026-12-09T07:07:46.000Z",
-          "source": "SPOTV NEWS"
-        },
-        {
-          "title": "글로벌 스타 이민호의 새 얼굴…영화 '허깨비' 출연 확정 - iMBC 연예",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SdjBkaFpMQVluMHp6ZXhReEpOWjlUbTdrWGdhdWVEVUoxM2xIVGE5eE1fVU1fdDkwWFluLVpxWDI1bElnbldOYXZ4UGZVa0E?oc=5",
-          "publishedAt": "2026-12-09T04:28:00.000Z",
-          "source": "iMBC 연예"
-        },
-        {
-          "title": "이민호, 송강호 동생된다…영화 ‘허깨비’ 캐스팅 확정 - YTN",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yNXA2QzUtZWpZQjRyRlVkWFNucUJBQk1PNkN2bElOSkdPclQ2Q1ZkMWJiaW1sN0M1alMwN2RrZWdEV1ZpNWItcm9XTVd2Q1ZjazZMcW53dG9SeVNNemw4SVJVNlN2ZndFcU03TWlEaENnTFBOMHc?oc=5",
-          "publishedAt": "2026-12-09T00:54:00.000Z",
-          "source": "YTN"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 11
-    },
-    {
       "key": "각성",
       "title": "각성",
       "events": [
         "casting",
-        "poster",
-        "trailer"
+        "poster"
       ],
       "sourceCount": 8,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-09T00:04:45.000Z",
       "latestAt": "2026-12-10T07:47:30.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "오예주, SBS 새 금토드라마 ‘각성’ 출연 확정…의대 꿈꾸는 전학생 활약 - MHN스포츠",
@@ -162,10 +113,10 @@
           "source": "뉴스플릭스"
         },
         {
-          "title": "오예주, '서울대 의대 지망생' 된다…이준혁·윤세아 주연 SBS '각성' 캐스팅 확정 - OSEN",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ha2w1MnZXZFFZb0ZsdGxscVpNc0dfRlIwYl9fT0lPekgxLWtyejFCdzRiQWs4R3pmZFpCNjlZWDJRbU5KbkN2ZnhZdHVicEhCelhtUw?oc=5",
-          "publishedAt": "2026-12-09T02:05:00.000Z",
-          "source": "OSEN"
+          "title": "오예주, '의대 지망생' 된다…이준혁·윤세아 주연 SBS '각성' 캐스팅 확정 - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT0JfU2ltY1R2ZTRCeFR5RE9FSy1PUmNtTnpQd3N0N2F0RFVzZ0o3bVJhMHRGTUFjQlFIdXAxQTg3cXNrUk00Z0UwenRFUFBZZW9zSERRNGpsNXk2ZThRLXBPYXJaSVd3clJ6ODYweDZUSEExWUROcDZ6NmxkYTJaVXhSdnk1ZjZQX1lhcGpDNG1hZW_SAacBQVVfeXFMUFdmbTR1WjRFT0x6NVlGV09IOGp6MW9XOS1KM3RHY0R2cUxSS3pCWFdlTHJpNjdBYndIblRaRmdlM2FmMjhtcUZNU25MLVFxRXMzWmZ0RTFkYjZha3ZsdzdHNTJlYlBwNE9BV1hGdDNRZnJGMHVvS21mVGl0REJXZWV2WF9vTE9nZlFULXBKem5mdWpjRlY4dXhZZEFVTHNJM3lKNGd6N1U?oc=5",
+          "publishedAt": "2026-12-09T04:36:00.000Z",
+          "source": "Chosunbiz"
         }
       ],
       "officialVideos": [],
@@ -247,99 +198,69 @@
       "score": 8
     },
     {
-      "key": "파괴지황",
-      "title": "파괴지황",
+      "key": "앵그리버드3",
+      "title": "앵그리버드 3",
       "events": [
-        "casting"
+        "poster"
       ],
-      "sourceCount": 6,
-      "official": true,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-08T23:31:53.000Z",
-      "latestAt": "2026-12-09T00:13:50.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "이도현, 신변 보호 전담팀 형사 된다…MBC 새 드라마 \\'파괴지황\\' 출연 확정 - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2amQxZWl1cGt0d3ZSZFZnZUVHR09BS2dTcjNpZXVPMDZHZ2M4Tm9ESkVxVVlSNWE4dDNFdk1qV1ZKbmh0dzh4MFpsSlkzcDR2UENHRUxsTFVBTDV5TVk4WjY5WU45WllNbmVJ?oc=5",
-          "publishedAt": "2026-12-09T00:13:50.000Z",
-          "source": "티브이데일리"
-        },
-        {
-          "title": "이도현·전소니, MBC ‘파괴지황’ 캐스팅 확정 - 뉴스인사이드",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XcW44alhDeDE4SGp0eEJXQmZlMDdEeGplczZwRjFBZlBxMm9lNFVXSXNvdkhweDZyZ2lsRi1uc3ZxcDhlRFJYWVlCakNfb1o1cFhpS082T1U5eWJrOWoxRzdaY3EzQVRid1N5T0xB?oc=5",
-          "publishedAt": "2026-12-08T23:58:55.000Z",
-          "source": "뉴스인사이드"
-        },
-        {
-          "title": "이도현·전소니, MBC 새 범죄극 ‘파괴지황’ 캐스팅 확정…조폭 출신 형사X원칙주의 경위 공조 - https://www.frame-less.co.kr/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9idERHRTVIU2V2M0pyM3V3bFM4dXB4YjhleUtOV0dhOUE0SGpMUFpvRXQwbnhNTlpvai1TNmd1N21ZVERJRWRRT0pLTkJzaUVoYkFhS3E4NTh3eGtNZnpxN3owT2xscWNwcldyRTR3?oc=5",
-          "publishedAt": "2026-12-08T23:50:00.000Z",
-          "source": "https://www.frame-less.co.kr/"
-        },
-        {
-          "title": "이도현, 전소니 만났다…MBC \\'파괴지황\\' 출연 확정 [공식] - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zSWRpTlFMYUtfdnRzZEdTOW1QSWRzc2Izb2hTTUlfMkltZlBJc190cTJOMzc5ZnlBY1BNMURnUDhPS0N0eEJkY2tyeExDbVRLcGw2aGJiWFc4TUV3VXEzS3ZSTmxaM2g1QVJr?oc=5",
-          "publishedAt": "2026-12-08T23:45:26.000Z",
-          "source": "티브이데일리"
-        },
-        {
-          "title": "[공식] 이도현, 전소니와 호흡…‘파괴지황’ 출연 확정 - 스포츠경향",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRR01ZMU82d2lqTmtRUWVOdDR6UlVVdWhvNVhQLWs0Q1BLRDItTGNRdEZKbmh5M2l5ZEJNUjFhUnc1WFNXMndHZUUtZDN4ZERkWnpHRkhJWkNCd0loWWfSAWNBVV95cUxPb2NTcjdhaTlNaHNRQmljWFVJM0Q0WFFLMU45elAwUWRFSWxuZF9zTHpleXE0RXNLenRya0V5Z3BJTlFTc2h2cmNWQ3d2U1llLTg3S2toSEF3blVQdnNENHZvSXM?oc=5",
-          "publishedAt": "2026-12-08T23:45:00.000Z",
-          "source": "스포츠경향"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 8
-    },
-    {
-      "key": "고질라x콩슈퍼노바",
-      "title": "고질라 X 콩: 슈퍼노바",
-      "events": [
-        "trailer",
-        "release"
-      ],
-      "sourceCount": 7,
+      "sourceCount": 1,
       "official": false,
       "kind": "film",
-      "firstSeenAt": "2026-12-08T23:55:53.000Z",
-      "latestAt": "2026-12-10T08:39:42.000Z",
+      "firstSeenAt": "2026-12-10T06:39:45.000Z",
+      "latestAt": "2026-12-10T06:39:45.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "흥행 신화 재현할까...‘고질라 X 콩: 슈퍼노바’ 2027년 3월 개봉 확정 - 인사이트",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rRm1UazVSMHpFSm9PS3c2eFAyZmIzUUZGSGFrNHBjX3FfV3RXQmR2ZEZMNDJ4Zmw5SnhOQ05pRmdIOGFMZG1JeFlwMmtHdw?oc=5",
-          "publishedAt": "2026-12-10T08:39:42.000Z",
-          "source": "인사이트"
-        },
-        {
-          "title": "‘몬스터버스’ 메가 블록버스터 '고질라 X 콩: 슈퍼노바' 2027년 3월 극장 개봉 확정! - 연예투데이뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9COE5CdjBURDYzZGdYNWY0SjEwYnZ4Y2V2Ql9GQ2xPRzFpOFR4cGVkenZtZ1ZEUlZpZlNWMXVySWdHVzczMUl5NmVpdVNqZDdWWXpKQnlKWmh4N1pZdWgwZlI4cE5OZlnSAWtBVV95cUxPVENGdXNvejZONGZkTlhLOVRPRUNCUzVJa0dZX3pnXzU2bnhqRWdBb0w4cXJUbWJrbDFGclJEZXMxZ3lKMUVXUjZpakVreEVNTEhfeC1IRFFlRG9Ma2JxWnBmWHB5RlBVM2J6TQ?oc=5",
-          "publishedAt": "2026-12-09T11:47:00.000Z",
-          "source": "연예투데이뉴스"
-        },
-        {
-          "title": "'고질라 X 콩: 슈퍼노바', 2027년 3월 개봉 확정…스페이스고질라 등장 예고 - Queen 이코노미퀸",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wckRXMjBZMlY1RjNHSmtCVUVyLVBLT0RBR2wyUDUxRGpIMTJWVy15NjQ4X1JVR3NiekFvanJORXZlTHdrMWxBWUdoNlBTRE5VYnk3UUxjdlBfbHVrTUVaSURETzZJOWti?oc=5",
-          "publishedAt": "2026-12-09T11:24:05.000Z",
-          "source": "Queen 이코노미퀸"
-        },
-        {
-          "title": "'고질라 X 콩: 슈퍼노바' 내년 3월 극장 개봉 확정 - 맥스무비",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15MnRROWs0YVJsYU5zdkdsZ3p1eVdWbFZnMklfaHBJdTRSVXhtb2xVU2xJMThQWDVuVzloMnIxRGVYYzZNTXN6QmdLRk5JeWpsNmYxaGJycmo2ZF9wMDhBZVJFY29mS0RpTGJn?oc=5",
-          "publishedAt": "2026-12-09T09:03:20.000Z",
-          "source": "맥스무비"
-        },
-        {
-          "title": "'고질라 X 콩: 슈퍼노바', 2027년 3월 극장 개봉 확정 - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OWEpHcnNMdjREVEFUMVVIUF9ITzVPQkIwSWpNM25vSk94ckp4RF9HNzJNYUFYTE51UWhQRFI0bUpsV3ZIUWdSV0x4bU9PSU0zTVp3SUdLNA?oc=5",
-          "publishedAt": "2026-12-09T08:23:14.000Z",
-          "source": "뉴스1"
+          "title": "‘앵그리버드 3’, 새 포스터 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tazd0bnNuNjFsREZWb1ZXYWZIRDh5U2hXdC1xZmFkTE1qeFR1XzhXS0c4UHRuZEgwYm1IQk5rRkhDMEMtZXFiLU4ycmVvYlhlWUgwcWo5MGtGNEtGaGhRcjQ3YzlmaTNaTFAyStIBb0FVX3lxTFB3SFE2RlExaUhGR2hCMTNodVhVZXRJTWZwdXVodnYtMC1CQjZaNENqVnFMT2xXOWMyZ1RlRUhqcXN5dUV4dXNmLW55eks0N09FaFpCRGFwaVdZOFltMGE4eEQ4R3M5VG5IRmtHZDNodw?oc=5",
+          "publishedAt": "2026-12-10T06:39:45.000Z",
+          "source": "한스경제"
         }
       ],
-      "officialVideos": [],
+      "officialVideos": [
+        {
+          "videoId": "P7OVgZGCpMU",
+          "title": "[앵그리버드 3: 버드 아일랜드를 지켜라!] 마이크 짹! 군단",
+          "publishedAt": "2026-12-10T23:00:31.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=P7OVgZGCpMU"
+        },
+        {
+          "videoId": "Luxr1f8zdi4",
+          "title": "[앵그리버드 3: 버드 아일랜드를 지켜라!] 오늘도 평화로운 버드 아일랜드",
+          "publishedAt": "2026-12-09T01:00:20.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=Luxr1f8zdi4"
+        },
+        {
+          "videoId": "ia3TL2X9r0Q",
+          "title": "[앵그리버드 3: 버드 아일랜드를 지켜라!] 짹판 뒤집기",
+          "publishedAt": "2026-12-08T02:00:18.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=ia3TL2X9r0Q"
+        },
+        {
+          "videoId": "-CcSJRJXHmA",
+          "title": "[앵그리버드 3: 버드 아일랜드를 지켜라!] 제대로 흥 오른 밤 & 척!",
+          "publishedAt": "2026-12-07T03:00:17.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=-CcSJRJXHmA"
+        },
+        {
+          "videoId": "TRCf1dUUihY",
+          "title": "[앵그리버드 3: 버드 아일랜드를 지켜라!] '부리'나케 출동",
+          "publishedAt": "2026-12-07T02:36:12.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=TRCf1dUUihY"
+        },
+        {
+          "videoId": "BqrB9jAu2fE",
+          "title": "[앵그리버드 3: 버드 아일랜드를 지켜라!] '부리'나케 출동",
+          "publishedAt": "2026-12-07T01:00:15.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=BqrB9jAu2fE"
+        }
+      ],
       "competitorVideos": [],
       "score": 7
     },
@@ -408,69 +329,50 @@
       "score": 7
     },
     {
-      "key": "스마일클리닉",
-      "title": "스마일 클리닉",
+      "key": "허깨비",
+      "title": "허깨비",
       "events": [
-        "still"
+        "casting"
       ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-09T00:23:59.000Z",
-      "latestAt": "2026-12-09T00:23:59.000Z",
-      "fresh": true,
+      "sourceCount": 5,
+      "official": true,
+      "kind": "film",
+      "firstSeenAt": "2026-12-08T23:17:58.000Z",
+      "latestAt": "2026-12-09T07:25:00.000Z",
+      "fresh": false,
       "articles": [
         {
-          "title": "[보도자료] ‘스마일 클리닉’ 오픈 첫날부터 대박 터졌다! 2화 선공개 영상 및 스틸 공개! - 쿠팡 뉴스룸",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtWXpHQjJ5TGU1N1hCaWs0WW1vQmJBbVRHLWlwQy1URnBwSHVuZW5QenB5ZDY4WG8xSnZJR0VuMTY1YXE5NWY3bUpSTmc5eDBuWnc?oc=5",
-          "publishedAt": "2026-12-09T00:23:59.000Z",
-          "source": "쿠팡 뉴스룸"
+          "title": "이민호, 영화 ‘허깨비’ 출연 확정…송강호와 산골 촌부 형제로 호흡 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sMkJJYl9FTUpnTlZkam5YSlZsSV9aWHByU21uLU5BdTNNV0pyZ2R2T1FLZjlabDBuTzFQNDVQV0VQTkczRDU3V0VHUlQxdmFJdnp2NQ?oc=5",
+          "publishedAt": "2026-12-09T07:25:00.000Z",
+          "source": "이투데이"
+        },
+        {
+          "title": "이민호, 송강호 동생 된다…영화 '허깨비' 출연 확정[공식] - SPOTV NEWS",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yM2x1WVJJSlR0SmVEaC1sQzVSVHRDRHVhY0llcHdRNHdERlRrb3RGMXRzV29ONkJwbVRnVWdTcjhfeHo3a01uSEI3b2xnRnQwRmRDS3p1b1Z3dkpSdjJWcTJjaXhRVmp2QU54b3NVLXY?oc=5",
+          "publishedAt": "2026-12-09T07:07:46.000Z",
+          "source": "SPOTV NEWS"
+        },
+        {
+          "title": "글로벌 스타 이민호의 새 얼굴…영화 '허깨비' 출연 확정 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SdjBkaFpMQVluMHp6ZXhReEpOWjlUbTdrWGdhdWVEVUoxM2xIVGE5eE1fVU1fdDkwWFluLVpxWDI1bElnbldOYXZ4UGZVa0E?oc=5",
+          "publishedAt": "2026-12-09T04:28:00.000Z",
+          "source": "iMBC 연예"
+        },
+        {
+          "title": "이민호, 송강호 동생된다…영화 ‘허깨비’ 캐스팅 확정 - YTN",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yNXA2QzUtZWpZQjRyRlVkWFNucUJBQk1PNkN2bElOSkdPclQ2Q1ZkMWJiaW1sN0M1alMwN2RrZWdEV1ZpNWItcm9XTVd2Q1ZjazZMcW53dG9SeVNNemw4SVJVNlN2ZndFcU03TWlEaENnTFBOMHc?oc=5",
+          "publishedAt": "2026-12-09T00:54:00.000Z",
+          "source": "YTN"
+        },
+        {
+          "title": "이민호, 영화 '허깨비' 출연 확정…송강호와 형제 호흡 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxSmJSR1FEQmdBOUIwRWNmUTFlMjE3SllPWTV2UEJJR1VkaHMteVhiSkNpLW1RZG9IOE04OTF4U0ZibTE3Znk4TjdZVkRHcWdsSUlR?oc=5",
+          "publishedAt": "2026-12-09T00:35:24.000Z",
+          "source": "entersia.net"
         }
       ],
-      "officialVideos": [
-        {
-          "videoId": "1aaBefI_7lw",
-          "title": "돌아온 난리도 아니야 챌린지!  [스마일 클리닉]",
-          "publishedAt": "2026-12-10T08:00:17.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=1aaBefI_7lw"
-        },
-        {
-          "videoId": "3z6-pVVFtss",
-          "title": "승용쌤이 뽑은 베스트 의사는? [스마일 클리닉]",
-          "publishedAt": "2026-12-10T03:00:16.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=3z6-pVVFtss"
-        },
-        {
-          "videoId": "F2AElvWOSPY",
-          "title": "스마일 클리닉으로 환승?! 페이닥터 승용 등장 [스마일 클리닉]",
-          "publishedAt": "2026-12-08T11:33:45.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=F2AElvWOSPY"
-        },
-        {
-          "videoId": "Uld9JPXGT6M",
-          "title": "수지 실장님 목에 상처 있는 이유 [스마일 클리닉]",
-          "publishedAt": "2026-12-07T09:00:32.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=Uld9JPXGT6M"
-        },
-        {
-          "videoId": "J5ZZSfNE0Gs",
-          "title": "웃다가 촬영 중단? 스마일 클리닉 비하인드 대공개 [스마일 클리닉]",
-          "publishedAt": "2026-12-07T09:00:11.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=J5ZZSfNE0Gs"
-        },
-        {
-          "videoId": "APDRHN4bMj4",
-          "title": "당 떨어진 수지 실장, 이 나갈 뻔? 🤣 [스마일 클리닉]",
-          "publishedAt": "2026-12-06T09:00:37.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=APDRHN4bMj4"
-        }
-      ],
+      "officialVideos": [],
       "competitorVideos": [],
       "score": 7
     },
@@ -517,131 +419,60 @@
       "score": 6
     },
     {
-      "key": "앵그리버드3",
-      "title": "앵그리버드 3",
+      "key": "고질라x콩슈퍼노바",
+      "title": "고질라 X 콩: 슈퍼노바",
       "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-10T06:39:45.000Z",
-      "latestAt": "2026-12-10T06:39:45.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "‘앵그리버드 3’, 새 포스터 공개 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tazd0bnNuNjFsREZWb1ZXYWZIRDh5U2hXdC1xZmFkTE1qeFR1XzhXS0c4UHRuZEgwYm1IQk5rRkhDMEMtZXFiLU4ycmVvYlhlWUgwcWo5MGtGNEtGaGhRcjQ3YzlmaTNaTFAyStIBb0FVX3lxTFB3SFE2RlExaUhGR2hCMTNodVhVZXRJTWZwdXVodnYtMC1CQjZaNENqVnFMT2xXOWMyZ1RlRUhqcXN5dUV4dXNmLW55eks0N09FaFpCRGFwaVdZOFltMGE4eEQ4R3M5VG5IRmtHZDNodw?oc=5",
-          "publishedAt": "2026-12-10T06:39:45.000Z",
-          "source": "한스경제"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "Luxr1f8zdi4",
-          "title": "[앵그리버드 3: 버드 아일랜드를 지켜라!] 오늘도 평화로운 버드 아일랜드",
-          "publishedAt": "2026-12-09T01:00:20.000Z",
-          "channel": "롯데엔터테인먼트",
-          "url": "https://www.youtube.com/watch?v=Luxr1f8zdi4"
-        },
-        {
-          "videoId": "ia3TL2X9r0Q",
-          "title": "[앵그리버드 3: 버드 아일랜드를 지켜라!] 짹판 뒤집기",
-          "publishedAt": "2026-12-08T02:00:18.000Z",
-          "channel": "롯데엔터테인먼트",
-          "url": "https://www.youtube.com/watch?v=ia3TL2X9r0Q"
-        },
-        {
-          "videoId": "-CcSJRJXHmA",
-          "title": "[앵그리버드 3: 버드 아일랜드를 지켜라!] 제대로 흥 오른 밤 & 척!",
-          "publishedAt": "2026-12-07T03:00:17.000Z",
-          "channel": "롯데엔터테인먼트",
-          "url": "https://www.youtube.com/watch?v=-CcSJRJXHmA"
-        },
-        {
-          "videoId": "TRCf1dUUihY",
-          "title": "[앵그리버드 3: 버드 아일랜드를 지켜라!] '부리'나케 출동",
-          "publishedAt": "2026-12-07T02:36:12.000Z",
-          "channel": "롯데엔터테인먼트",
-          "url": "https://www.youtube.com/watch?v=TRCf1dUUihY"
-        },
-        {
-          "videoId": "BqrB9jAu2fE",
-          "title": "[앵그리버드 3: 버드 아일랜드를 지켜라!] '부리'나케 출동",
-          "publishedAt": "2026-12-07T01:00:15.000Z",
-          "channel": "롯데엔터테인먼트",
-          "url": "https://www.youtube.com/watch?v=BqrB9jAu2fE"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 6
-    },
-    {
-      "key": "은퇴요원관리팀",
-      "title": "은퇴요원+관리팀",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 5,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-06T13:49:39.000Z",
-      "latestAt": "2026-12-10T06:07:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘은퇴요원+관리팀’ 김도훈 앞에 특A급 은퇴요원 차승원 등장..관리팀 티저 공개 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FUmNYblB0T2xrbGFtb2J6MlNSdUctanlXcHBXSDhUZTlFNWJ2VTUxUG02YWh4QzdxZDNkYXo3RXVVckxEeWkw?oc=5",
-          "publishedAt": "2026-12-10T06:07:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "차승원·김도훈, tvN '은퇴요원+관리팀' 티저 공개…내년 1월 4일 첫 방송 - 스페셜타임스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qSGp3cUVTNTdwenVlZUtZYVp2RkFJa1BQQmlaOV9selk2Z3NDZEtGcnZXbl9TY3ZRNFF3bHhZR3hpRTNYWVhGd1N0dm01alBKMnF3QkdRcExOajkyRXVMd1J1eXZLUFFjbHZHRXExcDdHZw?oc=5",
-          "publishedAt": "2026-12-10T01:33:15.000Z",
-          "source": "스페셜타임스"
-        },
-        {
-          "title": "차승원·김도훈, 국정원 전현직 요원의 공조…'은퇴요원+관리팀' 티저 공개 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pa05pb2NGZGlFT2p0OXpvMFJhS2lWT2dpRHB1TFlqSmh1RThYYWlSTDFWRkNTVUwtUlR3Z01QZFlrWlZwdUVCYWJ0aTJiUlhpS25mb05FQS1Dc0ZO?oc=5",
-          "publishedAt": "2026-12-10T00:30:00.000Z",
-          "source": "뉴스핌"
-        },
-        {
-          "title": "\"세차장 아저씨 차승원X좌천된 에이스 김도훈\"… '은퇴요원+관리팀', 능력치 포스터 공개 - 뉴스버즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FSFdZSGlQMGRGUTNRRVRLYWxXODlrRzltS1RJOFl3aXZraVZ2alA1M3FyRXpsOWZqck1DV1BqQ1Rta2JjRGlZOHdRckhqeUJod205UmVURHdIU0pNakVOeTQ2QkpGZHZlaExuRw?oc=5",
-          "publishedAt": "2026-12-08T23:20:51.000Z",
-          "source": "뉴스버즈"
-        },
-        {
-          "title": "‘은퇴요원+관리팀’ 차승원·김도훈 능력치 포스터 공개 - 톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpc3JtRHJiT1J3ODBxU1g4VWlhRi0zYkU5ZFk1QXpVTHZkTGEzenc1Nk43alNoTklrRGFCaFRMLWxuOE85QlF0aVpJZF8yRTRHVG1pSTJLaWpNTzlQZXJteWk1NDk2Sm5NallfSEExdWhxdw?oc=5",
-          "publishedAt": "2026-12-08T23:13:15.000Z",
-          "source": "톱스타뉴스"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "7BgxlGOzS6M",
-          "title": "[은퇴요원+관리팀] 잘(?) 어울리는 차승원X김도훈의 환장의 공조가 시작된다! | 은퇴요원 티저 | 웨이브",
-          "publishedAt": "2026-12-08T01:00:09.000Z",
-          "channel": "wavve",
-          "url": "https://www.youtube.com/watch?v=7BgxlGOzS6M"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 6
-    },
-    {
-      "key": "수퍼소닉4",
-      "title": "수퍼 소닉4",
-      "events": [
-        "poster",
-        "trailer",
         "release"
       ],
       "sourceCount": 5,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-08T23:55:53.000Z",
+      "latestAt": "2026-12-10T08:39:42.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "흥행 신화 재현할까...‘고질라 X 콩: 슈퍼노바’ 2027년 3월 개봉 확정 - 인사이트",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rRm1UazVSMHpFSm9PS3c2eFAyZmIzUUZGSGFrNHBjX3FfV3RXQmR2ZEZMNDJ4Zmw5SnhOQ05pRmdIOGFMZG1JeFlwMmtHdw?oc=5",
+          "publishedAt": "2026-12-10T08:39:42.000Z",
+          "source": "인사이트"
+        },
+        {
+          "title": "‘몬스터버스’ 메가 블록버스터 '고질라 X 콩: 슈퍼노바' 2027년 3월 극장 개봉 확정! - 연예투데이뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9COE5CdjBURDYzZGdYNWY0SjEwYnZ4Y2V2Ql9GQ2xPRzFpOFR4cGVkenZtZ1ZEUlZpZlNWMXVySWdHVzczMUl5NmVpdVNqZDdWWXpKQnlKWmh4N1pZdWgwZlI4cE5OZlnSAWtBVV95cUxPVENGdXNvejZONGZkTlhLOVRPRUNCUzVJa0dZX3pnXzU2bnhqRWdBb0w4cXJUbWJrbDFGclJEZXMxZ3lKMUVXUjZpakVreEVNTEhfeC1IRFFlRG9Ma2JxWnBmWHB5RlBVM2J6TQ?oc=5",
+          "publishedAt": "2026-12-09T11:47:00.000Z",
+          "source": "연예투데이뉴스"
+        },
+        {
+          "title": "'고질라 X 콩: 슈퍼노바', 2027년 3월 개봉 확정…스페이스고질라 등장 예고 - Queen 이코노미퀸",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wckRXMjBZMlY1RjNHSmtCVUVyLVBLT0RBR2wyUDUxRGpIMTJWVy15NjQ4X1JVR3NiekFvanJORXZlTHdrMWxBWUdoNlBTRE5VYnk3UUxjdlBfbHVrTUVaSURETzZJOWti?oc=5",
+          "publishedAt": "2026-12-09T11:24:05.000Z",
+          "source": "Queen 이코노미퀸"
+        },
+        {
+          "title": "'고질라 X 콩: 슈퍼노바' 내년 3월 극장 개봉 확정 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15MnRROWs0YVJsYU5zdkdsZ3p1eVdWbFZnMklfaHBJdTRSVXhtb2xVU2xJMThQWDVuVzloMnIxRGVYYzZNTXN6QmdLRk5JeWpsNmYxaGJycmo2ZF9wMDhBZVJFY29mS0RpTGJn?oc=5",
+          "publishedAt": "2026-12-09T09:03:20.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "'고질라 X 콩: 슈퍼노바', 2027년 3월 극장 개봉 확정 - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OWEpHcnNMdjREVEFUMVVIUF9ITzVPQkIwSWpNM25vSk94ckp4RF9HNzJNYUFYTE51UWhQRFI0bUpsV3ZIUWdSV0x4bU9PSU0zTVp3SUdLNA?oc=5",
+          "publishedAt": "2026-12-09T08:23:14.000Z",
+          "source": "뉴스1"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 5
+    },
+    {
+      "key": "수퍼소닉4",
+      "title": "수퍼 소닉 4",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 4,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-09T22:00:00.000Z",
@@ -653,12 +484,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHRjlBTnJseVEwQXNyRVUyQk91QzBrUk9MZGNtUk9MNXNHTHp5eXY5UXNBdWZsT1gtM29VZFAxRGdHZmN4d2k4WEdaWjdjRjVUVnJkVmdNaG5MNXR4T21CUHl2cW0?oc=5",
           "publishedAt": "2026-12-10T04:52:54.000Z",
           "source": "bnt뉴스"
-        },
-        {
-          "title": "‘수퍼 소닉4’, 2027년 3월 개봉 확정..메탈 포스터·2차 예고편 공개 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9VWTdGN1k3MC1RWi1SSEdpQXBFWGZfS19DaS1pT1ZuUEZMR3QwZDcxWFpxODJtV0FYeW9NelJmQzQzdw?oc=5",
-          "publishedAt": "2026-12-10T04:41:00.000Z",
-          "source": "브레이크뉴스"
         },
         {
           "title": "[Ent+] 시간 여행으로 역사를 바꾸려는 로보트닉, '수퍼 소닉4' 2차 예고편 공개 - 인벤",
@@ -689,7 +514,52 @@
         }
       ],
       "competitorVideos": [],
-      "score": 6
+      "score": 5
+    },
+    {
+      "key": "은퇴요원관리팀",
+      "title": "은퇴요원+관리팀",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T13:49:39.000Z",
+      "latestAt": "2026-12-10T22:59:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "차승원·김도훈 ‘은퇴요원+관리팀’ 포스터 2종 공개 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Fc3pDM2JOeDBTQWtERHVlYzExTDd0MTUxd3l1QVpPRHdpYTNfUzVwTzcydXBIbXh5SlI5WDBGcllRYldOV0FCNzF1Zw?oc=5",
+          "publishedAt": "2026-12-10T22:59:00.000Z",
+          "source": "재경일보"
+        },
+        {
+          "title": "차승원·김도훈, tvN '은퇴요원+관리팀' 티저 공개…내년 1월 4일 첫 방송 - 스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qSGp3cUVTNTdwenVlZUtZYVp2RkFJa1BQQmlaOV9selk2Z3NDZEtGcnZXbl9TY3ZRNFF3bHhZR3hpRTNYWVhGd1N0dm01alBKMnF3QkdRcExOajkyRXVMd1J1eXZLUFFjbHZHRXExcDdHZw?oc=5",
+          "publishedAt": "2026-12-10T01:33:15.000Z",
+          "source": "스페셜타임스"
+        },
+        {
+          "title": "차승원·김도훈, 국정원 전현직 요원의 공조…'은퇴요원+관리팀' 티저 공개 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pa05pb2NGZGlFT2p0OXpvMFJhS2lWT2dpRHB1TFlqSmh1RThYYWlSTDFWRkNTVUwtUlR3Z01QZFlrWlZwdUVCYWJ0aTJiUlhpS25mb05FQS1Dc0ZO?oc=5",
+          "publishedAt": "2026-12-10T00:30:00.000Z",
+          "source": "뉴스핌"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "7BgxlGOzS6M",
+          "title": "[은퇴요원+관리팀] 잘(?) 어울리는 차승원X김도훈의 환장의 공조가 시작된다! | 은퇴요원 티저 | 웨이브",
+          "publishedAt": "2026-12-08T01:00:09.000Z",
+          "channel": "wavve",
+          "url": "https://www.youtube.com/watch?v=7BgxlGOzS6M"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 4
     },
     {
       "key": "낫얼론",
@@ -781,18 +651,70 @@
       "score": 4
     },
     {
+      "key": "폭설",
+      "title": "폭설",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T07:11:41.000Z",
+      "latestAt": "2026-12-09T07:11:41.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'폭설', 개봉 4주차 포스터 특전→무대인사까지 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOQWZZcXZYM0I5anRwWEVvV3U5NlZPTVhJVmU3cGowMkU2bjFUNEdJZnJ6SXQ3RGhMR0lNdFdtU1BYMk51WUozRXVtNDhka1Vhc2pJWEJPbUUzTXJLWTJYOW9zSEg0RDlaZk5kMkJ6Z2hkZw?oc=5",
+          "publishedAt": "2026-12-09T07:11:41.000Z",
+          "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "5x16siaFVcM",
+          "title": "[폭설] 폭설 MV - 정예원",
+          "publishedAt": "2026-12-08T23:00:06.000Z",
+          "channel": "쇼박스",
+          "url": "https://www.youtube.com/watch?v=5x16siaFVcM"
+        },
+        {
+          "videoId": "-kYOCFKHj3g",
+          "title": "설오역 방문객들의 폭설해설집 #4📖- [폭설]을 꼭 극장에서 봐야 하는 이유❄️",
+          "publishedAt": "2026-12-08T09:00:10.000Z",
+          "channel": "쇼박스",
+          "url": "https://www.youtube.com/watch?v=-kYOCFKHj3g"
+        },
+        {
+          "videoId": "iNzOYjUnr5A",
+          "title": "[폭설] 100만 관객 돌파!🎉",
+          "publishedAt": "2026-12-05T05:46:09.000Z",
+          "channel": "쇼박스",
+          "url": "https://www.youtube.com/watch?v=iNzOYjUnr5A"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 4
+    },
+    {
       "key": "돌아온취사병",
       "title": "돌아온 취사병",
       "events": [
         "casting"
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-10T04:04:25.000Z",
-      "latestAt": "2026-12-10T06:11:00.000Z",
+      "latestAt": "2026-12-10T19:34:00.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "윤남노, JTBC ‘돌아온 취사병’ 출연 확정…2027년 3월 첫 방송 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5URDJLOWJiMTNQT2ZZeU5sR2tkekI5clNkM0FRakdZWDF2anpGSlNLNzdzMks3a2JlYnZfNHlCT2lHYXd3Mk5EN1VfUQ?oc=5",
+          "publishedAt": "2026-12-10T19:34:00.000Z",
+          "source": "재경일보"
+        },
         {
           "title": "'레바논 파병 취사병 출신' 윤남노, '돌아온 취사병' 출연 확정 - 조이뉴스24",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFQU5sMFEzak4ya0NVZWl4Z2U5bmZRTWtvSGc1Yi1iWVJJNThpSVJ0bFlXZGlRRE5OSGIzNmUwZHUzekxVeWM2Wm5UeWNpeVE?oc=5",
@@ -808,7 +730,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 2
+      "score": 3
     },
     {
       "key": "두근두근크루즈",
@@ -873,6 +795,54 @@
       "score": 2
     },
     {
+      "key": "드래곤길들이기2",
+      "title": "드래곤 길들이기 2",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T23:45:14.000Z",
+      "latestAt": "2026-12-10T23:45:14.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'드래곤 길들이기 2', 2027년 실사 영화 개봉 확정…히컵 엄마 등장 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GNjBJTmJVS0ZkQnJpR1JmZDRGVnJVV3BfRnpROGRvRElDM2x1M2NJTVpLZjRua25NVXRidllCbHZnMi1haGZicjltclc1TDFSeElHdm9NeTFkb2F4c3lLeklQSkdZQQ?oc=5",
+          "publishedAt": "2026-12-10T23:45:14.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "찰나의스토커",
+      "title": "찰나의 스토커",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T23:07:00.000Z",
+      "latestAt": "2026-12-10T23:07:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "레드벨벳 조이ㆍ피원하모니 인탁, '찰나의 스토커' 주연 확정⋯이달 촬영 돌입 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wa3NJeGd0cG05cHNWVXNoQkVVaFZocFBwOEVyLUNNX0prUENienhkbHBwU3ZhWFJEUmY0MTFYWmVSYUhyaGI1c3JwYTcyVGRTSlgzUg?oc=5",
+          "publishedAt": "2026-12-10T23:07:00.000Z",
+          "source": "이투데이"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "정가네",
       "title": "정가네",
       "events": [
@@ -897,6 +867,30 @@
       "score": 1
     },
     {
+      "key": "해리포터",
+      "title": "해리포터",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-08T20:38:06.000Z",
+      "latestAt": "2026-12-10T06:49:42.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "HBO '해리포터', 크리스마스 공개 확정…쿠팡플레이 국내 일정은? - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jN1pFUGRwdW1UckhKT1NGYzVaQlN2cU1PbFg3THFSdDk4R0xmQnlqM3JJamZHeXBCRjY3REVuc01nTG8xQ3JfaHlFSFE5bkt2WmFMa3FDNEVkUEhGX2hBVUtuaVNudw?oc=5",
+          "publishedAt": "2026-12-10T06:49:42.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "언더커버블랙에이전트",
       "title": "언더커버: 블랙 에이전트",
       "events": [
@@ -914,30 +908,6 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BdEdfYjg0WHBLNU5KV1ZNV3U3SkRQSElyd3doam1IazFtT1ZxQk55NDdYbTFxdGRqcDIySFQzYnBzdGxnZUw4TFBweWFMSDB2NWRjY3l2SnVCZzNQSmFnWHdkXzVwbnJaU25aRtIBb0FVX3lxTE80UTdMLV93Y2hJTXBxcnp1V0I1TkdZSEdiTGh5YTliR2ViS215cDFDVkFZRUR2ejFrTlZJQ3M1cXF1aV9EbkFEWmxwaVZSNkdITWZiLXBOczJkb1FlVEZPLU4zd2hOZjAwTDhLOVhfWQ?oc=5",
           "publishedAt": "2026-12-10T06:37:40.000Z",
           "source": "한스경제"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "구미호뎐",
-      "title": "구미호뎐",
-      "events": [
-        "production"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-10T05:20:57.000Z",
-      "latestAt": "2026-12-10T05:20:57.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "[단독]‘구미호뎐’, 시즌 제작 확정… \"여주인공 바뀐다\" - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaQVpMLWdSaS1kX3R0bEJDTGpQVURZN21MV19LRGdOS0p5MkRHSlNkeUk0N1ZsTFZBaXRkWGdiY2R3cjdQR25UV1lkTzNDRFhUSURLMw?oc=5",
-          "publishedAt": "2026-12-10T05:20:57.000Z",
-          "source": "JTBC"
         }
       ],
       "officialVideos": [],
@@ -1035,30 +1005,6 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56NzkwamxXd1BvMEp2SmtiRGFvazJWaVpGdEpRQXZ4NWh4MjA0TVE4Z214S0l1VkIyNnUtNVlmVkZoXy1BZWw4S3dEdjl2RmxvdmfSAVNBVV95cUxNdVJ4U0tXQWRCcXhFNkdiLUZWQmNTRFVnbHlMalNSMEw5Si1MdmN1cHhqenFLcTFPRG5ydEdncUlmRFIxSGY3MUZjcFRFM1B2OU5maw?oc=5",
           "publishedAt": "2026-12-10T01:43:56.000Z",
           "source": "서울경제"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "쥬만지오픈월드",
-      "title": "쥬만지: 오픈 월드",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-10T00:55:00.000Z",
-      "latestAt": "2026-12-10T00:55:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "‘쥬만지: 오픈 월드’, 내년 1월 13일 개봉 확정..김민·정상훈 한국어 더빙 참여 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE12RTE0UU1qSzhFMUpoVkFZVUh0akRpeF8taDlKQ1dKRUNKQjd3OWNKUFo4dDh2bEx2UHo3VWp6NUVBZw?oc=5",
-          "publishedAt": "2026-12-10T00:55:00.000Z",
-          "source": "브레이크뉴스"
         }
       ],
       "officialVideos": [],
@@ -1429,30 +1375,6 @@
       "score": 1
     },
     {
-      "key": "구미호뎐1938",
-      "title": "구미호뎐1938",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-09T01:20:49.000Z",
-      "latestAt": "2026-12-09T01:20:49.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "이동욱·김범, tvN ‘구미호뎐1938’ 출연 확정 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBubDE5cHNEWFdtRl9GSGZHOXdwLUN4STdGbWRuSEdENDF6NjhEVkpXUDd3MUlfN29PLU5SREhRVzJGZnJUOF96bV8zdVhlRGFGNlc0Yw?oc=5",
-          "publishedAt": "2026-12-09T01:20:49.000Z",
-          "source": "JTBC"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "와일드카드",
       "title": "와일드카드",
       "events": [
@@ -1462,18 +1384,12 @@
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-09T00:30:00.000Z",
-      "latestAt": "2026-12-09T00:32:03.000Z",
+      "latestAt": "2026-12-09T00:30:00.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "7년 만에 돌아오는 포켓몬 극장판…‘와일드카드’ 예고편 공개 | - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qRXl6TjlOVDJ3blh1cERObXJpelJ2WFpiZ3VEb3R0WUR3dUwzaTJDWXdvQlVBRlBfSnF3LW9yc25nYS1SNnBmWTVlTFdRYzZBZHN4ekJES1Y4WW5kNkR2N2ZEVDN5QzFmVFI5Yi1VUQ?oc=5",
-          "publishedAt": "2026-12-09T00:32:03.000Z",
-          "source": "한스경제"
-        },
-        {
           "title": "7년 만에 돌아오는 포켓몬 극장판…‘와일드카드’ 예고편 공개 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5acE9IMmI3aDhxb25pT0oyVy01NXJvTUtGaHFYYXRoLXcxNENQRVRoZ2Ezbm9Odm4ybG41Rm1EUlU3RV9NVWo5X2NEUXZYVGl3R095enJXVzZyajVXM0haOWtCN2lNbzlic2x3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43Y3RZZ21LYTVNc211Um01RV9VdkxSV0VFYmZITktFRHJMQzdUdTRVenl1a1hJQlN1bTVjdGx6T2FqSkhGOWJ1Z3R2SWN4RXBVM01uMGhIU3d2WVVQbnZoX3VONXZOZU9aZ1R5aw?oc=5",
           "publishedAt": "2026-12-09T00:30:00.000Z",
           "source": "한스경제"
         }
@@ -1483,119 +1399,23 @@
       "score": 1
     },
     {
-      "key": "송강호와의첫연기호흡",
-      "title": "송강호와의, 첫 연기 호흡",
+      "key": "파괴지황",
+      "title": "파괴지황",
       "events": [
         "casting"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-08T23:41:00.000Z",
-      "latestAt": "2026-12-08T23:41:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "이민호, '허깨비' 출연 확정…\"송강호와의, 첫 연기 호흡\" - 디스패치",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fZmIwbEQwTDI4U1VYX1FNMWQ4V3JnT1JIbi1Jajd5Tlc4QnRSWVNYQXFhbEhpX2xuMDJINlZ3MEp1ZW5VNEgwdnZ3?oc=5",
-          "publishedAt": "2026-12-08T23:41:00.000Z",
-          "source": "디스패치"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "금지된여자",
-      "title": "금지된 여자",
-      "events": [
-        "still"
-      ],
-      "sourceCount": 1,
-      "official": false,
       "kind": "drama",
-      "firstSeenAt": "2026-12-06T15:00:00.000Z",
-      "latestAt": "2026-12-08T23:40:58.000Z",
+      "firstSeenAt": "2026-12-08T23:31:53.000Z",
+      "latestAt": "2026-12-09T00:13:50.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "오윤아, KBS ‘금지된 여자’ 주혜란 첫 스틸 - 톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1URzJKOFZCMGhHWFZqN0ZPSjhFUUhDSGh4VlpCNXUtSjZLRjVmN2FQTHZtTXIxZEFOQU1OM1FjM2pDa3gtM3h5eWRydU5tUzYxZHRxN1ZFX0RFMGpSTDdJb3dqanVfdjlrNnRCYnVGZ3oxZw?oc=5",
-          "publishedAt": "2026-12-08T23:40:58.000Z",
-          "source": "톱스타뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "송강호동생",
-      "title": "송강호 동생",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-08T23:19:00.000Z",
-      "latestAt": "2026-12-08T23:19:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "이민호, '허깨비' 출연 확정⋯'송강호 동생' 순박한 산골 총각 변신 - 조이뉴스24",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9raGozRzRMYXVHT25kSXlmc1pPN0lXMnVicHV3bV84M0hTcEg1Nm0wTk9aM0xuRmdLVnhaTGUxUDV2N1JKXzZudmQyMTJrWE0?oc=5",
-          "publishedAt": "2026-12-08T23:19:00.000Z",
-          "source": "조이뉴스24"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "해리포터",
-      "title": "해리 포터",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-08T20:38:06.000Z",
-      "latestAt": "2026-12-08T20:38:06.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "HBO ‘해리 포터’ 시리즈 최종 예고편, 볼드모트와 영화에서 빠졌던 피브스 공개 - Martin Cid Magazine",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc2d3MHhlcmx1OVVZaGpObVZRVFBwZ29hV21YNWtNQkl3RjU2Y0t2MTNCUFdTSnlVVUhuWGpCdDlqYVpSU2RGSW9XV1VaNHNrQjdwQ3VFY25maEZfMy0ySjhSN2w5UzM5a2RsVmJmajVCd0xlMmloZGNZMlRVMDNMX2dVcmllRDFlYTlqLU9EZkN2UQ?oc=5",
-          "publishedAt": "2026-12-08T20:38:06.000Z",
-          "source": "Martin Cid Magazine"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "2026kbs연기대상",
-      "title": "2026 KBS 연기대상",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-07T23:38:56.000Z",
-      "latestAt": "2026-12-08T17:07:27.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘2026 KBS 연기대상’, 1차 티저 공개, 오는 31일 KBS 2TV 방송 - https://www.frame-less.co.kr/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16eXRIUXV6OGJueUcwMWdmMllNUk1fUk54ck9IOUtPOHJ0UEY2UEwtRXBNVThiNkpQZEhfc25KLUVlZWxDZmdwdmVzOS1DRWtubFhPRFJtczRSUWhYNklkdEpvYzRYQ2hocWNhN1B3?oc=5",
-          "publishedAt": "2026-12-08T17:07:27.000Z",
-          "source": "https://www.frame-less.co.kr/"
+          "title": "이도현, 신변 보호 전담팀 형사 된다…MBC 새 드라마 \\'파괴지황\\' 출연 확정 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2amQxZWl1cGt0d3ZSZFZnZUVHR09BS2dTcjNpZXVPMDZHZ2M4Tm9ESkVxVVlSNWE4dDNFdk1qV1ZKbmh0dzh4MFpsSlkzcDR2UENHRUxsTFVBTDV5TVk4WjY5WU45WllNbmVJ?oc=5",
+          "publishedAt": "2026-12-09T00:13:50.000Z",
+          "source": "티브이데일리"
         }
       ],
       "officialVideos": [],
@@ -1674,6 +1494,7 @@
     "약제사일기": "2026-12-09T20:12:06.000Z",
     "수퍼소닉4": "2026-12-09T22:00:00.000Z",
     "국제시장2": "2026-12-09T23:02:54.000Z",
+    "낫얼론": "2026-12-09T23:35:11.000Z",
     "두근두근크루즈": "2026-12-09T23:44:18.000Z",
     "국민부자": "2026-12-09T23:54:10.000Z",
     "소닉더헤지혹": "2026-12-09T23:58:02.000Z",
@@ -1683,20 +1504,22 @@
     "쥬만지오픈월드": "2026-12-10T00:55:00.000Z",
     "아부지는그래살아야하는줄알았다": "2026-12-10T01:43:56.000Z",
     "전지적차애시점": "2026-12-10T01:45:49.000Z",
-    "낫얼론": "2026-12-09T23:35:11.000Z",
     "돌아온취사병": "2026-12-10T04:04:25.000Z",
+    "타이난하오영카운트다운": "2026-12-10T04:44:37.000Z",
     "구미호뎐": "2026-12-10T05:20:57.000Z",
     "언더커버블랙에이전트": "2026-12-10T06:37:40.000Z",
     "앵그리버드3": "2026-12-10T06:39:45.000Z",
     "정가네": "2026-12-10T07:33:35.000Z",
-    "타이난하오영카운트다운": "2026-12-10T04:44:37.000Z"
+    "폭설": "2026-12-09T07:11:41.000Z",
+    "드래곤길들이기2": "2026-12-10T23:45:14.000Z",
+    "찰나의스토커": "2026-12-10T23:07:00.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
     "수리남": "2026-12-08T10:49:52.214Z",
-    "은퇴요원관리팀": "2026-12-10T14:19:41.893Z",
+    "은퇴요원관리팀": "2026-12-11T00:07:28.335Z",
     "금지된여자": "2026-12-10T14:19:41.893Z",
-    "너의그라운드": "2026-12-10T14:19:41.893Z",
+    "너의그라운드": "2026-12-11T00:07:28.335Z",
     "신병더무비": "2026-12-09T11:07:08.699Z",
     "현혹": "2026-12-08T10:49:52.214Z",
     "꽃은미끼야": "2026-12-09T11:07:08.699Z",
@@ -1716,7 +1539,7 @@
     "트랜스포머4": "2026-12-09T11:07:08.699Z",
     "비상": "2026-12-08T10:49:52.214Z",
     "격동의시대": "2026-12-09T11:07:08.699Z",
-    "스파이더맨비욘드더유니버스": "2026-12-10T14:19:41.893Z",
+    "스파이더맨비욘드더유니버스": "2026-12-11T00:07:28.335Z",
     "니돈내산": "2026-12-09T11:07:08.699Z",
     "하얀스캔들": "2026-12-10T09:07:33.017Z",
     "2026kbs연기대상": "2026-12-10T14:19:41.893Z",
@@ -1725,48 +1548,51 @@
     "약사의혼잣말망비의비보": "2026-12-09T11:07:08.699Z",
     "언더커버지훈쌤": "2026-12-08T10:49:52.214Z",
     "스파이더맨비욘드더스파이더버스": "2026-12-10T09:07:33.017Z",
-    "해리포터": "2026-12-10T14:19:41.893Z",
-    "허깨비": "2026-12-10T14:19:41.893Z",
+    "해리포터": "2026-12-11T00:07:28.335Z",
+    "허깨비": "2026-12-11T00:07:28.335Z",
     "송강호동생": "2026-12-10T14:19:41.893Z",
-    "파괴지황": "2026-12-10T14:19:41.893Z",
+    "파괴지황": "2026-12-11T00:07:28.335Z",
     "송강호와의첫연기호흡": "2026-12-10T14:19:41.893Z",
-    "고질라x콩슈퍼노바": "2026-12-10T14:19:41.893Z",
-    "각성": "2026-12-10T14:19:41.893Z",
+    "고질라x콩슈퍼노바": "2026-12-11T00:07:28.335Z",
+    "각성": "2026-12-11T00:07:28.335Z",
     "천천히강렬하게": "2026-12-09T11:07:08.699Z",
     "스마일클리닉": "2026-12-10T14:19:41.893Z",
-    "와일드카드": "2026-12-10T14:19:41.893Z",
+    "와일드카드": "2026-12-11T00:07:28.335Z",
     "구미호뎐1938": "2026-12-10T14:19:41.893Z",
-    "고질라x콩수퍼노바": "2026-12-10T14:19:41.893Z",
-    "파더랜드": "2026-12-10T14:19:41.893Z",
-    "페인터": "2026-12-10T14:19:41.893Z",
-    "winter": "2026-12-10T14:19:41.893Z",
-    "밤을기다리는사람들": "2026-12-10T14:19:41.893Z",
-    "포켓몬스터와일드카드": "2026-12-10T14:19:41.893Z",
-    "묘한미소": "2026-12-10T14:19:41.893Z",
-    "한강": "2026-12-10T14:19:41.893Z",
-    "나인투식스": "2026-12-10T14:19:41.893Z",
-    "흑백요리사3": "2026-12-10T14:19:41.893Z",
-    "청어": "2026-12-10T14:19:41.893Z",
-    "옐로우레터스발신인미상": "2026-12-10T14:19:41.893Z",
-    "로즈오브워": "2026-12-10T14:19:41.893Z",
-    "약제사일기": "2026-12-10T14:19:41.893Z",
-    "수퍼소닉4": "2026-12-10T14:19:41.893Z",
-    "국제시장2": "2026-12-10T14:19:41.893Z",
-    "두근두근크루즈": "2026-12-10T14:19:41.893Z",
-    "국민부자": "2026-12-10T14:19:41.893Z",
-    "소닉더헤지혹": "2026-12-10T14:19:41.893Z",
-    "나의트로이카": "2026-12-10T14:19:41.893Z",
-    "크로스2": "2026-12-10T14:19:41.893Z",
-    "고딩형사": "2026-12-10T14:19:41.893Z",
+    "고질라x콩수퍼노바": "2026-12-11T00:07:28.335Z",
+    "파더랜드": "2026-12-11T00:07:28.335Z",
+    "페인터": "2026-12-11T00:07:28.335Z",
+    "winter": "2026-12-11T00:07:28.335Z",
+    "밤을기다리는사람들": "2026-12-11T00:07:28.335Z",
+    "포켓몬스터와일드카드": "2026-12-11T00:07:28.335Z",
+    "묘한미소": "2026-12-11T00:07:28.335Z",
+    "한강": "2026-12-11T00:07:28.335Z",
+    "나인투식스": "2026-12-11T00:07:28.335Z",
+    "흑백요리사3": "2026-12-11T00:07:28.335Z",
+    "청어": "2026-12-11T00:07:28.335Z",
+    "옐로우레터스발신인미상": "2026-12-11T00:07:28.335Z",
+    "로즈오브워": "2026-12-11T00:07:28.335Z",
+    "약제사일기": "2026-12-11T00:07:28.335Z",
+    "수퍼소닉4": "2026-12-11T00:07:28.335Z",
+    "국제시장2": "2026-12-11T00:07:28.335Z",
+    "낫얼론": "2026-12-11T00:07:28.335Z",
+    "두근두근크루즈": "2026-12-11T00:07:28.335Z",
+    "국민부자": "2026-12-11T00:07:28.335Z",
+    "소닉더헤지혹": "2026-12-11T00:07:28.335Z",
+    "나의트로이카": "2026-12-11T00:07:28.335Z",
+    "크로스2": "2026-12-11T00:07:28.335Z",
+    "고딩형사": "2026-12-11T00:07:28.335Z",
     "쥬만지오픈월드": "2026-12-10T14:19:41.893Z",
-    "아부지는그래살아야하는줄알았다": "2026-12-10T14:19:41.893Z",
-    "전지적차애시점": "2026-12-10T14:19:41.893Z",
-    "낫얼론": "2026-12-10T14:19:41.893Z",
-    "돌아온취사병": "2026-12-10T14:19:41.893Z",
+    "아부지는그래살아야하는줄알았다": "2026-12-11T00:07:28.335Z",
+    "전지적차애시점": "2026-12-11T00:07:28.335Z",
+    "돌아온취사병": "2026-12-11T00:07:28.335Z",
+    "타이난하오영카운트다운": "2026-12-11T00:07:28.335Z",
     "구미호뎐": "2026-12-10T14:19:41.893Z",
-    "언더커버블랙에이전트": "2026-12-10T14:19:41.893Z",
-    "앵그리버드3": "2026-12-10T14:19:41.893Z",
-    "정가네": "2026-12-10T14:19:41.893Z",
-    "타이난하오영카운트다운": "2026-12-10T14:19:41.893Z"
+    "언더커버블랙에이전트": "2026-12-11T00:07:28.335Z",
+    "앵그리버드3": "2026-12-11T00:07:28.335Z",
+    "정가네": "2026-12-11T00:07:28.335Z",
+    "폭설": "2026-12-11T00:07:28.335Z",
+    "드래곤길들이기2": "2026-12-11T00:07:28.335Z",
+    "찰나의스토커": "2026-12-11T00:07:28.335Z"
   }
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-10T14:19:41.893Z",
+  "updatedAt": "2026-12-11T00:07:28.335Z",
   "works": [
     {
       "key": "허깨비",
@@ -103,15 +103,14 @@
       "title": "각성",
       "events": [
         "casting",
-        "poster",
-        "trailer"
+        "poster"
       ],
       "sourceCount": 7,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-09T00:04:45.000Z",
       "latestAt": "2026-12-09T06:23:15.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "오예주, SBS 새 금토극 '각성' 출연 확정…서울대 의대 지망생 역 - 스페셜타임스",
@@ -132,16 +131,16 @@
           "source": "뉴스플릭스"
         },
         {
+          "title": "오예주, '의대 지망생' 된다…이준혁·윤세아 주연 SBS '각성' 캐스팅 확정 - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT0JfU2ltY1R2ZTRCeFR5RE9FSy1PUmNtTnpQd3N0N2F0RFVzZ0o3bVJhMHRGTUFjQlFIdXAxQTg3cXNrUk00Z0UwenRFUFBZZW9zSERRNGpsNXk2ZThRLXBPYXJaSVd3clJ6ODYweDZUSEExWUROcDZ6NmxkYTJaVXhSdnk1ZjZQX1lhcGpDNG1hZW_SAacBQVVfeXFMUFdmbTR1WjRFT0x6NVlGV09IOGp6MW9XOS1KM3RHY0R2cUxSS3pCWFdlTHJpNjdBYndIblRaRmdlM2FmMjhtcUZNU25MLVFxRXMzWmZ0RTFkYjZha3ZsdzdHNTJlYlBwNE9BV1hGdDNRZnJGMHVvS21mVGl0REJXZWV2WF9vTE9nZlFULXBKem5mdWpjRlY4dXhZZEFVTHNJM3lKNGd6N1U?oc=5",
+          "publishedAt": "2026-12-09T04:36:00.000Z",
+          "source": "Chosunbiz"
+        },
+        {
           "title": "오예주, '서울대 의대 지망생' 된다…이준혁·윤세아 주연 SBS '각성' 캐스팅 확정 - OSEN",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ha2w1MnZXZFFZb0ZsdGxscVpNc0dfRlIwYl9fT0lPekgxLWtyejFCdzRiQWs4R3pmZFpCNjlZWDJRbU5KbkN2ZnhZdHVicEhCelhtUw?oc=5",
           "publishedAt": "2026-12-09T02:05:00.000Z",
           "source": "OSEN"
-        },
-        {
-          "title": "이준혁, 묵주 들고 입시지옥으로…SBS ‘각성’ 첫 포스터 공개 - https://www.frame-less.co.kr/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCaFhpekxaOGktbGNZZDJJa2lhMldfbnRxMEhoVU9KZDhwS0t5SERYSmVmcjdRUTU5SlI1QVFEZ1J0OXlNNnphTDhqZWRFdGdlUzBhZmw1eGtsYmRBVGd4MUxlcUcwaVotdzU3ME93?oc=5",
-          "publishedAt": "2026-12-09T00:33:53.000Z",
-          "source": "https://www.frame-less.co.kr/"
         }
       ],
       "officialVideos": [],
@@ -353,6 +352,38 @@
           "publishedAt": "2026-12-09T04:02:42.000Z",
           "channel": "Disney Plus Korea",
           "url": "https://www.youtube.com/watch?v=IwDGfppKxSE"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "폭설",
+      "title": "폭설",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T07:11:41.000Z",
+      "latestAt": "2026-12-09T07:11:41.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'폭설', 개봉 4주차 포스터 특전→무대인사까지 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOQWZZcXZYM0I5anRwWEVvV3U5NlZPTVhJVmU3cGowMkU2bjFUNEdJZnJ6SXQ3RGhMR0lNdFdtU1BYMk51WUozRXVtNDhka1Vhc2pJWEJPbUUzTXJLWTJYOW9zSEg0RDlaZk5kMkJ6Z2hkZw?oc=5",
+          "publishedAt": "2026-12-09T07:11:41.000Z",
+          "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "5x16siaFVcM",
+          "title": "[폭설] 폭설 MV - 정예원",
+          "publishedAt": "2026-12-08T23:00:06.000Z",
+          "channel": "쇼박스",
+          "url": "https://www.youtube.com/watch?v=5x16siaFVcM"
         }
       ],
       "competitorVideos": [],
