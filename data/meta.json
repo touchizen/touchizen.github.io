@@ -644,7 +644,7 @@
   "language": "Jupyter Notebook"
  },
  "DataTalksClub/data-engineering-zoomcamp": {
-  "description": "Data Engineering Zoomcamp is a free 9-week course on building production-ready data pipelines. Join the course here 👇🏼",
+  "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
   "language": "Jupyter Notebook"
  },
  "DavidHDev/canvas-ui": {
@@ -3708,7 +3708,7 @@
   "language": "TypeScript"
  },
  "builtbybel/FluentCleaner": {
-  "description": "FluentCleaner is the transparent, community-powered CCleaner alternative for Windows.",
+  "description": "A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.",
   "language": "C#"
  },
  "builtbybel/FluentTweaker": {
@@ -5364,7 +5364,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
+  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
@@ -6236,7 +6236,7 @@
   "language": "Go"
  },
  "larpcity/larp": {
-  "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+  "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
   "language": "HLSL"
  },
  "latent-spaces/brag": {
@@ -8939,6 +8939,10 @@
   "description": "App for Codex / Claude Code / Pi / OpenCode / Kimi Code / Grok Build, vibe coding anytime, anywhere",
   "language": "TypeScript"
  },
+ "tiann/iDroid": {
+  "description": "Open an app. You're in iOS.",
+  "language": "C++"
+ },
  "tidain/YunX-Desktop": {
   "description": "YunX（云析）的官方 windows 桌面端",
   "language": "Kotlin"
@@ -9297,7 +9301,7 @@
  },
  "usememos/memos": {
   "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-  "language": "TypeScript"
+  "language": "Go"
  },
  "usestrix/strix": {
   "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
