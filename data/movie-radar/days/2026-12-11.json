@@ -1,7 +1,168 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T00:07:28.335Z",
+  "updatedAt": "2026-12-11T09:07:32.915Z",
   "works": [
+    {
+      "key": "찰나의스토커",
+      "title": "찰나의 스토커",
+      "events": [
+        "casting",
+        "filming"
+      ],
+      "sourceCount": 4,
+      "official": true,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-10T23:07:00.000Z",
+      "latestAt": "2026-12-11T06:15:26.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[공식] 레드벨벳 조이, 인탁 7년 짝사랑…‘찰나의 스토커’ 출연확정 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJaWdCWjNOVjljcDVycWZqb1VhSVVVQWgwQk1lTFpXdkNHVHRGV1JzVmNSLXh2cElxeWFaT21sZENtMTlrNUF1MVdSREhqY0RucldoaENqeVJzQWswT2dGT09UV01hUGFsZEhSLUtR?oc=5",
+          "publishedAt": "2026-12-11T06:15:26.000Z",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "레드벨벳 조이, '찰나의 스토커' 출연 확정 - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcEdSemdaUHhJeG95RzVPQno3ZXlyOVlQTTlhOTB3MXI5bUZMME5nZm9lRmM2YWdtTTZ5eEFoTmdlMmFwSVYyMTRab3hWWFliQXRsR2FBRmk4WDljakpXTXhGV2JLem9lbFpVRGFkSVJSTG1rcFdrd1hodk5GTFp5dDVnNmxnMUl3TzlSSk9EeThpbUwt?oc=5",
+          "publishedAt": "2026-12-11T03:39:00.000Z",
+          "source": "조선일보"
+        },
+        {
+          "title": "레드벨벳 조이, 드라마 \\'찰나의 스토커\\' 출연 확정…7년 짝사랑 주인공 변신 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91b3JOS1MwWERkcDBLcC1XQjF6V0h4RDh2RjVhdVRHNFJZaTE1b3pLd3otZmRMTEFVeDU4UDhpTnhiMUFwb21HZ1gzV1VsNHVaOXZhSU43NmMwaGZMZi1HcU5ybWMzVlR3bXFB?oc=5",
+          "publishedAt": "2026-12-11T02:10:18.000Z",
+          "source": "티브이데일리"
+        },
+        {
+          "title": "레드벨벳 조이ㆍ피원하모니 인탁, '찰나의 스토커' 주연 확정⋯이달 촬영 돌입 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wa3NJeGd0cG05cHNWVXNoQkVVaFZocFBwOEVyLUNNX0prUENienhkbHBwU3ZhWFJEUmY0MTFYWmVSYUhyaGI1c3JwYTcyVGRTSlgzUg?oc=5",
+          "publishedAt": "2026-12-10T23:07:00.000Z",
+          "source": "이투데이"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 6
+    },
+    {
+      "key": "드래곤길들이기2",
+      "title": "드래곤 길들이기 2",
+      "events": [
+        "poster",
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 5,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T23:45:14.000Z",
+      "latestAt": "2026-12-11T06:34:26.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘드래곤 길들이기 2’ 내년 개봉 확정…가면 속 정체는 케이트 블란쳇 - 동아일보",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53VTVtRmtRSDRXcGtjeHhESVhEM25RdHJEckFEa2x2WWgyVVYzVzdEZTdJeXNERzBMdE03dkJwZ2t5Wlc0RllsYlBBTVRwcXRhT1JRcFRMeWFPODlXcFpuTFlNY01Zbm5UajBZNllFQTRfbzVHbkVma3YwYjYyZ9IBZkFVX3lxTE5ReGpLcm53eFJGQ0pPSUNCaktmOG9ONEJ1RmlkMHZDR0FZNjRBOEgydUNKajNERGVSRm55MF84V1BJRW9oV0t2X3BrcTVkMTlmTEw4dThJMExuTHJWVWR2ZFYwUWJ1Zw?oc=5",
+          "publishedAt": "2026-12-11T06:34:26.000Z",
+          "source": "동아일보"
+        },
+        {
+          "title": "'드래곤 길들이기 2' 내년 개봉 확정…가면 속 정체는 케이트 블란쳇 - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xeEphQ282QnRBZVFLak1MZzVUaUxvVHZTY1lRTTFmTDVMaTNvcW5WZXlhWXNmbkNvelZoMWt0V0NTUWd6cVluQjdsRnBaMGdMWmhDXzI5VQ?oc=5",
+          "publishedAt": "2026-12-11T06:28:44.000Z",
+          "source": "뉴스1"
+        },
+        {
+          "title": "'드래곤 길들이기 2', 2027년 개봉 확정! 1차 포스터 및 1차 예고편 공개! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wRzgwVGhzNDhMZ296aUZmUEJfVnFfWVphZk1YcG0zU2R0bFNBRzFON1RiMXpHd0VrT0xjLUlrUG51a29nQ0FwSWR4VVpQOWR5Zng2OGl5YUFfbXptWGF2Q3Y1MA?oc=5",
+          "publishedAt": "2026-12-11T02:29:59.000Z",
+          "source": "RNX뉴스"
+        },
+        {
+          "title": "‘드래곤 길들이기 2’, 내년 개봉 확정..1차 포스터·예고편 공개 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE03ZjRVeHJjX2NYTnJQdzRoMjlrSW11Q0VJRnVIQy02V0FUZVdlWWp6NUdZc0tERGJJWTJ5aWZfYTBYOTg4RnVV?oc=5",
+          "publishedAt": "2026-12-11T01:13:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "'드래곤 길들이기 2', 2027년 실사 영화 개봉 확정…히컵 엄마 등장 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GNjBJTmJVS0ZkQnJpR1JmZDRGVnJVV3BfRnpROGRvRElDM2x1M2NJTVpLZjRua25NVXRidllCbHZnMi1haGZicjltclc1TDFSeElHdm9NeTFkb2F4c3lLeklQSkdZQQ?oc=5",
+          "publishedAt": "2026-12-10T23:45:14.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 5
+    },
+    {
+      "key": "블루록",
+      "title": "블루 록",
+      "events": [
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-11T00:30:21.000Z",
+      "latestAt": "2026-12-11T07:28:10.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "축구 데스매치 영화 '블루 록', 1월 20일 개봉 확정 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WRGlBUVlKMWtnZjZBbmticXRZOUY2d201R05RM2ZfazVkeGdlNnFzeFVLdzdjYm9oQVkyLXF6Y2FUTmZCRE1qSHhlYmh3QUVuUHg1TXZYWUo3QVhGRi16UHlSSjBkcmhBYWI3T9IBb0FVX3lxTE9GY2xFQ19jSDlNOTNaTzBiQUpwVUNRWHd1S3ZqOWxpbldRYWVTekluM3dBak81a3d5UmdEYzBkamtHbVpkSXkxcjdiWmlsWnNsSVZnT1Jtc2xoN2FlOVN3QXNwYTBpM0REVEY0Wi1Nbw?oc=5",
+          "publishedAt": "2026-12-11T07:28:10.000Z",
+          "source": "한스경제"
+        },
+        {
+          "title": "日 실사 영화 ‘블루 록’, 1월 20일 개봉 확정..슈퍼 티저 예고편 공개 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9LYWFNRU1BbXUteF9VSm1OVmlrdXExQnRhcUFhUDhLWkdPSGN0VmwwTm9NMVhVSFMtRFMwM09JMDlCdnZRMUFN?oc=5",
+          "publishedAt": "2026-12-11T00:58:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "실사화 '블루 록', 내년 1월 20일 개봉 확정 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wckdTRzdxMzVYUThFMmR1ZmJpQTVSTVVTalpTRUFSb1lKV200bXN3aDRKaG5oei15MXlucWdRVWxjMEpyMVJOcFdvNVdqbFB0T2JTdUpPVllvMHhUanI1Wkxnbm4?oc=5",
+          "publishedAt": "2026-12-11T00:30:21.000Z",
+          "source": "bnt뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "각성",
+      "title": "각성",
+      "events": [
+        "casting",
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T00:04:45.000Z",
+      "latestAt": "2026-12-11T05:36:28.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "류다인, 이준혁 만난다...SBS 새 금토극 '각성' 출연 확정 - 라온신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TYzZTNHQwWDFPV3V5b3RxNXdTR3FQY2xKWGplTUd5eE9nNnFOMWNxeU5FRzVHRnJleEVZUUoyYkM4akJsc2QtRzZ3UUc4elFZcXo3Mk1RaFl0NHctcW9ZYg?oc=5",
+          "publishedAt": "2026-12-11T05:36:28.000Z",
+          "source": "라온신문"
+        },
+        {
+          "title": "SBS 새 드라마 '각성' 오프닝 티저 공개⋯내년 1월 첫선 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ub0dGdDd0bmVPV2RvelN6dzJBNE80NnQzcHVXS28waEdzalFaS0xlN1I0R1RRWXFzTmxJLWt0dE5BeUhPMVZlRHdIRG1TVHl5SERaVQ?oc=5",
+          "publishedAt": "2026-12-11T01:40:00.000Z",
+          "source": "이투데이"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
     {
       "key": "국제시장2",
       "title": "국제시장2",
@@ -42,6 +203,102 @@
       "score": 2
     },
     {
+      "key": "1984년의영광fightfor",
+      "title": "1984년의 영광(Fight for",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-11T06:16:35.000Z",
+      "latestAt": "2026-12-11T06:16:35.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "제이미 폭스, 넷플릭스 영화 '1984년의 영광(Fight for '84)' 티저 예고편에서 미국 올림픽 복싱 대표팀 재건에 나서다 - Hypebeast.KR",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOURBT2hsOGwyMXFHc2dyWXA0Z3JaMmdtQjNqSUdGODVGR0dvSUhYdi1uTVQ2NEZORHBueWl6SEx0UFZ0WXh5QVd4ampjdTZ1TGllSHhUUUViajdPakRjX0xfTW11Q09jVGJkQXBNUWgzQjBkS3dVbU5IN2VuS084VmdyLTlrX3hJMTdKRDl5eDgyQk9vNWd0RmFZSExJcS04TS1Iby0xYm41SktYY3ZodHFqY2ROQXRET3FYZktYUHlZUmlQ?oc=5",
+          "publishedAt": "2026-12-11T06:16:35.000Z",
+          "source": "Hypebeast.KR"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "나의트로이카",
+      "title": "나의 트로이카",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-10T00:01:23.000Z",
+      "latestAt": "2026-12-11T01:59:19.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "차주영ㆍ유연석, ‘나의 트로이카’ ENA 편성 확정 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByZzFqT3dURVpWMHhfM3UwR0dPYXd4SXBzQzJVZC05MXBHdnlEV3M5YUhudTZIOHZZRGpaaUhqNjhwTXcxNXhBLWUyQlo5c0pPa1FvdkJIeVRyejk3eGtXb3VkRloyMmgtOFNqX1ZVdDBMQQ?oc=5",
+          "publishedAt": "2026-12-11T01:59:19.000Z",
+          "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "더보이즈",
+      "title": "더 보이즈",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-11T05:59:19.000Z",
+      "latestAt": "2026-12-11T05:59:19.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "드라마 '더 보이즈' 프리퀄 예고편이 공개됐다. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xNDQ3RDZmSVVJX1ZHVU5BYjBXR0EzUnZWRnlqcmpIeHptTmpRVXFTcHMyX1V2MEptNy1hUC1sWUR1RE1GdmJPaW4tUXFCUXpac3RHNFNwUGF2akpKQkV1dGNTWkpkbDJ2Umsw?oc=5",
+          "publishedAt": "2026-12-11T05:59:19.000Z",
+          "source": "Vietnam.vn"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "더위쳐4",
+      "title": "더 위쳐 4",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-11T03:34:50.000Z",
+      "latestAt": "2026-12-11T03:34:50.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "레이디 가가, 트래비스 핌멜, 매튜 루이스, ‘더 위쳐 4’ 출연 확정.. The Game Awards에서 신규 시네마틱 트레일러 공개 - 케이벤치",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Kbm5SU2hiOUx0QUt6dWhmV09HWmpUbklXTHhwa05RUGMyNzdBcnhuRlVVYmxBanRBay11MjE1a2lvWmJZRHQ3Tw?oc=5",
+          "publishedAt": "2026-12-11T03:34:50.000Z",
+          "source": "케이벤치"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "돌아온취사병",
       "title": "돌아온 취사병",
       "events": [
@@ -66,23 +323,23 @@
       "score": 1
     },
     {
-      "key": "드래곤길들이기2",
-      "title": "드래곤 길들이기 2",
+      "key": "연기대상",
+      "title": "연기대상",
       "events": [
-        "release"
+        "trailer"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-10T23:45:14.000Z",
-      "latestAt": "2026-12-10T23:45:14.000Z",
+      "kind": "drama",
+      "firstSeenAt": "2026-12-11T02:22:24.000Z",
+      "latestAt": "2026-12-11T02:22:24.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "'드래곤 길들이기 2', 2027년 실사 영화 개봉 확정…히컵 엄마 등장 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GNjBJTmJVS0ZkQnJpR1JmZDRGVnJVV3BfRnpROGRvRElDM2x1M2NJTVpLZjRua25NVXRidllCbHZnMi1haGZicjltclc1TDFSeElHdm9NeTFkb2F4c3lLeklQSkdZQQ?oc=5",
-          "publishedAt": "2026-12-10T23:45:14.000Z",
-          "source": "싱글리스트"
+          "title": "SBS '연기대상' 1차 티저 공개 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xX2h3VG03dlhFZC0tWnRLOGI0LUJQT1BSWmNoUzI4cVV4RzdLVVpVbE1LQnB1QUhCNWVXTGFNRjNySmRQQklCQkFNNDJveHpZUHlGVFNiZG8yakNKUm4xNTIwYXI?oc=5",
+          "publishedAt": "2026-12-11T02:22:24.000Z",
+          "source": "bnt뉴스"
         }
       ],
       "officialVideos": [],
@@ -114,23 +371,23 @@
       "score": 1
     },
     {
-      "key": "찰나의스토커",
-      "title": "찰나의 스토커",
+      "key": "youarehere",
+      "title": "You Are Here",
       "events": [
-        "filming"
+        "still"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-10T23:07:00.000Z",
-      "latestAt": "2026-12-10T23:07:00.000Z",
+      "kind": "drama",
+      "firstSeenAt": "2026-12-11T04:00:00.000Z",
+      "latestAt": "2026-12-11T04:00:00.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "레드벨벳 조이ㆍ피원하모니 인탁, '찰나의 스토커' 주연 확정⋯이달 촬영 돌입 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wa3NJeGd0cG05cHNWVXNoQkVVaFZocFBwOEVyLUNNX0prUENienhkbHBwU3ZhWFJEUmY0MTFYWmVSYUhyaGI1c3JwYTcyVGRTSlgzUg?oc=5",
-          "publishedAt": "2026-12-10T23:07:00.000Z",
-          "source": "이투데이"
+          "title": "‘You Are Here’ 첫 스틸 공개… 매튜 맥퍼딘·클레어 포이, 데이비드 니콜스 원작 드라마 - Martin Cid Magazine",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVl8yLTR0eHZVTUFBTHc5dGRLM2Noa1FyLTU1ekZQYkhadkl3MTh6UFlvR2RZdTBBd204UFhsTXoyalhNbGxUaTV0dG56ajRFZWtJQ2Exc0d1UGxaaDVwTHJ2VDVYOXJ3TExQYnRRaWxPWWptcUl2eFg0enlJWlFLdkdodXVFYVdVb3BsZm1R?oc=5",
+          "publishedAt": "2026-12-11T04:00:00.000Z",
+          "source": "Martin Cid Magazine"
         }
       ],
       "officialVideos": [],

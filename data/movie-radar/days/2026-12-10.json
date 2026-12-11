@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-11T00:07:28.335Z",
+  "updatedAt": "2026-12-11T09:07:32.915Z",
   "works": [
     {
       "key": "국제시장2",
@@ -330,7 +330,15 @@
           "url": "https://www.youtube.com/watch?v=KtoOnubCMWg"
         }
       ],
-      "competitorVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "KMM8eh6fxo8",
+          "title": "🔥볼트론 실사화, '고질라X콩' 지리네ㄷㄷ🔥 스케일 진짜 미쳐버렸다는 《해외 블록버스터 라인업》 + 연말 개봉하는 '크로스 2'까지!",
+          "publishedAt": "2026-12-11T08:20:10.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=KMM8eh6fxo8"
+        }
+      ],
       "score": 5
     },
     {
@@ -376,6 +384,36 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 4
+    },
+    {
+      "key": "고질라x콩슈퍼노바",
+      "title": "고질라 X 콩: 슈퍼노바",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-08T23:55:53.000Z",
+      "latestAt": "2026-12-10T09:05:58.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'고질라 X 콩: 슈퍼노바', 2027년 3월 극장 개봉 확정 - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OWEpHcnNMdjREVEFUMVVIUF9ITzVPQkIwSWpNM25vSk94ckp4RF9HNzJNYUFYTE51UWhQRFI0bUpsV3ZIUWdSV0x4bU9PSU0zTVp3SUdLNA?oc=5",
+          "publishedAt": "2026-12-10T09:05:58.000Z",
+          "source": "뉴스1"
+        },
+        {
+          "title": "흥행 신화 재현할까...‘고질라 X 콩: 슈퍼노바’ 2027년 3월 개봉 확정 - 인사이트",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rRm1UazVSMHpFSm9PS3c2eFAyZmIzUUZGSGFrNHBjX3FfV3RXQmR2ZEZMNDJ4Zmw5SnhOQ05pRmdIOGFMZG1JeFlwMmtHdw?oc=5",
+          "publishedAt": "2026-12-10T08:39:42.000Z",
+          "source": "인사이트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
     },
     {
       "key": "국민부자",
@@ -517,30 +555,6 @@
       "score": 1
     },
     {
-      "key": "고질라x콩슈퍼노바",
-      "title": "고질라 X 콩: 슈퍼노바",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-08T23:55:53.000Z",
-      "latestAt": "2026-12-10T08:39:42.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "흥행 신화 재현할까...‘고질라 X 콩: 슈퍼노바’ 2027년 3월 개봉 확정 - 인사이트",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rRm1UazVSMHpFSm9PS3c2eFAyZmIzUUZGSGFrNHBjX3FfV3RXQmR2ZEZMNDJ4Zmw5SnhOQ05pRmdIOGFMZG1JeFlwMmtHdw?oc=5",
-          "publishedAt": "2026-12-10T08:39:42.000Z",
-          "source": "인사이트"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "구미호뎐",
       "title": "구미호뎐",
       "events": [
@@ -558,6 +572,30 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaQVpMLWdSaS1kX3R0bEJDTGpQVURZN21MV19LRGdOS0p5MkRHSlNkeUk0N1ZsTFZBaXRkWGdiY2R3cjdQR25UV1lkTzNDRFhUSURLMw?oc=5",
           "publishedAt": "2026-12-10T05:20:57.000Z",
           "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "넷플릭스1위",
+      "title": "넷플릭스 1위",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T03:05:00.000Z",
+      "latestAt": "2026-12-10T03:05:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "공개되자마자… ‘넷플릭스 1위’ 찍은 초호화 특급 캐스팅 ‘대작’ 한국 영화 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nOWJKR3VVYTVESFYyQjQ0T2pmbDE1aWtjWENvRVRVSlNKclJmY1BvYU1memtKWmdaMnRYTnJMcHNUakRIXzdiVWx5VUlEaGlNaWxIaHpB?oc=5",
+          "publishedAt": "2026-12-10T03:05:00.000Z",
+          "source": "위키트리"
         }
       ],
       "officialVideos": [],
