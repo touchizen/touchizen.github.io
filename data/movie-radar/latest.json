@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:07:31.085Z",
+  "generatedAt": "2026-12-12T14:41:57.536Z",
   "windowHours": 48,
   "works": [
     {
@@ -9,7 +9,7 @@
         "casting",
         "filming"
       ],
-      "sourceCount": 7,
+      "sourceCount": 8,
       "official": true,
       "kind": "drama",
       "firstSeenAt": "2026-12-10T23:07:00.000Z",
@@ -21,6 +21,12 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Md0lxMWxmYXhycG9WQ1JkVWVKemRLc1kxYndraFdGNEZtNFlNTGVVMGE5UVN2REd2eTBDd0RmME1CYWlORm1EMTFqZUptTGloT25za2VxOElZZEZOaFJZSkNja3pJSDlRQXNldNIBcEFVX3lxTFBjUHN4c0FCVjVmNzRqalM1OFI2WThsMm5PaFZ3eDFSVUNYWjF6SkhmNG5mNm9kR08xSHZiTFZ1alV1Ny1JcUx0S0lhVy1Tb1NTR2JRVmpiYVlZVDQ2dktOWHdadkdQTDQ3VC1zVXpnVmY?oc=5",
           "publishedAt": "2026-12-12T00:04:19.000Z",
           "source": "내외뉴스통신"
+        },
+        {
+          "title": "피원하모니 인탁, 드라마 '찰나의 스토커' 주인공 캐스팅 - 충청뉴스큐",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FUzJrdmVXa3p1cHJHQUVLOGo4cTd3bTYzeFNtWTA2b0VxaEhyR2hNR0tudzAtdG8yTFJaNVJ1ZndVaVo4MENIdThtQU1tSFdKOWJGbzBiUG4?oc=5",
+          "publishedAt": "2026-12-11T23:08:59.000Z",
+          "source": "충청뉴스큐"
         },
         {
           "title": "피원하모니 인탁, 드라마 ‘ 찰나의 스토커 ’ 주인공 캐스팅 - 뉴스파이어",
@@ -39,17 +45,11 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcEdSemdaUHhJeG95RzVPQno3ZXlyOVlQTTlhOTB3MXI5bUZMME5nZm9lRmM2YWdtTTZ5eEFoTmdlMmFwSVYyMTRab3hWWFliQXRsR2FBRmk4WDljakpXTXhGV2JLem9lbFpVRGFkSVJSTG1rcFdrd1hodk5GTFp5dDVnNmxnMUl3TzlSSk9EeThpbUwt?oc=5",
           "publishedAt": "2026-12-11T03:40:00.000Z",
           "source": "조선일보"
-        },
-        {
-          "title": "레드벨벳 조이, 드라마 ‘찰나의 스토커’ 주인공 캐스팅...활발한 연기 행보 이어간다 - 스포탈코리아",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbUw4RkNWMUNUS2ZSZVhqTlZ0c0RIN0VtbThFd0tSRGVtbzVZV0YxX1hjZUhWNUtfU0M2VFdwdzFsRExpd1ZvdVA0bFJCNlpWbDhxNTBlM2o2ekdHZnNpeXhEaUVuYm5lZUhzZTY5MVMxUnRIZG1QYVYtSDluMkNzTTVB?oc=5",
-          "publishedAt": "2026-12-11T03:16:21.000Z",
-          "source": "스포탈코리아"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 9
+      "score": 10
     },
     {
       "key": "굿파트너2",
@@ -73,6 +73,34 @@
       ],
       "officialVideos": [
         {
+          "videoId": "m0efEYDSmwI",
+          "title": "재희 복복복 해주고 싶어요... #굿파트너2 #GoodPartner2 #sbsdrama",
+          "publishedAt": "2026-12-12T14:32:33.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=m0efEYDSmwI"
+        },
+        {
+          "videoId": "a6hiOoIXy1E",
+          "title": "보는 사람: 이거지 이거지 #굿파트너2 #GoodPartner2 #sbsdrama",
+          "publishedAt": "2026-12-12T14:32:21.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=a6hiOoIXy1E"
+        },
+        {
+          "videoId": "K1NNP8XXlek",
+          "title": "내가 또 속은거니 #굿파트너2 #GoodPartner2 #sbsdrama",
+          "publishedAt": "2026-12-12T14:31:37.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=K1NNP8XXlek"
+        },
+        {
+          "videoId": "VE8J2YlB4Hg",
+          "title": "부모 자격 없는 지승현에게 사이다 날리는 장나라X유나🔥 #굿파트너2 #GoodPartner2 #sbsdrama",
+          "publishedAt": "2026-12-12T14:30:00.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=VE8J2YlB4Hg"
+        },
+        {
           "videoId": "Shj4dyYDnLI",
           "title": "김진상 또 또 또 시작 #굿파트너2 #GoodPartner2 #sbsdrama",
           "publishedAt": "2026-12-11T14:31:55.000Z",
@@ -92,17 +120,10 @@
           "publishedAt": "2026-12-11T14:31:04.000Z",
           "channel": "SBS Drama",
           "url": "https://www.youtube.com/watch?v=JDczWXGzB80"
-        },
-        {
-          "videoId": "Rdqj8s8wC0A",
-          "title": "이혼 소송 취하에 이어 또 뒤통수친 지승현과 할 말을 잃은 장나라🤬  #굿파트너2 #GoodPartner2 #sbsdrama",
-          "publishedAt": "2026-12-11T14:30:27.000Z",
-          "channel": "SBS Drama",
-          "url": "https://www.youtube.com/watch?v=Rdqj8s8wC0A"
         }
       ],
       "competitorVideos": [],
-      "score": 5
+      "score": 8
     },
     {
       "key": "드래곤길들이기2",
@@ -139,7 +160,7 @@
         },
         {
           "title": "‘드래곤 길들이기 2’, 내년 개봉 확정..1차 포스터·예고편 공개 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UY18zR1NIcC1VWUJJaTdMRXNOMlFYUVJDMlprcm9Oc0l3Uy1keTJjdVVpOHNUT3QwSUNJS3lYUGlXa0VDczZkXw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE03ZjRVeHJjX2NYTnJQdzRoMjlrSW11Q0VJRnVIQy02V0FUZVdlWWp6NUdZc0tERGJJWTJ5aWZfYTBYOTg4RnVV?oc=5",
           "publishedAt": "2026-12-11T01:13:00.000Z",
           "source": "브레이크뉴스"
         },
@@ -153,43 +174,6 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 5
-    },
-    {
-      "key": "각성",
-      "title": "각성",
-      "events": [
-        "casting",
-        "trailer"
-      ],
-      "sourceCount": 3,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-09T00:04:45.000Z",
-      "latestAt": "2026-12-11T05:36:28.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "류다인, 이준혁 만난다...SBS 새 금토극 '각성' 출연 확정 - 라온신문",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TYzZTNHQwWDFPV3V5b3RxNXdTR3FQY2xKWGplTUd5eE9nNnFOMWNxeU5FRzVHRnJleEVZUUoyYkM4akJsc2QtRzZ3UUc4elFZcXo3Mk1RaFl0NHctcW9ZYg?oc=5",
-          "publishedAt": "2026-12-11T05:36:28.000Z",
-          "source": "라온신문"
-        },
-        {
-          "title": "SBS 새 드라마 '각성' 오프닝 티저 공개⋯내년 1월 첫선 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ub0dGdDd0bmVPV2RvelN6dzJBNE80NnQzcHVXS28waEdzalFaS0xlN1I0R1RRWXFzTmxJLWt0dE5BeUhPMVZlRHdIRG1TVHl5SERaVQ?oc=5",
-          "publishedAt": "2026-12-11T01:40:00.000Z",
-          "source": "이투데이"
-        },
-        {
-          "title": "오예주, SBS 새 금토드라마 ‘각성’ 출연 확정…의대 꿈꾸는 전학생 활약 - MHN스포츠",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZRjFETi1TQTQ0Tk5MNmdCaDNKTV9sb1VSUzh4bWlVQWgxQUgtcmtDZzdRdThXZFNFUWRUZnY4MTZCcmFmWnhpQ0RfQUtwTlR4UmNOcjVjRC1BRHBJYkEtY3ZMQQ?oc=5",
-          "publishedAt": "2026-12-10T11:23:24.000Z",
-          "source": "MHN스포츠"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 3
     },
     {
       "key": "국제시장2",
@@ -268,6 +252,133 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "각성",
+      "title": "각성",
+      "events": [
+        "casting",
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T00:04:45.000Z",
+      "latestAt": "2026-12-11T05:36:28.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "류다인, 이준혁 만난다...SBS 새 금토극 '각성' 출연 확정 - 라온신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TYzZTNHQwWDFPV3V5b3RxNXdTR3FQY2xKWGplTUd5eE9nNnFOMWNxeU5FRzVHRnJleEVZUUoyYkM4akJsc2QtRzZ3UUc4elFZcXo3Mk1RaFl0NHctcW9ZYg?oc=5",
+          "publishedAt": "2026-12-11T05:36:28.000Z",
+          "source": "라온신문"
+        },
+        {
+          "title": "SBS 새 드라마 '각성' 오프닝 티저 공개⋯내년 1월 첫선 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ub0dGdDd0bmVPV2RvelN6dzJBNE80NnQzcHVXS28waEdzalFaS0xlN1I0R1RRWXFzTmxJLWt0dE5BeUhPMVZlRHdIRG1TVHl5SERaVQ?oc=5",
+          "publishedAt": "2026-12-11T01:40:00.000Z",
+          "source": "이투데이"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "앞집한방옆집양방",
+      "title": "앞집 한방 옆집 양방",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-12T14:04:30.000Z",
+      "latestAt": "2026-12-12T14:04:30.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "한의사 장인 이문식 vs 내과의사 사위 박성민…숏폼 시트콤 ‘앞집 한방 옆집 양방’ 크랭크인 - NSP통신",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CYTQ5QUE1Y2U5Z3FWSFJDcmd0ZGJUWHhiWDQ1NjQtV0pscmtWQ0sxMmNEeUVjZGM3Wks3dDI5cGlud093RlRyRHZvRnc0UDAyWm4xczVfZ1Nfc2lycDZ5Uw?oc=5",
+          "publishedAt": "2026-12-12T14:04:30.000Z",
+          "source": "NSP통신"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "1230만",
+      "title": "1230만",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-12T11:30:00.000Z",
+      "latestAt": "2026-12-12T11:30:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'1230만' 배우 등장할까… 캐스팅 소식만으로 벌써 뜨거운 한국 드라마 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sX1RaanBTeUVFd0cwei10clBkOXUzaDdsZzhfN1V2WldoNC1mb0RkZEV6dE9HRVJCNU9DNmlYNFFZdWFlUkhIM3hsQnF5YlVSQWMydDdn?oc=5",
+          "publishedAt": "2026-12-12T11:30:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "소년일기",
+      "title": "소년일기",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-12T10:33:47.000Z",
+      "latestAt": "2026-12-12T10:33:47.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "이규형 ‘소년일기’ 출연 확정…소년원 교사 지민 역 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CRDR0WGlXMngwdnNta25rNVlCWTk3UzQyMTIxR0o1NVFnbE01TUw0N2hQV1U4bF9BTkVjY3padmtvVVdhcncyQ19UZw?oc=5",
+          "publishedAt": "2026-12-12T10:33:47.000Z",
+          "source": "재경일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "구미호뎐",
+      "title": "구미호뎐",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T05:20:57.000Z",
+      "latestAt": "2026-12-12T09:59:30.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[단독]‘구미호뎐’, 시즌 제작 확정… \"여주인공 바뀐다\" - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaQVpMLWdSaS1kX3R0bEJDTGpQVURZN21MV19LRGdOS0p5MkRHSlNkeUk0N1ZsTFZBaXRkWGdiY2R3cjdQR25UV1lkTzNDRFhUSURLMw?oc=5",
+          "publishedAt": "2026-12-12T09:59:30.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "sbs드라마유니버스",
@@ -532,54 +643,6 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 1
-    },
-    {
-      "key": "국민부자",
-      "title": "국민부자",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-09T23:54:10.000Z",
-      "latestAt": "2026-12-10T09:13:33.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘국제시장2’ 이성민X강하늘, 새로운 ‘국민부자’ 탄생! 내년 1월 개봉 & 티저 예고편 공개! - 씨네플레이",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80NHc1UGZxZWtxdDRGU3RqM1hITFg2aE9IR1k4UFE5WXY2Q3NtOGxEZ210ajZ4WHVwY2JQYkx3enZJdDhYMVdyVkxEckx1VFFLczhJajlDb0hqMUE?oc=5",
-          "publishedAt": "2026-12-10T09:13:33.000Z",
-          "source": "씨네플레이"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "낫얼론",
-      "title": "낫 얼론",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-09T23:35:11.000Z",
-      "latestAt": "2026-12-10T09:13:24.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘낫 얼론’ 2027년 5월 5일 개봉 확정! 애니메이션 원탑 스튜디오 일루미네이션의 신작! - 씨네플레이",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTUkFrZTJ5aHUxSGNxNWFnblJHdkNoTWROUmtsT0JybjNwVklXbDk1S0o3cXBydDhYVmhNbXFCRmNCLUFnVUkyR2VYZUZUeElCZVRsRWNxU1RWU0k?oc=5",
-          "publishedAt": "2026-12-10T09:13:24.000Z",
-          "source": "씨네플레이"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
     }
   ],
   "errors": [],
@@ -683,7 +746,10 @@
     "더보이즈": "2026-12-11T05:59:19.000Z",
     "1984년의영광fightfor": "2026-12-11T06:16:35.000Z",
     "굿파트너2": "2026-12-11T15:47:27.000Z",
-    "sbs드라마유니버스": "2026-12-12T00:52:07.000Z"
+    "sbs드라마유니버스": "2026-12-12T00:52:07.000Z",
+    "앞집한방옆집양방": "2026-12-12T14:04:30.000Z",
+    "1230만": "2026-12-12T11:30:00.000Z",
+    "소년일기": "2026-12-12T10:33:47.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
@@ -707,7 +773,7 @@
     "오세이사": "2026-12-08T10:49:52.214Z",
     "극장판약사의혼잣말망비의비보": "2026-12-09T11:07:08.699Z",
     "더배디스": "2026-12-09T11:07:08.699Z",
-    "트랜스포머4": "2026-12-12T09:07:31.085Z",
+    "트랜스포머4": "2026-12-12T14:41:57.536Z",
     "비상": "2026-12-08T10:49:52.214Z",
     "격동의시대": "2026-12-09T11:07:08.699Z",
     "스파이더맨비욘드더유니버스": "2026-12-11T09:07:32.915Z",
@@ -725,7 +791,7 @@
     "파괴지황": "2026-12-11T00:07:28.335Z",
     "송강호와의첫연기호흡": "2026-12-10T14:19:41.893Z",
     "고질라x콩슈퍼노바": "2026-12-12T00:07:31.607Z",
-    "각성": "2026-12-12T09:07:31.085Z",
+    "각성": "2026-12-12T14:41:57.536Z",
     "천천히강렬하게": "2026-12-09T11:07:08.699Z",
     "스마일클리닉": "2026-12-10T14:19:41.893Z",
     "와일드카드": "2026-12-11T00:07:28.335Z",
@@ -746,12 +812,12 @@
     "로즈오브워": "2026-12-11T09:07:32.915Z",
     "약제사일기": "2026-12-11T14:55:50.054Z",
     "수퍼소닉4": "2026-12-12T00:07:31.607Z",
-    "국제시장2": "2026-12-12T09:07:31.085Z",
+    "국제시장2": "2026-12-12T14:41:57.536Z",
     "낫얼론": "2026-12-12T09:07:31.085Z",
     "두근두근크루즈": "2026-12-12T00:07:31.607Z",
     "국민부자": "2026-12-12T09:07:31.085Z",
     "소닉더헤지혹": "2026-12-11T14:55:50.054Z",
-    "나의트로이카": "2026-12-12T09:07:31.085Z",
+    "나의트로이카": "2026-12-12T14:41:57.536Z",
     "크로스2": "2026-12-12T00:07:31.607Z",
     "고딩형사": "2026-12-12T00:07:31.607Z",
     "쥬만지오픈월드": "2026-12-10T14:19:41.893Z",
@@ -759,23 +825,26 @@
     "전지적차애시점": "2026-12-11T09:07:32.915Z",
     "넷플릭스1위": "2026-12-12T00:07:31.607Z",
     "상상을초월한다": "2026-12-12T00:07:31.607Z",
-    "돌아온취사병": "2026-12-12T09:07:31.085Z",
+    "돌아온취사병": "2026-12-12T14:41:57.536Z",
     "타이난하오영카운트다운": "2026-12-12T00:07:31.607Z",
-    "구미호뎐": "2026-12-11T14:55:50.054Z",
+    "구미호뎐": "2026-12-12T14:41:57.536Z",
     "언더커버블랙에이전트": "2026-12-12T00:07:31.607Z",
     "앵그리버드3": "2026-12-12T00:07:31.607Z",
     "정가네": "2026-12-12T00:07:31.607Z",
-    "찰나의스토커": "2026-12-12T09:07:31.085Z",
-    "동상이몽2": "2026-12-12T09:07:31.085Z",
-    "드래곤길들이기2": "2026-12-12T09:07:31.085Z",
-    "블루록": "2026-12-12T09:07:31.085Z",
-    "녹비홍수": "2026-12-12T09:07:31.085Z",
-    "연기대상": "2026-12-12T09:07:31.085Z",
-    "더위쳐4": "2026-12-12T09:07:31.085Z",
-    "youarehere": "2026-12-12T09:07:31.085Z",
-    "더보이즈": "2026-12-12T09:07:31.085Z",
-    "1984년의영광fightfor": "2026-12-12T09:07:31.085Z",
-    "굿파트너2": "2026-12-12T09:07:31.085Z",
-    "sbs드라마유니버스": "2026-12-12T09:07:31.085Z"
+    "찰나의스토커": "2026-12-12T14:41:57.536Z",
+    "동상이몽2": "2026-12-12T14:41:57.536Z",
+    "드래곤길들이기2": "2026-12-12T14:41:57.536Z",
+    "블루록": "2026-12-12T14:41:57.536Z",
+    "녹비홍수": "2026-12-12T14:41:57.536Z",
+    "연기대상": "2026-12-12T14:41:57.536Z",
+    "더위쳐4": "2026-12-12T14:41:57.536Z",
+    "youarehere": "2026-12-12T14:41:57.536Z",
+    "더보이즈": "2026-12-12T14:41:57.536Z",
+    "1984년의영광fightfor": "2026-12-12T14:41:57.536Z",
+    "굿파트너2": "2026-12-12T14:41:57.536Z",
+    "sbs드라마유니버스": "2026-12-12T14:41:57.536Z",
+    "앞집한방옆집양방": "2026-12-12T14:41:57.536Z",
+    "1230만": "2026-12-12T14:41:57.536Z",
+    "소년일기": "2026-12-12T14:41:57.536Z"
   }
 }

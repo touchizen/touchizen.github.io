@@ -1,37 +1,7 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T09:07:31.085Z",
+  "updatedAt": "2026-12-12T14:41:57.536Z",
   "works": [
-    {
-      "key": "찰나의스토커",
-      "title": "찰나의 스토커",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-10T23:07:00.000Z",
-      "latestAt": "2026-12-12T00:04:19.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "박수영-피원하모니 인탁, 드라마 '찰나의 스토커' 캐스팅 - 내외뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Md0lxMWxmYXhycG9WQ1JkVWVKemRLc1kxYndraFdGNEZtNFlNTGVVMGE5UVN2REd2eTBDd0RmME1CYWlORm1EMTFqZUptTGloT25za2VxOElZZEZOaFJZSkNja3pJSDlRQXNldNIBcEFVX3lxTFBjUHN4c0FCVjVmNzRqalM1OFI2WThsMm5PaFZ3eDFSVUNYWjF6SkhmNG5mNm9kR08xSHZiTFZ1alV1Ny1JcUx0S0lhVy1Tb1NTR2JRVmpiYVlZVDQ2dktOWHdadkdQTDQ3VC1zVXpnVmY?oc=5",
-          "publishedAt": "2026-12-12T00:04:19.000Z",
-          "source": "내외뉴스통신"
-        },
-        {
-          "title": "피원하모니 인탁, 드라마 ‘ 찰나의 스토커 ’ 주인공 캐스팅 - 뉴스파이어",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NYkxyeWRvRHlxYkdGUVNLanBBSFNaQk5yNExyY21TeDczenNPa1NFYkhOYmFnUU1GbTVJVHBKYVFyZ3I5aFJhYUdiUTZORHR0ZWlybXJxR19EQTRZLWhsazVac3Q2ZWMteUllM19paw?oc=5",
-          "publishedAt": "2026-12-11T23:07:44.000Z",
-          "source": "뉴스파이어"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 2
-    },
     {
       "key": "굿파트너2",
       "title": "굿파트너2",
@@ -50,6 +20,167 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1T0RDbEhHZ1g3aXREMnNfaGdEaXJ4OWRNamFPa1N0Y2FELXJtbVRWWDBHemxLQ1BabTJfbXdrMlh6S2ltOWNYNGFfVWpNeEI0V2YwVW9RVWRqZHllM3FlTTY1bnpIa3loek5qRW1R?oc=5",
           "publishedAt": "2026-12-11T15:47:27.000Z",
           "source": "https://www.frame-less.co.kr/"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "m0efEYDSmwI",
+          "title": "재희 복복복 해주고 싶어요... #굿파트너2 #GoodPartner2 #sbsdrama",
+          "publishedAt": "2026-12-12T14:32:33.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=m0efEYDSmwI"
+        },
+        {
+          "videoId": "a6hiOoIXy1E",
+          "title": "보는 사람: 이거지 이거지 #굿파트너2 #GoodPartner2 #sbsdrama",
+          "publishedAt": "2026-12-12T14:32:21.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=a6hiOoIXy1E"
+        },
+        {
+          "videoId": "K1NNP8XXlek",
+          "title": "내가 또 속은거니 #굿파트너2 #GoodPartner2 #sbsdrama",
+          "publishedAt": "2026-12-12T14:31:37.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=K1NNP8XXlek"
+        },
+        {
+          "videoId": "VE8J2YlB4Hg",
+          "title": "부모 자격 없는 지승현에게 사이다 날리는 장나라X유나🔥 #굿파트너2 #GoodPartner2 #sbsdrama",
+          "publishedAt": "2026-12-12T14:30:00.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=VE8J2YlB4Hg"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 5
+    },
+    {
+      "key": "찰나의스토커",
+      "title": "찰나의 스토커",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-10T23:07:00.000Z",
+      "latestAt": "2026-12-12T00:04:19.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "박수영-피원하모니 인탁, 드라마 '찰나의 스토커' 캐스팅 - 내외뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Md0lxMWxmYXhycG9WQ1JkVWVKemRLc1kxYndraFdGNEZtNFlNTGVVMGE5UVN2REd2eTBDd0RmME1CYWlORm1EMTFqZUptTGloT25za2VxOElZZEZOaFJZSkNja3pJSDlRQXNldNIBcEFVX3lxTFBjUHN4c0FCVjVmNzRqalM1OFI2WThsMm5PaFZ3eDFSVUNYWjF6SkhmNG5mNm9kR08xSHZiTFZ1alV1Ny1JcUx0S0lhVy1Tb1NTR2JRVmpiYVlZVDQ2dktOWHdadkdQTDQ3VC1zVXpnVmY?oc=5",
+          "publishedAt": "2026-12-12T00:04:19.000Z",
+          "source": "내외뉴스통신"
+        },
+        {
+          "title": "피원하모니 인탁, 드라마 '찰나의 스토커' 주인공 캐스팅 - 충청뉴스큐",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FUzJrdmVXa3p1cHJHQUVLOGo4cTd3bTYzeFNtWTA2b0VxaEhyR2hNR0tudzAtdG8yTFJaNVJ1ZndVaVo4MENIdThtQU1tSFdKOWJGbzBiUG4?oc=5",
+          "publishedAt": "2026-12-11T23:08:59.000Z",
+          "source": "충청뉴스큐"
+        },
+        {
+          "title": "피원하모니 인탁, 드라마 ‘ 찰나의 스토커 ’ 주인공 캐스팅 - 뉴스파이어",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NYkxyeWRvRHlxYkdGUVNLanBBSFNaQk5yNExyY21TeDczenNPa1NFYkhOYmFnUU1GbTVJVHBKYVFyZ3I5aFJhYUdiUTZORHR0ZWlybXJxR19EQTRZLWhsazVac3Q2ZWMteUllM19paw?oc=5",
+          "publishedAt": "2026-12-11T23:07:44.000Z",
+          "source": "뉴스파이어"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "1230만",
+      "title": "1230만",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-12T11:30:00.000Z",
+      "latestAt": "2026-12-12T11:30:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'1230만' 배우 등장할까… 캐스팅 소식만으로 벌써 뜨거운 한국 드라마 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sX1RaanBTeUVFd0cwei10clBkOXUzaDdsZzhfN1V2WldoNC1mb0RkZEV6dE9HRVJCNU9DNmlYNFFZdWFlUkhIM3hsQnF5YlVSQWMydDdn?oc=5",
+          "publishedAt": "2026-12-12T11:30:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "구미호뎐",
+      "title": "구미호뎐",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T05:20:57.000Z",
+      "latestAt": "2026-12-12T09:59:30.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[단독]‘구미호뎐’, 시즌 제작 확정… \"여주인공 바뀐다\" - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaQVpMLWdSaS1kX3R0bEJDTGpQVURZN21MV19LRGdOS0p5MkRHSlNkeUk0N1ZsTFZBaXRkWGdiY2R3cjdQR25UV1lkTzNDRFhUSURLMw?oc=5",
+          "publishedAt": "2026-12-12T09:59:30.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "소년일기",
+      "title": "소년일기",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-12T10:33:47.000Z",
+      "latestAt": "2026-12-12T10:33:47.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "이규형 ‘소년일기’ 출연 확정…소년원 교사 지민 역 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CRDR0WGlXMngwdnNta25rNVlCWTk3UzQyMTIxR0o1NVFnbE01TUw0N2hQV1U4bF9BTkVjY3padmtvVVdhcncyQ19UZw?oc=5",
+          "publishedAt": "2026-12-12T10:33:47.000Z",
+          "source": "재경일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "앞집한방옆집양방",
+      "title": "앞집 한방 옆집 양방",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-12T14:04:30.000Z",
+      "latestAt": "2026-12-12T14:04:30.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "한의사 장인 이문식 vs 내과의사 사위 박성민…숏폼 시트콤 ‘앞집 한방 옆집 양방’ 크랭크인 - NSP통신",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CYTQ5QUE1Y2U5Z3FWSFJDcmd0ZGJUWHhiWDQ1NjQtV0pscmtWQ0sxMmNEeUVjZGM3Wks3dDI5cGlud093RlRyRHZvRnc0UDAyWm4xczVfZ1Nfc2lycDZ5Uw?oc=5",
+          "publishedAt": "2026-12-12T14:04:30.000Z",
+          "source": "NSP통신"
         }
       ],
       "officialVideos": [],
