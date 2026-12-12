@@ -531,6 +531,10 @@
   "description": "Chrome DevTools for coding agents",
   "language": "TypeScript"
  },
+ "Clash-Projects/LastWave-Native": {
+  "description": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
+  "language": "Kotlin"
+ },
  "ClickHouse/ClickHouse": {
   "description": "ClickHouse® is a real-time analytics database management system",
   "language": "C++"
@@ -1404,7 +1408,7 @@
   "language": "TypeScript"
  },
  "KimYx0207/AI-Coding-Guide-Zh": {
-  "description": "Claude Code + OpenClaw + Codex + WorkBuddy 中文教程 | 50篇完整教程 + 1张速查卡 | 80万+内容量 | 1500+实操示例 | AI Coding / Agent 四线学习路径（编程+助手+Agent+办公）",
+  "description": "Claude Code、Codex、WorkBuddy、Grok Bot、豆包工作、DeepSeek Harness（DSH）中文实战教程｜6 个系列，47 篇持续维护，配套练习与检查脚本｜OpenClaw 12 篇已归档",
   "language": "Python"
  },
  "KnifeLemon/Filee": {
@@ -1924,7 +1928,7 @@
   "language": "Python"
  },
  "OthmanAdi/planning-with-files": {
-  "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
+  "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
   "language": "Shell"
  },
  "PC2005-cloud/dsh-pet": {
@@ -2333,7 +2337,7 @@
  },
  "TNTcraftHIM/Piik": {
   "description": "Free, open-source screen sharing for private live streams with friends. Watch together in a browser or self-host Piik. 免费开源的私密屏幕共享，支持游戏直播、一起看电影与自部署。",
-  "language": "TypeScript"
+  "language": "Rust"
  },
  "TabbyML/tabby": {
   "description": "Self-hosted AI coding assistant",
@@ -3736,7 +3740,7 @@
   "language": "Shell"
  },
  "byoungd/up": {
-  "description": "人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI",
+  "description": "人生指南 人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI",
   "language": "JavaScript"
  },
  "byted-technologies/Coldimail": {
@@ -5372,7 +5376,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
+  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
@@ -8523,6 +8527,10 @@
   "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
   "language": "TypeScript"
  },
+ "skuza-oss/vodka": {
+  "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+  "language": "HLSL"
+ },
  "skylot/jadx": {
   "description": "Dex to Java decompiler",
   "language": "Java"
@@ -9668,7 +9676,7 @@
   "language": "Rust"
  },
  "xbtlin/ai-berkshire": {
-  "description": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / Codex. 4 masters' methodologies + multi-agent adversarial analysis.",
+  "description": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude Code / Codex / WorkBuddy. 4 masters' methodologies + multi-agent adversarial analysis.",
   "language": "HTML"
  },
  "xcl-dev/xcl": {
