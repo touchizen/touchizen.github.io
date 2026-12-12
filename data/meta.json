@@ -79,6 +79,10 @@
   "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
   "language": "JavaScript"
  },
+ "51bodila/all-uncensored-ai": {
+  "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+  "language": "Python"
+ },
  "521xueweihan/HelloGitHub": {
   "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
   "language": "Python"
@@ -3495,6 +3499,10 @@
   "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
   "language": "Python"
  },
+ "baidu/Unlimited-SVG": {
+  "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+  "language": "Python"
+ },
  "bailicangdu/vue2-elm": {
   "description": "Large single page application with 45 pages built on vue2 + vuex. 基于 vue2 + vuex 构建一个具有 45 个页面的大型单页面应用",
   "language": "Vue"
@@ -5364,7 +5372,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
+  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
