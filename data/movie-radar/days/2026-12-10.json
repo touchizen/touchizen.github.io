@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-11T14:55:50.054Z",
+  "updatedAt": "2026-12-12T00:07:31.607Z",
   "works": [
     {
       "key": "국제시장2",
@@ -386,6 +386,36 @@
       "score": 4
     },
     {
+      "key": "고딩형사",
+      "title": "고딩형사",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T00:14:54.000Z",
+      "latestAt": "2026-12-10T05:49:56.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "예고편 1000만뷰 ‘고딩형사’, 2027년 1월 개봉 - 스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xZVZIN1I4M1JDSkxReVBmblV3U0VlYTFtYVlUT2pwcEg3Vm1rMWtpUXFvZF9NQ1BGTF9tckVieFRESFpjSTM0dGJJQzdHeEpValFFczA3U0xiOG5jdHhrUF95UHVSdzBVcEdoWU13NkhLTUU?oc=5",
+          "publishedAt": "2026-12-10T05:49:56.000Z",
+          "source": "스페셜타임스"
+        },
+        {
+          "title": "\"교복 입은 윤경호X글러브 낀 김혜윤, 이 조합 뭐야?\"…영화 '고딩형사', 1차 예고편 공개부터 '시선 강탈' - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsajhtenJ2TVkzUjlZa2xzZVhxS3ZLMW1BUGM0R2FzWERpWDZ3dWk4RGpTZTJfdHhPM1pwN3YyT2pMMjdSVTE1Wk5hMXl3U280SEFhbzd3RmI4TS1MQy1iaS16LWxuVFFuNy1MUEl3?oc=5",
+          "publishedAt": "2026-12-10T00:14:54.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "고질라x콩슈퍼노바",
       "title": "고질라 X 콩: 슈퍼노바",
       "events": [
@@ -524,30 +554,6 @@
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZRjFETi1TQTQ0Tk5MNmdCaDNKTV9sb1VSUzh4bWlVQWgxQUgtcmtDZzdRdThXZFNFUWRUZnY4MTZCcmFmWnhpQ0RfQUtwTlR4UmNOcjVjRC1BRHBJYkEtY3ZMQQ?oc=5",
           "publishedAt": "2026-12-10T07:47:30.000Z",
           "source": "MHN스포츠"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "고딩형사",
-      "title": "고딩형사",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-10T00:14:54.000Z",
-      "latestAt": "2026-12-10T00:14:54.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "\"교복 입은 윤경호X글러브 낀 김혜윤, 이 조합 뭐야?\"…영화 '고딩형사', 1차 예고편 공개부터 '시선 강탈' - https://www.frame-less.co.kr/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsajhtenJ2TVkzUjlZa2xzZVhxS3ZLMW1BUGM0R2FzWERpWDZ3dWk4RGpTZTJfdHhPM1pwN3YyT2pMMjdSVTE1Wk5hMXl3U280SEFhbzd3RmI4TS1MQy1iaS16LWxuVFFuNy1MUEl3?oc=5",
-          "publishedAt": "2026-12-10T00:14:54.000Z",
-          "source": "https://www.frame-less.co.kr/"
         }
       ],
       "officialVideos": [],

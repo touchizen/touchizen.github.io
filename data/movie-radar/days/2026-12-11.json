@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T14:55:50.054Z",
+  "updatedAt": "2026-12-12T00:07:31.607Z",
   "works": [
     {
       "key": "찰나의스토커",
@@ -9,7 +9,7 @@
         "casting",
         "filming"
       ],
-      "sourceCount": 4,
+      "sourceCount": 5,
       "official": true,
       "kind": "drama",
       "firstSeenAt": "2026-12-10T23:07:00.000Z",
@@ -29,8 +29,14 @@
           "source": "조선일보"
         },
         {
+          "title": "레드벨벳 조이, 드라마 ‘찰나의 스토커’ 주인공 캐스팅...활발한 연기 행보 이어간다 - 스포탈코리아",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbUw4RkNWMUNUS2ZSZVhqTlZ0c0RIN0VtbThFd0tSRGVtbzVZV0YxX1hjZUhWNUtfU0M2VFdwdzFsRExpd1ZvdVA0bFJCNlpWbDhxNTBlM2o2ekdHZnNpeXhEaUVuYm5lZUhzZTY5MVMxUnRIZG1QYVYtSDluMkNzTTVB?oc=5",
+          "publishedAt": "2026-12-11T03:16:21.000Z",
+          "source": "스포탈코리아"
+        },
+        {
           "title": "레드벨벳 조이, 드라마 \\'찰나의 스토커\\' 출연 확정…7년 짝사랑 주인공 변신 - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91b3JOS1MwWERkcDBLcC1XQjF6V0h4RDh2RjVhdVRHNFJZaTE1b3pLd3otZmRMTEFVeDU4UDhpTnhiMUFwb21HZ1gzV1VsNHVaOXZhSU43NmMwaGZMZi1HcU5ybWMzVlR3bXFB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95VHlrQzhRRGtFWWxXVXRjSEY3ekI2WFVDcFRyOGpKRFo0R2x6VnFTWG9OWXA5TGlPaW1pZ2dDLThVd0VYN3h1QXc2VVFlemg1UDZwa2w1QjV6Uk5jUGxoYlNNQUdsb0V5a3NV?oc=5",
           "publishedAt": "2026-12-11T02:10:18.000Z",
           "source": "티브이데일리"
         },
@@ -43,7 +49,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 6
+      "score": 7
     },
     {
       "key": "드래곤길들이기2",
@@ -261,7 +267,7 @@
       "kind": "drama",
       "firstSeenAt": "2026-12-10T00:01:23.000Z",
       "latestAt": "2026-12-11T01:59:19.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "차주영ㆍ유연석, ‘나의 트로이카’ ENA 편성 확정 - 톱스타뉴스",
@@ -371,6 +377,30 @@
       "score": 1
     },
     {
+      "key": "동상이몽2",
+      "title": "동상이몽2",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-10T23:08:07.000Z",
+      "latestAt": "2026-12-10T23:08:07.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[단독] ‘12일 결혼’ 신화 앤디·이은주, SBS ‘동상이몽2’ 출연 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FSU01UUxnemhQUUVBak0wbFhwVjFfMFBVSmdQTEhtakt2WWdmb3ZUZTg0OTBPNXNBUE9xQmEzTTJxaFhvYTVRdFNaTEtWTDN1eFR6Rw?oc=5",
+          "publishedAt": "2026-12-10T23:08:07.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "연기대상",
       "title": "연기대상",
       "events": [
@@ -412,6 +442,30 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Fc3pDM2JOeDBTQWtERHVlYzExTDd0MTUxd3l1QVpPRHdpYTNfUzVwTzcydXBIbXh5SlI5WDBGcllRYldOV0FCNzF1Zw?oc=5",
           "publishedAt": "2026-12-10T22:59:00.000Z",
           "source": "재경일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "트랜스포머4",
+      "title": "트랜스포머4",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-07T20:10:22.000Z",
+      "latestAt": "2026-12-11T06:41:13.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘트랜스포머4’ 리빙빙 출연 확정, 중국 배우 5명까지 덩달아… - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ySm9Ub25fOEVGb2ZwS0drWkF1NkM2ZE1SODFZOTZIajZHT0NCN3IwYVcxSXZfblVRX0dYSThvYXk5SEh3WEVFSE8tU2IwMkJZSlBhMA?oc=5",
+          "publishedAt": "2026-12-11T06:41:13.000Z",
+          "source": "JTBC"
         }
       ],
       "officialVideos": [],

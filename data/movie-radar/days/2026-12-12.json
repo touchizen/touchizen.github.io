@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T00:07:31.607Z",
+  "works": [
+    {
+      "key": "굿파트너2",
+      "title": "굿파트너2",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-11T15:47:27.000Z",
+      "latestAt": "2026-12-11T15:47:27.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "2026 SBS 연기대상 1차 티저 공개, '김부장'부터 '굿파트너2'까지 흥행 9작 집결 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1T0RDbEhHZ1g3aXREMnNfaGdEaXJ4OWRNamFPa1N0Y2FELXJtbVRWWDBHemxLQ1BabTJfbXdrMlh6S2ltOWNYNGFfVWpNeEI0V2YwVW9RVWRqZHllM3FlTTY1bnpIa3loek5qRW1R?oc=5",
+          "publishedAt": "2026-12-11T15:47:27.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "찰나의스토커",
+      "title": "찰나의 스토커",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-10T23:07:00.000Z",
+      "latestAt": "2026-12-11T23:07:44.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "피원하모니 인탁, 드라마 ‘ 찰나의 스토커 ’ 주인공 캐스팅 - 전북제일신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSajVvODRwdlFtYTZGQVhQeWpscVRKN3NBT3M0TWxqdGtjdFFXam5TREpndHhNdk11UUs2bm95OTQ4cGhqLTJpczBNemRDanloOWRMbzVRMWRkbUxXTlM4M09kMmV0RDRlUlE?oc=5",
+          "publishedAt": "2026-12-11T23:07:44.000Z",
+          "source": "전북제일신문"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}
