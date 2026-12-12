@@ -1,7 +1,37 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T00:07:31.607Z",
+  "updatedAt": "2026-12-12T09:07:31.085Z",
   "works": [
+    {
+      "key": "찰나의스토커",
+      "title": "찰나의 스토커",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-10T23:07:00.000Z",
+      "latestAt": "2026-12-12T00:04:19.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "박수영-피원하모니 인탁, 드라마 '찰나의 스토커' 캐스팅 - 내외뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Md0lxMWxmYXhycG9WQ1JkVWVKemRLc1kxYndraFdGNEZtNFlNTGVVMGE5UVN2REd2eTBDd0RmME1CYWlORm1EMTFqZUptTGloT25za2VxOElZZEZOaFJZSkNja3pJSDlRQXNldNIBcEFVX3lxTFBjUHN4c0FCVjVmNzRqalM1OFI2WThsMm5PaFZ3eDFSVUNYWjF6SkhmNG5mNm9kR08xSHZiTFZ1alV1Ny1JcUx0S0lhVy1Tb1NTR2JRVmpiYVlZVDQ2dktOWHdadkdQTDQ3VC1zVXpnVmY?oc=5",
+          "publishedAt": "2026-12-12T00:04:19.000Z",
+          "source": "내외뉴스통신"
+        },
+        {
+          "title": "피원하모니 인탁, 드라마 ‘ 찰나의 스토커 ’ 주인공 캐스팅 - 뉴스파이어",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NYkxyeWRvRHlxYkdGUVNLanBBSFNaQk5yNExyY21TeDczenNPa1NFYkhOYmFnUU1GbTVJVHBKYVFyZ3I5aFJhYUdiUTZORHR0ZWlybXJxR19EQTRZLWhsazVac3Q2ZWMteUllM19paw?oc=5",
+          "publishedAt": "2026-12-11T23:07:44.000Z",
+          "source": "뉴스파이어"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
     {
       "key": "굿파트너2",
       "title": "굿파트너2",
@@ -27,23 +57,23 @@
       "score": 1
     },
     {
-      "key": "찰나의스토커",
-      "title": "찰나의 스토커",
+      "key": "sbs드라마유니버스",
+      "title": "SBS 드라마 유니버스",
       "events": [
-        "casting"
+        "trailer"
       ],
       "sourceCount": 1,
       "official": false,
       "kind": "drama",
-      "firstSeenAt": "2026-12-10T23:07:00.000Z",
-      "latestAt": "2026-12-11T23:07:44.000Z",
+      "firstSeenAt": "2026-12-12T00:52:07.000Z",
+      "latestAt": "2026-12-12T00:52:07.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "피원하모니 인탁, 드라마 ‘ 찰나의 스토커 ’ 주인공 캐스팅 - 전북제일신문",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSajVvODRwdlFtYTZGQVhQeWpscVRKN3NBT3M0TWxqdGtjdFFXam5TREpndHhNdk11UUs2bm95OTQ4cGhqLTJpczBNemRDanloOWRMbzVRMWRkbUxXTlM4M09kMmV0RDRlUlE?oc=5",
-          "publishedAt": "2026-12-11T23:07:44.000Z",
-          "source": "전북제일신문"
+          "title": "1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 인천타임스",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xck5CSVNNYlVZVWl5cmIxNDg3Wkd5dzdJaWpzWXB3Y2JiTzNKVGdZaDY3MmpHTVhMTHZYUmpXaUZMYlZoYWZhamtsUTVjU2tYelJuRmN3?oc=5",
+          "publishedAt": "2026-12-12T00:52:07.000Z",
+          "source": "인천타임스"
         }
       ],
       "officialVideos": [],

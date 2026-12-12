@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-12T00:07:31.607Z",
+  "updatedAt": "2026-12-12T09:07:31.085Z",
   "works": [
     {
       "key": "찰나의스토커",
@@ -36,7 +36,7 @@
         },
         {
           "title": "레드벨벳 조이, 드라마 \\'찰나의 스토커\\' 출연 확정…7년 짝사랑 주인공 변신 - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95VHlrQzhRRGtFWWxXVXRjSEY3ekI2WFVDcFRyOGpKRFo0R2x6VnFTWG9OWXA5TGlPaW1pZ2dDLThVd0VYN3h1QXc2VVFlemg1UDZwa2w1QjV6Uk5jUGxoYlNNQUdsb0V5a3NV?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmNUlfazZGbFlUWUtiVVhMSVZEU3J0OHJCaUdlV0dxZHZOeTNIQzliV1RQUF9nTV8yVVo4VEtJRG5jM0JZdDJieDBKdUVic0xyUHQxR2lzVFpDUWlmQjFmbHA3VFFnajctekpISnNfb0g?oc=5",
           "publishedAt": "2026-12-11T02:10:18.000Z",
           "source": "티브이데일리"
         },
@@ -86,7 +86,7 @@
         },
         {
           "title": "‘드래곤 길들이기 2’, 내년 개봉 확정..1차 포스터·예고편 공개 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE03ZjRVeHJjX2NYTnJQdzRoMjlrSW11Q0VJRnVIQy02V0FUZVdlWWp6NUdZc0tERGJJWTJ5aWZfYTBYOTg4RnVV?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UY18zR1NIcC1VWUJJaTdMRXNOMlFYUVJDMlprcm9Oc0l3Uy1keTJjdVVpOHNUT3QwSUNJS3lYUGlXa0VDczZkXw?oc=5",
           "publishedAt": "2026-12-11T01:13:00.000Z",
           "source": "브레이크뉴스"
         },
@@ -363,7 +363,7 @@
       "kind": "drama",
       "firstSeenAt": "2026-12-10T04:04:25.000Z",
       "latestAt": "2026-12-10T19:34:00.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "윤남노, JTBC ‘돌아온 취사병’ 출연 확정…2027년 3월 첫 방송 - 재경일보",
