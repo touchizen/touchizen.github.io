@@ -531,6 +531,10 @@
   "description": "Chrome DevTools for coding agents",
   "language": "TypeScript"
  },
+ "Chunyu33/light-c": {
+  "description": "A free, minimalist, lightweight, and high-performance C-drive cleanup tool.",
+  "language": "Rust"
+ },
  "Clash-Projects/LastWave-Native": {
   "description": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
   "language": "Kotlin"
@@ -1116,7 +1120,7 @@
   "language": "Python"
  },
  "HKUDS/DeepTutor": {
-  "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
+  "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
   "language": "Python"
  },
  "HKUDS/Game-Anything": {
@@ -1408,7 +1412,7 @@
   "language": "TypeScript"
  },
  "KimYx0207/AI-Coding-Guide-Zh": {
-  "description": "Claude Code、Codex、WorkBuddy、Grok Bot、豆包工作、DeepSeek Harness（DSH）中文实战教程｜6 个系列，47 篇持续维护，配套练习与检查脚本｜OpenClaw 12 篇已归档",
+  "description": "老金的 Claude Code、Codex 和 WorkBuddy 中文教程。共 38 篇，涵盖安装配置、编程实战和日常办公，附操作截图、练习材料与排错指南。",
   "language": "Python"
  },
  "KnifeLemon/Filee": {
@@ -2591,6 +2595,10 @@
   "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
   "language": null
  },
+ "VoltAgent/claude-code-skills": {
+  "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+  "language": null
+ },
  "WUBING2023/PaperSpine": {
   "description": "Open-source AI for Science Skill for research agents. Review literature, run analyses, make scientific figures, and deliver editable papers from chat.",
   "language": "Python"
@@ -3092,7 +3100,7 @@
   "language": "TypeScript"
  },
  "anhao/ai-pose-gallery-zh": {
-  "description": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
+  "description": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
   "language": "TypeScript"
  },
  "animate-css/animate.css": {
@@ -3113,7 +3121,7 @@
  },
  "anomalyco/opencode": {
   "description": "The open source coding agent.",
-  "language": "TypeScript"
+  "language": "Rust"
  },
  "anomalyco/rune": {
   "description": "Rune: Native UI framework",
@@ -3740,7 +3748,7 @@
   "language": "Shell"
  },
  "byoungd/up": {
-  "description": "人生指南 人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI",
+  "description": "中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。",
   "language": "JavaScript"
  },
  "byted-technologies/Coldimail": {
@@ -4337,7 +4345,7 @@
  },
  "deusyu/harness-engineering": {
   "description": "Harness Engineering（驭缰工程）中文学习档案：概念笔记、一手翻译与实践记录 · Chinese study archive",
-  "language": "JavaScript"
+  "language": "Shell"
  },
  "dexhunter/seedance2-skill": {
   "description": "skill to create best prompts for generating videos with seedance2.0",
@@ -5376,7 +5384,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
+  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
@@ -7236,7 +7244,7 @@
   "language": null
  },
  "nightly-labs/openbot": {
-  "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+  "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
   "language": "TypeScript"
  },
  "nikopueringer/CorridorKey": {
@@ -7416,7 +7424,7 @@
   "language": null
  },
  "omdsh-dev/DSH-better-sidebar": {
-  "description": "开放的侧边栏底座，支持三方拓展注册新侧边栏页面。内置文件渲染编辑/终端/侧边对话/Git/子代理页面 ｜ Open sidebar foundation, supports third-party extensions to register new sidebar pages. Built-in file rendering/editing, terminal, side chat, Git, and sub-agent pages.",
+  "description": "真正更好用的 DeepSeek Harness 侧边栏——开箱即用的全能开发工作台，高度可自定义 ｜ A genuinely better sidebar for DeepSeek Harness — an out-of-the-box, deeply customizable dev workbench.",
   "language": "TypeScript"
  },
  "omlahore/RemoveMacAI": {
@@ -7965,7 +7973,7 @@
  },
  "qarmin/czkawka": {
   "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
-  "language": "Fluent"
+  "language": "Rust"
  },
  "qbittorrent/qBittorrent": {
   "description": "qBittorrent BitTorrent client",
@@ -8457,7 +8465,7 @@
  },
  "shinyobjectz/raea": {
   "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-  "language": "Rust"
+  "language": "TypeScript"
  },
  "shitagaki-lab/see-through": {
   "description": "\"Single-image Layer Decomposition for Anime Characters\" (SIGGRAPH 2026 Conference Paper)",
