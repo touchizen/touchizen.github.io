@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-13T00:07:31.768Z",
+  "works": [
+    {
+      "key": "구미호뎐1938",
+      "title": "구미호뎐1938",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T01:20:49.000Z",
+      "latestAt": "2026-12-12T18:36:28.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "이동욱·김범, tvN ‘구미호뎐1938’ 출연 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tSkJRdXVjd0ZlamtkOHZ6a3VtaktKMzYyakxiRXRzX2doOFhpLWlNYVptcjg3eGR2Z0V1UGRTRzFTOTRNbnFfdTlmVmxzUzVMbWNycA?oc=5",
+          "publishedAt": "2026-12-12T18:36:28.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "국제시장2",
+      "title": "국제시장2",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:02:54.000Z",
+      "latestAt": "2026-12-12T15:08:14.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "1426만 잇는 ‘국제시장2’…이성민X강하늘 티저 247만 뷰 폭발 - 필더무비",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fcV9aVk1lR1hkUXJqWjI0cHJ4YWlOcm80N3d3WVFKeFNYT3dVT3k2TVEzQXZqWkxKREFIOWdJV29TM3VrTjV2c3ZJRWNVT25BQ084ZHJocVcwR0HSAWBBVV95cUxOYmVVRUUzeE16VXoydEZZVzJMTHI2cV93T21DRGVqTzJGTUt1aERDSkYyNHVvc09HX29SR3JqNzRjbWFQeFFQQ2lCNlhkYlFDeHlHSUhJOWZsNGYtTHN6d1c?oc=5",
+          "publishedAt": "2026-12-12T15:08:14.000Z",
+          "source": "필더무비"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "key": "로맨틱컴퓨터",
+      "title": "로맨틱 컴퓨터",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-12T21:09:25.000Z",
+      "latestAt": "2026-12-12T21:09:25.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'그녀(HER)' 이전에 이 영화가 있었다! SF 로맨스 '로맨틱 컴퓨터', 12월 개봉 및 포스터 2종 공개! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wWGdIMFNfaGxKQ004LTJTcmxzU1gzdEhmSWN0Qm1wRFp0WHp0RjJYckpnQjBUVklZak5hLVhMbWotbU0yemRkdGFKZUNLWDNyck9CSFBhd0pUQXdLd3ZkZVdB?oc=5",
+          "publishedAt": "2026-12-12T21:09:25.000Z",
+          "source": "RNX뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "천천히강렬하게",
+      "title": "천천히 강렬하게",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-09T00:11:00.000Z",
+      "latestAt": "2026-12-12T16:33:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "이하늬, ‘천천히 강렬하게’ 양자 스틸 공개 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QRjU4aGR6cE9pWEZJOC1TV18wMEVOc090UHNpVTdsRlAwTTNxQy1jTm9NcHBTRXNSZzhzMDZEZEJndkNUckpFa2psWQ?oc=5",
+          "publishedAt": "2026-12-12T16:33:00.000Z",
+          "source": "재경일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "wbOCaTG1W0E",
+          "title": "와.. 《천천히 강렬하게》 드디어 떴다..🔥 '송혜교X공유' 조합으로 돌아오는 노희경 작가의 '22부작'짜리 역대급 시대극 드라마..ㄷㄷ (+ 넷플 10주년 잔치 라인업)",
+          "publishedAt": "2026-11-13T08:10:20.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=wbOCaTG1W0E"
+        }
+      ],
+      "score": 1
+    }
+  ]
+}

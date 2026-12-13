@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2026-12-12T14:41:57.536Z",
+  "generatedAt": "2026-12-13T00:07:31.768Z",
   "windowHours": 48,
   "works": [
     {
       "key": "찰나의스토커",
       "title": "찰나의 스토커",
       "events": [
-        "casting",
-        "filming"
+        "casting"
       ],
-      "sourceCount": 8,
+      "sourceCount": 7,
       "official": true,
       "kind": "drama",
       "firstSeenAt": "2026-12-10T23:07:00.000Z",
       "latestAt": "2026-12-12T00:04:19.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "박수영-피원하모니 인탁, 드라마 '찰나의 스토커' 캐스팅 - 내외뉴스통신",
@@ -49,7 +48,89 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 10
+      "score": 9
+    },
+    {
+      "key": "천천히강렬하게",
+      "title": "천천히 강렬하게",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-09T00:11:00.000Z",
+      "latestAt": "2026-12-12T16:33:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "이하늬, ‘천천히 강렬하게’ 양자 스틸 공개 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QRjU4aGR6cE9pWEZJOC1TV18wMEVOc090UHNpVTdsRlAwTTNxQy1jTm9NcHBTRXNSZzhzMDZEZEJndkNUckpFa2psWQ?oc=5",
+          "publishedAt": "2026-12-12T16:33:00.000Z",
+          "source": "재경일보"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "Fchow0g0nvI",
+          "title": "고마우면 뽀뽀 한번 해 주든가! | 천천히 강렬하게",
+          "publishedAt": "2026-12-12T12:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=Fchow0g0nvI"
+        },
+        {
+          "videoId": "4D-fL7qjr6Y",
+          "title": "숨겨지지 않는 어린 민희의 재능 | 천천히 강렬하게",
+          "publishedAt": "2026-12-12T02:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=4D-fL7qjr6Y"
+        },
+        {
+          "videoId": "CPp_7ts9ar0",
+          "title": "이번 주 넷플릭스 신작 시리즈 《천천히 강렬하게》",
+          "publishedAt": "2026-12-11T12:30:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=CPp_7ts9ar0"
+        },
+        {
+          "videoId": "g4dXlGHHLrI",
+          "title": "어른이 되어 다시 만난 민자와 동구 | 천천히 강렬하게",
+          "publishedAt": "2026-12-11T12:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=g4dXlGHHLrI"
+        },
+        {
+          "videoId": "zJcUZl3IOSo",
+          "title": "민자에게 꿈을 심어주는 양자 | 천천히 강렬하게 | 넷플릭스",
+          "publishedAt": "2026-12-11T08:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=zJcUZl3IOSo"
+        },
+        {
+          "videoId": "Wlw1xHKuf80",
+          "title": "[선공개] 공유에게 건넨 송혜교의 뜻밖의 제안 | 천천히 강렬하게 | 넷플릭스",
+          "publishedAt": "2026-12-10T09:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=Wlw1xHKuf80"
+        },
+        {
+          "videoId": "dg3r9V_g8xs",
+          "title": "천.강을 영업합니다 | 천천히 강렬하게",
+          "publishedAt": "2026-12-09T06:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=dg3r9V_g8xs"
+        }
+      ],
+      "competitorVideos": [
+        {
+          "videoId": "wbOCaTG1W0E",
+          "title": "와.. 《천천히 강렬하게》 드디어 떴다..🔥 '송혜교X공유' 조합으로 돌아오는 노희경 작가의 '22부작'짜리 역대급 시대극 드라마..ㄷㄷ (+ 넷플 10주년 잔치 라인업)",
+          "publishedAt": "2026-11-13T08:10:20.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=wbOCaTG1W0E"
+        }
+      ],
+      "score": 8
     },
     {
       "key": "굿파트너2",
@@ -133,12 +214,12 @@
         "trailer",
         "release"
       ],
-      "sourceCount": 5,
+      "sourceCount": 4,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-10T23:45:14.000Z",
       "latestAt": "2026-12-11T06:34:26.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "‘드래곤 길들이기 2’ 내년 개봉 확정…가면 속 정체는 케이트 블란쳇 - 동아일보",
@@ -163,37 +244,30 @@
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE03ZjRVeHJjX2NYTnJQdzRoMjlrSW11Q0VJRnVIQy02V0FUZVdlWWp6NUdZc0tERGJJWTJ5aWZfYTBYOTg4RnVV?oc=5",
           "publishedAt": "2026-12-11T01:13:00.000Z",
           "source": "브레이크뉴스"
-        },
-        {
-          "title": "'드래곤 길들이기 2', 2027년 실사 영화 개봉 확정…히컵 엄마 등장 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GNjBJTmJVS0ZkQnJpR1JmZDRGVnJVV3BfRnpROGRvRElDM2x1M2NJTVpLZjRua25NVXRidllCbHZnMi1haGZicjltclc1TDFSeElHdm9NeTFkb2F4c3lLeklQSkdZQQ?oc=5",
-          "publishedAt": "2026-12-10T23:45:14.000Z",
-          "source": "싱글리스트"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 5
+      "score": 4
     },
     {
       "key": "국제시장2",
       "title": "국제시장2",
       "events": [
-        "trailer",
-        "release"
+        "trailer"
       ],
       "sourceCount": 1,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-09T23:02:54.000Z",
-      "latestAt": "2026-12-10T16:35:28.000Z",
+      "latestAt": "2026-12-12T15:08:14.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "윤제균 감독 ‘국제시장2’, 내년 1월 개봉 확정, 이성민·강하늘 부자 호흡 티저 예고편 공개 - https://www.frame-less.co.kr/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qRExLYXY1aU96aF85ZTNQVWQ1eWlRaDNRbEZma25oTW93NG1ZRUxVa3FGTzZfbW42di1MVElDbmw0NmhyZ2ZIOWRjcC1EUjN3akh0T1lXLW56WVZuaXN0R1NpdmlkTHpZNGZGZ2NB?oc=5",
-          "publishedAt": "2026-12-10T16:35:28.000Z",
-          "source": "https://www.frame-less.co.kr/"
+          "title": "1426만 잇는 ‘국제시장2’…이성민X강하늘 티저 247만 뷰 폭발 - 필더무비",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fcV9aVk1lR1hkUXJqWjI0cHJ4YWlOcm80N3d3WVFKeFNYT3dVT3k2TVEzQXZqWkxKREFIOWdJV29TM3VrTjV2c3ZJRWNVT25BQ084ZHJocVcwR0HSAWBBVV95cUxOYmVVRUUzeE16VXoydEZZVzJMTHI2cV93T21DRGVqTzJGTUt1aERDSkYyNHVvc09HX29SR3JqNzRjbWFQeFFQQ2lCNlhkYlFDeHlHSUhJOWZsNGYtTHN6d1c?oc=5",
+          "publishedAt": "2026-12-12T15:08:14.000Z",
+          "source": "필더무비"
         }
       ],
       "officialVideos": [
@@ -285,6 +359,54 @@
       "score": 2
     },
     {
+      "key": "로맨틱컴퓨터",
+      "title": "로맨틱 컴퓨터",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-12T21:09:25.000Z",
+      "latestAt": "2026-12-12T21:09:25.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'그녀(HER)' 이전에 이 영화가 있었다! SF 로맨스 '로맨틱 컴퓨터', 12월 개봉 및 포스터 2종 공개! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wWGdIMFNfaGxKQ004LTJTcmxzU1gzdEhmSWN0Qm1wRFp0WHp0RjJYckpnQjBUVklZak5hLVhMbWotbU0yemRkdGFKZUNLWDNyck9CSFBhd0pUQXdLd3ZkZVdB?oc=5",
+          "publishedAt": "2026-12-12T21:09:25.000Z",
+          "source": "RNX뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "구미호뎐1938",
+      "title": "구미호뎐1938",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T01:20:49.000Z",
+      "latestAt": "2026-12-12T18:36:28.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "이동욱·김범, tvN ‘구미호뎐1938’ 출연 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tSkJRdXVjd0ZlamtkOHZ6a3VtaktKMzYyakxiRXRzX2doOFhpLWlNYVptcjg3eGR2Z0V1UGRTRzFTOTRNbnFfdTlmVmxzUzVMbWNycA?oc=5",
+          "publishedAt": "2026-12-12T18:36:28.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "앞집한방옆집양방",
       "title": "앞집 한방 옆집 양방",
       "events": [
@@ -350,30 +472,6 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CRDR0WGlXMngwdnNta25rNVlCWTk3UzQyMTIxR0o1NVFnbE01TUw0N2hQV1U4bF9BTkVjY3padmtvVVdhcncyQ19UZw?oc=5",
           "publishedAt": "2026-12-12T10:33:47.000Z",
           "source": "재경일보"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "구미호뎐",
-      "title": "구미호뎐",
-      "events": [
-        "production"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-10T05:20:57.000Z",
-      "latestAt": "2026-12-12T09:59:30.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "[단독]‘구미호뎐’, 시즌 제작 확정… \"여주인공 바뀐다\" - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaQVpMLWdSaS1kX3R0bEJDTGpQVURZN21MV19LRGdOS0p5MkRHSlNkeUk0N1ZsTFZBaXRkWGdiY2R3cjdQR25UV1lkTzNDRFhUSURLMw?oc=5",
-          "publishedAt": "2026-12-12T09:59:30.000Z",
-          "source": "JTBC"
         }
       ],
       "officialVideos": [],
@@ -595,54 +693,6 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 1
-    },
-    {
-      "key": "동상이몽2",
-      "title": "동상이몽2",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-10T23:08:07.000Z",
-      "latestAt": "2026-12-10T23:08:07.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "[단독] ‘12일 결혼’ 신화 앤디·이은주, SBS ‘동상이몽2’ 출연 확정 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FSU01UUxnemhQUUVBak0wbFhwVjFfMFBVSmdQTEhtakt2WWdmb3ZUZTg0OTBPNXNBUE9xQmEzTTJxaFhvYTVRdFNaTEtWTDN1eFR6Rw?oc=5",
-          "publishedAt": "2026-12-10T23:08:07.000Z",
-          "source": "JTBC"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "돌아온취사병",
-      "title": "돌아온 취사병",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-10T04:04:25.000Z",
-      "latestAt": "2026-12-10T19:34:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "윤남노, JTBC ‘돌아온 취사병’ 출연 확정…2027년 3월 첫 방송 - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5URDJLOWJiMTNQT2ZZeU5sR2tkekI5clNkM0FRakdZWDF2anpGSlNLNzdzMks3a2JlYnZfNHlCT2lHYXd3Mk5EN1VfUQ?oc=5",
-          "publishedAt": "2026-12-10T19:34:00.000Z",
-          "source": "재경일보"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
     }
   ],
   "errors": [],
@@ -747,9 +797,10 @@
     "1984년의영광fightfor": "2026-12-11T06:16:35.000Z",
     "굿파트너2": "2026-12-11T15:47:27.000Z",
     "sbs드라마유니버스": "2026-12-12T00:52:07.000Z",
-    "앞집한방옆집양방": "2026-12-12T14:04:30.000Z",
+    "소년일기": "2026-12-12T10:33:47.000Z",
     "1230만": "2026-12-12T11:30:00.000Z",
-    "소년일기": "2026-12-12T10:33:47.000Z"
+    "앞집한방옆집양방": "2026-12-12T14:04:30.000Z",
+    "로맨틱컴퓨터": "2026-12-12T21:09:25.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
@@ -773,7 +824,7 @@
     "오세이사": "2026-12-08T10:49:52.214Z",
     "극장판약사의혼잣말망비의비보": "2026-12-09T11:07:08.699Z",
     "더배디스": "2026-12-09T11:07:08.699Z",
-    "트랜스포머4": "2026-12-12T14:41:57.536Z",
+    "트랜스포머4": "2026-12-13T00:07:31.768Z",
     "비상": "2026-12-08T10:49:52.214Z",
     "격동의시대": "2026-12-09T11:07:08.699Z",
     "스파이더맨비욘드더유니버스": "2026-12-11T09:07:32.915Z",
@@ -791,11 +842,11 @@
     "파괴지황": "2026-12-11T00:07:28.335Z",
     "송강호와의첫연기호흡": "2026-12-10T14:19:41.893Z",
     "고질라x콩슈퍼노바": "2026-12-12T00:07:31.607Z",
-    "각성": "2026-12-12T14:41:57.536Z",
-    "천천히강렬하게": "2026-12-09T11:07:08.699Z",
+    "각성": "2026-12-13T00:07:31.768Z",
+    "천천히강렬하게": "2026-12-13T00:07:31.768Z",
     "스마일클리닉": "2026-12-10T14:19:41.893Z",
     "와일드카드": "2026-12-11T00:07:28.335Z",
-    "구미호뎐1938": "2026-12-10T14:19:41.893Z",
+    "구미호뎐1938": "2026-12-13T00:07:31.768Z",
     "고질라x콩수퍼노바": "2026-12-11T00:07:28.335Z",
     "파더랜드": "2026-12-11T00:07:28.335Z",
     "페인터": "2026-12-11T00:07:28.335Z",
@@ -812,12 +863,12 @@
     "로즈오브워": "2026-12-11T09:07:32.915Z",
     "약제사일기": "2026-12-11T14:55:50.054Z",
     "수퍼소닉4": "2026-12-12T00:07:31.607Z",
-    "국제시장2": "2026-12-12T14:41:57.536Z",
+    "국제시장2": "2026-12-13T00:07:31.768Z",
     "낫얼론": "2026-12-12T09:07:31.085Z",
     "두근두근크루즈": "2026-12-12T00:07:31.607Z",
     "국민부자": "2026-12-12T09:07:31.085Z",
     "소닉더헤지혹": "2026-12-11T14:55:50.054Z",
-    "나의트로이카": "2026-12-12T14:41:57.536Z",
+    "나의트로이카": "2026-12-13T00:07:31.768Z",
     "크로스2": "2026-12-12T00:07:31.607Z",
     "고딩형사": "2026-12-12T00:07:31.607Z",
     "쥬만지오픈월드": "2026-12-10T14:19:41.893Z",
@@ -831,20 +882,21 @@
     "언더커버블랙에이전트": "2026-12-12T00:07:31.607Z",
     "앵그리버드3": "2026-12-12T00:07:31.607Z",
     "정가네": "2026-12-12T00:07:31.607Z",
-    "찰나의스토커": "2026-12-12T14:41:57.536Z",
+    "찰나의스토커": "2026-12-13T00:07:31.768Z",
     "동상이몽2": "2026-12-12T14:41:57.536Z",
-    "드래곤길들이기2": "2026-12-12T14:41:57.536Z",
-    "블루록": "2026-12-12T14:41:57.536Z",
-    "녹비홍수": "2026-12-12T14:41:57.536Z",
-    "연기대상": "2026-12-12T14:41:57.536Z",
-    "더위쳐4": "2026-12-12T14:41:57.536Z",
-    "youarehere": "2026-12-12T14:41:57.536Z",
-    "더보이즈": "2026-12-12T14:41:57.536Z",
-    "1984년의영광fightfor": "2026-12-12T14:41:57.536Z",
-    "굿파트너2": "2026-12-12T14:41:57.536Z",
-    "sbs드라마유니버스": "2026-12-12T14:41:57.536Z",
-    "앞집한방옆집양방": "2026-12-12T14:41:57.536Z",
-    "1230만": "2026-12-12T14:41:57.536Z",
-    "소년일기": "2026-12-12T14:41:57.536Z"
+    "드래곤길들이기2": "2026-12-13T00:07:31.768Z",
+    "블루록": "2026-12-13T00:07:31.768Z",
+    "녹비홍수": "2026-12-13T00:07:31.768Z",
+    "연기대상": "2026-12-13T00:07:31.768Z",
+    "더위쳐4": "2026-12-13T00:07:31.768Z",
+    "youarehere": "2026-12-13T00:07:31.768Z",
+    "더보이즈": "2026-12-13T00:07:31.768Z",
+    "1984년의영광fightfor": "2026-12-13T00:07:31.768Z",
+    "굿파트너2": "2026-12-13T00:07:31.768Z",
+    "sbs드라마유니버스": "2026-12-13T00:07:31.768Z",
+    "소년일기": "2026-12-13T00:07:31.768Z",
+    "1230만": "2026-12-13T00:07:31.768Z",
+    "앞집한방옆집양방": "2026-12-13T00:07:31.768Z",
+    "로맨틱컴퓨터": "2026-12-13T00:07:31.768Z"
   }
 }
