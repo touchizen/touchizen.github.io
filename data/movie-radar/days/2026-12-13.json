@@ -1,7 +1,59 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T00:07:31.768Z",
+  "updatedAt": "2026-12-13T09:07:39.422Z",
   "works": [
+    {
+      "key": "천천히강렬하게",
+      "title": "천천히 강렬하게",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-09T00:11:00.000Z",
+      "latestAt": "2026-12-13T00:12:16.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "이하늬, 넷플릭스 ‘천천히 강렬하게’ 첫 스틸 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RdDYyTXlKODdvOEFMWE9rWFJfN3pON0NkU2xVSkFwc3hNUjkzYnhxaFhuUXAwSlZDZU1PT0VINUlLalBndVhWSGktYmhQU1F6SjdTdHB3QWdySWhFSnctTUZKcElxU3M5ZUtTM01QUmdpZw?oc=5",
+          "publishedAt": "2026-12-13T00:12:16.000Z",
+          "source": "톱스타뉴스"
+        },
+        {
+          "title": "이하늬, ‘천천히 강렬하게’ 양자 스틸 공개 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QRjU4aGR6cE9pWEZJOC1TV18wMEVOc090UHNpVTdsRlAwTTNxQy1jTm9NcHBTRXNSZzhzMDZEZEJndkNUckpFa2psWQ?oc=5",
+          "publishedAt": "2026-12-12T16:33:00.000Z",
+          "source": "재경일보"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "JgyJKxGmONQ",
+          "title": "[스포 주의] 민자 & 동구 본체와 파트1 같이 보기 👀 with. 송혜교, 공유 | 천천히 강렬하게 | 넷플릭스",
+          "publishedAt": "2026-12-13T09:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=JgyJKxGmONQ"
+        },
+        {
+          "videoId": "P1Q4NCHJuXs",
+          "title": "민자의 가슴 한 켠에 박힌 양자라는 아름답고 잔인한 추억 | 천천히 강렬하게",
+          "publishedAt": "2026-12-13T06:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=P1Q4NCHJuXs"
+        },
+        {
+          "videoId": "Q40l7-w-IYs",
+          "title": "미안함, 사랑, 서운함, 고마움으로 뒤섞인 식사 | 천천히 강렬하게",
+          "publishedAt": "2026-12-13T04:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=Q40l7-w-IYs"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 5
+    },
     {
       "key": "구미호뎐1938",
       "title": "구미호뎐1938",
@@ -73,7 +125,7 @@
       "articles": [
         {
           "title": "'그녀(HER)' 이전에 이 영화가 있었다! SF 로맨스 '로맨틱 컴퓨터', 12월 개봉 및 포스터 2종 공개! - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wWGdIMFNfaGxKQ004LTJTcmxzU1gzdEhmSWN0Qm1wRFp0WHp0RjJYckpnQjBUVklZak5hLVhMbWotbU0yemRkdGFKZUNLWDNyck9CSFBhd0pUQXdLd3ZkZVdB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrM19DUzhEUEUtNF9OY19KSEN4UmdWMFJ3RFNKTmg1eHJIaVVSSFpOYkxfYnZRQzhrUnVaU25MMFBDWVZZUG1wdXJpbFZDZmJvdHBlSjZlWjFqajFoNFN2cFVtRQ?oc=5",
           "publishedAt": "2026-12-12T21:09:25.000Z",
           "source": "RNX뉴스"
         }
@@ -83,35 +135,27 @@
       "score": 1
     },
     {
-      "key": "천천히강렬하게",
-      "title": "천천히 강렬하게",
+      "key": "블러드액스",
+      "title": "블러드액스",
       "events": [
-        "still"
+        "trailer"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-09T00:11:00.000Z",
-      "latestAt": "2026-12-12T16:33:00.000Z",
-      "fresh": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-13T08:52:42.000Z",
+      "latestAt": "2026-12-13T08:52:42.000Z",
+      "fresh": true,
       "articles": [
         {
-          "title": "이하늬, ‘천천히 강렬하게’ 양자 스틸 공개 - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QRjU4aGR6cE9pWEZJOC1TV18wMEVOc090UHNpVTdsRlAwTTNxQy1jTm9NcHBTRXNSZzhzMDZEZEJndkNUckpFa2psWQ?oc=5",
-          "publishedAt": "2026-12-12T16:33:00.000Z",
-          "source": "재경일보"
+          "title": "프라임 비디오, 북유럽 역사 드라마 '블러드액스' 공식 예고편 공개 - Hypebeast.KR",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbGw5OHVhWXRPbmZvbG93bUZJcFhDS29HaldJNWJTelNhdU1mZFJqZTRYc0hfUEhZMl9yNkJxTDE5R1hram1jcTJyMDdCb3BwVTIwSmdXa2xQZUFrTjBPaDBWeDJNRmxMMVB6NjZtUlFwQ2Z0NW5wSVppeGM5SllHS2pRcGNZZw?oc=5",
+          "publishedAt": "2026-12-13T08:52:42.000Z",
+          "source": "Hypebeast.KR"
         }
       ],
       "officialVideos": [],
-      "competitorVideos": [
-        {
-          "videoId": "wbOCaTG1W0E",
-          "title": "와.. 《천천히 강렬하게》 드디어 떴다..🔥 '송혜교X공유' 조합으로 돌아오는 노희경 작가의 '22부작'짜리 역대급 시대극 드라마..ㄷㄷ (+ 넷플 10주년 잔치 라인업)",
-          "publishedAt": "2026-11-13T08:10:20.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=wbOCaTG1W0E"
-        }
-      ],
+      "competitorVideos": [],
       "score": 1
     }
   ]

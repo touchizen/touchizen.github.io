@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-13T00:07:31.768Z",
+  "updatedAt": "2026-12-13T09:07:39.422Z",
   "works": [
     {
       "key": "굿파트너2",
@@ -65,9 +65,15 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-10T23:07:00.000Z",
-      "latestAt": "2026-12-12T00:04:19.000Z",
+      "latestAt": "2026-12-12T00:04:30.000Z",
       "fresh": false,
       "articles": [
+        {
+          "title": "피원하모니 인탁, 드라마 '찰나의 스토커' 주인공 캐스팅…조이와 호흡 - 매드클럽",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XX1FKTXptZm4zY2RoalFESFhCTFNqZEFyeFc5azlKMnd6bkNiaVJmdncyZmdfOEZBRXZ6OTA5eUpCdGx0R3dSaFplYVNsR0pkcUI2NXNqUl8xX09kWDhEbFlIOXU1d3N3MmfSAW5BVV95cUxNZWpBRTdOZ3hwN2ZSN090SXJiZVZRdlFYbUo3Sm8yTG12S0dYZjZhbmxJS2EwRzFsME9iaC1CQUNuWlBTRmlqTkFyVkc4TC04VUt2MmtOZFRBcTNDVWZ4UHdCVVdzblktOFc2TnBidw?oc=5",
+          "publishedAt": "2026-12-12T00:04:30.000Z",
+          "source": "매드클럽"
+        },
         {
           "title": "박수영-피원하모니 인탁, 드라마 '찰나의 스토커' 캐스팅 - 내외뉴스통신",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Md0lxMWxmYXhycG9WQ1JkVWVKemRLc1kxYndraFdGNEZtNFlNTGVVMGE5UVN2REd2eTBDd0RmME1CYWlORm1EMTFqZUptTGloT25za2VxOElZZEZOaFJZSkNja3pJSDlRQXNldNIBcEFVX3lxTFBjUHN4c0FCVjVmNzRqalM1OFI2WThsMm5PaFZ3eDFSVUNYWjF6SkhmNG5mNm9kR08xSHZiTFZ1alV1Ny1JcUx0S0lhVy1Tb1NTR2JRVmpiYVlZVDQ2dktOWHdadkdQTDQ3VC1zVXpnVmY?oc=5",
@@ -79,12 +85,6 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FUzJrdmVXa3p1cHJHQUVLOGo4cTd3bTYzeFNtWTA2b0VxaEhyR2hNR0tudzAtdG8yTFJaNVJ1ZndVaVo4MENIdThtQU1tSFdKOWJGbzBiUG4?oc=5",
           "publishedAt": "2026-12-11T23:08:59.000Z",
           "source": "충청뉴스큐"
-        },
-        {
-          "title": "피원하모니 인탁, 드라마 ‘ 찰나의 스토커 ’ 주인공 캐스팅 - 뉴스파이어",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NYkxyeWRvRHlxYkdGUVNLanBBSFNaQk5yNExyY21TeDczenNPa1NFYkhOYmFnUU1GbTVJVHBKYVFyZ3I5aFJhYUdiUTZORHR0ZWlybXJxR19EQTRZLWhsazVac3Q2ZWMteUllM19paw?oc=5",
-          "publishedAt": "2026-12-11T23:07:44.000Z",
-          "source": "뉴스파이어"
         }
       ],
       "officialVideos": [],
