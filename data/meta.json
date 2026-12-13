@@ -764,7 +764,7 @@
   "language": "Python"
  },
  "EL4CTEO/fast-anything": {
-  "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+  "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
   "language": "Rust"
  },
  "Ebony-Vinyl/dsh-our-free-model": {
@@ -5376,7 +5376,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
+  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
@@ -6252,7 +6252,7 @@
   "language": "Go"
  },
  "larpcity/larp": {
-  "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+  "description": "LarpCity main repository.",
   "language": "HLSL"
  },
  "latent-spaces/brag": {
