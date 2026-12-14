@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-14T00:08:02.337Z",
+  "updatedAt": "2026-12-14T09:07:30.351Z",
   "works": [
     {
       "key": "천천히강렬하게",
@@ -101,6 +101,13 @@
       "officialVideos": [],
       "competitorVideos": [
         {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        },
+        {
           "videoId": "UEYSa2QHF30",
           "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
           "publishedAt": "2026-11-26T09:59:37.000Z",
@@ -132,6 +139,39 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "범죄도시5",
+      "title": "범죄도시5",
+      "events": [
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-13T11:28:00.000Z",
+      "latestAt": "2026-12-13T11:28:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "마석도 돌아온다…'범죄도시5' 2027년 개봉 확정 및 예고편 공개 - Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EUHItYl92d3lmVk9VNmRrQ1NBY25fc3VRUG5LSjhXUWo2ZWY0OFU5V2JuUTBMbE00T053V1hBc2Z6NlRqaUdSQW1OUEROS3FFT1pRdVNxY1I5aGtjNDFZNUEwNEtjak9HM3c?oc=5",
+          "publishedAt": "2026-12-13T11:28:00.000Z",
+          "source": "Dosya Haber"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        }
+      ],
       "score": 1
     },
     {
