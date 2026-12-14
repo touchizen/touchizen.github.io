@@ -1511,6 +1511,10 @@
   "description": "Elevate your AI research writing, no more tedious polishing ✨ ",
   "language": null
  },
+ "Lemxy/WinRust": {
+  "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+  "language": "Rust"
+ },
  "Leonxlnx/earshot": {
   "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
   "language": "Python"
@@ -1710,6 +1714,10 @@
  "NARKOZ/hacker-scripts": {
   "description": "Based on a true story",
   "language": "JavaScript"
+ },
+ "NJUAgent/Research-Starter-Kit": {
+  "description": "从0开始，掌握做科研、写论文的基本流程。",
+  "language": null
  },
  "NVIDIA/NemoClaw": {
   "description": "Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference",
@@ -3896,7 +3904,7 @@
   "language": "Ruby"
  },
  "cheaper-inference/OmniRoute": {
-  "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "description": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "language": "TypeScript"
  },
  "chen08209/FlClash": {
@@ -4073,6 +4081,10 @@
  },
  "corsairdev/corsair": {
   "description": "Connect your users to their apps",
+  "language": "TypeScript"
+ },
+ "coworkinc/mailflare": {
+  "description": "Email and Workspace, open-source for Professionals and Teams",
   "language": "TypeScript"
  },
  "cporter202/API-mega-list": {
@@ -4466,6 +4478,10 @@
  "doocs/leetcode": {
   "description": "🔥LeetCode solutions in any programming language | 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解",
   "language": "Java"
+ },
+ "doorlessai/stickman-video-director": {
+  "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+  "language": "Python"
  },
  "dorianborian/sesame-robot": {
   "description": "An open and affordable mini quadruped robot based on ESP32.",
@@ -4972,7 +4988,7 @@
   "language": "Python"
  },
  "gamedev-skills/awesome-gamedev-agent-skills": {
-  "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
+  "description": "Make a game with AI from a single prompt. Game Loop helps your coding agent choose an engine, build, playtest and improve your game. Explore 82 game development skills for 12 engines, with a router for Codex, Claude Code, Cursor and more.",
   "language": "Python"
  },
  "garinasset/leak-check": {
@@ -5384,7 +5400,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
+  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
@@ -7092,7 +7108,7 @@
   "language": "C#"
  },
  "mxhm11cr/WSM": {
-  "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+  "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
   "language": "C++"
  },
  "myshell-ai/OpenVoice": {
@@ -7352,7 +7368,7 @@
   "language": "Python"
  },
  "nvdriver/nvdriver": {
-  "description": "",
+  "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
   "language": "Rust"
  },
  "nvm-sh/nvm": {
@@ -7601,7 +7617,7 @@
  },
  "openfilm/openfilm": {
   "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
-  "language": "TypeScript"
+  "language": "JavaScript"
  },
  "opengeos/GeoLibre": {
   "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
@@ -8512,7 +8528,7 @@
   "language": "C++"
  },
  "simonlin1212/a-stock-data": {
-  "description": "A股全栈数据工具包：行情K线·当日逐笔·研报·信号·资金面·新闻·财务·公告·打板·ETF期权·舆情·宏观利率·期货大宗(含大商所日K)·事件驱动·可转债 | 15层·87端点·34数据源·除iwencai外免Key | A-share data for AI agents: K-lines, ticks, reports, fund flow, news, financials, filings, options, macro, futures, events, convertibles | 15 layers·87 endpoints·34 sources",
+  "description": "A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lines, snapshot, reports, fund flow, filings, macro, futures, funds | 16 layers·106 endpoints·37 sources",
   "language": "Python"
  },
  "simple-icons/simple-icons": {
