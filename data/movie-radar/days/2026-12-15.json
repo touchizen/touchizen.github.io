@@ -1,20 +1,167 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T00:07:34.933Z",
+  "updatedAt": "2026-12-15T09:07:41.503Z",
   "works": [
+    {
+      "key": "현혹",
+      "title": "현혹",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 7,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T23:06:00.000Z",
+      "latestAt": "2026-12-15T07:29:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘현혹’ 수지, 50년 비밀 밝혀진다…메인 예고편 공개 - 일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aVndIWkdDdnFPaFIwWlE0blhTZm5jRGhTNW4wdlB1TTVpY3JaUGwtejJOMzdLRkU3aWZSTnRfTmVINnliUTdkOVgwbkh5WWFwNkhjdlBtMU40NFE?oc=5",
+          "publishedAt": "2026-12-15T07:29:00.000Z",
+          "source": "일간스포츠"
+        },
+        {
+          "title": "수지·김선호 주연 ‘현혹’, 메인 예고편 공개…내년 1월 6일 디즈니+ 공개 - 뉴스플릭스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1d0YwajhFQi1ZRVlYaW1vYUJrb19kRVZ2WmplcTBfaC1xemhlZHd5eV80TmN3SHhaTDYzdzhPQWNuSEdFbGdxRzFtLW03NzdOTjRxZW5jbUIwMm9rNmoxRG5hQjNKdWpXZ21Hdw?oc=5",
+          "publishedAt": "2026-12-15T06:25:18.000Z",
+          "source": "뉴스플릭스"
+        },
+        {
+          "title": "'현혹' 수지X김선호, 환상 포스터 및 메인 예고편 공개…2027년 1월 6일 공개 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Eak5Ha3hsU1NkcmctTXNTcXU5aTcwMDZ0QjNHVTlKQ3ViM2JTZGhYQ2RPNU1vVktGb3FzVVlFTEtYbE5maklHejdSd3RndHBlOXhRSHN2WVNEOEdUNmVpOGI2Vll0Yzh1VEx3?oc=5",
+          "publishedAt": "2026-12-15T05:31:01.000Z",
+          "source": "티브이데일리"
+        },
+        {
+          "title": "‘현혹’ 환상 포스터·메인 예고편 공개, 수지 50년 비밀에 김영광·최현욱 합류 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OaFFxcHBkOWd5OTNFM2pZdFpLTF9wLVQ5OUJ6S1hibDM3eGxLdTVtMnRFQ3MtTWc0LWFLR0lDekMtX3YzSkg4cmgzOVNEYy1fM2Vyc1V3?oc=5",
+          "publishedAt": "2026-12-15T03:57:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "수지·김선호 ‘현혹’, 포스터 속 단서? - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQQVpOdndOZmNDQ21mRWxQR1h4ZF9vcl9yMzZReS16U3hqdzhHTnNfdVRvaXNHMDc2Mi1NTU4zb25jd0YtSUs1VDFHeEo3SGFJLXNENlVUZFZFSGlEcVFUVHIxc01TdGJ5N0pKSW1kVW5JUQ?oc=5",
+          "publishedAt": "2026-12-15T03:08:04.000Z",
+          "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "thZglxY2cSg",
+          "title": "현혹 | 메인 예고편 | 디즈니+",
+          "publishedAt": "2026-12-15T00:00:39.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=thZglxY2cSg"
+        },
+        {
+          "videoId": "8OKj5R-9u_c",
+          "title": "현혹 | 메인 예고편 | 디즈니+",
+          "publishedAt": "2026-12-15T00:00:08.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=8OKj5R-9u_c"
+        }
+      ],
+      "competitorVideos": [
+        {
+          "videoId": "uBBrjNHDkag",
+          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
+          "publishedAt": "2026-12-03T09:11:04.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
+        },
+        {
+          "videoId": "xrLG11PW-ZQ",
+          "title": "와..  《현혹》 첫 영상 떴다..🔥 디즈니+가 '재혼황후' 다음 작으로 선택한 [수지, 김선호] 조합의 역대급 실사화 드라마ㄷㄷ 싱크로율 지리네..? (+ 수지 실조찬)",
+          "publishedAt": "2026-11-25T07:15:45.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=xrLG11PW-ZQ"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "key": "너의그라운드",
+      "title": "너의 그라운드",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 7,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T15:09:53.000Z",
+      "latestAt": "2026-12-15T07:17:46.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘너의 그라운드’ 한효주·공명 힐링 로맨스…4인 4색 캐릭터 포스터 - 스포츠월드",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YMkNVcUcyWVdyRXQtaEZTc3hqem1FWjJTUjM5Q1dYSjFJVlhFN2RhTHRsOHF4R2tOT3YydmRsbUhQcTBGSWozUHlsZktLdXdueWdGX1JZRTRBSnMyT0QyNW13?oc=5",
+          "publishedAt": "2026-12-15T07:17:46.000Z",
+          "source": "스포츠월드"
+        },
+        {
+          "title": "'너의 그라운드', 한효주는 자신감 넘치고 공명은 간절하다⋯4색 포스터 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yUkNtUmhjLVhLUzd2TjdaQmY4UFRkMVQ4bEYzYlBrOFRjZ05yeFd1ek1oNldVQ0dDRTMzS0NRUzhEQ0ROSVctYmwxZjNrREE?oc=5",
+          "publishedAt": "2026-12-15T06:39:00.000Z",
+          "source": "조이뉴스24"
+        },
+        {
+          "title": "‘너의 그라운드’ 한효주·공명, 야구장 캐릭터 포스터 4종..25일 첫 방송 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrWGhnam5LZWFYZHpDdTczMEx3ME9vdmdCM2tOTG12OXFSalFqSVRmUjVKeU1ka3VLY2VXX0tWbHppaHU4bm5OaA?oc=5",
+          "publishedAt": "2026-12-15T05:08:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "'너의 그라운드' 한효주·공명·성준·김신록, 인생 승부 시작..캐릭터 포스터 공개 - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUl9WMml2WXhVNDU5d2ZmRkJXRHA4TW9IZ0NKOFh4Q1pId0ltYW8zY1FyYUs5NlltZ3FXRkI3UWpYdXBpaWVDSklNamVJQTJiUU5kaFp4TlpxVVdsVUg1WlZrc3ctbkE1dnhrMTh3TENNVlhsVklvU2haNGRQYmxDQV9kcHJPOGVLTDZHVjNRQ2pKTFHSAacBQVVfeXFMTnh0c21jN01YdGdaek5ydmo2dkEzdVBtelVGdTBxZW5vTjR6c1lvbkJOVWVrU25KLXlHSGpwRmNrakNxeWVyVDdoYzJISXVBZ3JJZmY5a281S2RSdUdxeFZXaWFmZWRsRXpla3pJN3dRYU1qMnAxdUZCdk5qVjBJVW9NMjc2N29LcERMcFUwVnNMUG5QQWJZOVJtQ1NZdkE1RXRNcmlNa1E?oc=5",
+          "publishedAt": "2026-12-15T04:16:00.000Z",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "'너의 그라운드' 한효주·공명·성준·김신록, 캐릭터 포스터 공개 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yQXdtNk5vdTdFM3UwLXRfQlpmZm5hX09kanFhXzZxQ01BcDFrQmdjMHZ1NE1YVFlKMXFJVDBkVk1PN1NKMV92UnU4RDVTZUpGZkxESg?oc=5",
+          "publishedAt": "2026-12-15T00:46:00.000Z",
+          "source": "iMBC 연예"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "PmTJB7X-Y7Y",
+          "title": "[너의 그라운드] 첫 사랑에서 에이전트와 선수로 만난 두 사람, 멈춰버린 꿈을 향한 새로운 여정이 시작된다! | 티저 | 웨이브",
+          "publishedAt": "2026-12-15T01:00:30.000Z",
+          "channel": "wavve",
+          "url": "https://www.youtube.com/watch?v=PmTJB7X-Y7Y"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 8
+    },
     {
       "key": "태연한거짓말x이섭의연애",
       "title": "태연한 거짓말X이섭의 연애",
       "events": [
         "casting"
       ],
-      "sourceCount": 2,
+      "sourceCount": 4,
       "official": true,
-      "kind": "unknown",
+      "kind": "drama",
       "firstSeenAt": "2026-12-14T23:32:53.000Z",
-      "latestAt": "2026-12-14T23:33:57.000Z",
+      "latestAt": "2026-12-15T05:27:42.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "이준혁·공승연 X 황민현·김혜윤, tvN '태연한 거짓말 X 이섭의 연애' 캐스팅 확정 - 케이트렌디뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SV0szelNmTXlNY0xpZTdVeFV0ak9Sc3F4UWFPQ1NpV051eGVQNzZpVWUyZ2lkdl9NM0lYNlk0TzNZQjZGVGpFamthVE5uQy1waG5DLWVMS2loMFpncnFyQ1lGekhjN1Z2ZU84MHlRRQ?oc=5",
+          "publishedAt": "2026-12-15T05:27:42.000Z",
+          "source": "케이트렌디뉴스"
+        },
+        {
+          "title": "‘태연한 거짓말 X 이섭의 연애’ 이준혁-공승연 X 황민현-김혜윤 주연 캐스팅 확정 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IUzJOVDlEVVZXR2luOHp1QVY2M2dyWW40STQtUlNVRG1GS2poYXlwTWJrZ0tBUjJXQjR5cGpESG1NQmw0eV9PTjdwb2VTdHFQcGY1LTJiME1LdkRZZGfSAWNBVV95cUxOYUh3d2ZHWkt3bkRMY2RDdVlNNkFmOTBNc2g4a2hrYURndmNTRmxZRU1zZ3hmTkFxMEluVlJhRGxDVWU5bU1ZblRzOG8zSXB3dlJoQjdkakEyOXJBV1MyUzZtemc?oc=5",
+          "publishedAt": "2026-12-15T02:02:00.000Z",
+          "source": "스포츠경향"
+        },
         {
           "title": "[공식] 이준혁♥공승연→황민현♥김혜윤 ‘태연한 거짓말X이섭의 연애’ 출연확정 - 스포츠동아",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MX2RGdjZwSF80VmVzcmlpZWtmWXV0bjdtSlY4VG9XN291UGRiNm9wYXRnN0k4SHp2czd5RzJzb1hRVURqcmRZbzAxZzlhSjF1VHcyamxzSmRoLWNsbEJsZWxROF95X1dlMjRXNXRn?oc=5",
@@ -30,7 +177,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 4
+      "score": 6
     },
     {
       "key": "2026kbs연기대상",
@@ -38,18 +185,24 @@
       "events": [
         "trailer"
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-07T23:38:56.000Z",
-      "latestAt": "2026-12-14T23:29:49.000Z",
+      "latestAt": "2026-12-15T05:27:46.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "故 이순재·이영애·장혁·남궁민 등 역대 수상자들이 전하는 감동과 여운....'2026 KBS 연기대상' 2차 티저 공개 - 스타데일리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80ZGZyeXY4c29HUlBvcVJqZkZKQWxneVhYNG9EVkg0Z1JPY0g1SXl6dEJoWThqY0lVZG4wUjFsN2dpUzl3U213bzFIYXJtM29zQnhiTnBFSGpCUFNPLUhUYXNnQVBnNGk1M1duS0J3b2NESW44?oc=5",
-          "publishedAt": "2026-12-14T23:29:49.000Z",
-          "source": "스타데일리뉴스"
+          "title": "'2026 KBS 연기대상', 2차 티저 공개…무대 뒤 드라마 만드는 사람들 조명 - 케이트렌디뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14YTlLMWMtME1fSDVyTXJLSE5KX0k1ejM0Y1ZsWFVHN3h1cTJJUklPOHVoMmtraFFwRVJfTzZCZ3FQV1N5LWU3ekZkWWVBZ2FHSjNzaWlZMEExZER0amlQemxfVi1uZXNCX1otdmRrVXg?oc=5",
+          "publishedAt": "2026-12-15T05:27:46.000Z",
+          "source": "케이트렌디뉴스"
+        },
+        {
+          "title": "‘2026 KBS 연기대상’ 2차 티저, 故 이순재·장혁 수상 순간 소환 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ublZuRFpBVU1QOGY1aHk2LTRjY1p5X3RzVnRURHVmaTgtOTQ0Nlo0NjBVaE9xaGNHcnpiOVhScHA4QQ?oc=5",
+          "publishedAt": "2026-12-15T01:59:00.000Z",
+          "source": "브레이크뉴스"
         },
         {
           "title": "故 이순재→이영애...‘2026 KBS 연기대상’ 2차 티저 공개 - 싱글리스트",
@@ -68,7 +221,7 @@
         }
       ],
       "competitorVideos": [],
-      "score": 3
+      "score": 4
     },
     {
       "key": "범죄도시5",
@@ -77,13 +230,19 @@
         "trailer",
         "release"
       ],
-      "sourceCount": 3,
+      "sourceCount": 4,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-13T11:28:00.000Z",
-      "latestAt": "2026-12-14T18:00:00.000Z",
+      "latestAt": "2026-12-15T00:26:00.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "'범죄도시5', 2027년 개봉 확정⋯빌런은 김재영 '후반전 개막' - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oVFRXTHAyblFXcWx4OWVDX2tVN094cVo4MGFqX2NRMndMeFVwY04wdEg4aVY2OEZOZ1ZoY3VuaFM5RGNrNUJzUE9rU0stTkU?oc=5",
+          "publishedAt": "2026-12-15T00:26:00.000Z",
+          "source": "조이뉴스24"
+        },
         {
           "title": "‘범죄도시5’ 2027년 개봉 확정…마동석·김재영 대결 예고 - 알파경제",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iOWp5dEQwM1lpMzNIQXNzT0N0ZllMLS1zVTZiekJ5V1RIdHFLZ0VhTm9GVWpZTC05WmJkQTZYZ0RpQkJFdTBhVFFuSXkxSDJueGZ4b3BXbVA0cEpQMDZTTnRJYjBFX3ktMFFsb25B?oc=5",
@@ -113,7 +272,69 @@
           "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
         }
       ],
-      "score": 3
+      "score": 4
+    },
+    {
+      "key": "각성",
+      "title": "각성",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T00:04:45.000Z",
+      "latestAt": "2026-12-15T00:20:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "이준혁 새 드라마 '각성' 첫 스틸 공개⋯내년 1월 첫선 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KX0JKREtlVEF3UTd4WWQxZW11bDVnUGxvVGQ1b244cFNEZ3FGLTV6VjQ5aU9fZXF1VFNHTVNLS1RkanN2VGlBNE8zU1h5RDJtOUhfVw?oc=5",
+          "publishedAt": "2026-12-15T00:20:00.000Z",
+          "source": "이투데이"
+        },
+        {
+          "title": "\"데뷔 첫 사제복 장착\"… 이준혁, SBS '각성' 구마 사제 안토니오 신부 첫 스틸 공개 - 뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NamczS3o3Z1JDQldHQWRiYWRtSnFOQkwyeE05V2NCR1hVMktORWN6cXRCcE9zUkU3cHBvYnFOVlFUQ3FvNnF6VFA0QlI2Zk1ISkIyR0pTUlVDRGkwLWdfT0xramtjN3dqLUNmNQ?oc=5",
+          "publishedAt": "2026-12-14T23:05:58.000Z",
+          "source": "뉴스버즈"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "kbs연기대상",
+      "title": "KBS 연기대상",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-15T07:52:57.000Z",
+      "latestAt": "2026-12-15T07:52:57.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "이영애부터 故이순재까지 ‘KBS 연기대상’ 2차 티저 공개 “함께해 주세요” - 뉴스엔",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yamdKenpnUXFfc0xJMmFZSUdaTE5jOVBzdi01cVBBU20tamdxTDRhQl9mMEUyLWZ2OFJyZlRBc3Q1a3oxN0s2Z1BQd0Y2VWhFMWtvQUFoa0c0bDFBT2RhNG1OSEpoTDZZQXFER3BUWFJaQ2NVSFpQQUJWWQ?oc=5",
+          "publishedAt": "2026-12-15T07:52:57.000Z",
+          "source": "뉴스엔"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "jPUeHVryBAk",
+          "title": "[2차 티저] 그 무엇도 대신할 수 없는, 올해의 이야기들과 함께해 주세요🏆 2026 KBS 연기대상🏆 [2026 KBS연기대상] | KBS 방송",
+          "publishedAt": "2026-12-14T22:51:37.000Z",
+          "channel": "KBS Drama",
+          "url": "https://www.youtube.com/watch?v=jPUeHVryBAk"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
     },
     {
       "key": "6만관객동원",
@@ -132,30 +353,6 @@
           "title": "'6만 관객 동원' god 공연 다큐, CGV 단독 개봉 확정…손호영·김태우 공동 연출 - 뉴스버즈",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04alJ4WFZ5ZkVQRG5MNWNtdGtfTk1wMkZwUVFRNGtkMXkyc1JRYkRTLVV5VWFodlhlcHVtV0t6RXVPY2g5WDA5REZncHZGdEVwczlVLTRuWTlnX3ZhNGhSR052dzFfZ0pqdjE3WA?oc=5",
           "publishedAt": "2026-12-14T22:45:29.000Z",
-          "source": "뉴스버즈"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "각성",
-      "title": "각성",
-      "events": [
-        "still"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-09T00:04:45.000Z",
-      "latestAt": "2026-12-14T23:05:58.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "\"데뷔 첫 사제복 장착\"… 이준혁, SBS '각성' 구마 사제 안토니오 신부 첫 스틸 공개 - 뉴스버즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NamczS3o3Z1JDQldHQWRiYWRtSnFOQkwyeE05V2NCR1hVMktORWN6cXRCcE9zUkU3cHBvYnFOVlFUQ3FvNnF6VFA0QlI2Zk1ISkIyR0pTUlVDRGkwLWdfT0xramtjN3dqLUNmNQ?oc=5",
-          "publishedAt": "2026-12-14T23:05:58.000Z",
           "source": "뉴스버즈"
         }
       ],
@@ -188,23 +385,47 @@
       "score": 1
     },
     {
-      "key": "너의그라운드",
-      "title": "너의 그라운드",
+      "key": "니가좋아",
+      "title": "니가 좋아",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-15T04:32:16.000Z",
+      "latestAt": "2026-12-15T04:32:16.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘SBS 연예대상’ 주우재, 오정세 ‘니가 좋아’ 패러디…1차 티저 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiQktENGVScDZLVUZseENDVTFLMk0tM3g0SWNJNDNQT0c3TDNLanpuUXpYdEpPRF9TZ2dUYzBTbzJQaXR5bklGdHpTUF8wMjFYVFlRZWJfeDFqd3psSVNtRm95eTlsZw?oc=5",
+          "publishedAt": "2026-12-15T04:32:16.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "묘한미소",
+      "title": "묘한 미소",
       "events": [
         "poster"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-06T15:09:53.000Z",
-      "latestAt": "2026-12-14T23:13:02.000Z",
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T04:14:43.000Z",
+      "latestAt": "2026-12-14T18:23:38.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "‘너의 그라운드’ 한효주·공명·성준·김신록, 야구장 배경 4인 캐릭터 포스터 공개 - 천지일보",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WT3gyRE45ZGlNMVlETzdfbzdPak1odmNpdC1IMTBSZ0pCRnZIZFh6Z3RBdmhIUVdveXJjQlJzT0xCV1BaOEtGdmZvY3RaUFVVNXJva0tsck1udnVJS1BCTTBBbjdEbkxIclE?oc=5",
-          "publishedAt": "2026-12-14T23:13:02.000Z",
-          "source": "천지일보"
+          "title": "차태현, 사극 영화 포스터 공개…한복 갓 쓰고 ‘묘한 미소’ - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YVHRZajBOVnFFNWZ5VXNVS1VPcFJRUVRYNFlCUVRsOXgtNXFxc0pfNmZYQUNPZ2NGZV91YlhDcGREM0RWWmFxdFFQOWpFbHJtMjhSTA?oc=5",
+          "publishedAt": "2026-12-14T18:23:38.000Z",
+          "source": "JTBC"
         }
       ],
       "officialVideos": [],
@@ -253,6 +474,54 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0bndBZUZQSlduWTFsSmVDYnprbEozMG5wN081RVJTTTdYWmxEZWpLME9XLUZaS29laGRmRjA2RnlWYTlqMVdQTWhBU3EyVklTOGh5MUQwcVM4OVE1aVU3LV91Zy1qQQ?oc=5",
           "publishedAt": "2026-12-14T23:36:26.000Z",
           "source": "매일경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "쥬만지오픈월드",
+      "title": "쥬만지: 오픈 월드",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T00:55:00.000Z",
+      "latestAt": "2026-12-15T00:58:43.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "영화 '쥬만지: 오픈 월드' 2027년 1월 13일 개봉 확정하고 4인방 아바타·플레이어 조합 공개 - 게임포커스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kLTdwTHd3Q3NCQ2JaRVhaZXpTeDdkd0h2d25jd2VNa2gtZU1lMXF2a3pNclQwU1M2Vm9FWnNfcF9peFJfV3NjLURIZWk1Q0FyeGVuSFdrQVZ3ME5fdktOdw?oc=5",
+          "publishedAt": "2026-12-15T00:58:43.000Z",
+          "source": "게임포커스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "ai기반비용혁신포럼2027",
+      "title": "AI 기반 비용혁신 포럼 2027",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-15T07:46:42.000Z",
+      "latestAt": "2026-12-15T07:46:42.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "LG CNS 엔트루 컨설팅·캐스팅엔, 17일 코엑스서 'AI 기반 비용혁신 포럼 2027' 개최 - 한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00MEpTcHZFaktFdG5rNjlBbWNzY2gzaGlLY1VjVmtxNDN4bGx6cFY1UnVyc2Fha215SktCLXIybWc5MkF4MGdvQTZKN01UTjJPcjNxaU1FaG5JUQ?oc=5",
+          "publishedAt": "2026-12-15T07:46:42.000Z",
+          "source": "한국경제"
         }
       ],
       "officialVideos": [],

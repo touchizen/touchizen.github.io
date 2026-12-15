@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-15T00:07:34.933Z",
+  "updatedAt": "2026-12-15T09:07:41.503Z",
   "works": [
     {
       "key": "범죄도시5",
@@ -294,6 +294,30 @@
       ],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "2026kbs연예대상",
+      "title": "2026 KBS 연예대상",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-14T08:36:38.000Z",
+      "latestAt": "2026-12-14T08:36:38.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'2026 KBS 연예대상', 티저 영상 공개…신동엽·성시경·나연의 파티 초대장 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vMzVSRkc4dGxkdVEzWi10R1MtNmxudG1zS2JnYWJnXzBlSVNiYXJlWktKMVF0ck41ZDJPTFUtYWxTNUF4ZXVvTTdmdXNlVGZ6ZXY4?oc=5",
+          "publishedAt": "2026-12-14T08:36:38.000Z",
+          "source": "entersia.net"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "2026mbc가요대제전",
