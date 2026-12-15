@@ -172,7 +172,7 @@
   "language": "Python"
  },
  "AgriciDaniel/claude-seo": {
-  "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
+  "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
   "language": "Python"
  },
  "AhmadHassan-BTed/AhSilence": {
@@ -975,6 +975,10 @@
   "description": "FCC China open source codebase and curriculum. Learn to code and help nonprofits.",
   "language": "CSS"
  },
+ "FrigadeHQ/yogurt": {
+  "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+  "language": "TypeScript"
+ },
  "FuelLabs/fuel-core": {
   "description": "Rust full node implementation of the Fuel v2 protocol.",
   "language": "Rust"
@@ -1421,6 +1425,10 @@
  },
  "KnockOutEZ/wigolo": {
   "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
+  "language": "TypeScript"
+ },
+ "KnowifyLab/Understand-Anything": {
+  "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
   "language": "TypeScript"
  },
  "Koimsurai/Arke": {
@@ -2364,7 +2372,7 @@
   "language": "Swift"
  },
  "TabularisDB/tabularis": {
-  "description": "Open-source desktop SQL workspace with 3 built-in database drivers and 30 installable driver plugins, including SQL Server, DuckDB, ClickHouse and Redis. Built-in MCP server for Claude, Cursor and Devin, SQL notebooks and visual EXPLAIN.",
+  "description": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets AI agents explore schemas and run queries, with approval required for writes by default.",
   "language": "TypeScript"
  },
  "TanStack/query": {
@@ -2578,6 +2586,10 @@
  "Vialibrex/FlClash": {
   "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
   "language": "Dart"
+ },
+ "Vincentwei1021/mg-styles-15": {
+  "description": "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source.",
+  "language": "Python"
  },
  "Vincentwei1021/video-shotcraft": {
   "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
@@ -3357,7 +3369,7 @@
  },
  "asgeirtj/system_prompts_leaks": {
   "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-  "language": "Python"
+  "language": "JavaScript"
  },
  "ashemag/human-atlas": {
   "description": "Open-source 3D anatomy explorer: 2,234 selectable BodyParts3D meshes, system layers, search, and exploded views.",
@@ -3808,7 +3820,7 @@
   "language": "Python"
  },
  "callstack/agent-device": {
-  "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
+  "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
   "language": "TypeScript"
  },
  "can1357/oh-my-pi": {
@@ -4548,7 +4560,7 @@
   "language": null
  },
  "e2e-inc/e2e": {
-  "description": "Next generation e2e testing framework for web and mobile apps.",
+  "description": "e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.",
   "language": "TypeScript"
  },
  "earendil-works/pi": {
@@ -4608,7 +4620,7 @@
   "language": "C++"
  },
  "elementalsouls/Claude-BugHunter": {
-  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
   "language": "Python"
  },
  "elie222/rakazo": {
@@ -4992,7 +5004,7 @@
   "language": "Python"
  },
  "gamedev-skills/awesome-gamedev-agent-skills": {
-  "description": "Make games with your AI coding agent. 82 game development skills for 12 engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game: your agent picks an engine, builds it and refines it through playtests. Works with Claude Code, Codex, Cursor and more.",
+  "description": "Game development agent skills for Claude Code, Codex, Cursor and more. 82 skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
   "language": "Python"
  },
  "garinasset/leak-check": {
@@ -5404,7 +5416,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
+  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
@@ -5724,6 +5736,10 @@
   "language": "Go"
  },
  "inkeep/open-knowledge": {
+  "description": "Beautiful, AI-native markdown IDE and LLM wiki",
+  "language": "TypeScript"
+ },
+ "inkeep/openknowledge": {
   "description": "Beautiful, AI-native markdown IDE and LLM wiki",
   "language": "TypeScript"
  },
@@ -6980,7 +6996,7 @@
   "language": "JavaScript"
  },
  "mnfst/awesome-free-llm-apis": {
-  "description": "List of Permanent Free LLM API  (API Keys)",
+  "description": "List of Permanent Free LLM APIs  (API Keys)",
   "language": "JavaScript"
  },
  "moby/moby": {
@@ -7182,6 +7198,10 @@
  "nestjs/nest": {
   "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
   "language": "TypeScript"
+ },
+ "net-merge/net-merge": {
+  "description": "Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers",
+  "language": "Go"
  },
  "netdata/netdata": {
   "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
@@ -7544,7 +7564,7 @@
   "language": "Jupyter Notebook"
  },
  "openai/codex": {
-  "description": "Lightweight coding agent that runs in your terminal",
+  "description": "Coding agent that runs in your terminal",
   "language": "Rust"
  },
  "openai/codex-plugin-cc": {
@@ -8181,7 +8201,7 @@
  },
  "revfactory/harness": {
   "description": "A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.",
-  "language": null
+  "language": "JavaScript"
  },
  "reworkd/AgentGPT": {
   "description": "🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.",
@@ -9464,7 +9484,7 @@
   "language": "TypeScript"
  },
  "vercel-labs/zerolang": {
-  "description": "A development system for agents to write programs directly as hex machine code",
+  "description": "The toolchain for agent-written machine code",
   "language": "TypeScript"
  },
  "vercel/eve": {
@@ -9578,6 +9598,10 @@
  "wailsapp/wails": {
   "description": "Create beautiful applications using Go",
   "language": "Go"
+ },
+ "walidboulanouar/freefall": {
+  "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "language": "Python"
  },
  "waligoraamodio288-rgb/hongguo-desktop-releases": {
   "description": "红果桌面端（红果短剧电脑版）｜渠道有数独立维护的免费第三方客户端。Windows 10/11 x64 无需安卓模拟器，另提供 Mac 双架构和 Android TV 版。",
