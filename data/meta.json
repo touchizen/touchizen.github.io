@@ -1527,6 +1527,10 @@
   "description": "Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the whole task, so effort multiplies with depth. Grounded in 2025-2026 research on model laziness, underthinking and premature completion.",
   "language": "JavaScript"
  },
+ "LewisOrton/tailremote": {
+  "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+  "language": "C"
+ },
  "LiamGvchi/gc-minimal-zine-poster": {
   "description": "Codex skill for generating quiet minimal zine-style editorial poster prompts and images.",
   "language": null
@@ -1900,7 +1904,7 @@
   "language": "Swift"
  },
  "OpenMontageInc/OpenMontage": {
-  "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
+  "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
   "language": "Python"
  },
  "OpenSelena/libreget": {
@@ -3904,7 +3908,7 @@
   "language": "Ruby"
  },
  "cheaper-inference/OmniRoute": {
-  "description": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "language": "TypeScript"
  },
  "chen08209/FlClash": {
@@ -4988,7 +4992,7 @@
   "language": "Python"
  },
  "gamedev-skills/awesome-gamedev-agent-skills": {
-  "description": "Make a game with AI from a single prompt. Game Loop helps your coding agent choose an engine, build, playtest and improve your game. Explore 82 game development skills for 12 engines, with a router for Codex, Claude Code, Cursor and more.",
+  "description": "Make games with your AI coding agent. 82 game development skills for 12 engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game: your agent picks an engine, builds it and refines it through playtests. Works with Claude Code, Codex, Cursor and more.",
   "language": "Python"
  },
  "garinasset/leak-check": {
@@ -5400,7 +5404,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
+  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
@@ -6817,7 +6821,7 @@
  },
  "microsoft/copilot-sdk": {
   "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
-  "language": "Rust"
+  "language": "Java"
  },
  "microsoft/coreutils": {
   "description": "Coreutils for Windows: Installer & Packaging",
@@ -7582,6 +7586,10 @@
  "openai/whisper": {
   "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
   "language": "Python"
+ },
+ "openbot-hub/openbot": {
+  "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+  "language": "TypeScript"
  },
  "openbq-org/OpenBB": {
   "description": "Open Data Platform for analysts, quants and AI agents.",
@@ -9336,7 +9344,7 @@
   "language": "Go"
  },
  "unslothai/unsloth": {
-  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
   "language": "Python"
  },
  "upscayl/upscayl": {
