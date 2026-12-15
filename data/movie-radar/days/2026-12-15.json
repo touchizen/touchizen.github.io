@@ -1,7 +1,63 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T09:07:41.503Z",
+  "updatedAt": "2026-12-15T19:28:02.404Z",
   "works": [
+    {
+      "key": "너의그라운드",
+      "title": "너의 그라운드",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 8,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T15:09:53.000Z",
+      "latestAt": "2026-12-15T13:10:51.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "한효주 “내 손 잡아요”·공명 “야구하고 싶어요”…‘너의 그라운드’ 포스터 공개 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtbDNHN041QWJ5TWIwenRHWVJsbDVqd2NtZnR1YUgwdFR5cUxWWUhVMmk3MDRhcndMRU9LdmRkWWVZLU5lM29vNHMwdG54WkluY21YaW4wUWVmUGd1bUxxVW1aRjRJZw?oc=5",
+          "publishedAt": "2026-12-15T13:10:51.000Z",
+          "source": "매일경제"
+        },
+        {
+          "title": "‘너의 그라운드’ 한효주·공명 힐링 로맨스…4인 4색 캐릭터 포스터 - 스포츠월드",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YMkNVcUcyWVdyRXQtaEZTc3hqem1FWjJTUjM5Q1dYSjFJVlhFN2RhTHRsOHF4R2tOT3YydmRsbUhQcTBGSWozUHlsZktLdXdueWdGX1JZRTRBSnMyT0QyNW13?oc=5",
+          "publishedAt": "2026-12-15T07:17:46.000Z",
+          "source": "스포츠월드"
+        },
+        {
+          "title": "'너의 그라운드', 한효주는 자신감 넘치고 공명은 간절하다⋯4색 포스터 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yUkNtUmhjLVhLUzd2TjdaQmY4UFRkMVQ4bEYzYlBrOFRjZ05yeFd1ek1oNldVQ0dDRTMzS0NRUzhEQ0ROSVctYmwxZjNrREE?oc=5",
+          "publishedAt": "2026-12-15T06:39:00.000Z",
+          "source": "조이뉴스24"
+        },
+        {
+          "title": "‘너의 그라운드’ 한효주·공명, 야구장 캐릭터 포스터 4종..25일 첫 방송 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ULVgwaWtHQ2JWMTNxbUt0akRqQ1JDMFhpT1loQmtId1lUTmRfR2U2RGJ5emprTXRfbE9iaHAzWm5QaGl2X3ow?oc=5",
+          "publishedAt": "2026-12-15T05:08:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "'너의 그라운드' 한효주·공명·성준·김신록, 인생 승부 시작..캐릭터 포스터 공개 - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUl9WMml2WXhVNDU5d2ZmRkJXRHA4TW9IZ0NKOFh4Q1pId0ltYW8zY1FyYUs5NlltZ3FXRkI3UWpYdXBpaWVDSklNamVJQTJiUU5kaFp4TlpxVVdsVUg1WlZrc3ctbkE1dnhrMTh3TENNVlhsVklvU2haNGRQYmxDQV9kcHJPOGVLTDZHVjNRQ2pKTFHSAacBQVVfeXFMTnh0c21jN01YdGdaek5ydmo2dkEzdVBtelVGdTBxZW5vTjR6c1lvbkJOVWVrU25KLXlHSGpwRmNrakNxeWVyVDdoYzJISXVBZ3JJZmY5a281S2RSdUdxeFZXaWFmZWRsRXpla3pJN3dRYU1qMnAxdUZCdk5qVjBJVW9NMjc2N29LcERMcFUwVnNMUG5QQWJZOVJtQ1NZdkE1RXRNcmlNa1E?oc=5",
+          "publishedAt": "2026-12-15T04:16:00.000Z",
+          "source": "Chosunbiz"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "PmTJB7X-Y7Y",
+          "title": "[너의 그라운드] 첫 사랑에서 에이전트와 선수로 만난 두 사람, 멈춰버린 꿈을 향한 새로운 여정이 시작된다! | 티저 | 웨이브",
+          "publishedAt": "2026-12-15T01:00:30.000Z",
+          "channel": "wavve",
+          "url": "https://www.youtube.com/watch?v=PmTJB7X-Y7Y"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 9
+    },
     {
       "key": "현혹",
       "title": "현혹",
@@ -82,77 +138,27 @@
       "score": 9
     },
     {
-      "key": "너의그라운드",
-      "title": "너의 그라운드",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 7,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-06T15:09:53.000Z",
-      "latestAt": "2026-12-15T07:17:46.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘너의 그라운드’ 한효주·공명 힐링 로맨스…4인 4색 캐릭터 포스터 - 스포츠월드",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YMkNVcUcyWVdyRXQtaEZTc3hqem1FWjJTUjM5Q1dYSjFJVlhFN2RhTHRsOHF4R2tOT3YydmRsbUhQcTBGSWozUHlsZktLdXdueWdGX1JZRTRBSnMyT0QyNW13?oc=5",
-          "publishedAt": "2026-12-15T07:17:46.000Z",
-          "source": "스포츠월드"
-        },
-        {
-          "title": "'너의 그라운드', 한효주는 자신감 넘치고 공명은 간절하다⋯4색 포스터 - 조이뉴스24",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yUkNtUmhjLVhLUzd2TjdaQmY4UFRkMVQ4bEYzYlBrOFRjZ05yeFd1ek1oNldVQ0dDRTMzS0NRUzhEQ0ROSVctYmwxZjNrREE?oc=5",
-          "publishedAt": "2026-12-15T06:39:00.000Z",
-          "source": "조이뉴스24"
-        },
-        {
-          "title": "‘너의 그라운드’ 한효주·공명, 야구장 캐릭터 포스터 4종..25일 첫 방송 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrWGhnam5LZWFYZHpDdTczMEx3ME9vdmdCM2tOTG12OXFSalFqSVRmUjVKeU1ka3VLY2VXX0tWbHppaHU4bm5OaA?oc=5",
-          "publishedAt": "2026-12-15T05:08:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "'너의 그라운드' 한효주·공명·성준·김신록, 인생 승부 시작..캐릭터 포스터 공개 - Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUl9WMml2WXhVNDU5d2ZmRkJXRHA4TW9IZ0NKOFh4Q1pId0ltYW8zY1FyYUs5NlltZ3FXRkI3UWpYdXBpaWVDSklNamVJQTJiUU5kaFp4TlpxVVdsVUg1WlZrc3ctbkE1dnhrMTh3TENNVlhsVklvU2haNGRQYmxDQV9kcHJPOGVLTDZHVjNRQ2pKTFHSAacBQVVfeXFMTnh0c21jN01YdGdaek5ydmo2dkEzdVBtelVGdTBxZW5vTjR6c1lvbkJOVWVrU25KLXlHSGpwRmNrakNxeWVyVDdoYzJISXVBZ3JJZmY5a281S2RSdUdxeFZXaWFmZWRsRXpla3pJN3dRYU1qMnAxdUZCdk5qVjBJVW9NMjc2N29LcERMcFUwVnNMUG5QQWJZOVJtQ1NZdkE1RXRNcmlNa1E?oc=5",
-          "publishedAt": "2026-12-15T04:16:00.000Z",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "'너의 그라운드' 한효주·공명·성준·김신록, 캐릭터 포스터 공개 - iMBC 연예",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yQXdtNk5vdTdFM3UwLXRfQlpmZm5hX09kanFhXzZxQ01BcDFrQmdjMHZ1NE1YVFlKMXFJVDBkVk1PN1NKMV92UnU4RDVTZUpGZkxESg?oc=5",
-          "publishedAt": "2026-12-15T00:46:00.000Z",
-          "source": "iMBC 연예"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "PmTJB7X-Y7Y",
-          "title": "[너의 그라운드] 첫 사랑에서 에이전트와 선수로 만난 두 사람, 멈춰버린 꿈을 향한 새로운 여정이 시작된다! | 티저 | 웨이브",
-          "publishedAt": "2026-12-15T01:00:30.000Z",
-          "channel": "wavve",
-          "url": "https://www.youtube.com/watch?v=PmTJB7X-Y7Y"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 8
-    },
-    {
       "key": "태연한거짓말x이섭의연애",
       "title": "태연한 거짓말X이섭의 연애",
       "events": [
         "casting"
       ],
-      "sourceCount": 4,
+      "sourceCount": 5,
       "official": true,
       "kind": "drama",
       "firstSeenAt": "2026-12-14T23:32:53.000Z",
-      "latestAt": "2026-12-15T05:27:42.000Z",
+      "latestAt": "2026-12-15T09:23:30.000Z",
       "fresh": true,
       "articles": [
         {
+          "title": "tvN ‘태연한 거짓말 X 이섭의 연애’ 캐스팅 확정... 이준혁♥공승연, 황민현♥김혜윤 로맨스 호흡 - 인사이트",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oWVVuNzdZbFUzN1dLMVVIYk1yNzR5SjZoTk5HdU9lZnFNaTlEUFNCRzVuMGk0REJEbjQxY3VaWTQwWmU1d1dING05NFFwZw?oc=5",
+          "publishedAt": "2026-12-15T09:23:30.000Z",
+          "source": "인사이트"
+        },
+        {
           "title": "이준혁·공승연 X 황민현·김혜윤, tvN '태연한 거짓말 X 이섭의 연애' 캐스팅 확정 - 케이트렌디뉴스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SV0szelNmTXlNY0xpZTdVeFV0ak9Sc3F4UWFPQ1NpV051eGVQNzZpVWUyZ2lkdl9NM0lYNlk0TzNZQjZGVGpFamthVE5uQy1waG5DLWVMS2loMFpncnFyQ1lGekhjN1Z2ZU84MHlRRQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zQXJab0M0X3ZDb1E2cDhfZkc1RzRlZndlc1k4azhCOUJCbDVUSUw0UHNVWE4xdjJjM0NfUFZOWjZWS2IwLUYwUHVxWkk3eHA5dDNsVzFUdFNTOFlVQ2JKY2IyRnRMa0VYWWQxaWs4ODk?oc=5",
           "publishedAt": "2026-12-15T05:27:42.000Z",
           "source": "케이트렌디뉴스"
         },
@@ -177,7 +183,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 6
+      "score": 7
     },
     {
       "key": "2026kbs연기대상",
@@ -235,7 +241,7 @@
       "kind": "film",
       "firstSeenAt": "2026-12-13T11:28:00.000Z",
       "latestAt": "2026-12-15T00:26:00.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "'범죄도시5', 2027년 개봉 확정⋯빌런은 김재영 '후반전 개막' - 조이뉴스24",
@@ -273,6 +279,46 @@
         }
       ],
       "score": 4
+    },
+    {
+      "key": "정가네",
+      "title": "정가네",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T07:33:35.000Z",
+      "latestAt": "2026-12-15T13:45:41.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "류승룡 X 박해준, 뜻밖의 비밀 동맹 결성! 영화 ‘정가네’ 메인 포스터 & 메인 예고편 전격 공개 - 연예투데이뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2NmE5Z3FzT2c2UkR5Tm13bU0wU3hfZUFER0F1aE11TlNiZXdjOVFiVW5EaXl1a2lSOUhBbElPYV9rc3pRTndxY3Y5QXVHaG11U1M2cmY4cVRYbE5LV1gyYkFuaXN2aEXSAWtBVV95cUxQVjNhVzJzdjVoakxNZXFpV09VZW1jNjIzYmVCcXFOWWF2RnZ2dks3OW5nT2Vtbk5TMDZEazFXT3hubkpjMG1EVmVMLXZqTlpiTHVsZXRjbzRsMUI2STVkQWVvUTgzdnd5M0Rnbw?oc=5",
+          "publishedAt": "2026-12-15T13:45:41.000Z",
+          "source": "연예투데이뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "WLLtOCnTI94",
+          "title": "뜻밖의 비밀이 생긴 형제가 온다! [정가네] 메인 예고편",
+          "publishedAt": "2026-12-14T22:30:36.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=WLLtOCnTI94"
+        },
+        {
+          "videoId": "o6DRXZJ_qFQ",
+          "title": "뜻밖의 비밀이 생긴 형제가 온다! [정가네] 메인 예고편",
+          "publishedAt": "2026-12-14T22:30:36.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=o6DRXZJ_qFQ"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
     },
     {
       "key": "각성",
@@ -354,6 +400,30 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04alJ4WFZ5ZkVQRG5MNWNtdGtfTk1wMkZwUVFRNGtkMXkyc1JRYkRTLVV5VWFodlhlcHVtV0t6RXVPY2g5WDA5REZncHZGdEVwczlVLTRuWTlnX3ZhNGhSR052dzFfZ0pqdjE3WA?oc=5",
           "publishedAt": "2026-12-14T22:45:29.000Z",
           "source": "뉴스버즈"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "계약결혼",
+      "title": "계약결혼",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-15T14:32:12.000Z",
+      "latestAt": "2026-12-15T14:32:12.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘계약결혼’ 13기 옥순 출연 확정 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zQXp1dWZuM2xrM1NlTzFiTjduZ2FQNk8wSTUxSnlnTUJaWGh1ZDBlYzdvMDVJbEVvSE1SLVZKTUd6WG9uUnYyZVUzU29xb2xZZWxMSzlmRlY0MWpyeWprdU9GSkJPX3Y1a3hUY3JJRjh4QQ?oc=5",
+          "publishedAt": "2026-12-15T14:32:12.000Z",
+          "source": "톱스타뉴스"
         }
       ],
       "officialVideos": [],
@@ -498,6 +568,30 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kLTdwTHd3Q3NCQ2JaRVhaZXpTeDdkd0h2d25jd2VNa2gtZU1lMXF2a3pNclQwU1M2Vm9FWnNfcF9peFJfV3NjLURIZWk1Q0FyeGVuSFdrQVZ3ME5fdktOdw?oc=5",
           "publishedAt": "2026-12-15T00:58:43.000Z",
           "source": "게임포커스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "파이프라인",
+      "title": "파이프라인",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-14T21:09:52.000Z",
+      "latestAt": "2026-12-14T21:09:52.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "\"국내 최초 도유 범죄\"…서인국X이수혁 '파이프라인', 5월 개봉 확정 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01dTRCaUpRNnpEMV9aMnlnS2h0RW1UUld5TXl6Q0duNWF3YkxKQW9kLWZYMTIzaFVqNDh4SHpoMkJRcVptS1JfbkhzNzc3VHc?oc=5",
+          "publishedAt": "2026-12-14T21:09:52.000Z",
+          "source": "조이뉴스24"
         }
       ],
       "officialVideos": [],
