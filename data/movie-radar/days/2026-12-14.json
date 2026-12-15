@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T13:53:43.872Z",
+  "updatedAt": "2026-12-15T00:07:34.933Z",
   "works": [
     {
       "key": "범죄도시5",
@@ -60,6 +60,70 @@
       "score": 29
     },
     {
+      "key": "천천히강렬하게",
+      "title": "천천히 강렬하게",
+      "events": [
+        "still",
+        "trailer"
+      ],
+      "sourceCount": 7,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-09T00:11:00.000Z",
+      "latestAt": "2026-12-14T12:52:25.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "넷플릭스, ‘천천히 강렬하게’ 파트2 예고편·스틸 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mM0FWOG1ubXlhM3RISVN5QmhEX19xSTdxYnFPby1hSm1pYUQzVWwxQVItZm1JRENMdnNyOFBkMUhTLWhDand2VUxBTWJnZV9iRXVtOGJSNlFBdWRKTEFiV0Y1d09vem1oT09STtIBb0FVX3lxTE51RzI3YTF0cVdjUC0xUEtfV3FOX0pWcnZrYTk2VkdPSDlEcnNWclRLVjFKVnBGbkhCNVJsMm9iRmZnZ0JPdUF4ZGw3ZzBkakpkdUVrT1pxV2I2ZW5ZT0FxbzByZ1RYOG1KMDFjenQwOA?oc=5",
+          "publishedAt": "2026-12-14T12:52:25.000Z",
+          "source": "한스경제"
+        },
+        {
+          "title": "송혜교X공유 '천천히 강렬하게', 파트 2 예고편·보도 스틸 공개…12월 18일 출격 - 씨네플레이",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tc1BHMzRmQ0dXVmRheU50Ynk0aENucGFKMTNVTExxWmJTTGlIS0RoZjZiVzJYTDVzRGl6alJsMzlOY1VVUU94VVZvSnhYaW8xdVNhSWcyQ0pVZm8?oc=5",
+          "publishedAt": "2026-12-14T07:00:00.000Z",
+          "source": "씨네플레이"
+        },
+        {
+          "title": "'천천히 강렬하게', 파트2 예고편·보도스틸 공개 - SR타임스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqZFlITDRfenVGSE80Q0tPUGdKMUs1TFRKUjc0cHU2RDJOMzRyMU5DTmNTX0pveHNNVk9HOHpYSTVMT214bVZKMk9mMEpOMWFtV3prUXJmTkh4MWN5UGFiTFR6RFpXOUZqbEcw0gFrQVVfeXFMUGpkWUhMNF96dUZITzRDS09QZ0oxSzVMVEpSNzRwdTZEMk4zNHIxTkNOY1NfSm94c01WT0c4elhJNUxPbXhtVkoyT2YwSk4xYW1XemtRcmZOSHgxY3lQYWJMVHpEWlc5RmpsRzA?oc=5",
+          "publishedAt": "2026-12-14T06:18:33.000Z",
+          "source": "SR타임스"
+        },
+        {
+          "title": "송혜교x공유, 설현 키운다…'천천히 강렬하게' 파트2 스틸 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpMDdfQjlhd2hZZEY4TFQ0ZTZ3dWFkWFJyUjR0ZGYzQThHeFFIbTkzQVZhOU4tLWlSYU5NT0JORTUwZWlSdG1ONDVjMXV3SU5ES3N1TlhVMXBkbVlTS2FTcjM5NjN4bVd4REln?oc=5",
+          "publishedAt": "2026-12-14T04:06:09.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "‘천천히 강렬하게’ 송혜교·공유, 김설현 가수로 키운다..파트2 예고편·스틸 공개 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBIeW5kMG82cHVqTTBfZzNUTVhTeTlTLXFLNnJRMG42SXg3NkpHQ0VmX3lpbGUxdHhtLTgwZ1IwWE9KSzg?oc=5",
+          "publishedAt": "2026-12-14T02:03:00.000Z",
+          "source": "브레이크뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "T96ua5C_VPQ",
+          "title": "새로운 돈벌이, 모찌의 세계 | 천천히 강렬하게 | 넷플릭스",
+          "publishedAt": "2026-12-14T09:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=T96ua5C_VPQ"
+        },
+        {
+          "videoId": "Xd3euvJgCPU",
+          "title": "천천히 강렬하게 | 파트 2 예고편 | 넷플릭스",
+          "publishedAt": "2026-12-14T00:00:01.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=Xd3euvJgCPU"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 9
+    },
+    {
       "key": "감옥의맛",
       "title": "감옥의 맛",
       "events": [
@@ -104,70 +168,6 @@
         }
       ],
       "officialVideos": [],
-      "competitorVideos": [],
-      "score": 7
-    },
-    {
-      "key": "천천히강렬하게",
-      "title": "천천히 강렬하게",
-      "events": [
-        "still",
-        "trailer"
-      ],
-      "sourceCount": 5,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-09T00:11:00.000Z",
-      "latestAt": "2026-12-14T07:00:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "송혜교X공유 '천천히 강렬하게', 파트 2 예고편·보도 스틸 공개…12월 18일 출격 - 씨네플레이",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tc1BHMzRmQ0dXVmRheU50Ynk0aENucGFKMTNVTExxWmJTTGlIS0RoZjZiVzJYTDVzRGl6alJsMzlOY1VVUU94VVZvSnhYaW8xdVNhSWcyQ0pVZm8?oc=5",
-          "publishedAt": "2026-12-14T07:00:00.000Z",
-          "source": "씨네플레이"
-        },
-        {
-          "title": "'천천히 강렬하게', 파트2 예고편·보도스틸 공개 - SR타임스",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqZFlITDRfenVGSE80Q0tPUGdKMUs1TFRKUjc0cHU2RDJOMzRyMU5DTmNTX0pveHNNVk9HOHpYSTVMT214bVZKMk9mMEpOMWFtV3prUXJmTkh4MWN5UGFiTFR6RFpXOUZqbEcw0gFrQVVfeXFMUGpkWUhMNF96dUZITzRDS09QZ0oxSzVMVEpSNzRwdTZEMk4zNHIxTkNOY1NfSm94c01WT0c4elhJNUxPbXhtVkoyT2YwSk4xYW1XemtRcmZOSHgxY3lQYWJMVHpEWlc5RmpsRzA?oc=5",
-          "publishedAt": "2026-12-14T06:18:33.000Z",
-          "source": "SR타임스"
-        },
-        {
-          "title": "송혜교x공유, 설현 키운다…'천천히 강렬하게' 파트2 스틸 공개 - 맥스무비",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpMDdfQjlhd2hZZEY4TFQ0ZTZ3dWFkWFJyUjR0ZGYzQThHeFFIbTkzQVZhOU4tLWlSYU5NT0JORTUwZWlSdG1ONDVjMXV3SU5ES3N1TlhVMXBkbVlTS2FTcjM5NjN4bVd4REln?oc=5",
-          "publishedAt": "2026-12-14T04:06:09.000Z",
-          "source": "맥스무비"
-        },
-        {
-          "title": "'천천히 강렬하게' 더 깊고 강렬한 서사의 파트2 예고편 & 파트2 보도스틸 공개! - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RUURmN0Fka2tsLTBFQ3ZCdjQ2V0VSWmNoaGtDRmM0S1lCT2tLNlI3NkdlNHpRNzFGMXB2a3o5MFZKNWJXbmRZNlVrUFBJeGRBTnNYeGZvdHlUbzFhYy1lLVBZYw?oc=5",
-          "publishedAt": "2026-12-14T01:35:35.000Z",
-          "source": "RNX뉴스"
-        },
-        {
-          "title": "'천천히 강렬하게' 파트2 예고편·스틸 공개 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5VlhrUm5NbVprdlBQRTZWajNWZG95UE1nd2V4TmptLWI2WHNMaEh2ckRscDB5U0xOYUNGeUdhNV9DQi1GRDZCOUhGa01WY3pCWmViUkEyUzkxZXBOQVdhS2xzdVA?oc=5",
-          "publishedAt": "2026-12-14T00:04:53.000Z",
-          "source": "bnt뉴스"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "T96ua5C_VPQ",
-          "title": "새로운 돈벌이, 모찌의 세계 | 천천히 강렬하게 | 넷플릭스",
-          "publishedAt": "2026-12-14T09:00:00.000Z",
-          "channel": "Netflix Korea",
-          "url": "https://www.youtube.com/watch?v=T96ua5C_VPQ"
-        },
-        {
-          "videoId": "Xd3euvJgCPU",
-          "title": "천천히 강렬하게 | 파트 2 예고편 | 넷플릭스",
-          "publishedAt": "2026-12-14T00:00:01.000Z",
-          "channel": "Netflix Korea",
-          "url": "https://www.youtube.com/watch?v=Xd3euvJgCPU"
-        }
-      ],
       "competitorVideos": [],
       "score": 7
     },
@@ -313,6 +313,30 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNmpuY1JRaGFocDJ1WDllZDlwYVlPLXotR0lXMjFDR0JQS1NaSjRuUVF6UGdYQm9LV0tRR1hkVk1rZ2cwc2YxMjVoT3RhYTFVMXZlU2hiQUNmb2RYNE55Skd0emstRHZLQndfZg?oc=5",
           "publishedAt": "2026-12-13T23:09:57.000Z",
           "source": "뉴스버즈"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "고려거란전쟁",
+      "title": "고려 거란 전쟁",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-14T05:41:09.000Z",
+      "latestAt": "2026-12-14T05:41:09.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "김동준, KBS ‘고려 거란 전쟁’ 캐스팅‥전역 후 복귀작 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vM2FhSWt3M0JkQndra2UyYnBjYjdxdk96cTZXdXR3NENXbmYzeWNXQ0hLbVdQNHdwMWUteXJ6SHdNdlVuNDdsNWJmV0toYTV6eDZJdA?oc=5",
+          "publishedAt": "2026-12-14T05:41:09.000Z",
+          "source": "JTBC"
         }
       ],
       "officialVideos": [],

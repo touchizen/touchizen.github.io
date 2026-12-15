@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-14T13:53:43.872Z",
+  "updatedAt": "2026-12-15T00:07:34.933Z",
   "works": [
     {
       "key": "천천히강렬하게",
@@ -135,6 +135,30 @@
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrM19DUzhEUEUtNF9OY19KSEN4UmdWMFJ3RFNKTmg1eHJIaVVSSFpOYkxfYnZRQzhrUnVaU25MMFBDWVZZUG1wdXJpbFZDZmJvdHBlSjZlWjFqajFoNFN2cFVtRQ?oc=5",
           "publishedAt": "2026-12-12T21:09:25.000Z",
           "source": "RNX뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "묘한미소",
+      "title": "묘한 미소",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T04:14:43.000Z",
+      "latestAt": "2026-12-13T14:12:45.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "차태현, 사극 영화 포스터 공개…한복 갓 쓰고 ‘묘한 미소’ - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YVHRZajBOVnFFNWZ5VXNVS1VPcFJRUVRYNFlCUVRsOXgtNXFxc0pfNmZYQUNPZ2NGZV91YlhDcGREM0RWWmFxdFFQOWpFbHJtMjhSTA?oc=5",
+          "publishedAt": "2026-12-13T14:12:45.000Z",
+          "source": "JTBC"
         }
       ],
       "officialVideos": [],
