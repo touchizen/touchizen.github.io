@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T09:07:49.549Z",
+  "updatedAt": "2026-12-16T11:41:26.673Z",
   "works": [
     {
       "key": "하렘의남자들",
@@ -9,7 +9,7 @@
         "casting",
         "production"
       ],
-      "sourceCount": 23,
+      "sourceCount": 24,
       "official": true,
       "kind": "unknown",
       "firstSeenAt": "2026-12-16T00:06:25.000Z",
@@ -21,6 +21,12 @@
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzN2t3NXg4cDJra0taQU9KWHRJb2NiSXNtZnNYLUlwMVd3WXZhaENjelFQTVJzaDIxZFl4QjFLNnVrWWp5UTk5ci1wbEVMVXZjUllqNXFqUHB2X2NuVnNoMlBoM1lwSFV1dmxtcFdsZG1SVkJY?oc=5",
           "publishedAt": "2026-12-16T08:37:52.000Z",
           "source": "스타뉴스"
+        },
+        {
+          "title": "황제 된 수지, 이종원→덱스 후궁 거느린다..'하렘의 남자들' 제작 확정 [공식] - 스포탈코리아",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUm5UNl85TlhveUV4Y20tdkZOQWRTeGRCU2daM3Z2NEx2Nk1aWERnVlg2V0VuV05XTVJoLThJUEYxMzR5eFBJQnhrRFpfbG1tQ1Eyb3c5eURuOW1YMlRjNDN0RmRxclV2WXVYbHVIZDZkb0lCV21wZ09Fb3VTbmRFMkZR?oc=5",
+          "publishedAt": "2026-12-16T08:37:00.000Z",
+          "source": "스포탈코리아"
         },
         {
           "title": "수지·지창욱 ‘하렘의 남자들’ 출연 확정 - 톱스타뉴스",
@@ -39,17 +45,11 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10eXpTRzV4Mm5TZzJYLThiSTlxbFV6RF9HUHN6djZVV2d0d201RkVSS3ByTGtxR3hlaXRCWUJLc2dLelg3U3Zta0MwQUlaZ0h4NENGRkxUbkxTbllhZUxhY1RQcG42bDY0b2dR?oc=5",
           "publishedAt": "2026-12-16T04:09:46.000Z",
           "source": "m.news.sbs.co.kr"
-        },
-        {
-          "title": "수지, 후궁 5명 들이고 황제 즉위…지창욱·이종원·덱스 합류한 ‘하렘의 남자들’ 제작 확정 - TV리포트",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wTHdHMFJOZ25Ga1Qwd3pUdXRSVVFnLWFaRmtJMWpqc1pBZng3elR0aXgwYmpCYm9xdlh6aDVrSTJHbmN6MGtxVUNGNWZMRzAxV0ZyaHRJYzZTbEZPZDJVM3ZRWdIBaEFVX3lxTE5KZU9ZTkYwSDdjZE1YbndvSFRLNmdZWVBjWVliRm4yS1Y5dkJWSmxNWjFRRTJ2azl4OVc2dHN4ZS1Yb2pUYUlEOTczYzZQSWFvV3V1Ry05blg3Wm05SDN5LW1nRmNFc3NT?oc=5",
-          "publishedAt": "2026-12-16T03:44:43.000Z",
-          "source": "TV리포트"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 25
+      "score": 26
     },
     {
       "key": "고딩형사",
@@ -611,6 +611,38 @@
       "score": 3
     },
     {
+      "key": "소",
+      "title": "소",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-16T00:46:00.000Z",
+      "latestAt": "2026-12-16T00:46:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'정가네' 류승룡·박해준, 부국제 호평 받더니 예고편도 터졌다..벌써 입'소'문 - OSEN",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tcFIxbm40Ql9TQ05XZG1Wa3AxRXRuMTBMUGdkX3k0dEJSUXJwZm9QM21wbEVmbklXLU9YaFVscUx3QjdlQ3FIa0FrQUMyb1FaRzFZ?oc=5",
+          "publishedAt": "2026-12-16T00:46:00.000Z",
+          "source": "OSEN"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "BQQRhypDPyM",
+          "title": "[정가네] 정가네가 극장에 나타났\"소\" 🐮",
+          "publishedAt": "2026-12-16T09:00:32.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=BQQRhypDPyM"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "82년생김지영",
       "title": "82년생 김지영",
       "events": [
@@ -812,30 +844,6 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UbkhzRUdrODRhcW1WNnhmV3VvLXhJUkxKbmJKaFB0d2I0OHhibXFyOHY5elJRU3FhSUU0dWptdTJ5N3REMjc3RnNYOWlId1llYXNOeDZqSDhyVDkwczEtbA?oc=5",
           "publishedAt": "2026-12-16T00:55:53.000Z",
           "source": "게임포커스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "소",
-      "title": "소",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-16T00:46:00.000Z",
-      "latestAt": "2026-12-16T00:46:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "'정가네' 류승룡·박해준, 부국제 호평 받더니 예고편도 터졌다..벌써 입'소'문 - OSEN",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tcFIxbm40Ql9TQ05XZG1Wa3AxRXRuMTBMUGdkX3k0dEJSUXJwZm9QM21wbEVmbklXLU9YaFVscUx3QjdlQ3FIa0FrQUMyb1FaRzFZ?oc=5",
-          "publishedAt": "2026-12-16T00:46:00.000Z",
-          "source": "OSEN"
         }
       ],
       "officialVideos": [],
