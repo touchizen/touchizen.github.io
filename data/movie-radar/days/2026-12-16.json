@@ -1,7 +1,104 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T00:07:30.084Z",
+  "updatedAt": "2026-12-16T09:07:49.549Z",
   "works": [
+    {
+      "key": "하렘의남자들",
+      "title": "하렘의 남자들",
+      "events": [
+        "casting",
+        "production"
+      ],
+      "sourceCount": 23,
+      "official": true,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-16T00:06:25.000Z",
+      "latestAt": "2026-12-16T08:37:52.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "황제 된 수지, 이종원→덱스 후궁 거느린다..'하렘의 남자들' 제작 확정 [공식] - 스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzN2t3NXg4cDJra0taQU9KWHRJb2NiSXNtZnNYLUlwMVd3WXZhaENjelFQTVJzaDIxZFl4QjFLNnVrWWp5UTk5ci1wbEVMVXZjUllqNXFqUHB2X2NuVnNoMlBoM1lwSFV1dmxtcFdsZG1SVkJY?oc=5",
+          "publishedAt": "2026-12-16T08:37:52.000Z",
+          "source": "스타뉴스"
+        },
+        {
+          "title": "수지·지창욱 ‘하렘의 남자들’ 출연 확정 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WbloxSUlQbDdyTmQwaW5teE9QVmQyZlZReEFJZVZRbUxnQmdJRHhTaFUyS2toMFBlWHlEeTFUb2xyN0ZVcTZGZmRFYTNDQ0hPUVotelNLbm5qY1o1aV9zeUJHQXlpTjA0WEw5WWRhcTZWUQ?oc=5",
+          "publishedAt": "2026-12-16T05:03:44.000Z",
+          "source": "톱스타뉴스"
+        },
+        {
+          "title": "넷플릭스, '하렘의 남자들'(가제) 제작 확정하고 수지 지창욱 등 초호화 캐스팅 공개 - 게임포커스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jZzBieUlmU0R5bm9PdG1zWUhDUTdLOXZlZ2dCQjEtQUVpY3V5UXIzN1ZTTWtTWVU3Q04xMEx6WGJsRmhyTkVnRUxxV0R0cmw2TGV2NjQ0anpicHFndmYwNA?oc=5",
+          "publishedAt": "2026-12-16T04:26:07.000Z",
+          "source": "게임포커스"
+        },
+        {
+          "title": "수지, 다섯 후궁 거느린 황제된다…'하렘의 남자들' 제작 확정 - m.news.sbs.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10eXpTRzV4Mm5TZzJYLThiSTlxbFV6RF9HUHN6djZVV2d0d201RkVSS3ByTGtxR3hlaXRCWUJLc2dLelg3U3Zta0MwQUlaZ0h4NENGRkxUbkxTbllhZUxhY1RQcG42bDY0b2dR?oc=5",
+          "publishedAt": "2026-12-16T04:09:46.000Z",
+          "source": "m.news.sbs.co.kr"
+        },
+        {
+          "title": "수지, 후궁 5명 들이고 황제 즉위…지창욱·이종원·덱스 합류한 ‘하렘의 남자들’ 제작 확정 - TV리포트",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wTHdHMFJOZ25Ga1Qwd3pUdXRSVVFnLWFaRmtJMWpqc1pBZng3elR0aXgwYmpCYm9xdlh6aDVrSTJHbmN6MGtxVUNGNWZMRzAxV0ZyaHRJYzZTbEZPZDJVM3ZRWdIBaEFVX3lxTE5KZU9ZTkYwSDdjZE1YbndvSFRLNmdZWVBjWVliRm4yS1Y5dkJWSmxNWjFRRTJ2azl4OVc2dHN4ZS1Yb2pUYUlEOTczYzZQSWFvV3V1Ry05blg3Wm05SDN5LW1nRmNFc3NT?oc=5",
+          "publishedAt": "2026-12-16T03:44:43.000Z",
+          "source": "TV리포트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 25
+    },
+    {
+      "key": "고딩형사",
+      "title": "고딩형사",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 7,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T00:14:54.000Z",
+      "latestAt": "2026-12-16T01:14:38.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "윤경호·김혜윤 '고딩형사', 1월 13일 개봉 확정 - 더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rMGtmNUxYb0FTTDZzZ294bVc2NW9pekpFWDdlM1VBTF9OaU94aERlTkZDbEMtZWt3d3FKUzd4UFFlNFlyMVltTU9nMXhNYmpNTmhpS2xSbUVrSmZq0gFXQVVfeXFMT0xNdmdXU1ZWamJfQlp3YVpZVXpCdzBRem5QbHZKMWctc2VFUldYYTd5dnNYZHktN2V5NkJIc0JWbnh1RThVakVzNVFUWHR0c2NaSnRJVXpj?oc=5",
+          "publishedAt": "2026-12-16T01:14:38.000Z",
+          "source": "더팩트"
+        },
+        {
+          "title": "김혜윤X윤경호 \\'고딩형사\\', 2027년 1월 13일 개봉 확정…제작기 영상 공개 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vRjZUMndNYjVQZ2ZmbndiVk5PX0dNWXVYZ3FibUdXbnF3Z2lZYmJXcUR1V1Q3eUtKdVJFNjRwSGg1Y2otbVRQM0lWa2lhamZwV2VRUm96ZHdaVkdKcHYzSXloVkpEZERjS2RF?oc=5",
+          "publishedAt": "2026-12-16T01:05:23.000Z",
+          "source": "티브이데일리"
+        },
+        {
+          "title": "윤경호·김혜윤 ‘고딩형사’, 1월 13일 개봉 확정..유쾌한 제작기 영상 공개 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12MHBQZXd3SktRMk5yVkoyNklwdmI4dEVSVW5RRE1raGRvRzlERkZkOGplS2t4cG9GNm90RkxMTmhURmd2QTJBdA?oc=5",
+          "publishedAt": "2026-12-16T01:03:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "19세 고딩 윤경호 내건 '고딩형사' 1월 13일 개봉 확정..'새해=코미디' 공식 잇는다 - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEVBRGRHcTY1X3VBbVFxNTZTYWRiYy1CN3VHRWJ5Q0lWa0JJSV9KME9KcWpGY1Y2NnFNNHVjckRaZzBoSzRjckZyUVpiWkp0Sm93TWhYWk9oalVRS1NmVEVHWnB5T2tESFNDbGcyVktEaEpKTUF0SEpZd1ZIa3ZXejdjNF9hQnJNcEE?oc=5",
+          "publishedAt": "2026-12-16T00:54:00.000Z",
+          "source": "조선일보"
+        },
+        {
+          "title": "‘고딩형사’ 새해 첫 웃음 몰고 온다…1월 13일 개봉 확정 - 일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JckIwb1hkZmxqSkNxa25rcFplamJRaUktN200dmdQWGNjV0lGenR0SG05ZGlSRnJGUG9pZzlZYjVzQzRJWnJSWFdGVmlibGVGRVBSQTl2c1hLb2s?oc=5",
+          "publishedAt": "2026-12-16T00:48:00.000Z",
+          "source": "일간스포츠"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 7
+    },
     {
       "key": "왕을찾아서",
       "title": "왕을 찾아서",
@@ -9,18 +106,36 @@
         "trailer",
         "release"
       ],
-      "sourceCount": 2,
+      "sourceCount": 5,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-15T23:25:00.000Z",
-      "latestAt": "2026-12-15T23:28:31.000Z",
+      "latestAt": "2026-12-16T01:37:54.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "구교환 주연 영화 '왕을 찾아서', 2027년 2월 설 연휴 개봉…티저 예고편 공개 - 스타데일리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qRG5hWXdOdW9TclpHS19OWDkxMHFaZGZ6ZUtRMWMxYmQzVTh0a2lreFp4SlllTmEyd08tOEVCSjdyeGV5Y3BCcW1sM1p3dUwySThYc0hrUlNzdmdQSU9Xb0g5UEZzNnZmd1RrTXZaR0R3Uy1u?oc=5",
-          "publishedAt": "2026-12-15T23:28:31.000Z",
-          "source": "스타데일리뉴스"
+          "title": "'왕을 찾아서' 구교환→유재명, 설 연휴 극장 개봉 확정 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kS2tjNi1DZk5PcGhuc2xBaGF3U2RTWl9xYUlnOTB1c0pMWFJuZVZxMHBsWWJBR2FMRjVac2hSYzVhRUN1eDBuT3dvMnUwNXBjQi1pa1NreGFHQVp1RkY2MXZFdGlMcDlsZ1Nn?oc=5",
+          "publishedAt": "2026-12-16T01:37:54.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "'설 극장가 출격' 구교환, 아파트만 한 로봇과 만났다…'왕을 찾아서' 티저 공개 - 데일리안",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRTIzVldYb0o0bjlGUmNZYURVRFluY3V1TUVIMzBETDV4d2RtZnF5ZEFodHNtSklaT0ZIMG13RHYxWnJTcEtUSDhjVmVlOVhMWlN5aVU2alVkZ05feGE4bUtlSGp3a0tGQlFrMFk2T3RJa21qTnlQSWlWVzlGb3FNaFVmaXJRci1oSVdGWGR4cE4yQVRPaEtnaXRvN3Rad0NPQnZyNFUwZTRhLVFXWTByNXpiTnE0cTJwLWdCRE1oSG92QU5NM3dGQU84ZGdRR052UG5WVGF1QzJpWTZsYmRyWkEtRmI1WFhFMjQtMVU0UmVUU3BORXFXVVdIOEdnLWdqNTM4SDZ6UmtRVjEyWUE?oc=5",
+          "publishedAt": "2026-12-16T01:24:00.000Z",
+          "source": "데일리안"
+        },
+        {
+          "title": "구교환 주연 '왕을 찾아서', 내년 2월 설 연휴 개봉 확정 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zMjdjOHFCdU1HZzdGeVlnYlJ4MC1iV2dCa01PbkhSSnFudXBKWDcwMEV4cXNIMk9Cd3lyWnJVbTZKbjduNDBLc1lDaUxHOTFfZjRQRE44anp3RDBXVjNvTzhJZHA?oc=5",
+          "publishedAt": "2026-12-16T01:21:04.000Z",
+          "source": "bnt뉴스"
+        },
+        {
+          "title": "구교환 주연 \\'왕을 찾아서\\', 2027년 2월 설 연휴 개봉 확정 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JT2NuSExOOUZseXpwZXJMY3lhVjdkeVZiREJiZGpTTFBJTlgxajNLZUQ4alpqV2VJUGo0b3NHUXBNWlQ0ejlNdWpUSHdxdVdncE9GbWpsOU1wQ09uMFVLakRveTdja2hBay1j?oc=5",
+          "publishedAt": "2026-12-16T01:12:03.000Z",
+          "source": "티브이데일리"
         },
         {
           "title": "구교환 또 온다…‘왕을 찾아서’ 설 개봉 확정 - 일간스포츠",
@@ -46,37 +161,418 @@
         }
       ],
       "competitorVideos": [],
-      "score": 4
+      "score": 7
     },
     {
-      "key": "고딩형사",
-      "title": "고딩형사",
+      "key": "은퇴요원관리팀",
+      "title": "은퇴요원+관리팀",
       "events": [
-        "release"
+        "casting"
       ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-10T00:14:54.000Z",
-      "latestAt": "2026-12-15T23:44:28.000Z",
+      "sourceCount": 4,
+      "official": true,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T13:49:39.000Z",
+      "latestAt": "2026-12-16T06:09:47.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "19세 고딩 윤경호 내건 '고딩형사' 1월 13일 개봉 확정..'새해=코미디' 공식 잇는다 - 스포츠조선",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmQ2eFV5aml5WWF5d25BNHFkNGk1S2o0dnZGbU9YMTBZUzJ3M0U0QUNqTU1zQ1RHTjFVV1I5dk9JRFhkUTM3QVRtdENTQjFPanpXWjM2WTRmTEg5NGs2WlNNSnNHWkRCUVR5Y29rZGQwVHZFOWZvQ25ydDZLSDI3ZGdVWEU?oc=5",
-          "publishedAt": "2026-12-15T23:44:28.000Z",
-          "source": "스포츠조선"
+          "title": "신은정, 차승원과 현실 부부 케미 예고…‘은퇴요원+관리팀’ 캐스팅 - 뉴스엔",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85R01nUFpHQS1lZTBMTUZZd2Z4NHIwcnE0WUhabFE4QmhKVjNUT1JUaFdkT3lVSERGOUVLWXpsbEE3QkZ3TGItRTNJTU16VU9KVUJpTFpvRkI4Y0RvUllTWGQxd19BUEdFVVNPN3BLMlhwUkNNT3Iybm1law?oc=5",
+          "publishedAt": "2026-12-16T06:09:47.000Z",
+          "source": "뉴스엔"
         },
         {
-          "title": "윤경호·김혜윤 '고딩형사', 개봉일 확정…제작기 공개 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LYTNrMm9sNUdxZkpTQnNiOHlxMHl4a2pVWHBXNTA0cTFfckJobFdRLUdUTTRZMDVaVTZCYk5Bc2V5cFg5V3pHYVRKLVMzMVlYYkdkaWhTSW9xUExLQncyRjJaRThfQQ?oc=5",
-          "publishedAt": "2026-12-15T22:38:26.000Z",
-          "source": "싱글리스트"
+          "title": "신은정, 차승원과 부부호흡…'은퇴요원+관리팀' 출연 확정 - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXQycGRlUGlvZ25zVExkdEcyUUlfSmUtb3luSWFYV0NsYmFmeVgyZF91N0x2N2R5T2FncTZ5elpaa0FqUGI0bnowRWRkY2RiU3Y0T3BLWHNZZlBMOVZGbEt0SWQ3OEdPcHRqOTIxUkduZlYyVDVOVk92SXhHcVBMbzNUNFpKVEVtSXN0VnB6anhvbUpt?oc=5",
+          "publishedAt": "2026-12-16T05:39:00.000Z",
+          "source": "조선일보"
+        },
+        {
+          "title": "신은정, 차승원과 부부 호흡..'은퇴요원+관리팀' 출연 확정 [공식] - OSEN",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yLTNxdWxRbExPbFhaaUdTZE4tVUVCbGttZ3BiQmxONDBVbWZqRG9nNFoza3pHeFlqajFFY0xTX3EwS2FVUU5WQU56c05ZZkp6RmpNUg?oc=5",
+          "publishedAt": "2026-12-16T00:08:00.000Z",
+          "source": "OSEN"
+        },
+        {
+          "title": "\"차승원 아내 된다\"… 신은정, tvN '은퇴요원+관리팀' 캐스팅 확정→내년 1월 4일 첫방 - 뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4bHFQRmVmbklGdE9nZnEtYlJVeUg5QWEyV1Y5bGtDRWlFV1BjWThVZzd0LWhNQnRSTW1iejY2UGdvWTROVkhSSjU0SDdadkhsTXZ2UE5aNGtWTk1pMzUxd1N1RzhQV0lqSkoyXw?oc=5",
+          "publishedAt": "2026-12-16T00:00:28.000Z",
+          "source": "뉴스버즈"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "LmPFv6NRZ60",
+          "title": "[은퇴요원+관리팀] 좌천된 에이스 요원 김도훈, 전직 에이스 차승원과 히든 파트너 되다?!  | 관리팀 티저 | 웨이브",
+          "publishedAt": "2026-12-16T01:00:22.000Z",
+          "channel": "wavve",
+          "url": "https://www.youtube.com/watch?v=LmPFv6NRZ60"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 7
+    },
+    {
+      "key": "골드디거",
+      "title": "골드디거",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 5,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-16T01:18:19.000Z",
+      "latestAt": "2026-12-16T06:05:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "김희애·노상현 ‘골드디거’, 1차 티저 공개..“처음부터 그랬어요, 나한텐” - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9zNTVGdzUtQUtwQl9FZXJZMjdwRGlXSFlQb1c0T25DWjV1X25QanU1NEFMSnlxR3dTOFR5UDdLSEg0Vm5RVzFr?oc=5",
+          "publishedAt": "2026-12-16T06:05:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "김희애, 연하남 노상현과 만난다…'골드디거', 1차 티저 영상 공개 - YTN",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Gc0dBOVVxRWc3QjctODZCWm9mbUJDREJ4b0pESF9zSVZrVTlaRFJYd1cyZk1oc2J3Skg2UXVTUHV0YndUNTFMVG1GeDFSMnBSSU4yV3RVbFhDTFVOUFVsVThFc2F0b1JMWmpFXzJZbTcwTmN6YXc?oc=5",
+          "publishedAt": "2026-12-16T02:34:00.000Z",
+          "source": "YTN"
+        },
+        {
+          "title": "김희애, 노상현과 위험한 사랑 시작하나…\\'골드디거\\' 1차 티저 공개 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MQjBRS1I4alE1NmE3b1VxdTU1WEpQdlhuZlhLWEFlN2xSc2FLY3FZVGdUcTB5VURGR2N6QTZtdXhjLTlqM2l6NTBPdC1RQkdieVEyZk1rdnYtSEo4cVdVcmFzS2l4OC16ZXVN?oc=5",
+          "publishedAt": "2026-12-16T02:14:59.000Z",
+          "source": "티브이데일리"
+        },
+        {
+          "title": "'골드디거' 김희애X노상현, 1차 티저 공개 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90TEw3WFZNbWRTOFZOZV9yMmJud2o4SVMzUENjR2ZNUFVFZFcxUjJxLXdPUjZQN2o5MTZiNUhCX0duam9TNDZOaWhvVDcxTWcxRmFyNXZMNnNpejdMSUtrLTFhbzI?oc=5",
+          "publishedAt": "2026-12-16T01:21:43.000Z",
+          "source": "bnt뉴스"
+        },
+        {
+          "title": "김희애·노상현 ‘골드디거’ 1차 티저 공개 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TamdvaG9Ucmw0dWxPTlN0bHNTMTlEXzRxOFdmaVlUNnc3ZjVMSWZMLU84NE5BQVNaXy1DemMtOXk3NVAzQzNMaDA5ZzRzVUNxZzIwRG5nWXhJT1R5S0JMdWZRcTVHdjJSR3ZYLW5BUlpZZw?oc=5",
+          "publishedAt": "2026-12-16T01:18:19.000Z",
+          "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "oQk-h7FzD_o",
+          "title": "[1차 티저] 처음부터 그랬어요, 나한텐 | 〈골드디거〉 1/23(토) 밤 10시 40분 첫 방송",
+          "publishedAt": "2026-12-16T01:00:06.000Z",
+          "channel": "JTBC Drama",
+          "url": "https://www.youtube.com/watch?v=oQk-h7FzD_o"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 6
+    },
+    {
+      "key": "꽃은미끼야",
+      "title": "꽃은 미끼야",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 5,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T23:12:36.000Z",
+      "latestAt": "2026-12-16T02:19:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "신재하, 채수빈 '유일한 남사친' 의사…SBS '꽃은 미끼야' 출연 확정 - OSEN",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kWkc0QklmRFhrSmZpSnBaNXNVRXZDMmNNbjdYOXZEUGFOQXBITk9aT2tNUUczTC04TmhIcTdueVZPd0pBbjU1LVRGR0NBY0Rja0J1SQ?oc=5",
+          "publishedAt": "2026-12-16T02:19:00.000Z",
+          "source": "OSEN"
+        },
+        {
+          "title": "신재하, SBS 새 드라마 ‘꽃은 미끼야’ 출연 확정…채수빈 남사친 겸 의사 변신 - 스포츠서울",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vcjVpQjQteUxfdHJFdjZtNTBCNDV0VXhCSkFiWjdESWJsWVh2ZExrZ1NfS0VyZU1ESXJEME9qNGhxNDRwdWJtM2JxTTQ4RU1ubWNJWHRGSlc?oc=5",
+          "publishedAt": "2026-12-16T02:16:21.000Z",
+          "source": "스포츠서울"
+        },
+        {
+          "title": "신재하, 우도환·채수빈 만난다..'꽃은 미끼야' 출연 확정 - 스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNjlWLWFadml5Qm1XNHhPLXB0LUJTVFB4YnFrQ1hRaTFrMVRUNWdMcWRycmxfZVJXTDVFazVFYlRScTNwdHM4d084aVpGdHp0YWU4TDFYekgxU3dLUkNhSXY4dDFNY0FBTFdYdU5MZ285X1h1ajlLaGNoUDdzQV9INFFn?oc=5",
+          "publishedAt": "2026-12-16T02:06:53.000Z",
+          "source": "스타뉴스"
+        },
+        {
+          "title": "신재하, ‘꽃은 미끼야’ 이주현 역 출연 확정 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pY1VWbV82Y3puUEJRS2JKOW9va2d6UHh1anR5VVJoWGJ4Wi02YkVoMU51aUUxNFE4TWFCdWFadVlhaVBjN1FvZ21hYXFOdDN4ZUx6ZmFBVm9MVDF4dWfSAWNBVV95cUxOTTBVWnRiMVQtenBwRUR5OUMzYjhCSDFCR0tELVg2R3BKMG9raWs0eWYycHlWTGZGZjBjbzY5TXBrelZJczBydk53NC1hX1RPcTRBVGhzNXNUbVc0VXdLaWROWVE?oc=5",
+          "publishedAt": "2026-12-16T01:01:00.000Z",
+          "source": "스포츠경향"
+        },
+        {
+          "title": "신재하, SBS 새 드라마 '꽃은 미끼야' 출연 확정 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYeGtYamJZWm1NVDluY2ZjVnhiSjVLRE1GRmpwVEx2emdldWxUcDRVQV9uaXVkSnZPTDFqVFFKUXVNdV9oLXpVZ01yTnU1ekVmaEhnQXJtU3ptUlQ0eE9CaFNhYmI?oc=5",
+          "publishedAt": "2026-12-16T00:11:37.000Z",
+          "source": "bnt뉴스"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 2
+      "score": 5
+    },
+    {
+      "key": "나니아마법사의조카",
+      "title": "나니아: 마법사의 조카",
+      "events": [
+        "poster",
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 5,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-16T01:48:09.000Z",
+      "latestAt": "2026-12-16T08:27:16.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'나니아: 마법사의 조카', 메인 포스터·예고편…신비로운 너머의 세상 - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOeTI4MW40cW43Q29XNVdoeTZiOTZVb0RlU2RSc2UzSFM1MF9XTVZzaTBIMFhLWWRneUx1bG4yejkzbWVQUl9ERy1IU3V3bnlBY3N3aExVYw?oc=5",
+          "publishedAt": "2026-12-16T08:27:16.000Z",
+          "source": "뉴스1"
+        },
+        {
+          "title": "그레타 거윅 ‘나니아: 마법사의 조카’, 메인 포스터·파이널 예고편 공개 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1mMkdKQjY4QVJsVHJFTHpSVjdGVjRyMUR4bjJYN214dWREY3FwZDYtYjVDNFFkMzJMX3ZWLXhyd2dxTzlubmRR?oc=5",
+          "publishedAt": "2026-12-16T07:42:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "나니아의 탄생…‘나니아: 마법사의 조카’, 2027년 2월 개봉 확정 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yOHVON1hJU1RobUd4MXR0YVo3VDM0QVBZeFotMFVvS2FiNkNraFpMbzhkS2NvaTlkLWI5Z1dvY01yaC1Fazl0VmthS21YSGhBSkRjWHQyRHUxdk1FbzBGYVpCV2VJTS1xQVRTTE9B?oc=5",
+          "publishedAt": "2026-12-16T06:50:57.000Z",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "‘나니아: 마법사의 조카’, 메인 포스터·파이널 예고편 공개...\"눈에 보이는 세상, 그 너머로\" - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03cnRVSDVLSUw4N2lhWndPY04xanZ6M3RUU0tnNnc1dWhKZnFUU1A5VTJrMzNhSHFGNUNkUngzN0ladnFydl9YaV93a01EZ3JJdzhjZm1CTWJ3cXNlTGdMMGtiVDd1UQ?oc=5",
+          "publishedAt": "2026-12-16T06:33:43.000Z",
+          "source": "싱글리스트"
+        },
+        {
+          "title": "'나니아: 마법사의 조카' 새 예고편 공개…메릴 스트립 아슬란 첫 등장, 2027년 2월 극장 개봉 - 씨네플레이",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsQWZNYzJWOW04LWhESkNQZTJSb3RjOU4wTUdWekc0S0FEc0RlX3hiU3VSeGxWN3U2RWx6VHlOXzcwME5jbEtjYkRDeS00SDZxNGNLYldSWGdESjg?oc=5",
+          "publishedAt": "2026-12-16T01:48:09.000Z",
+          "source": "씨네플레이"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 5
+    },
+    {
+      "key": "현혹",
+      "title": "현혹",
+      "events": [
+        "still",
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 5,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T23:06:00.000Z",
+      "latestAt": "2026-12-16T05:31:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘현혹’ 김선호, 붓 든 화가에서 장총 든 사냥꾼으로…1인 2역 캐릭터 스틸 공개 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqUGlrUVd3SGVWQm5iN0lQelRjay00cUtocEpHY0FEOUd6YnlJMExUZV9RZ1Z3MmNpMXdHbFFmTVAzY1JjZWdUck1NTzdXeW1PT0tNVDJ3?oc=5",
+          "publishedAt": "2026-12-16T05:31:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "'현혹' 포스터 예고편 공개…김선호, 1인 2역 변신 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wejI3RXBGRDhyQWdHbTM0N041WmlidUNoUUg1bmJqLVJXSEZFMmhlRHlwbzJzdWMza1RaSG9VVEZVcl9nemZCQVVFMFNVVlpSeFlXNzB5VzRGbkg0d3lFYV91bHBVSlFKRUgw?oc=5",
+          "publishedAt": "2026-12-16T04:57:54.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "'현혹' 수지 X 김선호 포스터 공개! - https://www.ohnews.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fbThOSnk4WDNuSTlzdmVneEpLWUUxWDcwZ2RWZVl6cmVkSU5FQXhzYWU2cEp2Q0lRNFphYVFGYWxFMVJ2V0szNGk1VmI1XzlzUEhvWVpGSGtHclc4YktuT09zQ2RySjVfTWc?oc=5",
+          "publishedAt": "2026-12-16T02:40:37.000Z",
+          "source": "https://www.ohnews.co.kr/"
+        },
+        {
+          "title": "수지·김선호 주연 한국 드라마 ‘현혹’ 예고편에 베트남 유네스코 세계유산 ‘짱안’ 비경 등장 - 씬짜오베트남",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93UTI2V0R5MU4tdlI0TENpRm8tQkRzYXZRcFNXNTlwLTRZTFNEaERaUWVXczJLNlI0TmpwbFNzZko0cWx3eXVFTQ?oc=5",
+          "publishedAt": "2026-12-16T02:07:47.000Z",
+          "source": "씬짜오베트남"
+        },
+        {
+          "title": "\"독립군 화가 vs 흡혈귀 사냥꾼\"… 김선호, '현혹' 1인 2역 캐릭터 스틸 공개 - 뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nMjJiSHVhWDlxT3hxc1FxZl9HUk5uM2JTN09fUFRoTEFDWVNXSkQwMTV1Y09mMmRNV18zTEwteWlia05xZ0VsNkRRVU1oSXNqM0hWV2hNT3JmMVM3c0xhb1ZMU2pnUEdKX0l2cw?oc=5",
+          "publishedAt": "2026-12-15T23:27:29.000Z",
+          "source": "뉴스버즈"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "uBBrjNHDkag",
+          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
+          "publishedAt": "2026-12-03T09:11:04.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
+        },
+        {
+          "videoId": "xrLG11PW-ZQ",
+          "title": "와..  《현혹》 첫 영상 떴다..🔥 디즈니+가 '재혼황후' 다음 작으로 선택한 [수지, 김선호] 조합의 역대급 실사화 드라마ㄷㄷ 싱크로율 지리네..? (+ 수지 실조찬)",
+          "publishedAt": "2026-11-25T07:15:45.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=xrLG11PW-ZQ"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "key": "반지의제왕골룸사냥",
+      "title": "반지의 제왕: 골룸 사냥",
+      "events": [
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 4,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-16T00:11:00.000Z",
+      "latestAt": "2026-12-16T05:05:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'반지의 제왕: 골룸 사냥', 내년 12월 개봉 확정…티저 예고편 공개 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuT3pZY3dDNkNyVVVsU09Ga0tZNlNteFJrdnRqQ2pLeUJGREtwZmtWcnF1eXlzMkFWdk16RDJXZVRsYjFGelNwUW5wMXNBUXUtcE0xTA?oc=5",
+          "publishedAt": "2026-12-16T05:05:00.000Z",
+          "source": "이투데이"
+        },
+        {
+          "title": "반지의 제왕 13년 만에 돌아온다... '반지의 제왕: 골룸 사냥' 2027년 12월 개봉 확정 - 선데이뉴스신문",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PaWplbC1FcTAydUdFdU1tLW1vUnFmVGx2ZkUwODByQVhtR2hFMV82dmlKQkdzR21SLWhMenlRR3NqcjZxakY3ekROZ1lBMDdsMDB3VWc3R1l0ek0?oc=5",
+          "publishedAt": "2026-12-16T01:48:54.000Z",
+          "source": "선데이뉴스신문"
+        },
+        {
+          "title": "앤디 서키스 연출·주연 '반지의 제왕: 골룸 사냥', 2027년 12월 개봉…티저 예고편 공개 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sVDJxY2otNlhVVndCaHVidDlUSzI4VmFUMUFMSmlnc3pzTnNBb2VTc2U5RE40Z21ZamRaRUh3NEM3X0pwUzd4bjdKLTl4ejN6TFREQw?oc=5",
+          "publishedAt": "2026-12-16T00:20:00.000Z",
+          "source": "iMBC 연예"
+        },
+        {
+          "title": "‘반지의 제왕: 골룸 사냥’, 내년 12월 개봉 확정..티저 예고편 공개 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QZFhEX0x4WVBqYmp0cVRIWHJ6dW1oaUZTYUJhdVRFZlJVMjBKVkZrajdmQzlsWXU5QlZpNXZSQjczQlc0NExlMg?oc=5",
+          "publishedAt": "2026-12-16T00:11:00.000Z",
+          "source": "브레이크뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 4
+    },
+    {
+      "key": "굿파트너2",
+      "title": "굿파트너2",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-11T15:47:27.000Z",
+      "latestAt": "2026-12-16T00:29:08.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "SBS '굿파트너2' 바람 잘 날 없는 재혼 가족…지승현X유나X김소은X문서연 스틸 공개 - CTN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtc1R4MF9xY1ZVOThKVHppVzRoeEhESzZaZlFZQWd1Vy1PZ28yX2RTTjZfQ3MyWDJ1SmFkVUNDbjVlY0hlUkVfa3phbGlMNUFx?oc=5",
+          "publishedAt": "2026-12-16T00:29:08.000Z",
+          "source": "CTN"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "xYG24fqWwcg",
+          "title": "내 이름은 강혜성, 탐정이죠 #굿파트너2 #GoodPartner2 #sbsdrama",
+          "publishedAt": "2026-12-16T03:00:31.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=xYG24fqWwcg"
+        },
+        {
+          "videoId": "zJdkF__IkAQ",
+          "title": "쉿! 김혜윤은 지금 증거 찾는 중🤫 #굿파트너2 #GoodPartner2 #sbsdrama",
+          "publishedAt": "2026-12-16T03:00:19.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=zJdkF__IkAQ"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "듄파트3",
+      "title": "듄: 파트3",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-15T23:49:53.000Z",
+      "latestAt": "2026-12-16T04:20:29.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "전세계 최초 개봉 ‘듄: 파트 3’, 최후의 결전 포스터 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LTEsyaEZhSXZSMk9vem1VR0lONkNpZFA4VEdBMUJsLW9SdGx6bGs0c1J5b3pVakNRX1FjdWZjQlhOemFBRURrRUV3R0p6aXJHdWhLLU9FOGtGNUdnNDZXanVEbkVPVS1DRExV0gFvQVVfeXFMTzR2Qld3X3VsMWIzU0JwSTREX0VzOGlkTzZxZjdmZ2JxamdRczB0WGZlR1lsZnhwZlNXT1FTc0VqUURsOE1aT1hOYUNXR0l1dGUxR3ZqZ3p3N0hzZTRDbXlscVVGaUI4WjdfM2E0ZV9R?oc=5",
+          "publishedAt": "2026-12-16T04:20:29.000Z",
+          "source": "한스경제"
+        },
+        {
+          "title": "‘듄: 파트 3’, 16일 한국서 전 세계 최초 개봉…폴과 챠니의 최후의 결전 포스터 공개 - 뉴스인스타",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJV21Pb0J1Y2tEMEQ0MzliRWtkU3IyeG5naGNOS1cwa2ltM3k5T1BQQUVvdHJ6bDUzQ1ZqcHBzMUYtNGxNZTVCT3NFdkdSTVpMSWU2V0w4ZWRkLWJxUHNxek11QQ?oc=5",
+          "publishedAt": "2026-12-16T02:41:28.000Z",
+          "source": "뉴스인스타"
+        },
+        {
+          "title": "'듄: 파트3' 오늘 개봉…티모시 샬라메x젠데이아 결전 포스터 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93RkZDOEVTWEhNSi1INFVrUndzbDFmeTJjdlRuUkpNTkJybFpfbU1FLWh6bUZTMi1uSnJnS3VVTmF5cktGSWhMaDNSTzdXV3BfcmxGdEwwc3JoWVR6VFdtMVZBSDMwX0dycUFv?oc=5",
+          "publishedAt": "2026-12-15T23:49:53.000Z",
+          "source": "맥스무비"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "하램의남자들",
+      "title": "하램의 남자들",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": true,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-16T00:28:00.000Z",
+      "latestAt": "2026-12-16T00:28:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[공식] 수지, 황제 된다…‘하램의 남자들’ 제작 확정 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ic2RjS3paM2ZDTThoRjQ4SlpyMU9hV19FdXUyYmpkSS1VcHEtYk5Tdmw5YldIYm5jb3BrbTAwc1ZrdU52QXlSbFQzYktsRE1QV25QS3Z3bUpRUXhnQnfSAWNBVV95cUxOdU9JdU9sa0JwTmJLZFM1Z2lBdFc0TW9kQUVDU0JLeEJFTmpTcF9YV1Y5X1BFQmh6SHlyanBHU2Z5dG5XMHRwQTg5THBOUEttLUhGVXlZckRvSHJ5NlBTdXRFYlE?oc=5",
+          "publishedAt": "2026-12-16T00:28:00.000Z",
+          "source": "스포츠경향"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
     },
     {
       "key": "bmovie",
@@ -84,13 +580,19 @@
       "events": [
         "trailer"
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-15T23:34:57.000Z",
-      "latestAt": "2026-12-15T23:58:00.000Z",
+      "latestAt": "2026-12-16T03:47:19.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "아이유, 27초에 담은 영화 같은 순간…‘B-movie’ 티저 공개 - 메디컬투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqMHJRUzNBdm5FdUpIVGRiYlBkeWFwR04xbU96OXRtX1hIRDdXZkV2ZDJINW80M29QLWFXVjByYk9ySTlQQTZGaUx5Y2NpUDA4blRJSEVFV1BWZUxKakJvUkxUWmRMVlM2TlR4Tw?oc=5",
+          "publishedAt": "2026-12-16T03:47:19.000Z",
+          "source": "메디컬투데이"
+        },
         {
           "title": "'1월 컴백' 아이유, 'B-movie' 티저 공개…허남준과 고전영화 한 장면 - 조이뉴스24",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xUEVLWjRMWWNtakxHbkNESzY4RExkTEtodkhVbzBxU180SFZfM1lKV0l1U2d2UXhXeUhnOGhDMWZvY3YzMC03R3VtLU1NTE0?oc=5",
@@ -106,7 +608,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 2
+      "score": 3
     },
     {
       "key": "82년생김지영",
@@ -133,23 +635,255 @@
       "score": 1
     },
     {
-      "key": "듄파트3",
-      "title": "듄: 파트3",
+      "key": "골룸사냥",
+      "title": "골룸 사냥",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-16T02:56:23.000Z",
+      "latestAt": "2026-12-16T02:56:23.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "워너브러더스코리아, ‘골룸 사냥’ 2027년 12월 개봉 확정 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0bnZRN1RTaVNUX2RBTm9vU1Q3SE40VFg0cDAwV1NkWWYzS2dRdXJ0dWFUeTZWOEpkeHo1UmNsdC1jTWczSjQ1NXdJdDQ0dmRBeUktbGpPSmlhNEVoLVpTa3BoRGxsa0NzVFdz?oc=5",
+          "publishedAt": "2026-12-16T02:56:23.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "국제시장2",
+      "title": "국제시장2",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:02:54.000Z",
+      "latestAt": "2026-12-16T07:34:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'왕을 찾아서', '국제시장2'와 설연휴 책임진다⋯2월 개봉 확정 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OYVgzQWxGdFB0YW1zWFU2WEU2S09yV19mXzlNejZfeWxibEljNUdjTlc4bjQySjZKaTFHS2RCLXNEeVFfN09jRTRDU2I2Wlk?oc=5",
+          "publishedAt": "2026-12-16T07:34:00.000Z",
+          "source": "조이뉴스24"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        },
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "key": "더플레이놀이전쟁",
+      "title": "더 플레이 – 놀이전쟁",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-16T06:21:15.000Z",
+      "latestAt": "2026-12-16T06:21:15.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "MBC ‘더 플레이 – 놀이전쟁’, 알까기도 설계한다…메인 포스터 공개 - 뉴스인스타",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jWm45aUdFWHV2WjE3NVp3cnZMdmxJOTFveUJRS1VpV3pBM1lPbTBfNXh4UnA4MDhfUnMzbWhGZEtaM0prS080b2t5MWU5Z2tlbnJaVW8xMlU5T2JEdXBhRU0zcw?oc=5",
+          "publishedAt": "2026-12-16T06:21:15.000Z",
+          "source": "뉴스인스타"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "라나롱비어드",
+      "title": "라나 롱비어드",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-15T23:18:57.000Z",
+      "latestAt": "2026-12-15T23:18:57.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'라나 롱비어드' 시즌 2, 유럽, 중동 및 아프리카, 캐나다 지역 제작 확정 - Animation Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQXBqTWNxc0wxREFuQmZXN1pfU0VrRlJUX2tSY19heF9fNjBndDBEejdzQTNHTDNpS3lsYWprYnlCakJGYzRSZGJtLXRHODFzSm5VV3RKRzlJdG1NOUllTWt3ZW8yQ0hKT2pDbXluUjdxbHl2Ym5uMnFWeXIyMU9GOEhJVHNVTkYwc2ZmLUM3dmZ2eGxoTFdsbVZhNVpXb0lYbmZn?oc=5",
+          "publishedAt": "2026-12-15T23:18:57.000Z",
+          "source": "Animation Magazine"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "마우스",
+      "title": "마우스",
       "events": [
         "poster"
       ],
       "sourceCount": 1,
       "official": false,
       "kind": "film",
-      "firstSeenAt": "2026-12-15T23:49:53.000Z",
-      "latestAt": "2026-12-15T23:49:53.000Z",
+      "firstSeenAt": "2026-12-16T02:13:35.000Z",
+      "latestAt": "2026-12-16T02:13:35.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "'듄: 파트3' 오늘 개봉…티모시 샬라메x젠데이아 결전 포스터 공개 - 맥스무비",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93RkZDOEVTWEhNSi1INFVrUndzbDFmeTJjdlRuUkpNTkJybFpfbU1FLWh6bUZTMi1uSnJnS3VVTmF5cktGSWhMaDNSTzdXV3BfcmxGdEwwc3JoWVR6VFdtMVZBSDMwX0dycUFv?oc=5",
-          "publishedAt": "2026-12-15T23:49:53.000Z",
-          "source": "맥스무비"
+          "title": "엠엔엠인터내셔널, 영화 ‘마우스’ 개봉 스페셜 포스터 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96aktvS0h5MUJnRUcxd0pSTF9oeFMwOHQyVlNUTXNRdzF6aVB1Z0UzR1VKNmJodWI3c0llbzdIN2pmNUNkT3NXVlBYdVBzaFVSbWM4Y2ZKSkZoTVA1SzVDblFrdFNaYUFvd1hqSdIBb0FVX3lxTE5KeEFMUkhKY1ZxRjdqQTQyRlRsc1BQYjVEMkxfN1dvcXdlNDNHLXVkYWdmYXV3WW9ySWtkTzZIZ20yX3hoanFQQkFpUmVhcUQzSFlWS0xjNXNoMWtGU1NiSlltcE12djFCeExwcTNXVQ?oc=5",
+          "publishedAt": "2026-12-16T02:13:35.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "블루록",
+      "title": "블루 록",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-11T00:30:21.000Z",
+      "latestAt": "2026-12-16T02:44:35.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "미디어캐슬, 영화 ‘블루 록’ 슈퍼 티저 포스터 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pU002S1NXUDRHQ1FVZk9sMk1aODk3dGdSZTFic21weFozRDZNaHpYazFfSXAyTzdGM3E0Z1c3NVg2NzNGY2w5SktxaE5HNXFtdkhNSVM1djFiY2xiOUxTemg5WHhrY0NkdUpB0gFvQVVfeXFMTXNrOTdkRkJ4dDFKM3JGTTc5RW52aVZwNXM0NnNVMGdyZ3FONEdYQjNfZk1ZS3VlVG1SNzktb3hFaWY1bk94ME5pV3Vzeks2Y0ExZl9PcGhCU2Y0N2Zxa0hTTzQxN1h5cVE2QldMbno0?oc=5",
+          "publishedAt": "2026-12-16T02:44:35.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "뽀로로극장판하늘도시대모험",
+      "title": "뽀로로 극장판 하늘도시 대모험",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-07T08:32:38.000Z",
+      "latestAt": "2026-12-16T00:55:53.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'뽀통령' 7년 만에 '어벤저스'와 맞대결 '뽀로로 극장판 하늘도시 대모험' 1월 1일 개봉 확정 - 게임포커스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UbkhzRUdrODRhcW1WNnhmV3VvLXhJUkxKbmJKaFB0d2I0OHhibXFyOHY5elJRU3FhSUU0dWptdTJ5N3REMjc3RnNYOWlId1llYXNOeDZqSDhyVDkwczEtbA?oc=5",
+          "publishedAt": "2026-12-16T00:55:53.000Z",
+          "source": "게임포커스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "소",
+      "title": "소",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-16T00:46:00.000Z",
+      "latestAt": "2026-12-16T00:46:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'정가네' 류승룡·박해준, 부국제 호평 받더니 예고편도 터졌다..벌써 입'소'문 - OSEN",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tcFIxbm40Ql9TQ05XZG1Wa3AxRXRuMTBMUGdkX3k0dEJSUXJwZm9QM21wbEVmbklXLU9YaFVscUx3QjdlQ3FIa0FrQUMyb1FaRzFZ?oc=5",
+          "publishedAt": "2026-12-16T00:46:00.000Z",
+          "source": "OSEN"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "어르신이미래에서온귀신이라고요",
+      "title": "어르신이 미래에서 온 귀신이라고요?",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-16T04:02:04.000Z",
+      "latestAt": "2026-12-16T04:02:04.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "\"어르신이 미래에서 온 귀신이라고요?\" 의원님의 원픽이 돼버린 야망제로 9급 공무원💼 차재림 캐릭터 포스터 공개! 영혼 동맹 프로젝트 1/16 [토] 밤 9:10 첫 방송 | tvN - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BWkp6OEhxalR0ZmJSc25LVUNkNlNjcGk5Qld0WFZvQ1pmeVZVZC0zZjFIRWx6QVZ6Wk9j?oc=5",
+          "publishedAt": "2026-12-16T04:02:04.000Z",
+          "source": "Howl.Link"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "연애의재발견",
+      "title": "연애의 재발견",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-16T05:16:04.000Z",
+      "latestAt": "2026-12-16T05:16:04.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "김소연·김지석·윤현민·황우슬혜, '연애의 재발견' 출연 확정 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wNHBHTF9nNjZFSkJCMlB6NVRRcGxwRUtMVkFGMHM0OVMwNWYyenFMN1VZZTdkZDQ0MWE0dmdGRUY1SjZNVlpxNXlHVE9ucnJNT3c?oc=5",
+          "publishedAt": "2026-12-16T05:16:04.000Z",
+          "source": "조이뉴스24"
         }
       ],
       "officialVideos": [],
@@ -174,6 +908,54 @@
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzTmJGU0Y4T2MwZ19oT0gyQjdGcmZuTjkwX3djb1lqZi00MjVSMFl3bEp3SmJfWW5yVHlpS3JYeHN0bHdCOEJpVk5HLXV3Zzd4dEdqZHN0cG80dFI4bElSRmE0MA?oc=5",
           "publishedAt": "2026-12-15T22:43:16.000Z",
           "source": "MHN스포츠"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "의원님이보우하사",
+      "title": "의원님이 보우하사",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-16T07:47:31.000Z",
+      "latestAt": "2026-12-16T07:47:31.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "김윤석X김선호에…tvN ‘의원님이 보우하사’ 캐릭터 포스터 공개 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ManFOTm5pZ1BDbTJ0Um50SkVLbkU2Z0pwUlk1eHFua2t2MWpwYXZJZ3hac3pGMU9vU1I1T243RDlqRE1aby01aUlGZEgteWFfVnMzWThJeF9CMWVDQlJEVllQUHJodkVYS1pQTHZB?oc=5",
+          "publishedAt": "2026-12-16T07:47:31.000Z",
+          "source": "스포츠동아"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "증유일개인애아여생명",
+      "title": "증유일개인애아여생명",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-16T06:41:58.000Z",
+      "latestAt": "2026-12-16T06:41:58.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "왕학체·서약함 현대 로맨스극 입맞춤...중드 ‘증유일개인애아여생명’ 촬영 돌입 - 뉴스워커",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82QnJYUFdBb1ZhZ1NscVNjbmNuT0R5YlBCZzJMMEVhb1VxU2ZwNVdMV2RzamdPLTJCR3loT3Jid29xQkI4dHdOMURWOFJydjExaUpkbTdCY0pDVGFOMzN0ckU1Mk05Ul8wbWgwN19oYi3SAXRBVV95cUxORXFrdmdjYUtHTFM0VFhJZmNYazNCUmFnSmEzanRGRU03ZDRaZ2Rfa2FvSVdENU5sd21nN0JuTDhEUER6NUtVM0NRSWRjUDNrTVpSYlduam9LS3VRcVhwZ0NmZHBlX2ZZUkV4NHdtUFdZeTE4cg?oc=5",
+          "publishedAt": "2026-12-16T06:41:58.000Z",
+          "source": "뉴스워커"
         }
       ],
       "officialVideos": [],

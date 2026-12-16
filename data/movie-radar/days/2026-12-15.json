@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-16T00:07:30.084Z",
+  "updatedAt": "2026-12-16T09:07:49.549Z",
   "works": [
     {
       "key": "너의그라운드",
@@ -424,6 +424,30 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zQXp1dWZuM2xrM1NlTzFiTjduZ2FQNk8wSTUxSnlnTUJaWGh1ZDBlYzdvMDVJbEVvSE1SLVZKTUd6WG9uUnYyZVUzU29xb2xZZWxMSzlmRlY0MWpyeWprdU9GSkJPX3Y1a3hUY3JJRjh4QQ?oc=5",
           "publishedAt": "2026-12-15T14:32:12.000Z",
           "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "금지된여자",
+      "title": "금지된 여자",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T15:00:00.000Z",
+      "latestAt": "2026-12-14T15:00:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "신용석, KBS일일드라마 '금지된 여자' 캐스팅...완벽주의 재벌 3세 정모건 - KBS연예",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85VnYwOWZQRm5tOGtzTFlyc09MMENXU1RlZ1lVMmlXYWR6aVlWZmdyYnVGV056c092N1JZaXJVNTJEVGRVRF9tTm1hVHhSM2xOM0NkTzZ4MlYyZ1QtZFE?oc=5",
+          "publishedAt": "2026-12-14T15:00:00.000Z",
+          "source": "KBS연예"
         }
       ],
       "officialVideos": [],
