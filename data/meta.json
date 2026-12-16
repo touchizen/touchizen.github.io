@@ -943,6 +943,10 @@
   "description": "The iconic SVG, font, and CSS toolkit",
   "language": "JavaScript"
  },
+ "FortoGraphy/prism-download-manager": {
+  "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+  "language": "Rust"
+ },
  "FoundZiGu/GuJumpgate": {
   "description": "",
   "language": "JavaScript"
@@ -2670,6 +2674,10 @@
  "XX-net/XX-Net": {
   "description": "A proxy tool to bypass GFW.",
   "language": "Python"
+ },
+ "Xanerix/guoapp": {
+  "description": "Flutter 多端独立影视应用",
+  "language": "Dart"
  },
  "XiaoDuoYa/codex-with-chatgpt": {
   "description": "ChatGPT thinks. Codex works. Use ChatGPT as the planning brain while keeping the Codex harness.",
@@ -5004,7 +5012,7 @@
   "language": "Python"
  },
  "gamedev-skills/awesome-gamedev-agent-skills": {
-  "description": "Game development agent skills for Claude Code, Codex, Cursor and more. 82 skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
+  "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
   "language": "Python"
  },
  "garinasset/leak-check": {
@@ -5416,7 +5424,7 @@
   "language": "Python"
  },
  "hankcs/HanLP": {
-  "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
+  "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
   "language": "Python"
  },
  "hardikpandya/stop-slop": {
