@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T00:07:30.084Z",
+  "works": [
+    {
+      "key": "왕을찾아서",
+      "title": "왕을 찾아서",
+      "events": [
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-15T23:25:00.000Z",
+      "latestAt": "2026-12-15T23:28:31.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "구교환 주연 영화 '왕을 찾아서', 2027년 2월 설 연휴 개봉…티저 예고편 공개 - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qRG5hWXdOdW9TclpHS19OWDkxMHFaZGZ6ZUtRMWMxYmQzVTh0a2lreFp4SlllTmEyd08tOEVCSjdyeGV5Y3BCcW1sM1p3dUwySThYc0hrUlNzdmdQSU9Xb0g5UEZzNnZmd1RrTXZaR0R3Uy1u?oc=5",
+          "publishedAt": "2026-12-15T23:28:31.000Z",
+          "source": "스타데일리뉴스"
+        },
+        {
+          "title": "구교환 또 온다…‘왕을 찾아서’ 설 개봉 확정 - 일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFMV9fcEF4bFY4b2Rqd01LOW9ESWUta2kyQndjSmNnNlZoSDQxRUdtX0JzQkJtcFFKYlpmZ1VlcFJPXzY0amlneExsUVBRSXJhNXB4Sk5yTjhPU1k?oc=5",
+          "publishedAt": "2026-12-15T23:25:00.000Z",
+          "source": "일간스포츠"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "De0fQrW-7bE",
+          "title": "[왕을 찾아서] 티저 예고편👑",
+          "publishedAt": "2026-12-15T23:00:37.000Z",
+          "channel": "바이포엠스튜디오",
+          "url": "https://www.youtube.com/watch?v=De0fQrW-7bE"
+        },
+        {
+          "videoId": "TShC1US4-vw",
+          "title": "[왕을 찾아서] 티저 예고편 공개👑",
+          "publishedAt": "2026-12-15T23:00:07.000Z",
+          "channel": "바이포엠스튜디오",
+          "url": "https://www.youtube.com/watch?v=TShC1US4-vw"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 4
+    },
+    {
+      "key": "고딩형사",
+      "title": "고딩형사",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T00:14:54.000Z",
+      "latestAt": "2026-12-15T23:44:28.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "19세 고딩 윤경호 내건 '고딩형사' 1월 13일 개봉 확정..'새해=코미디' 공식 잇는다 - 스포츠조선",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmQ2eFV5aml5WWF5d25BNHFkNGk1S2o0dnZGbU9YMTBZUzJ3M0U0QUNqTU1zQ1RHTjFVV1I5dk9JRFhkUTM3QVRtdENTQjFPanpXWjM2WTRmTEg5NGs2WlNNSnNHWkRCUVR5Y29rZGQwVHZFOWZvQ25ydDZLSDI3ZGdVWEU?oc=5",
+          "publishedAt": "2026-12-15T23:44:28.000Z",
+          "source": "스포츠조선"
+        },
+        {
+          "title": "윤경호·김혜윤 '고딩형사', 개봉일 확정…제작기 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LYTNrMm9sNUdxZkpTQnNiOHlxMHl4a2pVWHBXNTA0cTFfckJobFdRLUdUTTRZMDVaVTZCYk5Bc2V5cFg5V3pHYVRKLVMzMVlYYkdkaWhTSW9xUExLQncyRjJaRThfQQ?oc=5",
+          "publishedAt": "2026-12-15T22:38:26.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "bmovie",
+      "title": "B-movie",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-15T23:34:57.000Z",
+      "latestAt": "2026-12-15T23:58:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'1월 컴백' 아이유, 'B-movie' 티저 공개…허남준과 고전영화 한 장면 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xUEVLWjRMWWNtakxHbkNESzY4RExkTEtodkhVbzBxU180SFZfM1lKV0l1U2d2UXhXeUhnOGhDMWZvY3YzMC03R3VtLU1NTE0?oc=5",
+          "publishedAt": "2026-12-15T23:58:00.000Z",
+          "source": "조이뉴스24"
+        },
+        {
+          "title": "\"고전 영화 주인공 변신\"… 아이유, 정규 6집 수록곡 'B-movie' MV 티저 공개 - 뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FRWVzOVZDQXUzSWEtWi1keDFSamZzZFlNeHVXSUhWSUVkYUZrQjhNa25QcXhMZmhDNHI0a1JvOEo3YThCN2kyYkZxbklOS1hjRnlYUXQyeUZIQWpJUkFONW9WMjBuTVBBNEhFYQ?oc=5",
+          "publishedAt": "2026-12-15T23:34:57.000Z",
+          "source": "뉴스버즈"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "82년생김지영",
+      "title": "82년생 김지영",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-15T16:26:16.000Z",
+      "latestAt": "2026-12-15T16:26:16.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[단독] '82년생 김지영' 김성철, 캐스팅 확정..정유미 남동생 됐다 - OSEN",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UMll6SzZMeE1CUm14MEtnbkVxNDN5VU51TEhvOHhaWXBGYUZXSHZkSnRiT3dWTEEzNzZ5SHNWRWtmX1dMMGtkQlMzeWh3eV9jRDg5VQ?oc=5",
+          "publishedAt": "2026-12-15T16:26:16.000Z",
+          "source": "OSEN"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "듄파트3",
+      "title": "듄: 파트3",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-15T23:49:53.000Z",
+      "latestAt": "2026-12-15T23:49:53.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'듄: 파트3' 오늘 개봉…티모시 샬라메x젠데이아 결전 포스터 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93RkZDOEVTWEhNSi1INFVrUndzbDFmeTJjdlRuUkpNTkJybFpfbU1FLWh6bUZTMi1uSnJnS3VVTmF5cktGSWhMaDNSTzdXV3BfcmxGdEwwc3JoWVR6VFdtMVZBSDMwX0dycUFv?oc=5",
+          "publishedAt": "2026-12-15T23:49:53.000Z",
+          "source": "맥스무비"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "오열하느라머리아팠다",
+      "title": "오열하느라 머리 아팠다",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-15T22:43:16.000Z",
+      "latestAt": "2026-12-15T22:43:16.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "메구로 렌, 생일날 크랭크인… “오열하느라 머리 아팠다” (‘머지않아, 이별입니다’) - MHN스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzTmJGU0Y4T2MwZ19oT0gyQjdGcmZuTjkwX3djb1lqZi00MjVSMFl3bEp3SmJfWW5yVHlpS3JYeHN0bHdCOEJpVk5HLXV3Zzd4dEdqZHN0cG80dFI4bElSRmE0MA?oc=5",
+          "publishedAt": "2026-12-15T22:43:16.000Z",
+          "source": "MHN스포츠"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:28:02.404Z",
+  "generatedAt": "2026-12-16T00:07:30.084Z",
   "windowHours": 48,
   "works": [
     {
@@ -9,7 +9,7 @@
         "trailer",
         "release"
       ],
-      "sourceCount": 29,
+      "sourceCount": 23,
       "official": true,
       "kind": "film",
       "firstSeenAt": "2026-12-13T11:28:00.000Z",
@@ -57,7 +57,7 @@
           "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
         }
       ],
-      "score": 31
+      "score": 25
     },
     {
       "key": "천천히강렬하게",
@@ -66,13 +66,25 @@
         "still",
         "trailer"
       ],
-      "sourceCount": 3,
+      "sourceCount": 4,
       "official": false,
       "kind": "unknown",
       "firstSeenAt": "2026-12-09T00:11:00.000Z",
-      "latestAt": "2026-12-14T04:06:09.000Z",
+      "latestAt": "2026-12-14T07:00:00.000Z",
       "fresh": false,
       "articles": [
+        {
+          "title": "송혜교X공유 '천천히 강렬하게', 파트 2 예고편·보도 스틸 공개…12월 18일 출격 - 씨네플레이",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tc1BHMzRmQ0dXVmRheU50Ynk0aENucGFKMTNVTExxWmJTTGlIS0RoZjZiVzJYTDVzRGl6alJsMzlOY1VVUU94VVZvSnhYaW8xdVNhSWcyQ0pVZm8?oc=5",
+          "publishedAt": "2026-12-14T07:00:00.000Z",
+          "source": "씨네플레이"
+        },
+        {
+          "title": "'천천히 강렬하게', 파트2 예고편·보도스틸 공개 - SR타임스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqZFlITDRfenVGSE80Q0tPUGdKMUs1TFRKUjc0cHU2RDJOMzRyMU5DTmNTX0pveHNNVk9HOHpYSTVMT214bVZKMk9mMEpOMWFtV3prUXJmTkh4MWN5UGFiTFR6RFpXOUZqbEcw0gFrQVVfeXFMUGpkWUhMNF96dUZITzRDS09QZ0oxSzVMVEpSNzRwdTZEMk4zNHIxTkNOY1NfSm94c01WT0c4elhJNUxPbXhtVkoyT2YwSk4xYW1XemtRcmZOSHgxY3lQYWJMVHpEWlc5RmpsRzA?oc=5",
+          "publishedAt": "2026-12-14T06:18:33.000Z",
+          "source": "SR타임스"
+        },
         {
           "title": "송혜교x공유, 설현 키운다…'천천히 강렬하게' 파트2 스틸 공개 - 맥스무비",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpMDdfQjlhd2hZZEY4TFQ0ZTZ3dWFkWFJyUjR0ZGYzQThHeFFIbTkzQVZhOU4tLWlSYU5NT0JORTUwZWlSdG1ONDVjMXV3SU5ES3N1TlhVMXBkbVlTS2FTcjM5NjN4bVd4REln?oc=5",
@@ -84,15 +96,16 @@
           "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBIeW5kMG82cHVqTTBfZzNUTVhTeTlTLXFLNnJRMG42SXg3NkpHQ0VmX3lpbGUxdHhtLTgwZ1IwWE9KSzg?oc=5",
           "publishedAt": "2026-12-14T02:03:00.000Z",
           "source": "브레이크뉴스"
-        },
-        {
-          "title": "'천천히 강렬하게' 파트2 예고편·스틸 공개 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5VlhrUm5NbVprdlBQRTZWajNWZG95UE1nd2V4TmptLWI2WHNMaEh2ckRscDB5U0xOYUNGeUdhNV9DQi1GRDZCOUhGa01WY3pCWmViUkEyUzkxZXBOQVdhS2xzdVA?oc=5",
-          "publishedAt": "2026-12-14T00:04:53.000Z",
-          "source": "bnt뉴스"
         }
       ],
       "officialVideos": [
+        {
+          "videoId": "vtxfMG1x9ck",
+          "title": "[선공개] 민자, 동구, 그리고 민희 | 천천히 강렬하게 | 넷플릭스",
+          "publishedAt": "2026-12-15T23:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=vtxfMG1x9ck"
+        },
         {
           "videoId": "l-MZWPk3ql0",
           "title": "알고 싶지 않았던 진실 | 천천히 강렬하게 | 넷플릭스",
@@ -180,7 +193,7 @@
           "url": "https://www.youtube.com/watch?v=KcAKHhMzsN0"
         }
       ],
-      "score": 14
+      "score": 16
     },
     {
       "key": "너의그라운드",
@@ -197,7 +210,7 @@
       "articles": [
         {
           "title": "한효주 “내 손 잡아요”·공명 “야구하고 싶어요”…‘너의 그라운드’ 포스터 공개 - 매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtbDNHN041QWJ5TWIwenRHWVJsbDVqd2NtZnR1YUgwdFR5cUxWWUhVMmk3MDRhcndMRU9LdmRkWWVZLU5lM29vNHMwdG54WkluY21YaW4wUWVmUGd1bUxxVW1aRjRJZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIWEZYVW9sWHAxUUpyVEt0Yy1oT1ZzdnF3WlVLcktPTmlYakxuYWFZcGV1TUk0QUhQZDM3YnhsX3ZPU2ZzSlE?oc=5",
           "publishedAt": "2026-12-15T13:10:51.000Z",
           "source": "매일경제"
         },
@@ -244,6 +257,88 @@
       ],
       "competitorVideos": [],
       "score": 10
+    },
+    {
+      "key": "정가네",
+      "title": "정가네",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T07:33:35.000Z",
+      "latestAt": "2026-12-15T13:45:41.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "류승룡 X 박해준, 뜻밖의 비밀 동맹 결성! 영화 ‘정가네’ 메인 포스터 & 메인 예고편 전격 공개 - 연예투데이뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2NmE5Z3FzT2c2UkR5Tm13bU0wU3hfZUFER0F1aE11TlNiZXdjOVFiVW5EaXl1a2lSOUhBbElPYV9rc3pRTndxY3Y5QXVHaG11U1M2cmY4cVRYbE5LV1gyYkFuaXN2aEXSAWtBVV95cUxQVjNhVzJzdjVoakxNZXFpV09VZW1jNjIzYmVCcXFOWWF2RnZ2dks3OW5nT2Vtbk5TMDZEazFXT3hubkpjMG1EVmVMLXZqTlpiTHVsZXRjbzRsMUI2STVkQWVvUTgzdnd5M0Rnbw?oc=5",
+          "publishedAt": "2026-12-15T13:45:41.000Z",
+          "source": "연예투데이뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "5wwjjAc9Aqo",
+          "title": "[정가네] 장수가 태어났소🐮",
+          "publishedAt": "2026-12-15T22:30:26.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=5wwjjAc9Aqo"
+        },
+        {
+          "videoId": "WLLtOCnTI94",
+          "title": "뜻밖의 비밀이 생긴 형제가 온다! [정가네] 메인 예고편",
+          "publishedAt": "2026-12-14T22:30:36.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=WLLtOCnTI94"
+        },
+        {
+          "videoId": "o6DRXZJ_qFQ",
+          "title": "뜻밖의 비밀이 생긴 형제가 온다! [정가네] 메인 예고편",
+          "publishedAt": "2026-12-14T22:30:36.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=o6DRXZJ_qFQ"
+        },
+        {
+          "videoId": "qpv5-SDaJD8",
+          "title": "[정가네] 올해 연기대상은 박해준vs장수? 😵‍💫",
+          "publishedAt": "2026-12-12T03:15:08.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=qpv5-SDaJD8"
+        },
+        {
+          "videoId": "T8CozvMiE6Y",
+          "title": "[정가네] 소 ❤️ 옹케스트라 옹성우",
+          "publishedAt": "2026-12-12T03:10:05.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=T8CozvMiE6Y"
+        },
+        {
+          "videoId": "FtKxZxsmOMA",
+          "title": "[정가네] 류승룡 원픽 향수 공개합니다 🥛",
+          "publishedAt": "2026-12-12T03:05:22.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=FtKxZxsmOMA"
+        },
+        {
+          "videoId": "RyiJYjuKlEw",
+          "title": "[정가네] 으뜸 스포요정 류승룡 🧚‍♂️",
+          "publishedAt": "2026-12-12T03:00:23.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=RyiJYjuKlEw"
+        },
+        {
+          "videoId": "9Sh-o0G0jwA",
+          "title": "[정가네] 정가네 '소'개합니다 🐮",
+          "publishedAt": "2026-12-11T09:00:19.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=9Sh-o0G0jwA"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 9
     },
     {
       "key": "현혹",
@@ -325,81 +420,6 @@
       "score": 9
     },
     {
-      "key": "정가네",
-      "title": "정가네",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-10T07:33:35.000Z",
-      "latestAt": "2026-12-15T13:45:41.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "류승룡 X 박해준, 뜻밖의 비밀 동맹 결성! 영화 ‘정가네’ 메인 포스터 & 메인 예고편 전격 공개 - 연예투데이뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2NmE5Z3FzT2c2UkR5Tm13bU0wU3hfZUFER0F1aE11TlNiZXdjOVFiVW5EaXl1a2lSOUhBbElPYV9rc3pRTndxY3Y5QXVHaG11U1M2cmY4cVRYbE5LV1gyYkFuaXN2aEXSAWtBVV95cUxQVjNhVzJzdjVoakxNZXFpV09VZW1jNjIzYmVCcXFOWWF2RnZ2dks3OW5nT2Vtbk5TMDZEazFXT3hubkpjMG1EVmVMLXZqTlpiTHVsZXRjbzRsMUI2STVkQWVvUTgzdnd5M0Rnbw?oc=5",
-          "publishedAt": "2026-12-15T13:45:41.000Z",
-          "source": "연예투데이뉴스"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "WLLtOCnTI94",
-          "title": "뜻밖의 비밀이 생긴 형제가 온다! [정가네] 메인 예고편",
-          "publishedAt": "2026-12-14T22:30:36.000Z",
-          "channel": "롯데엔터테인먼트",
-          "url": "https://www.youtube.com/watch?v=WLLtOCnTI94"
-        },
-        {
-          "videoId": "o6DRXZJ_qFQ",
-          "title": "뜻밖의 비밀이 생긴 형제가 온다! [정가네] 메인 예고편",
-          "publishedAt": "2026-12-14T22:30:36.000Z",
-          "channel": "롯데엔터테인먼트",
-          "url": "https://www.youtube.com/watch?v=o6DRXZJ_qFQ"
-        },
-        {
-          "videoId": "qpv5-SDaJD8",
-          "title": "[정가네] 올해 연기대상은 박해준vs장수? 😵‍💫",
-          "publishedAt": "2026-12-12T03:15:08.000Z",
-          "channel": "롯데엔터테인먼트",
-          "url": "https://www.youtube.com/watch?v=qpv5-SDaJD8"
-        },
-        {
-          "videoId": "T8CozvMiE6Y",
-          "title": "[정가네] 소 ❤️ 옹케스트라 옹성우",
-          "publishedAt": "2026-12-12T03:10:05.000Z",
-          "channel": "롯데엔터테인먼트",
-          "url": "https://www.youtube.com/watch?v=T8CozvMiE6Y"
-        },
-        {
-          "videoId": "FtKxZxsmOMA",
-          "title": "[정가네] 류승룡 원픽 향수 공개합니다 🥛",
-          "publishedAt": "2026-12-12T03:05:22.000Z",
-          "channel": "롯데엔터테인먼트",
-          "url": "https://www.youtube.com/watch?v=FtKxZxsmOMA"
-        },
-        {
-          "videoId": "RyiJYjuKlEw",
-          "title": "[정가네] 으뜸 스포요정 류승룡 🧚‍♂️",
-          "publishedAt": "2026-12-12T03:00:23.000Z",
-          "channel": "롯데엔터테인먼트",
-          "url": "https://www.youtube.com/watch?v=RyiJYjuKlEw"
-        },
-        {
-          "videoId": "9Sh-o0G0jwA",
-          "title": "[정가네] 정가네 '소'개합니다 🐮",
-          "publishedAt": "2026-12-11T09:00:19.000Z",
-          "channel": "롯데엔터테인먼트",
-          "url": "https://www.youtube.com/watch?v=9Sh-o0G0jwA"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 8
-    },
-    {
       "key": "태연한거짓말x이섭의연애",
       "title": "태연한 거짓말X이섭의 연애",
       "events": [
@@ -448,52 +468,50 @@
       "score": 7
     },
     {
-      "key": "감옥의맛",
-      "title": "감옥의 맛",
+      "key": "왕을찾아서",
+      "title": "왕을 찾아서",
       "events": [
+        "trailer",
         "release"
       ],
-      "sourceCount": 5,
-      "official": true,
+      "sourceCount": 2,
+      "official": false,
       "kind": "film",
-      "firstSeenAt": "2026-12-13T22:35:00.000Z",
-      "latestAt": "2026-12-14T09:31:42.000Z",
+      "firstSeenAt": "2026-12-15T23:25:00.000Z",
+      "latestAt": "2026-12-15T23:28:31.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "'감옥의 맛' 이선빈X박지환, 교도소엔 무슨 일?…설 개봉 확정 - 이데일리",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZDNWLTRXZ05tazRTYkxpcWFIWHBYMlVIMnlNeHJJdzhCdGhUMEYxbER4N1VOdDJqWnNscTBkTFpHZVN0OVBRMi1uTVZQX3FHTmxxWUpjdkVHUnhsamJiWDJrZXVPY2xVX1BVWS04UzhjNngyNWlsTlpYdTNRbm8yUg?oc=5",
-          "publishedAt": "2026-12-14T09:31:42.000Z",
-          "source": "이데일리"
+          "title": "구교환 주연 영화 '왕을 찾아서', 2027년 2월 설 연휴 개봉…티저 예고편 공개 - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qRG5hWXdOdW9TclpHS19OWDkxMHFaZGZ6ZUtRMWMxYmQzVTh0a2lreFp4SlllTmEyd08tOEVCSjdyeGV5Y3BCcW1sM1p3dUwySThYc0hrUlNzdmdQSU9Xb0g5UEZzNnZmd1RrTXZaR0R3Uy1u?oc=5",
+          "publishedAt": "2026-12-15T23:28:31.000Z",
+          "source": "스타데일리뉴스"
         },
         {
-          "title": "이선빈·박지환 '감옥의 맛', 내년 2월 개봉 확정…강우석의 시네마서비스 배급 - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rc2hlR2JVX1J3OEhQc2w0eUJmY2pLQkh5bjZPdXhkTnRBNTBXWjBIN2lSajZfZ1lJUVBtYzI5dEdaYloyWGotRDZrRUlIRWpXcGIzbjF3NA?oc=5",
-          "publishedAt": "2026-12-14T07:07:16.000Z",
-          "source": "뉴스1"
-        },
-        {
-          "title": "이선빈 주연 '감옥의 맛' 내년 설 개봉 확정…박지환·배현성 호흡 - 한국사회복지저널",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FMXVSVS1Qem1CT3pCVlFlSG1GY2Y1aHJXZV9FakNTVzdpUTIxbzZkNjZNMnFIamtZdTRmRkszRWE3Tko5TmZfVlVka01RQkdMWDhQXzdYSTVhU1I2TTJLZWtqODJVdGpEaGNpdg?oc=5",
-          "publishedAt": "2026-12-13T23:49:35.000Z",
-          "source": "한국사회복지저널"
-        },
-        {
-          "title": "[공식] '이광수♥' 이선빈, 기쁜 소식 전했다…'감옥의 맛' 내년 설 개봉 확정→박지환·배현성과 호흡 - 텐아시아",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LSlJ1aUI4ZENTc0gycWs5LXhUS3JoTHpEUjZXazJfUFEwMXpoT3hqSUs5RGVkbEladGFqTW55OG44dE5qR0FDWkpJRmVSTm5aWW9tMmN4Y01XTHc?oc=5",
-          "publishedAt": "2026-12-13T23:30:00.000Z",
-          "source": "텐아시아"
-        },
-        {
-          "title": "\"맛으로 붙어!\"… 이선빈X박지환 '감옥의 맛', 2027년 2월 설 개봉 확정 - 뉴스버즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pTXZ3cjdyRFByanVJcTBfQlg5U21URU5jUDUxeldJQktodElZRWpsZ25CX2MteEYtcmdTSjc2NEpjb2N1dnpCZExMNzhQdVNRRXZwRG5XaTZZREk4TEI0T0xvc1dLRXVNZUlUTg?oc=5",
-          "publishedAt": "2026-12-13T22:35:00.000Z",
-          "source": "뉴스버즈"
+          "title": "구교환 또 온다…‘왕을 찾아서’ 설 개봉 확정 - 일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFMV9fcEF4bFY4b2Rqd01LOW9ESWUta2kyQndjSmNnNlZoSDQxRUdtX0JzQkJtcFFKYlpmZ1VlcFJPXzY0amlneExsUVBRSXJhNXB4Sk5yTjhPU1k?oc=5",
+          "publishedAt": "2026-12-15T23:25:00.000Z",
+          "source": "일간스포츠"
         }
       ],
-      "officialVideos": [],
+      "officialVideos": [
+        {
+          "videoId": "De0fQrW-7bE",
+          "title": "[왕을 찾아서] 티저 예고편👑",
+          "publishedAt": "2026-12-15T23:00:37.000Z",
+          "channel": "바이포엠스튜디오",
+          "url": "https://www.youtube.com/watch?v=De0fQrW-7bE"
+        },
+        {
+          "videoId": "TShC1US4-vw",
+          "title": "[왕을 찾아서] 티저 예고편 공개👑",
+          "publishedAt": "2026-12-15T23:00:07.000Z",
+          "channel": "바이포엠스튜디오",
+          "url": "https://www.youtube.com/watch?v=TShC1US4-vw"
+        }
+      ],
       "competitorVideos": [],
-      "score": 7
+      "score": 4
     },
     {
       "key": "국제시장2",
@@ -594,6 +612,104 @@
       "score": 3
     },
     {
+      "key": "웨어울프",
+      "title": "웨어울프",
+      "events": [
+        "poster",
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-13T23:03:19.000Z",
+      "latestAt": "2026-12-14T07:15:36.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "로버트 에거스 신작 ‘웨어울프’, 내년 1월 13일 국내 개봉 확정 - 뉴스플릭스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoZEhYbjlZTy01cWwxT0dRRkdLMDRPd2VLTFJ6bTZmbE9TNTFpTVdVMDh6eWFkSDVBNmdNOW8yMEJhSEpqRXpadlN4M2lqNy1pbjhULWdZZG91dmxSUDhsbV90ZjBsZkQyQlF5Yw?oc=5",
+          "publishedAt": "2026-12-14T07:15:36.000Z",
+          "source": "뉴스플릭스"
+        },
+        {
+          "title": "로버트 에거스 감독의 신작 '웨어울프', 2027년 1월 13일 개봉 확정! 메인 포스터 및 메인 예고편 공개 - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4enlCQUJsSlNBNlo5MllNd0J3d0VVMUxRVEtKOUU4TTkxRnpmTEZfblJJVHdoeG9Hc3NPNzFEVk5YX25jc2I0ckR1NWlvS1ZDbm0yckpxTTEzTzhFbk5RT1Ewcw?oc=5",
+          "publishedAt": "2026-12-14T02:42:28.000Z",
+          "source": "RNX뉴스"
+        },
+        {
+          "title": "‘웨어울프’, 내년 1월 13일 개봉 확정..메인 포스터·예고편 공개 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE55ZzZ4T2k0dF90Y0ZSY0NCdG5LbVZMTHR5SGV0MkJFU3QtUG54NG1tQ2ZTYkt4cTBFMm83dFBTT1RtUQ?oc=5",
+          "publishedAt": "2026-12-14T01:07:00.000Z",
+          "source": "브레이크뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "bmovie",
+      "title": "B-movie",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-15T23:34:57.000Z",
+      "latestAt": "2026-12-15T23:58:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'1월 컴백' 아이유, 'B-movie' 티저 공개…허남준과 고전영화 한 장면 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xUEVLWjRMWWNtakxHbkNESzY4RExkTEtodkhVbzBxU180SFZfM1lKV0l1U2d2UXhXeUhnOGhDMWZvY3YzMC03R3VtLU1NTE0?oc=5",
+          "publishedAt": "2026-12-15T23:58:00.000Z",
+          "source": "조이뉴스24"
+        },
+        {
+          "title": "\"고전 영화 주인공 변신\"… 아이유, 정규 6집 수록곡 'B-movie' MV 티저 공개 - 뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FRWVzOVZDQXUzSWEtWi1keDFSamZzZFlNeHVXSUhWSUVkYUZrQjhNa25QcXhMZmhDNHI0a1JvOEo3YThCN2kyYkZxbklOS1hjRnlYUXQyeUZIQWpJUkFONW9WMjBuTVBBNEhFYQ?oc=5",
+          "publishedAt": "2026-12-15T23:34:57.000Z",
+          "source": "뉴스버즈"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "고딩형사",
+      "title": "고딩형사",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T00:14:54.000Z",
+      "latestAt": "2026-12-15T23:44:28.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "19세 고딩 윤경호 내건 '고딩형사' 1월 13일 개봉 확정..'새해=코미디' 공식 잇는다 - 스포츠조선",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmQ2eFV5aml5WWF5d25BNHFkNGk1S2o0dnZGbU9YMTBZUzJ3M0U0QUNqTU1zQ1RHTjFVV1I5dk9JRFhkUTM3QVRtdENTQjFPanpXWjM2WTRmTEg5NGs2WlNNSnNHWkRCUVR5Y29rZGQwVHZFOWZvQ25ydDZLSDI3ZGdVWEU?oc=5",
+          "publishedAt": "2026-12-15T23:44:28.000Z",
+          "source": "스포츠조선"
+        },
+        {
+          "title": "윤경호·김혜윤 '고딩형사', 개봉일 확정…제작기 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LYTNrMm9sNUdxZkpTQnNiOHlxMHl4a2pVWHBXNTA0cTFfckJobFdRLUdUTTRZMDVaVTZCYk5Bc2V5cFg5V3pHYVRKLVMzMVlYYkdkaWhTSW9xUExLQncyRjJaRThfQQ?oc=5",
+          "publishedAt": "2026-12-15T22:38:26.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "각성",
       "title": "각성",
       "events": [
@@ -624,36 +740,106 @@
       "score": 2
     },
     {
-      "key": "웨어울프",
-      "title": "웨어울프",
+      "key": "감옥의맛",
+      "title": "감옥의 맛",
       "events": [
-        "poster",
-        "trailer",
         "release"
       ],
       "sourceCount": 2,
       "official": false,
       "kind": "film",
-      "firstSeenAt": "2026-12-13T23:03:19.000Z",
-      "latestAt": "2026-12-14T02:42:28.000Z",
-      "fresh": true,
+      "firstSeenAt": "2026-12-13T22:35:00.000Z",
+      "latestAt": "2026-12-14T09:31:42.000Z",
+      "fresh": false,
       "articles": [
         {
-          "title": "로버트 에거스 감독의 신작 '웨어울프', 2027년 1월 13일 개봉 확정! 메인 포스터 및 메인 예고편 공개 - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4enlCQUJsSlNBNlo5MllNd0J3d0VVMUxRVEtKOUU4TTkxRnpmTEZfblJJVHdoeG9Hc3NPNzFEVk5YX25jc2I0ckR1NWlvS1ZDbm0yckpxTTEzTzhFbk5RT1Ewcw?oc=5",
-          "publishedAt": "2026-12-14T02:42:28.000Z",
-          "source": "RNX뉴스"
+          "title": "'감옥의 맛' 이선빈X박지환, 교도소엔 무슨 일?…설 개봉 확정 - 이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZDNWLTRXZ05tazRTYkxpcWFIWHBYMlVIMnlNeHJJdzhCdGhUMEYxbER4N1VOdDJqWnNscTBkTFpHZVN0OVBRMi1uTVZQX3FHTmxxWUpjdkVHUnhsamJiWDJrZXVPY2xVX1BVWS04UzhjNngyNWlsTlpYdTNRbm8yUg?oc=5",
+          "publishedAt": "2026-12-14T09:31:42.000Z",
+          "source": "이데일리"
         },
         {
-          "title": "‘웨어울프’, 내년 1월 13일 개봉 확정..메인 포스터·예고편 공개 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE55ZzZ4T2k0dF90Y0ZSY0NCdG5LbVZMTHR5SGV0MkJFU3QtUG54NG1tQ2ZTYkt4cTBFMm83dFBTT1RtUQ?oc=5",
-          "publishedAt": "2026-12-14T01:07:00.000Z",
-          "source": "브레이크뉴스"
+          "title": "이선빈·박지환 '감옥의 맛', 내년 2월 개봉 확정…강우석의 시네마서비스 배급 - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rc2hlR2JVX1J3OEhQc2w0eUJmY2pLQkh5bjZPdXhkTnRBNTBXWjBIN2lSajZfZ1lJUVBtYzI5dEdaYloyWGotRDZrRUlIRWpXcGIzbjF3NA?oc=5",
+          "publishedAt": "2026-12-14T07:07:16.000Z",
+          "source": "뉴스1"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "듄파트3",
+      "title": "듄: 파트3",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-15T23:49:53.000Z",
+      "latestAt": "2026-12-15T23:49:53.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'듄: 파트3' 오늘 개봉…티모시 샬라메x젠데이아 결전 포스터 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93RkZDOEVTWEhNSi1INFVrUndzbDFmeTJjdlRuUkpNTkJybFpfbU1FLWh6bUZTMi1uSnJnS3VVTmF5cktGSWhMaDNSTzdXV3BfcmxGdEwwc3JoWVR6VFdtMVZBSDMwX0dycUFv?oc=5",
+          "publishedAt": "2026-12-15T23:49:53.000Z",
+          "source": "맥스무비"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "오열하느라머리아팠다",
+      "title": "오열하느라 머리 아팠다",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-15T22:43:16.000Z",
+      "latestAt": "2026-12-15T22:43:16.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "메구로 렌, 생일날 크랭크인… “오열하느라 머리 아팠다” (‘머지않아, 이별입니다’) - MHN스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzTmJGU0Y4T2MwZ19oT0gyQjdGcmZuTjkwX3djb1lqZi00MjVSMFl3bEp3SmJfWW5yVHlpS3JYeHN0bHdCOEJpVk5HLXV3Zzd4dEdqZHN0cG80dFI4bElSRmE0MA?oc=5",
+          "publishedAt": "2026-12-15T22:43:16.000Z",
+          "source": "MHN스포츠"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "82년생김지영",
+      "title": "82년생 김지영",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-15T16:26:16.000Z",
+      "latestAt": "2026-12-15T16:26:16.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[단독] '82년생 김지영' 김성철, 캐스팅 확정..정유미 남동생 됐다 - OSEN",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UMll6SzZMeE1CUm14MEtnbkVxNDN5VU51TEhvOHhaWXBGYUZXSHZkSnRiT3dWTEEzNzZ5SHNWRWtmX1dMMGtkQlMzeWh3eV9jRDg5VQ?oc=5",
+          "publishedAt": "2026-12-15T16:26:16.000Z",
+          "source": "OSEN"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "계약결혼",
@@ -977,30 +1163,6 @@
       "score": 1
     },
     {
-      "key": "동상이몽2",
-      "title": "동상이몽2",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-10T23:08:07.000Z",
-      "latestAt": "2026-12-14T04:44:45.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "[단독] ‘12일 결혼’ 신화 앤디·이은주, SBS ‘동상이몽2’ 출연 확정 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FSU01UUxnemhQUUVBak0wbFhwVjFfMFBVSmdQTEhtakt2WWdmb3ZUZTg0OTBPNXNBUE9xQmEzTTJxaFhvYTVRdFNaTEtWTDN1eFR6Rw?oc=5",
-          "publishedAt": "2026-12-14T04:44:45.000Z",
-          "source": "JTBC"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "미스터리택배",
       "title": "미스터리 택배",
       "events": [
@@ -1010,13 +1172,13 @@
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-14T01:58:04.000Z",
-      "latestAt": "2026-12-14T01:58:04.000Z",
+      "latestAt": "2026-12-14T02:02:47.000Z",
       "fresh": true,
       "articles": [
         {
           "title": "어쩌다 필름, ‘미스터리 택배’ 12월 30일 개봉 확정 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iZ2VjQUNzVTBDT3owblNjUjJFb1V5ZHRrblYyNUI5Uy1TNy00a3JNTmlpdjdLODNydDZXbllDalZLOUw3X1QtRXpNeFNTSFVDUm9fLU96RFpzczVTdG9sTFdoajJEcW5KcXVhOdIBb0FVX3lxTE43QUVXc1RFS25BY3FiT3VZOEtFZFpVU2Rsb2tveFFrd2ExcmV0QWJBQUwtdGx0QWctX1JkZ1pBd0tvUVZySWtoOEFNa1lwTnJPVDJGeVBFb055VGJZUGhIS19ncFVUcFBjUjVJYXRsVQ?oc=5",
-          "publishedAt": "2026-12-14T01:58:04.000Z",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43QUVXc1RFS25BY3FiT3VZOEtFZFpVU2Rsb2tveFFrd2ExcmV0QWJBQUwtdGx0QWctX1JkZ1pBd0tvUVZySWtoOEFNa1lwTnJPVDJGeVBFb055VGJZUGhIS19ncFVUcFBjUjVJYXRsVdIBb0FVX3lxTE43QUVXc1RFS25BY3FiT3VZOEtFZFpVU2Rsb2tveFFrd2ExcmV0QWJBQUwtdGx0QWctX1JkZ1pBd0tvUVZySWtoOEFNa1lwTnJPVDJGeVBFb055VGJZUGhIS19ncFVUcFBjUjVJYXRsVQ?oc=5",
+          "publishedAt": "2026-12-14T02:02:47.000Z",
           "source": "한스경제"
         }
       ],
@@ -1042,54 +1204,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kUEdqWUdSenZzVG9uVWhjQ1RfUjBuU1Z0M0NUWEtaYkRtREJrT2lIWVZDVmhmeFNtVGJacTU4ZlMxdGd3blkwTi0yQXBGazNWVFZNY29KWGFYWFpjVEduSktQQ2Njdw?oc=5",
           "publishedAt": "2026-12-14T00:08:28.000Z",
           "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "전현무계획",
-      "title": "전현무계획",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-13T23:56:00.000Z",
-      "latestAt": "2026-12-13T23:56:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "‘전현무계획’, 18일 시즌 5로 돌아온다…영화 예고편 같은 티저 공개 - 스포츠경향",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53UEY0YmljdE5Bd2ZnODBDUjZtU0ZHdGR3T3Vfa1VGQ2JHVkhONjJMZkNjWDFWYnQ5cFFxS2ZEV2VtVTBHaEh4MlN5ei1nMWpHcGx3UlFxZTdzMWtVTmfSAWNBVV95cUxOcWpHaDZidFQyRlVvaGdxSHpkLTVjUUlPUlZtcU1aVzVaOGxNRVNxcEtJUUZ1bW1iRENURjBzTEQ0SHZhZ3BJbkxoNVItc2dDTjlGc0FjR21XUy1tVmppZEhJQVU?oc=5",
-          "publishedAt": "2026-12-13T23:56:00.000Z",
-          "source": "스포츠경향"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "약한영웅",
-      "title": "약한영웅",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-13T21:47:21.000Z",
-      "latestAt": "2026-12-13T21:47:21.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "박지훈·최현욱·홍경, 웨이브 ‘약한영웅’ 출연 확정 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zZUNDcG9FM21ja0ZhSlhIR2dqbjZDQXVyWjBQUnV3RTZjWktaUDNkai1ob0VyNnU0VmFDdHVaNFNBX3FWZEQwdlpDZERPaFBlR29mUA?oc=5",
-          "publishedAt": "2026-12-13T21:47:21.000Z",
-          "source": "JTBC"
         }
       ],
       "officialVideos": [],
@@ -1218,6 +1332,7 @@
     "2026kbs연예대상": "2026-12-14T08:36:38.000Z",
     "왕따모두의최애가되다": "2026-12-14T08:50:00.000Z",
     "남벌": "2026-12-14T19:53:23.000Z",
+    "파이프라인": "2026-12-14T21:09:52.000Z",
     "6만관객동원": "2026-12-14T22:45:29.000Z",
     "유캔씨에브리씽": "2026-12-14T23:12:40.000Z",
     "태연한거짓말x이섭의연애": "2026-12-14T23:32:53.000Z",
@@ -1226,16 +1341,20 @@
     "ai기반비용혁신포럼2027": "2026-12-15T07:46:42.000Z",
     "kbs연기대상": "2026-12-15T07:52:57.000Z",
     "계약결혼": "2026-12-15T14:32:12.000Z",
-    "파이프라인": "2026-12-14T21:09:52.000Z"
+    "왕을찾아서": "2026-12-15T23:25:00.000Z",
+    "bmovie": "2026-12-15T23:34:57.000Z",
+    "듄파트3": "2026-12-15T23:49:53.000Z",
+    "오열하느라머리아팠다": "2026-12-15T22:43:16.000Z",
+    "82년생김지영": "2026-12-15T16:26:16.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
     "수리남": "2026-12-08T10:49:52.214Z",
     "은퇴요원관리팀": "2026-12-12T00:07:31.607Z",
     "금지된여자": "2026-12-10T14:19:41.893Z",
-    "너의그라운드": "2026-12-15T19:28:02.404Z",
+    "너의그라운드": "2026-12-16T00:07:30.084Z",
     "신병더무비": "2026-12-09T11:07:08.699Z",
-    "현혹": "2026-12-15T19:28:02.404Z",
+    "현혹": "2026-12-16T00:07:30.084Z",
     "꽃은미끼야": "2026-12-09T11:07:08.699Z",
     "사짜변호사": "2026-12-08T10:49:52.214Z",
     "궁에는개꽃이산다": "2026-12-09T11:07:08.699Z",
@@ -1256,7 +1375,7 @@
     "스파이더맨비욘드더유니버스": "2026-12-11T09:07:32.915Z",
     "니돈내산": "2026-12-09T11:07:08.699Z",
     "하얀스캔들": "2026-12-10T09:07:33.017Z",
-    "2026kbs연기대상": "2026-12-15T19:28:02.404Z",
+    "2026kbs연기대상": "2026-12-16T00:07:30.084Z",
     "무현두도시이야기": "2026-12-09T11:07:08.699Z",
     "흑백요리사": "2026-12-09T11:07:08.699Z",
     "약사의혼잣말망비의비보": "2026-12-09T11:07:08.699Z",
@@ -1268,8 +1387,8 @@
     "파괴지황": "2026-12-11T00:07:28.335Z",
     "송강호와의첫연기호흡": "2026-12-10T14:19:41.893Z",
     "고질라x콩슈퍼노바": "2026-12-12T00:07:31.607Z",
-    "각성": "2026-12-15T19:28:02.404Z",
-    "천천히강렬하게": "2026-12-15T19:28:02.404Z",
+    "각성": "2026-12-16T00:07:30.084Z",
+    "천천히강렬하게": "2026-12-16T00:07:30.084Z",
     "스마일클리닉": "2026-12-10T14:19:41.893Z",
     "와일드카드": "2026-12-11T00:07:28.335Z",
     "구미호뎐1938": "2026-12-15T00:07:34.933Z",
@@ -1279,7 +1398,7 @@
     "winter": "2026-12-11T00:07:28.335Z",
     "밤을기다리는사람들": "2026-12-11T00:07:28.335Z",
     "포켓몬스터와일드카드": "2026-12-11T00:07:28.335Z",
-    "묘한미소": "2026-12-15T19:28:02.404Z",
+    "묘한미소": "2026-12-16T00:07:30.084Z",
     "한강": "2026-12-11T00:07:28.335Z",
     "나인투식스": "2026-12-11T00:07:28.335Z",
     "폭설": "2026-12-11T00:07:28.335Z",
@@ -1289,15 +1408,15 @@
     "로즈오브워": "2026-12-11T09:07:32.915Z",
     "약제사일기": "2026-12-11T14:55:50.054Z",
     "수퍼소닉4": "2026-12-12T00:07:31.607Z",
-    "국제시장2": "2026-12-15T19:28:02.404Z",
+    "국제시장2": "2026-12-16T00:07:30.084Z",
     "낫얼론": "2026-12-12T09:07:31.085Z",
     "두근두근크루즈": "2026-12-12T00:07:31.607Z",
     "국민부자": "2026-12-12T09:07:31.085Z",
     "소닉더헤지혹": "2026-12-11T14:55:50.054Z",
     "나의트로이카": "2026-12-13T00:07:31.768Z",
-    "크로스2": "2026-12-15T19:28:02.404Z",
-    "고딩형사": "2026-12-12T00:07:31.607Z",
-    "쥬만지오픈월드": "2026-12-15T19:28:02.404Z",
+    "크로스2": "2026-12-16T00:07:30.084Z",
+    "고딩형사": "2026-12-16T00:07:30.084Z",
+    "쥬만지오픈월드": "2026-12-16T00:07:30.084Z",
     "아부지는그래살아야하는줄알았다": "2026-12-12T00:07:31.607Z",
     "전지적차애시점": "2026-12-11T09:07:32.915Z",
     "넷플릭스1위": "2026-12-12T00:07:31.607Z",
@@ -1307,7 +1426,7 @@
     "구미호뎐": "2026-12-12T14:41:57.536Z",
     "언더커버블랙에이전트": "2026-12-12T00:07:31.607Z",
     "앵그리버드3": "2026-12-12T00:07:31.607Z",
-    "정가네": "2026-12-15T19:28:02.404Z",
+    "정가네": "2026-12-16T00:07:30.084Z",
     "찰나의스토커": "2026-12-14T00:08:02.337Z",
     "동상이몽2": "2026-12-15T19:28:02.404Z",
     "드래곤길들이기2": "2026-12-13T00:07:31.768Z",
@@ -1325,28 +1444,33 @@
     "앞집한방옆집양방": "2026-12-14T13:53:43.872Z",
     "로맨틱컴퓨터": "2026-12-14T13:53:43.872Z",
     "블러드액스": "2026-12-15T00:07:34.933Z",
-    "범죄도시5": "2026-12-15T19:28:02.404Z",
+    "범죄도시5": "2026-12-16T00:07:30.084Z",
     "약한영웅": "2026-12-15T19:28:02.404Z",
-    "감옥의맛": "2026-12-15T19:28:02.404Z",
-    "웨어울프": "2026-12-15T19:28:02.404Z",
+    "감옥의맛": "2026-12-16T00:07:30.084Z",
+    "웨어울프": "2026-12-16T00:07:30.084Z",
     "2026mbc가요대제전": "2026-12-14T00:08:02.337Z",
     "전현무계획": "2026-12-15T19:28:02.404Z",
-    "마법의숲신비한나무의비밀": "2026-12-15T19:28:02.404Z",
-    "미스터리택배": "2026-12-15T19:28:02.404Z",
-    "고려거란전쟁": "2026-12-15T19:28:02.404Z",
-    "슈가케인": "2026-12-15T19:28:02.404Z",
+    "마법의숲신비한나무의비밀": "2026-12-16T00:07:30.084Z",
+    "미스터리택배": "2026-12-16T00:07:30.084Z",
+    "고려거란전쟁": "2026-12-16T00:07:30.084Z",
+    "슈가케인": "2026-12-16T00:07:30.084Z",
     "극장판마법소녀마도카마기카": "2026-12-15T09:07:41.503Z",
     "2026kbs연예대상": "2026-12-15T09:07:41.503Z",
-    "왕따모두의최애가되다": "2026-12-15T19:28:02.404Z",
-    "남벌": "2026-12-15T19:28:02.404Z",
-    "6만관객동원": "2026-12-15T19:28:02.404Z",
-    "유캔씨에브리씽": "2026-12-15T19:28:02.404Z",
-    "태연한거짓말x이섭의연애": "2026-12-15T19:28:02.404Z",
-    "이섭의연애": "2026-12-15T19:28:02.404Z",
+    "왕따모두의최애가되다": "2026-12-16T00:07:30.084Z",
+    "남벌": "2026-12-16T00:07:30.084Z",
+    "파이프라인": "2026-12-16T00:07:30.084Z",
+    "6만관객동원": "2026-12-16T00:07:30.084Z",
+    "유캔씨에브리씽": "2026-12-16T00:07:30.084Z",
+    "태연한거짓말x이섭의연애": "2026-12-16T00:07:30.084Z",
+    "이섭의연애": "2026-12-16T00:07:30.084Z",
     "니가좋아": "2026-12-15T09:07:41.503Z",
-    "ai기반비용혁신포럼2027": "2026-12-15T19:28:02.404Z",
+    "ai기반비용혁신포럼2027": "2026-12-16T00:07:30.084Z",
     "kbs연기대상": "2026-12-15T09:07:41.503Z",
-    "계약결혼": "2026-12-15T19:28:02.404Z",
-    "파이프라인": "2026-12-15T19:28:02.404Z"
+    "계약결혼": "2026-12-16T00:07:30.084Z",
+    "왕을찾아서": "2026-12-16T00:07:30.084Z",
+    "bmovie": "2026-12-16T00:07:30.084Z",
+    "듄파트3": "2026-12-16T00:07:30.084Z",
+    "오열하느라머리아팠다": "2026-12-16T00:07:30.084Z",
+    "82년생김지영": "2026-12-16T00:07:30.084Z"
   }
 }
