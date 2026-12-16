@@ -368,7 +368,7 @@
   "language": "Python"
  },
  "AstrBotDevs/AstrBot": {
-  "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+  "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
   "language": "Python"
  },
  "Augani/openreel-video": {
@@ -2364,7 +2364,7 @@
   "language": "TypeScript"
  },
  "TNTcraftHIM/Piik": {
-  "description": "Free, open-source screen sharing for private live streams with friends. Watch together in a browser or self-host Piik. 免费开源的私密屏幕共享，支持游戏直播、一起看电影与自部署。",
+  "description": "Your own online living room — free, open-source, self-hosted screen sharing, room voice, watch-together & co-play. Friends join in a browser. 免费开源的线上客厅：P2P 屏幕共享、房间语音、同步观影与远程同乐，发链接浏览器即进，支持自托管。",
   "language": "Rust"
  },
  "TabbyML/tabby": {
@@ -3105,7 +3105,7 @@
  },
  "andrewyng/openworker": {
   "description": "",
-  "language": "Python"
+  "language": "Rust"
  },
  "android/architecture-samples": {
   "description": "A collection of samples to discuss and showcase different architectural tools and patterns for Android apps.",
@@ -3752,7 +3752,7 @@
   "language": "Lua"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
-  "description": "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的可复现实证研究，支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
+  "description": "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
   "language": "Stata"
  },
  "builderz-labs/mission-control": {
@@ -3844,7 +3844,7 @@
   "language": "C++"
  },
  "career-ops-hq/career-ops": {
-  "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+  "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
   "language": "JavaScript"
  },
  "casey/just": {
@@ -4921,6 +4921,10 @@
  },
  "fish-shell/fish-shell": {
   "description": "The user-friendly command line shell.",
+  "language": "Rust"
+ },
+ "flectar/mail": {
+  "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
   "language": "Rust"
  },
  "flipped-aurora/gin-vue-admin": {
@@ -6614,6 +6618,10 @@
  "marcelroed/gigatoken": {
   "description": "Language model tokenization at GB/s",
   "language": "Rust"
+ },
+ "margbug01/MyDouyin": {
+  "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+  "language": "Go"
  },
  "markedjs/marked": {
   "description": "A markdown parser and compiler. Built for speed.",
@@ -8548,7 +8556,7 @@
   "language": "Shell"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "language": "Python"
  },
  "siddharthvaddem/openscreen": {
@@ -9372,7 +9380,7 @@
   "language": "Go"
  },
  "unslothai/unsloth": {
-  "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
   "language": "Python"
  },
  "upscayl/upscayl": {
