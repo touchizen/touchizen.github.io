@@ -1,7 +1,140 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T00:07:28.123Z",
+  "updatedAt": "2026-12-17T05:40:35.052Z",
   "works": [
+    {
+      "key": "뜨거운안녕",
+      "title": "뜨거운 안녕",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-16T22:05:04.000Z",
+      "latestAt": "2026-12-16T22:05:04.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'뜨거운 안녕' 조현철, 미공개 스틸 공개 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqRHlfOURLRFotUnI5dmJBRmhCc1Y3Z2NVc2RCS3BnOFJxY1pPNWZpd0pDTTI4clRPcG5Ibm94TjlCZmhub05Yd0U0X1Q3STlpYzFfOVplZmFuTFBaUTRSaUgxd0JwZGZ2ODdGVndaaUdYZw?oc=5",
+          "publishedAt": "2026-12-16T22:05:04.000Z",
+          "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "WJA5MEk6cC4",
+          "title": "[최종화 선공개] 해체도 아수라답게! 웃음과 비명이 가득한 세 남자의 독립 준비🤣 (ft. 아수라의 첫 여행?🚙) #뜨거운안녕 EP.12",
+          "publishedAt": "2026-12-17T00:30:28.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=WJA5MEk6cC4"
+        },
+        {
+          "videoId": "u1i55DpJB6Y",
+          "title": "[최종화 예고] 굿바이 아수라👋 마지막 무대에 여러분을 초대합니다🔥 #뜨거운안녕",
+          "publishedAt": "2026-12-16T15:40:37.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=u1i55DpJB6Y"
+        },
+        {
+          "videoId": "qfMej3rQs58",
+          "title": "아수라 팬은 광인밖에 없나 봐😳⚠️ #뜨거운안녕",
+          "publishedAt": "2026-12-16T15:39:04.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=qfMej3rQs58"
+        },
+        {
+          "videoId": "0nKtRec9SFA",
+          "title": "우리가 최선을 다할 동안 너는 최악을 다 했나 보지🙄 #뜨거운안녕",
+          "publishedAt": "2026-12-16T15:38:04.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=0nKtRec9SFA"
+        },
+        {
+          "videoId": "IOTytPMKaRU",
+          "title": "태구야 네 친구들도 너 미쳤단다‼️ 아이고 두야🤦‍♂️ #뜨거운안녕",
+          "publishedAt": "2026-12-16T15:37:10.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=IOTytPMKaRU"
+        },
+        {
+          "videoId": "QMIMcpOshRc",
+          "title": "메소드 연기 어디다 써먹어? 약속 파투 낼 때📞 #뜨거운안녕",
+          "publishedAt": "2026-12-16T15:36:27.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=QMIMcpOshRc"
+        },
+        {
+          "videoId": "C9JUluWnaL0",
+          "title": "처음 듣는 아버지의 진심 그리고 인정💌 #뜨거운안녕",
+          "publishedAt": "2026-12-16T15:35:21.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=C9JUluWnaL0"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 8
+    },
+    {
+      "key": "현혹",
+      "title": "현혹",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T23:06:00.000Z",
+      "latestAt": "2026-12-17T02:30:03.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'현혹' 허준호, 피도 눈물도 없는 야차 사냥꾼으로 변신! 바야르마 캐릭터 스틸 공개! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oNE1nclY3Vk05NWFJQUF3ZXgtVER2STdES3QxNFhHaVo3Tm1yTVl0VExHLU9WWUlVTVZ4YnJDR1ROc0FhM3JCTVYxMDl5NzlNbUNwSlJ2UlhGd0RQdG9scFM0dw?oc=5",
+          "publishedAt": "2026-12-17T02:30:03.000Z",
+          "source": "RNX뉴스"
+        },
+        {
+          "title": "‘현혹’ 허준호, 피도 눈물도 없는 야차 사냥꾼 변신..바야르마 캐릭터 스틸 공개 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHOXRoMmd5N0l6U21Uc1I5cDhnM2xqSnQyU3pCQ19OYTh1RlhTeUU2MHZKbHlQVW9BWFhjcjJJQmpnZw?oc=5",
+          "publishedAt": "2026-12-17T01:02:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "디즈니+, ‘현혹’ 허준호 바야르마 캐릭터 스틸 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51dDZpRXJWSW1NcDdSeGZKNzlXRmVCajlWa3BNbUR4RWxUTGVKVGR1Q3FFMk1ZZG9mbERrQmR4RHZTcjZBTVU0N191WjRrX3ZXMEkxQ2xlNWprWWdadm5aUlZyV21jSjczbTBBZ9IBb0FVX3lxTFBuNzIxNkRKM0tLTGZuc1dteVdjYy1tbGZpQ3dBbG5zMnNBOUNxbUpaUzZZU1ZOSWwxRWp6Z0lkU2Zzb25iN1JOUGRjQzVwaEJtampYMkpmZ0g0MnN5UEs3NzVHYnluckozcTdpTTZrUQ?oc=5",
+          "publishedAt": "2026-12-17T00:39:49.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "vXDt3OTBX3A",
+          "title": "클릭한 사람들 다 현혹됨 | [현혹] 예고편 기대 반응 모음집 쇼츠 | 디즈니+",
+          "publishedAt": "2026-12-17T03:00:14.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=vXDt3OTBX3A"
+        }
+      ],
+      "competitorVideos": [
+        {
+          "videoId": "uBBrjNHDkag",
+          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
+          "publishedAt": "2026-12-03T09:11:04.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
+        },
+        {
+          "videoId": "xrLG11PW-ZQ",
+          "title": "와..  《현혹》 첫 영상 떴다..🔥 디즈니+가 '재혼황후' 다음 작으로 선택한 [수지, 김선호] 조합의 역대급 실사화 드라마ㄷㄷ 싱크로율 지리네..? (+ 수지 실조찬)",
+          "publishedAt": "2026-11-25T07:15:45.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=xrLG11PW-ZQ"
+        }
+      ],
+      "score": 4
+    },
     {
       "key": "너의그라운드",
       "title": "너의 그라운드",
@@ -42,6 +175,72 @@
       "score": 3
     },
     {
+      "key": "왕을찾아서",
+      "title": "왕을 찾아서",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-15T23:25:00.000Z",
+      "latestAt": "2026-12-17T02:43:58.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'왕을 찾아서' 펀치볼에 떨어진 정체불명 존재…스틸 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80dlFiUjBoQzBSRTJOekQyd1ZFS1RCZWdCY2ZYbTZvaG92eDVheXJpWGRqLXRTNl9UWmpTVHpvenJFUkhib2FaakFDbkUwNFVDdm14U3hTX1p5QzNBa001cHNmRVJpSUE0RnZV?oc=5",
+          "publishedAt": "2026-12-17T02:43:58.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "구교환 주연 '왕을 찾아서', 보도스틸 공개 - SR타임스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NR3p4MURtQzZjU0JNRHV5S1prT0xrY0JXUzlZakc0c2ItUmNJRzExQ3pDcy01cE5uMnNUcE1kbFU3NFdBbGVvQzFLQ1ZER1pfYm14V3FHSFpaSENxMDB0TTlWLUlzRkdy0gFrQVVfeXFMTUtISVcxRVY1OVJsRWpzcHhDYUhwWk5CdlVUSkdRTm9meUx1d1NQbldnTHFwLVRaVU0yeExrOFNEaVd5MU5GTmdPVDZuNzdnWjlrejBQaHNwV1lQZ0l2a2Zua2tQcWlvMUEzUU0?oc=5",
+          "publishedAt": "2026-12-16T23:26:38.000Z",
+          "source": "SR타임스"
+        },
+        {
+          "title": "구교환·서현·유재명, ‘왕을 찾아서’ 미지의 존재와 마주한 사람들…스틸 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FNlJmUXFTR09zU0xNczQydHVZeVYxcEVKaVBPNGdwdy1qaTVEZHRuOS1PanZyckxiWkJzc05VWVFsNWpfdVV3amx5QTFNdU1GVm81TVJ3elNuT0doekNhUW9UaVJDZw?oc=5",
+          "publishedAt": "2026-12-16T23:06:19.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "꽃은미끼야",
+      "title": "꽃은 미끼야",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T23:12:36.000Z",
+      "latestAt": "2026-12-17T02:48:35.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "김경남, \\'꽃은 미끼야\\' 캐스팅 확정…우도환·채수빈과 호흡 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XbVp6S1B0WDZsd1NqRDhMUC1TTkFWLWpzOWJTOFFaRjV1T2Z0TFNxYmdoVFFBVGczVFE5cnhYLW02ZF9PYlFBWm9WNG0wTmYycFpSaUc3elZ0c2ZLaDM3bm5RbVo5VS1yRXkw?oc=5",
+          "publishedAt": "2026-12-17T02:48:35.000Z",
+          "source": "티브이데일리"
+        },
+        {
+          "title": "김경남, SBS '꽃은 미끼야' 출연 확정 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVXRDTHowTE9kdHczZ09RVWhMSzVKTEJsOWE3dkVWblpKcjQwTDFaTmVKSlZ0aC1SbWI4OHNwcmdRMU1pekNaV1BBQ0dyR0VHa3NiX2trUWU5VTBsWDNrLUpNWm8?oc=5",
+          "publishedAt": "2026-12-17T01:43:51.000Z",
+          "source": "bnt뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "디스이즈포유",
       "title": "디스 이즈 포 유",
       "events": [
@@ -70,6 +269,266 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "을앗차차",
+      "title": "을앗차차",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-17T01:06:00.000Z",
+      "latestAt": "2026-12-17T01:09:34.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "진영, ‘을앗차차’ 출연 확정…목욕탕 알바생→초능력 히어로 변신 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZejNFdGJkbmhDVHdRZi1IcVJ1X1RsaUxTc3h6eG02ZzFEdGhGamZvVHR3LU1PQW00MkpaNjRfbXhwUHRTTEV1MDlXSExwbUhUbjNpQ25DTTYyc2ppbk9FQWx6TjV0QQ?oc=5",
+          "publishedAt": "2026-12-17T01:09:34.000Z",
+          "source": "싱글리스트"
+        },
+        {
+          "title": "진영, '을앗차차' 캐스팅⋯생애 첫 SF 코믹 히어로물 도전 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FVGREMkpINEFtdHRWaVlqVXhSUHdQNXNlUGZ3Q0ZXNi1FZGk1d2g1ZXJBa2pMMWg5N0dBSEkxT3VKclRLb0xpMkVSNmpaR2c?oc=5",
+          "publishedAt": "2026-12-17T01:06:00.000Z",
+          "source": "조이뉴스24"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "저스트메이크업",
+      "title": "저스트 메이크업",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-17T00:26:33.000Z",
+      "latestAt": "2026-12-17T01:20:17.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'저스트 메이크업' 시즌2, 8~9화 스틸 공개...나연 진행에 자우림 등판까지 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jRjdXT1l2cjN2OFJCeS1yZjBQcWxWN0owQ0c2WjJ1UWdLQWtueW9FbzBKMWhJV2ZkQ1A3S2ZJQ2tNVGNSV3pkMTg3MzhodGt1dFRR?oc=5",
+          "publishedAt": "2026-12-17T01:20:17.000Z",
+          "source": "entersia.net"
+        },
+        {
+          "title": "[보도자료] ‘저스트 메이크업’ 시즌2, 8~9화 예고 스틸 공개! MC 나연도 놀란 우아한 윤주모부터 청순한 허니제이까지 스타들의 이미지 대변신! - 쿠팡 뉴스룸",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOR3dsbWx3bDJkMkJyWUlKZno1cnJCTWktZGlXQXBRSEU5N1RoM1NLRUx4Wm9hQU1nR1JTSzVSWUdob3UtdW9aRXpKeUpZRXdEN2c?oc=5",
+          "publishedAt": "2026-12-17T00:26:33.000Z",
+          "source": "쿠팡 뉴스룸"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "각성",
+      "title": "각성",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T00:04:45.000Z",
+      "latestAt": "2026-12-17T00:31:04.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "피 흘리며 묵주 쥔 이준혁…SBS ‘각성’ 첫 스틸 공개 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFUk54MDVVZ2FzbWdUTmtCczdIRDNJc2NFelhCRDZIbWVYSkxYbzBfM1AzQVoxUHRYQy1fZXNwYmc0UWQ0WUVENkt3Z2p1MU96Smw4MWtkX01COUdBdnJTSzNJcExNTGp3Y2N1cjZ3?oc=5",
+          "publishedAt": "2026-12-17T00:31:04.000Z",
+          "source": "스포츠동아"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "바바라",
+      "title": "바바라!",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-16T17:42:26.000Z",
+      "latestAt": "2026-12-16T17:42:26.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'바바라!' 미취학 아동용 애니메이션 각색판이 카툰 네트워크 인터내셔널에 의해 제작 확정되었습니다. - Animation Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZUstNEFaUnZGWTJWSEtoRlRoM2Z6RFhaOUtVSVhKSDNfN25ocXRsUnBkekNObzg1Wjdna3JCREItRm1kUkI0UTdPZVJsWURSbE8wYlVOR25JZkphNGIzSlJsdGp0QjRWOWhzOW9pV0s4UHliZ29HaVBCQjZEQ05idU5BN1Z4SHhkQW1XOWl3NWRiYmNpRmJ4ZTU4NVFkRmhlRm1RMVlZWTBPTFk0WThjTlNKaGtRdU9M?oc=5",
+          "publishedAt": "2026-12-16T17:42:26.000Z",
+          "source": "Animation Magazine"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "의원님이보우하사",
+      "title": "의원님이 보우하사",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-16T07:47:31.000Z",
+      "latestAt": "2026-12-17T01:14:18.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "tvN '의원님이 보우하사', 김윤석X김선호의 기묘한 공조… 첫 스틸 베일 벗었다 - m.ctnews.kr",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyQ01aM3VtS1FLb3haTndTWVFhSDJ3Y2JESTRGSWMzZm1GUlRWUWg3WjM1N0U1TlpBWVkxNG04UHFleUdNbGdvUG5Nbmx4NUR0?oc=5",
+          "publishedAt": "2026-12-17T01:14:18.000Z",
+          "source": "m.ctnews.kr"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "지우러가는길",
+      "title": "지우러 가는 길",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-17T00:34:29.000Z",
+      "latestAt": "2026-12-17T00:34:29.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "트리플픽쳐스, 영화 ‘지우러 가는 길’ 스페셜 포스터 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lTmFRMjU3N2wyMFZwYV9FdEZkeXU4cEpMVUZURmQ2azltZDRPMldnOFJZdjh4VlBlMnJQUjlqMFRtbjNmMl9ubmk4aUFFUU5XQmRIUWppSjNSemlPMVJUQmtyb0x5WDF0WG4tZtIBb0FVX3lxTFBrSEJjOGVOZG04eWZzbDRZN0l2UWx4emVJelJjV0tmSGU5QWhxZUF1MzBMdF9nSWR1Snp4ZThUY0QyZGhYekZ6QXFKSnBZTzgycXVhdENQMGhfa1lhdG01UWRNT1c1aFI2X3pxZUg0RQ?oc=5",
+          "publishedAt": "2026-12-17T00:34:29.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "크로스2",
+      "title": "크로스 2",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T00:13:24.000Z",
+      "latestAt": "2026-12-17T00:50:11.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "영화 '크로스 2', 두 배 더 짜릿해진 오락 액션 어드벤처가 온다! 보도스틸 공개 - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0eEVaaHVEdjR5WmxVdC0wX1FqejVWVUFETTBWRUlybjVGa0FEQndaQkpYZmdHRmVra2lTUTlHN1MzSlp1T2NMdHpsSGJSUm1kWkpfVjlpYk5LdFV6cnoyUVFDSQ?oc=5",
+          "publishedAt": "2026-12-17T00:50:11.000Z",
+          "source": "RNX뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "KMM8eh6fxo8",
+          "title": "🔥볼트론 실사화, '고질라X콩' 지리네ㄷㄷ🔥 스케일 진짜 미쳐버렸다는 《해외 블록버스터 라인업》 + 연말 개봉하는 '크로스 2'까지!",
+          "publishedAt": "2026-12-11T08:20:10.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=KMM8eh6fxo8"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "key": "크리스탈레이크",
+      "title": "크리스탈 레이크",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-17T03:09:33.000Z",
+      "latestAt": "2026-12-17T03:09:33.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "피콕, '13일의 금요일' 프리퀄 '크리스탈 레이크' 시즌 2 제작 확정 - Hypebeast.KR",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXlQejdPeldxaGdvbmNlVDI2SWFGT2w2YWhEQmxTMnRQZ0Vuc2pwY2ZrSkdMbUczaHJGSFhYTFZBdU5wUFc5bmVUZ2lmLWFZNEtQaU9Ta0tVZFVFNjFldUpnak50QVBacWRxUjdRM2V1OXJiMkxoMFc5X0hVanNSSjFIRmJFdXNpTndNRU1HM2diR1JwZ0V6N3N3?oc=5",
+          "publishedAt": "2026-12-17T03:09:33.000Z",
+          "source": "Hypebeast.KR"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "트와이스디스이즈포유",
+      "title": "트와이스: 디스 이즈 포 유",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-17T00:25:00.000Z",
+      "latestAt": "2026-12-17T00:25:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘트와이스: 디스 이즈 포 유’, 내년 2월 10일 개봉 확정..런던 공연 실황 담았다 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1pbXNZTS1JLTlkNGpQcnAwbm82QUJQM3ZOS3ZqSUNBcWtBbVFtdVVjNXlxdEY4bklBT3pHMElrM1RIUQ?oc=5",
+          "publishedAt": "2026-12-17T00:25:00.000Z",
+          "source": "브레이크뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "팀크로스",
+      "title": "팀 크로스",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-17T01:55:45.000Z",
+      "latestAt": "2026-12-17T01:55:45.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[넷플릭스] '크로스 2', 한층 강력해진 '팀 크로스' 케미…보도스틸 공개 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aY0pValVVdHdHY2dFUl9sSzVDX1lKMm5WY0dEenBxOWdkRHFGQ2tLcVM4ME1INnNVVnFsSTcybi1aOHBCaE9NMnhpdlZ3aFlFQkVN?oc=5",
+          "publishedAt": "2026-12-17T01:55:45.000Z",
+          "source": "entersia.net"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "하렘의남자들",

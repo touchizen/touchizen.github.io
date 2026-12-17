@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-17T00:07:28.123Z",
+  "updatedAt": "2026-12-17T05:40:35.052Z",
   "works": [
     {
       "key": "하렘의남자들",
@@ -989,6 +989,30 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CSklxLTRBUGtKcDNXbVpuUnJJU3JnbkRIc2ZWWXBPc0dPNngxOGNNTWVyLVFxTzNTczZtQXhkenhFNG94Wmo0QVlHaWZoZGlacldZWkJMMm9jWGQ2RV9ibGxlU0ctd1BTb3dZLQ?oc=5",
           "publishedAt": "2026-12-16T13:10:37.000Z",
           "source": "파이낸스투데이"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "한편의드라마가탄생하기까지",
+      "title": "한 편의 드라마가 탄생하기까지",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-15T15:00:00.000Z",
+      "latestAt": "2026-12-15T15:00:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "\"한 편의 드라마가 탄생하기까지\"... 2026 KBS 연기대상 티저 공개 - KBS연예",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pVE5IeExxZ3lndld0N0lyaUVkMHJWdWFscm50S0otZEVnZFIxcHNpa01Ia1R0ckpoWHZnSTNSOC1UbVlMUmxhSWs3TFJwSEZQN1N3bkhMTVZQeVZQd1E?oc=5",
+          "publishedAt": "2026-12-15T15:00:00.000Z",
+          "source": "KBS연예"
         }
       ],
       "officialVideos": [],
