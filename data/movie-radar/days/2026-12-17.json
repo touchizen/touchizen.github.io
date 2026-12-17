@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T00:07:28.123Z",
+  "works": [
+    {
+      "key": "너의그라운드",
+      "title": "너의 그라운드",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T15:09:53.000Z",
+      "latestAt": "2026-12-16T23:26:06.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "한효주·공명 주연 '너의 그라운드', 13년 만의 재회 담은 3차 티저 공개 - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ubko3ZWJVTUVRX3VQbTRDVFFkQ0N5bkZ4M2k1WUJxWXZ5Y2E1XzNNamI5MHI4RzliNUdncmpsNDdURXZkQ1pUVGtRUnZkdTNtdVp5c2dJZ3BiTldVdHhwaURTbzJfUlJpdF9tckxVQUFoXy1Z?oc=5",
+          "publishedAt": "2026-12-16T23:26:06.000Z",
+          "source": "스타데일리뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "55kRA9yKx74",
+          "title": "[너의 그라운드 3차티저] 한효주X공명, 전소영X유지훈, 크리스마스에 찾아오는 그라운드 힐링 로맨스!, MBC 261225 방송",
+          "publishedAt": "2026-12-16T23:00:24.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=55kRA9yKx74"
+        },
+        {
+          "videoId": "M6j4wXGRJ18",
+          "title": "[너의 그라운드 3차티저] 한효주X공명, 전소영X유지훈, 크리스마스에 찾아오는 그라운드 힐링 로맨스!, MBC 261225 방송",
+          "publishedAt": "2026-12-16T23:00:23.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=M6j4wXGRJ18"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "디스이즈포유",
+      "title": "디스 이즈 포 유",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-16T23:32:36.000Z",
+      "latestAt": "2026-12-16T23:42:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "트와이스 영화 '디스 이즈 포 유', 내년 2월 10일 개봉 확정 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZNmRNem5aaUhESkp0RHFTdHlPaGNuRWZpeFFaOXNaaE8tQ0dURHRaeW9vVHloQkoyTnRDVnJjN0E0ZWFVeURyNnEwd1RENlU?oc=5",
+          "publishedAt": "2026-12-16T23:42:00.000Z",
+          "source": "조이뉴스24"
+        },
+        {
+          "title": "트와이스 공연 실황 영화 '디스 이즈 포 유', 2027년 2월 10일 개봉 확정 - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWZU5LYW9ZSmFnN0hWVGRuSk9TdmVfTmRncHVpOUJkUVZyRDV1YTNBZzVMdHNiNVYxbjZHeEpaNDQxRS1fTjRvWFdCcXcyRHpWUmZ5QzZFeHlSdzUtdHRraHE1MnJsakZrZWJzM1U0VUhRVGti?oc=5",
+          "publishedAt": "2026-12-16T23:32:36.000Z",
+          "source": "스타데일리뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "하렘의남자들",
+      "title": "하렘의 남자들",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-16T00:06:25.000Z",
+      "latestAt": "2026-12-16T22:05:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[잇슈 컬처] 수지, 여황제 연기…‘하렘의 남자들’ 제작 확정 - KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15SzRsTnhZakoyZVFOdVFSYndaWFdNSXUyNzdBdFVTZmE4bWRQeXdXQnJjYklFTWpzS3poNVN3bFh2X2l2eXA4c3JSc0h1Y0tQZUdfYlJMV3ZralFUNjFHdjVaeW1ZQQ?oc=5",
+          "publishedAt": "2026-12-16T22:05:00.000Z",
+          "source": "KBS 뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}

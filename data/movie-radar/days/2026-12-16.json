@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T11:41:26.673Z",
+  "updatedAt": "2026-12-17T00:07:28.123Z",
   "works": [
     {
       "key": "하렘의남자들",
@@ -9,13 +9,19 @@
         "casting",
         "production"
       ],
-      "sourceCount": 24,
+      "sourceCount": 25,
       "official": true,
       "kind": "unknown",
       "firstSeenAt": "2026-12-16T00:06:25.000Z",
-      "latestAt": "2026-12-16T08:37:52.000Z",
+      "latestAt": "2026-12-16T12:04:44.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "웹소설 1003화 완결작… 수지·지창욱 주연 넷플릭스 ‘하렘의 남자들’ 제작 확정 이유 - https://www.diarypoint.com/",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SS3F3Mk1Rb2VYNWRyUWJCcWx4ZDZsOWVMdmhGaS1ZN01VbExhZG16SXFCRHB1US1CWjhyeE1vNXRiR1hMMnRQTjlVRlFNSTRpT08wMkJIbVF6VmZId1JldUV2TFVkYTlTWkQ4?oc=5",
+          "publishedAt": "2026-12-16T12:04:44.000Z",
+          "source": "https://www.diarypoint.com/"
+        },
         {
           "title": "황제 된 수지, 이종원→덱스 후궁 거느린다..'하렘의 남자들' 제작 확정 [공식] - 스타뉴스",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzN2t3NXg4cDJra0taQU9KWHRJb2NiSXNtZnNYLUlwMVd3WXZhaENjelFQTVJzaDIxZFl4QjFLNnVrWWp5UTk5ci1wbEVMVXZjUllqNXFqUHB2X2NuVnNoMlBoM1lwSFV1dmxtcFdsZG1SVkJY?oc=5",
@@ -36,20 +42,14 @@
         },
         {
           "title": "넷플릭스, '하렘의 남자들'(가제) 제작 확정하고 수지 지창욱 등 초호화 캐스팅 공개 - 게임포커스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jZzBieUlmU0R5bm9PdG1zWUhDUTdLOXZlZ2dCQjEtQUVpY3V5UXIzN1ZTTWtTWVU3Q04xMEx6WGJsRmhyTkVnRUxxV0R0cmw2TGV2NjQ0anpicHFndmYwNA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jbGxfSDRXOG15cVVMQzFmcG1jY3J5UTdUTVhyelRXRmFESDVoakNuVFI4bHNxTTlPV05PNU0xMnFSekppZm9FbUNSNnZ5UWhVbS02anh2dW1nM2ZmMTJuanBn?oc=5",
           "publishedAt": "2026-12-16T04:26:07.000Z",
           "source": "게임포커스"
-        },
-        {
-          "title": "수지, 다섯 후궁 거느린 황제된다…'하렘의 남자들' 제작 확정 - m.news.sbs.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10eXpTRzV4Mm5TZzJYLThiSTlxbFV6RF9HUHN6djZVV2d0d201RkVSS3ByTGtxR3hlaXRCWUJLc2dLelg3U3Zta0MwQUlaZ0h4NENGRkxUbkxTbllhZUxhY1RQcG42bDY0b2dR?oc=5",
-          "publishedAt": "2026-12-16T04:09:46.000Z",
-          "source": "m.news.sbs.co.kr"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 26
+      "score": 27
     },
     {
       "key": "고딩형사",
@@ -185,7 +185,7 @@
         {
           "title": "신은정, 차승원과 부부호흡…'은퇴요원+관리팀' 출연 확정 - 조선일보",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXQycGRlUGlvZ25zVExkdEcyUUlfSmUtb3luSWFYV0NsYmFmeVgyZF91N0x2N2R5T2FncTZ5elpaa0FqUGI0bnowRWRkY2RiU3Y0T3BLWHNZZlBMOVZGbEt0SWQ3OEdPcHRqOTIxUkduZlYyVDVOVk92SXhHcVBMbzNUNFpKVEVtSXN0VnB6anhvbUpt?oc=5",
-          "publishedAt": "2026-12-16T05:39:00.000Z",
+          "publishedAt": "2026-12-16T05:41:00.000Z",
           "source": "조선일보"
         },
         {
@@ -453,10 +453,10 @@
           "source": "이투데이"
         },
         {
-          "title": "반지의 제왕 13년 만에 돌아온다... '반지의 제왕: 골룸 사냥' 2027년 12월 개봉 확정 - 선데이뉴스신문",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PaWplbC1FcTAydUdFdU1tLW1vUnFmVGx2ZkUwODByQVhtR2hFMV82dmlKQkdzR21SLWhMenlRR3NqcjZxakY3ekROZ1lBMDdsMDB3VWc3R1l0ek0?oc=5",
-          "publishedAt": "2026-12-16T01:48:54.000Z",
-          "source": "선데이뉴스신문"
+          "title": "반지원정대 이전의 이야기, 내년 겨울 개봉 앞둔 '반지의 제왕: 골룸 사냥' 티저 공개 - 게임포커스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEVGdURFR6S0ZsUnpHY3hERXJ3MVl1UTFiNFFqdkNuOTVyTF92ckxZNmsxakNZMmZPYzZ5a29mc2dZMWF0RUl3WVlPaUZRcldpNWM0OExObGdYeXJNalhTWA?oc=5",
+          "publishedAt": "2026-12-16T00:45:43.000Z",
+          "source": "게임포커스"
         },
         {
           "title": "앤디 서키스 연출·주연 '반지의 제왕: 골룸 사냥', 2027년 12월 개봉…티저 예고편 공개 - iMBC 연예",
@@ -964,6 +964,31 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82QnJYUFdBb1ZhZ1NscVNjbmNuT0R5YlBCZzJMMEVhb1VxU2ZwNVdMV2RzamdPLTJCR3loT3Jid29xQkI4dHdOMURWOFJydjExaUpkbTdCY0pDVGFOMzN0ckU1Mk05Ul8wbWgwN19oYi3SAXRBVV95cUxORXFrdmdjYUtHTFM0VFhJZmNYazNCUmFnSmEzanRGRU03ZDRaZ2Rfa2FvSVdENU5sd21nN0JuTDhEUER6NUtVM0NRSWRjUDNrTVpSYlduam9LS3VRcVhwZ0NmZHBlX2ZZUkV4NHdtUFdZeTE4cg?oc=5",
           "publishedAt": "2026-12-16T06:41:58.000Z",
           "source": "뉴스워커"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "피화",
+      "title": "피화",
+      "events": [
+        "poster",
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-16T13:10:37.000Z",
+      "latestAt": "2026-12-16T13:10:37.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "윤송아 주연 영화 ‘피화’, 개봉 확정... 메인 포스터 공개… - 파이낸스투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CSklxLTRBUGtKcDNXbVpuUnJJU3JnbkRIc2ZWWXBPc0dPNngxOGNNTWVyLVFxTzNTczZtQXhkenhFNG94Wmo0QVlHaWZoZGlacldZWkJMMm9jWGQ2RV9ibGxlU0ctd1BTb3dZLQ?oc=5",
+          "publishedAt": "2026-12-16T13:10:37.000Z",
+          "source": "파이낸스투데이"
         }
       ],
       "officialVideos": [],
