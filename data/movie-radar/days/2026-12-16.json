@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-17T05:40:35.052Z",
+  "updatedAt": "2026-12-17T15:45:43.952Z",
   "works": [
     {
       "key": "하렘의남자들",
@@ -9,9 +9,9 @@
         "casting",
         "production"
       ],
-      "sourceCount": 25,
+      "sourceCount": 26,
       "official": true,
-      "kind": "unknown",
+      "kind": "drama",
       "firstSeenAt": "2026-12-16T00:06:25.000Z",
       "latestAt": "2026-12-16T12:04:44.000Z",
       "fresh": true,
@@ -49,7 +49,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 27
+      "score": 28
     },
     {
       "key": "고딩형사",
@@ -132,10 +132,10 @@
           "source": "bnt뉴스"
         },
         {
-          "title": "구교환 주연 \\'왕을 찾아서\\', 2027년 2월 설 연휴 개봉 확정 - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JT2NuSExOOUZseXpwZXJMY3lhVjdkeVZiREJiZGpTTFBJTlgxajNLZUQ4alpqV2VJUGo0b3NHUXBNWlQ0ejlNdWpUSHdxdVdncE9GbWpsOU1wQ09uMFVLakRveTdja2hBay1j?oc=5",
-          "publishedAt": "2026-12-16T01:12:03.000Z",
-          "source": "티브이데일리"
+          "title": "구교환 주연 영화 '왕을 찾아서', 2027년 2월 설 연휴 개봉…티저 예고편 공개 - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qRG5hWXdOdW9TclpHS19OWDkxMHFaZGZ6ZUtRMWMxYmQzVTh0a2lreFp4SlllTmEyd08tOEVCSjdyeGV5Y3BCcW1sM1p3dUwySThYc0hrUlNzdmdQSU9Xb0g5UEZzNnZmd1RrTXZaR0R3Uy1u?oc=5",
+          "publishedAt": "2026-12-15T23:28:31.000Z",
+          "source": "스타데일리뉴스"
         },
         {
           "title": "구교환 또 온다…‘왕을 찾아서’ 설 개봉 확정 - 일간스포츠",
@@ -234,7 +234,7 @@
         },
         {
           "title": "김희애, 연하남 노상현과 만난다…'골드디거', 1차 티저 영상 공개 - YTN",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Gc0dBOVVxRWc3QjctODZCWm9mbUJDREJ4b0pESF9zSVZrVTlaRFJYd1cyZk1oc2J3Skg2UXVTUHV0YndUNTFMVG1GeDFSMnBSSU4yV3RVbFhDTFVOUFVsVThFc2F0b1JMWmpFXzJZbTcwTmN6YXc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NVDR2NDlTT1JjY1lnU1ZrZ1JFandUZ1N3bDhGa2QtTUdoaVpab2gtSjkyU1VNTlJuRkJDODdvVlFYRHpjTEhoWXRoS3NjMnU4YVl0T3ZyYjNydmtvLUE?oc=5",
           "publishedAt": "2026-12-16T02:34:00.000Z",
           "source": "YTN"
         },
@@ -284,7 +284,7 @@
       "articles": [
         {
           "title": "신재하, 채수빈 '유일한 남사친' 의사…SBS '꽃은 미끼야' 출연 확정 - OSEN",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kWkc0QklmRFhrSmZpSnBaNXNVRXZDMmNNbjdYOXZEUGFOQXBITk9aT2tNUUczTC04TmhIcTdueVZPd0pBbjU1LVRGR0NBY0Rja0J1SQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15b3JrSEFReEx2T2RKVmlJRkoxM2ttLXJVYTZqaXJPVFFSZU9DbmhidkNjdkJDdzczaDFLV09MWUFTNk0xd0ZGTnhTWUF3aHZxVnhz?oc=5",
           "publishedAt": "2026-12-16T02:19:00.000Z",
           "source": "OSEN"
         },
