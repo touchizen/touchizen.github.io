@@ -355,6 +355,10 @@
   "description": "Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词 + NSFW LoRA + 136 个 VNCCS 3D 姿势 + 288 组在线姿势参考 + 12 库角色参考（5,703 条，按需下载）",
   "language": "JavaScript"
  },
+ "ArnasDon/wacrm": {
+  "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+  "language": "TypeScript"
+ },
  "Arthur-Ficial/apfel": {
   "description": "The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Intelligence. No API keys, no cloud, no downloads.",
   "language": "Swift"
@@ -1552,7 +1556,7 @@
   "language": "TypeScript"
  },
  "Light-City/CPlusPlusThings": {
-  "description": "C++那些事",
+  "description": "C++那些事 (Stories About C++) — Systematic Modern C++11/14/17/20/23, GCC STL Internals, Concurrency, Idioms & Interview Guide (7 Languages)",
   "language": "C++"
  },
  "Lightricks/LTX-2": {
@@ -2900,7 +2904,7 @@
   "language": "Jupyter Notebook"
  },
  "agno-agi/agno": {
-  "description": "The self-managing agent platform",
+  "description": "The proactive agent platform",
   "language": "Python"
  },
  "ahujasid/mcp-for-blender": {
@@ -3886,6 +3890,10 @@
  "changkun/modern-cpp-tutorial": {
   "description": "📚 Modern C++ Tutorial: C++11 to C++26 On the Fly | https://changkun.de/modern-cpp/",
   "language": "C++"
+ },
+ "chaonengluo1999-prog/mmrt": {
+  "description": "This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.",
+  "language": "Python"
  },
  "charlax/professional-programming": {
   "description": "A collection of learning resources for curious software engineers",
@@ -5350,6 +5358,10 @@
  "grafana/grafana": {
   "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
   "language": "Go"
+ },
+ "grapedjuice/ytm-rs": {
+  "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+  "language": "Rust"
  },
  "graykode/abtop": {
   "description": "Like htop, but for AI coding agents. Monitor Claude    Code & Codex CLI sessions, tokens, context window,    rate limits, and ports in real-time.",
@@ -6922,6 +6934,10 @@
  "mifi/lossless-cut": {
   "description": "The swiss army knife of lossless video/audio editing",
   "language": "TypeScript"
+ },
+ "mikubaka88/CCFA-Skills": {
+  "description": "A skill family for shaping the research storyline of CCF-A papers.",
+  "language": "TeX"
  },
  "milind-soni/OpenMausBot": {
   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
