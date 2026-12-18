@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-18T05:07:36.489Z",
+  "updatedAt": "2026-12-18T09:07:51.834Z",
   "works": [
     {
       "key": "뜨거운안녕",
@@ -540,7 +540,7 @@
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "film",
+      "kind": "unknown",
       "firstSeenAt": "2026-12-16T01:48:09.000Z",
       "latestAt": "2026-12-17T08:57:58.000Z",
       "fresh": false,
@@ -663,7 +663,7 @@
       "kind": "drama",
       "firstSeenAt": "2026-12-16T07:47:31.000Z",
       "latestAt": "2026-12-17T01:14:18.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "tvN '의원님이 보우하사', 김윤석X김선호의 기묘한 공조… 첫 스틸 베일 벗었다 - CTN",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T05:07:36.489Z",
+  "updatedAt": "2026-12-18T09:07:51.834Z",
   "works": [
     {
       "key": "각성",
@@ -8,13 +8,19 @@
       "events": [
         "trailer"
       ],
-      "sourceCount": 3,
+      "sourceCount": 4,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-09T00:04:45.000Z",
-      "latestAt": "2026-12-18T01:15:00.000Z",
+      "latestAt": "2026-12-18T04:03:00.000Z",
       "fresh": false,
       "articles": [
+        {
+          "title": "이준혁, 입시 지옥에 뛰어든 구마 사제…'각성' 티저 공개 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4dEFmME1BVFk5S2o4X3dkaWhiUGlNSUg5UmhYQjdkQmU4V2ZUV3d4TzhpaVVsakxNb0szaU5UYVRsYXlqeUp0b1NtSVRUMlI3RUI0Tw?oc=5",
+          "publishedAt": "2026-12-18T04:03:00.000Z",
+          "source": "iMBC 연예"
+        },
         {
           "title": "'닥터X'ㆍ'모범택시' 잇는다⋯이준혁 새 드라마 '각성' 티저 공개 - 이투데이",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LVEoxQmpsczVsMVc2bGxpdklHTlJzWjZWYlp0NnZyNEJhT2xsdTVEVXgwRG1jTEl2ZDg4alh5SFBLUDFvYW1DLTR0YUlnQkMwaXFnTQ?oc=5",
@@ -44,7 +50,7 @@
         }
       ],
       "competitorVideos": [],
-      "score": 4
+      "score": 5
     },
     {
       "key": "너의그라운드",
@@ -52,13 +58,19 @@
       "events": [
         "poster"
       ],
-      "sourceCount": 3,
+      "sourceCount": 4,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-06T15:09:53.000Z",
-      "latestAt": "2026-12-18T01:31:59.000Z",
+      "latestAt": "2026-12-18T08:10:00.000Z",
       "fresh": false,
       "articles": [
+        {
+          "title": "한효주·공명, 13년 만에 야구로 다시 만난 첫사랑…‘너의 그라운드’ 포스터 공개 - 한국연예스포츠신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NcDJNcTVOS2p3OU9pNU40UHRkel80YWhYaU44dko3WllEX1BQRnNoa1VzczdVLVJqTGlmdUlFV0ZNWmNuUlV5aHIwVU0zUEk2U1JrQTl6YmxJUDh6SGl2T1NXNDJBQjlzNFE?oc=5",
+          "publishedAt": "2026-12-18T08:10:00.000Z",
+          "source": "한국연예스포츠신문"
+        },
         {
           "title": "그라운드에 나란히…한효주·공명 '너의 그라운드' 스페셜 포스터 - 전자신문",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xOF9vclQ2YjBVMmRRSVFzbW4yZ1BaZ0hhNkhZTGNqejdlZXdROXZ3WjUxbElVa2p5am5ZUWNUVW5XRkxRRG44S3ZsU1V1UQ?oc=5",
@@ -80,7 +92,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 3
+      "score": 4
     },
     {
       "key": "2026mbc연기대상",
@@ -88,13 +100,19 @@
       "events": [
         "trailer"
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-18T00:20:26.000Z",
-      "latestAt": "2026-12-18T00:20:26.000Z",
+      "latestAt": "2026-12-18T09:05:48.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "지성→아이유…'2026 MBC 연기대상', 대상 후보 티저 공개 - 더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnWTRxZGI0QjQtUkNMelVrTnRoMmpVdEs2REIyLTBKNVVCTUpudmNiV3c1TFNXSkFjTTVxaE1DMDE4a0lqSGFrN29YVHJzcGs4OU1xamx3WndXTW9M0gFXQVVfeXFMTTN3OU5uVThXLWpMN0N1dUdKaURBVkk3dXpxT0JNTVJSUktJMzBsZHNwaF90MkpWX2F2a0ZtdFJPVS1CbFVmaUVra2V0eTQyLVF3aW4zdWcw?oc=5",
+          "publishedAt": "2026-12-18T09:05:48.000Z",
+          "source": "더팩트"
+        },
         {
           "title": "‘대군부인’ 아이유·변우석→‘라이어’ 서현진·유연석…‘2026 MBC 연기대상’ 명장면 티저 공개 - 싱글리스트",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kX0pBdksyVTNOR2h2ejJZS2g2bmlZdXp6elI2U25WNE9xQ19mLUFkd29Ybzk5R003WTVhUlRBMlc4VzZGU1BoTXo1YU1IMzhwVjVQUEVWUEd3NVVWZklLay1xcmtDUQ?oc=5",
@@ -112,7 +130,7 @@
         }
       ],
       "competitorVideos": [],
-      "score": 2
+      "score": 3
     },
     {
       "key": "달의여행",
@@ -120,13 +138,19 @@
       "events": [
         "still"
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-18T00:10:04.000Z",
-      "latestAt": "2026-12-18T02:24:18.000Z",
+      "latestAt": "2026-12-18T08:12:00.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "노재원·김소혜, 비에 젖은 런던의 밤거리..영화 ‘달의 여행’ 첫 스틸 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RU1Uza05tTWMtOFZFdThzbHZvTG50aERlcFd6WTFxaTVRdmRFa3RTdWNvVzlXaTFyRTZSYXZ3eC14OUlmMC1F?oc=5",
+          "publishedAt": "2026-12-18T08:12:00.000Z",
+          "source": "브레이크뉴스"
+        },
         {
           "title": "노재원·김소혜, 영화 '달의 여행' 주연…영국 런던서 만났다, 첫 스틸 공개 눈길 - 엑스포츠뉴스",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nVVZ2LXdVREFBYmZCNS1GWTg2WmNFRVlRNVdjaEoxZkVIMEc5SVl1U0hhMUs1dzczUE16Y1VzUU9uM01iWHI0OEQ1U3pCQWgtMEsxTw?oc=5",
@@ -142,6 +166,97 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "천천히강렬하게",
+      "title": "천천히 강렬하게",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-09T00:11:00.000Z",
+      "latestAt": "2026-12-18T05:56:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘천천히 강렬하게’ 노희경 작가, ‘유퀴즈’ 출연 확정 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lQVA5Ui0wdlZBTkJ3Wk9HR05DbFF4aFVXTjJtZjJQLVMzS2tJemtMQ0ZBVUFTcjNSWWIwQUZITnNTUTY4c1lhUlcta19GaXl3V3ZtVw?oc=5",
+          "publishedAt": "2026-12-18T05:56:00.000Z",
+          "source": "이투데이"
+        },
+        {
+          "title": "'천천히 강렬하게' 노희경 작가, '유퀴즈' 출연 확정⋯1월 6일 방송 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkeHRjVHBjNGdqVkE2LU5aNGVYUnhHTTVrTGRxWTAxRlFxV2RoNUFHM1Mtd2ZHdVQtZ0Y1ZWFfLUc5SnpVenhPRVdfeXBkSE0?oc=5",
+          "publishedAt": "2026-12-18T00:08:00.000Z",
+          "source": "조이뉴스24"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "3shMuDe5Bo4",
+          "title": "문전박대 전문 작곡가, 석길여 | 천천히 강렬하게 | 넷플릭스",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=3shMuDe5Bo4"
+        }
+      ],
+      "competitorVideos": [
+        {
+          "videoId": "KcAKHhMzsN0",
+          "title": "《천천히 강렬하게 파트 2》 선공개 떴다..🔥 드디어 재회한 첫사랑 \"방민자&손재관\"ㄷㄷ 근데 동구랑 사이를 갈라놓는다고..? (+ 1-8화 리뷰 및 떡밥 분석)",
+          "publishedAt": "2026-12-15T09:20:16.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=KcAKHhMzsN0"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "key": "국제시장2",
+      "title": "국제시장2",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:02:54.000Z",
+      "latestAt": "2026-12-18T06:59:19.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'국제시장2' 이성민x강하늘, 2002 월드컵까지…스틸 첫 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2M2ljNHFLZEZIaXBSbmdoZ0FGaUV0Z0p3bG1ON1ZqT1BwbW84NWNvX3JOSFZSbmw3SXlSWG5wdnZ4R0VyYWF3TlpSU1FhVmRKbGFuZXdTLUhOYnFoa1Z0TURTUVgzMEw5TUNZ?oc=5",
+          "publishedAt": "2026-12-18T06:59:19.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "영화 '국제시장2' 웃음과 갈등, 세월의 흐름 담은 보도스틸 12종 전격 공개! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ENndTSzZXSkdyaWF0aktZUGhRaktpdkc4ZmNEc1NGb3RFYVJFanhkcG1aMkFKRDlsbHVUdkNJc0NhVEFscWkzLTg3MXJBbUYtS3paOWY0LTlnWWtnR3lGeWFOOA?oc=5",
+          "publishedAt": "2026-12-18T01:48:28.000Z",
+          "source": "RNX뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        },
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
       "score": 2
     },
     {
@@ -172,45 +287,6 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 2
-    },
-    {
-      "key": "천천히강렬하게",
-      "title": "천천히 강렬하게",
-      "events": [
-        "casting",
-        "still"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-09T00:11:00.000Z",
-      "latestAt": "2026-12-18T00:08:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "'천천히 강렬하게' 노희경 작가, '유퀴즈' 출연 확정⋯1월 6일 방송 - 조이뉴스24",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkeHRjVHBjNGdqVkE2LU5aNGVYUnhHTTVrTGRxWTAxRlFxV2RoNUFHM1Mtd2ZHdVQtZ0Y1ZWFfLUc5SnpVenhPRVdfeXBkSE0?oc=5",
-          "publishedAt": "2026-12-18T00:08:00.000Z",
-          "source": "조이뉴스24"
-        },
-        {
-          "title": "‘천천히 강렬하게’ 송혜교·공유→연기천재 아역들까지...비하인드 스틸 공개 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VQWlydkxfOVVrazdHSVhOSWlvdElMaFlQWHF4dlRTdGRyQTRPTDBIVUpqeFFJVWo3UDJXWk1jOUo3TTE1aFVxeWUxT2JSRGF6YWJKVjBRdUMzVkN2eU91LWZuOFZTZw?oc=5",
-          "publishedAt": "2026-12-18T00:05:18.000Z",
-          "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [
-        {
-          "videoId": "KcAKHhMzsN0",
-          "title": "《천천히 강렬하게 파트 2》 선공개 떴다..🔥 드디어 재회한 첫사랑 \"방민자&손재관\"ㄷㄷ 근데 동구랑 사이를 갈라놓는다고..? (+ 1-8화 리뷰 및 떡밥 분석)",
-          "publishedAt": "2026-12-15T09:20:16.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=KcAKHhMzsN0"
-        }
-      ],
       "score": 2
     },
     {
@@ -328,6 +404,30 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LaTlhbU44OUIwbGx0RVNzT0dTdUlVWjNaSkJodzZxbzFGak5YNU1kWnFfR3VIOHZ5UWpPdUR5S1lMWUZMaXBXLWJEb1o5TVRfR0hxREp3c2d5WTg2Sm03Z3ZFcmItQi1CenBr0gFvQVVfeXFMUFdNVzZjYjVJOWFlVlh2cGd6T2l0WTVyY2wzU1B2TF9BMV9LZEJjVmhGUUV2ZEpEcmZnR09rcmJjOXJRbzlLTHk1SEhxQ1BWUk0zSGdDZlpmekR1ZWx6ejBUdElWTlNqVkN4YnFUWFdJ?oc=5",
           "publishedAt": "2026-12-18T02:02:15.000Z",
           "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "스틱",
+      "title": "스틱",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-18T08:43:51.000Z",
+      "latestAt": "2026-12-18T08:43:51.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "애플 TV, 오웬 윌슨의 골프 시리즈 '스틱' 시즌 2 피날레 앞두고 시즌 3 제작 확정 - Hypebeast.KR",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGhwYkRmRTJJdlNpMWIxVFZqcTR5UjQyd2xkVExQek84OWdHaUNKR2NBeldEVUhQeTFtQ3JWWDFvNHRuY01OSFpETmFaUUlTWm9QSngzb3dnQnJnQXVGMWptcG1HcFMyMFB5Zzh3MnAyd041V181ZzJHdERqRXhwSUhYRGNfeDAwRVljRDg1QjF1V2JGXzlVb1dNV29MX3BlUmc?oc=5",
+          "publishedAt": "2026-12-18T08:43:51.000Z",
+          "source": "Hypebeast.KR"
         }
       ],
       "officialVideos": [],
