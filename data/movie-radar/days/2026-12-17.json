@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-18T09:07:51.834Z",
+  "updatedAt": "2026-12-18T15:42:58.003Z",
   "works": [
     {
       "key": "뜨거운안녕",
@@ -766,6 +766,30 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aY0pValVVdHdHY2dFUl9sSzVDX1lKMm5WY0dEenBxOWdkRHFGQ2tLcVM4ME1INnNVVnFsSTcybi1aOHBCaE9NMnhpdlZ3aFlFQkVN?oc=5",
           "publishedAt": "2026-12-17T01:55:45.000Z",
           "source": "entersia.net"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "피지컬아시아",
+      "title": "피지컬: 아시아",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-17T06:13:18.000Z",
+      "latestAt": "2026-12-17T06:13:18.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘피지컬: 아시아’ 시즌2 제작 확정…2027년 ‘언브로큰’ 공개 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IUGdmdlZxU1g3MnpVSjE0eE1MdFdlUnY2N0kya1lxdXgtRGpfOVc4T1RPRHhLbi02eXBHbEdxa0xjV3dUOUR5eUNGSzR2ZGZjcHRWUVJSM1puMW1MQWNKc3VTOHJzTG92amc?oc=5",
+          "publishedAt": "2026-12-17T06:13:18.000Z",
+          "source": "JTBC"
         }
       ],
       "officialVideos": [],
