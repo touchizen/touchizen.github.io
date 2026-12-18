@@ -3784,7 +3784,7 @@
   "language": "Shell"
  },
  "byoungd/up": {
-  "description": "中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。",
+  "description": "人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。",
   "language": "JavaScript"
  },
  "byted-technologies/Coldimail": {
@@ -6495,6 +6495,10 @@
   "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
   "language": "Clojure"
  },
+ "longbridge/nsh": {
+  "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+  "language": "Rust"
+ },
  "loopx-project/loopx": {
   "description": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.",
   "language": "Python"
@@ -7924,7 +7928,7 @@
   "language": "TypeScript"
  },
  "pixijs/pixijs": {
-  "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.",
+  "description": "The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.",
   "language": "TypeScript"
  },
  "pixlcore/xyops": {
@@ -8381,6 +8385,10 @@
  },
  "saadeghi/daisyui": {
   "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+  "language": "JavaScript"
+ },
+ "saadkamal/opensky": {
+  "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
   "language": "JavaScript"
  },
  "sahat/hackathon-starter": {
@@ -8918,6 +8926,10 @@
  "synthetic-sciences/openscience": {
   "description": "The open-source AI workbench for scientific research",
   "language": "TypeScript"
+ },
+ "t3dotgg/tstack": {
+  "description": "The agent skills I use every day. Works with Claude Code and Codex.",
+  "language": "Python"
  },
  "t8y2/dbx": {
   "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
