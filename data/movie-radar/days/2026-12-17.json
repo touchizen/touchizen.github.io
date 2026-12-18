@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T15:45:43.952Z",
+  "updatedAt": "2026-12-18T00:07:56.388Z",
   "works": [
     {
       "key": "뜨거운안녕",
@@ -75,6 +75,42 @@
       ],
       "competitorVideos": [],
       "score": 8
+    },
+    {
+      "key": "꽃은미끼야",
+      "title": "꽃은 미끼야",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 3,
+      "official": true,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T23:12:36.000Z",
+      "latestAt": "2026-12-17T02:48:35.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "김경남, \\'꽃은 미끼야\\' 캐스팅 확정…우도환·채수빈과 호흡 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XbVp6S1B0WDZsd1NqRDhMUC1TTkFWLWpzOWJTOFFaRjV1T2Z0TFNxYmdoVFFBVGczVFE5cnhYLW02ZF9PYlFBWm9WNG0wTmYycFpSaUc3elZ0c2ZLaDM3bm5RbVo5VS1yRXkw?oc=5",
+          "publishedAt": "2026-12-17T02:48:35.000Z",
+          "source": "티브이데일리"
+        },
+        {
+          "title": "김경남, SBS '꽃은 미끼야' 출연 확정 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVXRDTHowTE9kdHczZ09RVWhMSzVKTEJsOWE3dkVWblpKcjQwTDFaTmVKSlZ0aC1SbWI4OHNwcmdRMU1pekNaV1BBQ0dyR0VHa3NiX2trUWU5VTBsWDNrLUpNWm8?oc=5",
+          "publishedAt": "2026-12-17T01:43:51.000Z",
+          "source": "bnt뉴스"
+        },
+        {
+          "title": "[공식] 박진영 이어 채수빈 만난다…'모범택시' 4년 만에 SBS 컴백, '꽃은 미끼야' 출연 확정 - 텐아시아",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HZ1BRZGZqZzZJR1libXF6bmVCRVhEYWdYRVk1TTMwLXd6Y1I3LUNoVTE4UEVXOHRhNVJvYWhiX3ZBaDlTNGc2aUtVLUE4X1pUa2hFTnBTLURrd3lpWUZXbVdEUjZRc0NRLUpyOEt0cWVPbHZxdUE?oc=5",
+          "publishedAt": "2026-12-16T21:29:00.000Z",
+          "source": "텐아시아"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 5
     },
     {
       "key": "너의그라운드",
@@ -195,6 +231,42 @@
       "score": 4
     },
     {
+      "key": "각성",
+      "title": "각성",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T00:04:45.000Z",
+      "latestAt": "2026-12-17T00:31:04.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "피 흘리며 묵주 쥔 이준혁…SBS ‘각성’ 첫 스틸 공개 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFUk54MDVVZ2FzbWdUTmtCczdIRDNJc2NFelhCRDZIbWVYSkxYbzBfM1AzQVoxUHRYQy1fZXNwYmc0UWQ0WUVENkt3Z2p1MU96Smw4MWtkX01COUdBdnJTSzNJcExNTGp3Y2N1cjZ3?oc=5",
+          "publishedAt": "2026-12-17T00:31:04.000Z",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "이준혁, 입시지옥에 뛰어든 구마 사제…‘각성’ 강렬한 스틸 공개 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0ybjZOZVNSM1MxWkszeGhrY2dlcG41X1lmSkh1dy0xWkl0RHB4d0d4S3ptenB1MlNvOUxGR2RacjYzODRULXFjUFZiT1ZTLW9KSXJRRWVaSlVIWHpyUHlfRTZtVlZqVFA2NnZSaExB?oc=5",
+          "publishedAt": "2026-12-16T23:56:15.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        },
+        {
+          "title": "밀바엔 이준혁, 처참한 몰골 포착‥‘각성’ 파격 스틸 - 뉴스엔",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MSTZfb3RTVjZzU0VtT2VreGZEU3ctZGx2V295RjJlSE12eE5Mai04TG5odVlXUWM4SjRtRG9SMXFwbmUxeFlaNXU0c0lHbG50WjRUVzVDdkNJZmcwMDE2NWhFbmdIYmdrRjZxOXk1MU9DZ1VWUS1ZVUdlRQ?oc=5",
+          "publishedAt": "2026-12-16T23:14:28.000Z",
+          "source": "뉴스엔"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
       "key": "왕을찾아서",
       "title": "왕을 찾아서",
       "events": [
@@ -231,29 +303,29 @@
       "score": 3
     },
     {
-      "key": "꽃은미끼야",
-      "title": "꽃은 미끼야",
+      "key": "겨울날들",
+      "title": "겨울날들",
       "events": [
-        "casting"
+        "poster"
       ],
       "sourceCount": 2,
       "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-06T23:12:36.000Z",
-      "latestAt": "2026-12-17T02:48:35.000Z",
-      "fresh": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-17T05:35:43.000Z",
+      "latestAt": "2026-12-17T06:48:58.000Z",
+      "fresh": true,
       "articles": [
         {
-          "title": "김경남, \\'꽃은 미끼야\\' 캐스팅 확정…우도환·채수빈과 호흡 - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XbVp6S1B0WDZsd1NqRDhMUC1TTkFWLWpzOWJTOFFaRjV1T2Z0TFNxYmdoVFFBVGczVFE5cnhYLW02ZF9PYlFBWm9WNG0wTmYycFpSaUc3elZ0c2ZLaDM3bm5RbVo5VS1yRXkw?oc=5",
-          "publishedAt": "2026-12-17T02:48:35.000Z",
-          "source": "티브이데일리"
+          "title": "도시의 쓸쓸함으로 가득한 영화 '겨울날들' 철거 포스터 공개 - 익산시민뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoUnlUMVJvNjNGRU8xZ2hBTkp1WWpkeGhTakVXWWJvOVZfLWNvRWJBWHlCVEZ1eS1MbHk0R2x0UURRT3lrSXUxZzRtdm8tdHVDUG14UDkxSVdtY0J3NTE3X0RacUp1YnRCR0RN?oc=5",
+          "publishedAt": "2026-12-17T06:48:58.000Z",
+          "source": "익산시민뉴스"
         },
         {
-          "title": "김경남, SBS '꽃은 미끼야' 출연 확정 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVXRDTHowTE9kdHczZ09RVWhMSzVKTEJsOWE3dkVWblpKcjQwTDFaTmVKSlZ0aC1SbWI4OHNwcmdRMU1pekNaV1BBQ0dyR0VHa3NiX2trUWU5VTBsWDNrLUpNWm8?oc=5",
-          "publishedAt": "2026-12-17T01:43:51.000Z",
-          "source": "bnt뉴스"
+          "title": "‘겨울날들’, 12월 30일 개봉… 철거 포스터 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51V1VLRU56UTg0cm9VcFg0ek12NTY5ZWxtVVh5bk1kS19Qc0c1MHF5TkFiZ2FPTEdaYmxBSzNWR0wyZTFrb0pzV3ZSX19kZXY2Q1NfNnFqX01zUTF2NEdJM0lnbkdHUkYwTnJFctIBb0FVX3lxTE9hM0RKWXVqUzRDWnU1TUpoUzdpRGd3NldlYkptSjNLYmRxY2ktZFJ4NmJaX1E1Qkxpc1lleE1KRGZzWERjYzRqNkNLY19sNDlkQ0pmV0dqaTlQQzNPcDdHUF9wazFNS3hFdXRpMl84cw?oc=5",
+          "publishedAt": "2026-12-17T05:35:43.000Z",
+          "source": "한스경제"
         }
       ],
       "officialVideos": [],
@@ -413,54 +485,6 @@
       "score": 1
     },
     {
-      "key": "각성",
-      "title": "각성",
-      "events": [
-        "still"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-09T00:04:45.000Z",
-      "latestAt": "2026-12-17T00:31:04.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "피 흘리며 묵주 쥔 이준혁…SBS ‘각성’ 첫 스틸 공개 - 스포츠동아",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFUk54MDVVZ2FzbWdUTmtCczdIRDNJc2NFelhCRDZIbWVYSkxYbzBfM1AzQVoxUHRYQy1fZXNwYmc0UWQ0WUVENkt3Z2p1MU96Smw4MWtkX01COUdBdnJTSzNJcExNTGp3Y2N1cjZ3?oc=5",
-          "publishedAt": "2026-12-17T00:31:04.000Z",
-          "source": "스포츠동아"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "겨울날들",
-      "title": "겨울날들",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-17T06:48:58.000Z",
-      "latestAt": "2026-12-17T06:48:58.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "도시의 쓸쓸함으로 가득한 영화 '겨울날들' 철거 포스터 공개 - 익산시민뉴스",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoUnlUMVJvNjNGRU8xZ2hBTkp1WWpkeGhTakVXWWJvOVZfLWNvRWJBWHlCVEZ1eS1MbHk0R2x0UURRT3lrSXUxZzRtdm8tdHVDUG14UDkxSVdtY0J3NTE3X0RacUp1YnRCR0RN?oc=5",
-          "publishedAt": "2026-12-17T06:48:58.000Z",
-          "source": "익산시민뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "고딩형사",
       "title": "고딩형사",
       "events": [
@@ -502,6 +526,30 @@
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PcUlZVUNzRWpsMnd3YkwwM3lqWlZkR0FXcXJYWnl1My04bFVGQjhVbEJ6WVQyZGtyU2pJZUR6Sjk3djI5U3BBdjVPNUc0QQ?oc=5",
           "publishedAt": "2026-12-17T08:57:58.000Z",
           "source": "인사이트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "동상이몽2",
+      "title": "동상이몽2",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-10T23:08:07.000Z",
+      "latestAt": "2026-12-17T02:57:19.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[단독] ‘12일 결혼’ 신화 앤디·이은주, SBS ‘동상이몽2’ 출연 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FSU01UUxnemhQUUVBak0wbFhwVjFfMFBVSmdQTEhtakt2WWdmb3ZUZTg0OTBPNXNBUE9xQmEzTTJxaFhvYTVRdFNaTEtWTDN1eFR6Rw?oc=5",
+          "publishedAt": "2026-12-17T02:57:19.000Z",
+          "source": "JTBC"
         }
       ],
       "officialVideos": [],
@@ -711,7 +759,7 @@
       "kind": "drama",
       "firstSeenAt": "2026-12-16T00:06:25.000Z",
       "latestAt": "2026-12-16T22:05:00.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "[잇슈 컬처] 수지, 여황제 연기…‘하렘의 남자들’ 제작 확정 - KBS 뉴스",
