@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-18T00:07:56.388Z",
+  "updatedAt": "2026-12-18T05:07:36.489Z",
   "works": [
     {
       "key": "뜨거운안녕",
@@ -509,6 +509,30 @@
       "score": 1
     },
     {
+      "key": "기대해달라",
+      "title": "기대해 달라",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-17T07:29:00.000Z",
+      "latestAt": "2026-12-17T07:29:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'시고르' 안내상, 불의의 사고로 입원→딸에게 정육점 운영 맡겨…\"기대해 달라\" 특별출연 확정 - 텐아시아",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PVGxNcmFMQzc4OVQxdnNRanZobGpUUjRLN0lvQXRKNHJVQlpza1BaWnVqa0hLNjZSTW5ZTjFwN0YxQ2x4Nk1PN0ZEeWZfV3ZzZFcycjQ0dC15OXc?oc=5",
+          "publishedAt": "2026-12-17T07:29:00.000Z",
+          "source": "텐아시아"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "나니아마법사의조카",
       "title": "나니아: 마법사의 조카",
       "events": [
@@ -519,7 +543,7 @@
       "kind": "film",
       "firstSeenAt": "2026-12-16T01:48:09.000Z",
       "latestAt": "2026-12-17T08:57:58.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "\"옷장 만들어지기 전 나니아의 기원 밝힌다\"…그레타 거윅 감독 '나니아: 마법사의 조카' 예고편 공개 - 인사이트",
@@ -756,7 +780,7 @@
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "drama",
+      "kind": "unknown",
       "firstSeenAt": "2026-12-16T00:06:25.000Z",
       "latestAt": "2026-12-16T22:05:00.000Z",
       "fresh": false,
