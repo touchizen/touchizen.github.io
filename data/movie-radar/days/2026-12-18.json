@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T15:42:58.003Z",
+  "updatedAt": "2026-12-19T00:07:36.942Z",
   "works": [
     {
       "key": "각성",
@@ -145,6 +145,111 @@
       "score": 4
     },
     {
+      "key": "천천히강렬하게",
+      "title": "천천히 강렬하게",
+      "events": [
+        "casting",
+        "still"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-09T00:11:00.000Z",
+      "latestAt": "2026-12-18T05:56:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘천천히 강렬하게’ 노희경 작가, ‘유퀴즈’ 출연 확정 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lQVA5Ui0wdlZBTkJ3Wk9HR05DbFF4aFVXTjJtZjJQLVMzS2tJemtMQ0ZBVUFTcjNSWWIwQUZITnNTUTY4c1lhUlcta19GaXl3V3ZtVw?oc=5",
+          "publishedAt": "2026-12-18T05:56:00.000Z",
+          "source": "이투데이"
+        },
+        {
+          "title": "'천천히 강렬하게' 노희경 작가, '유퀴즈' 출연 확정⋯1월 6일 방송 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkeHRjVHBjNGdqVkE2LU5aNGVYUnhHTTVrTGRxWTAxRlFxV2RoNUFHM1Mtd2ZHdVQtZ0Y1ZWFfLUc5SnpVenhPRVdfeXBkSE0?oc=5",
+          "publishedAt": "2026-12-18T00:08:00.000Z",
+          "source": "조이뉴스24"
+        },
+        {
+          "title": "‘천천히 강렬하게’ 송혜교·공유→연기천재 아역들까지...비하인드 스틸 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VQWlydkxfOVVrazdHSVhOSWlvdElMaFlQWHF4dlRTdGRyQTRPTDBIVUpqeFFJVWo3UDJXWk1jOUo3TTE1aFVxeWUxT2JSRGF6YWJKVjBRdUMzVkN2eU91LWZuOFZTZw?oc=5",
+          "publishedAt": "2026-12-18T00:05:18.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "3shMuDe5Bo4",
+          "title": "문전박대 전문 작곡가, 석길여 | 천천히 강렬하게 | 넷플릭스",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=3shMuDe5Bo4"
+        }
+      ],
+      "competitorVideos": [
+        {
+          "videoId": "KcAKHhMzsN0",
+          "title": "《천천히 강렬하게 파트 2》 선공개 떴다..🔥 드디어 재회한 첫사랑 \"방민자&손재관\"ㄷㄷ 근데 동구랑 사이를 갈라놓는다고..? (+ 1-8화 리뷰 및 떡밥 분석)",
+          "publishedAt": "2026-12-15T09:20:16.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=KcAKHhMzsN0"
+        }
+      ],
+      "score": 4
+    },
+    {
+      "key": "국제시장2",
+      "title": "국제시장2",
+      "events": [
+        "still",
+        "release"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:02:54.000Z",
+      "latestAt": "2026-12-18T06:59:19.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'국제시장2' 이성민x강하늘, 2002 월드컵까지…스틸 첫 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2M2ljNHFLZEZIaXBSbmdoZ0FGaUV0Z0p3bG1ON1ZqT1BwbW84NWNvX3JOSFZSbmw3SXlSWG5wdnZ4R0VyYWF3TlpSU1FhVmRKbGFuZXdTLUhOYnFoa1Z0TURTUVgzMEw5TUNZ?oc=5",
+          "publishedAt": "2026-12-18T06:59:19.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "돌아온 1400만 영화…‘국제시장2’ 내년 설 개봉 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xUlZZNzBxSkpTRVA2Z3VUS05JR0cyXzhQLXpRMGxBM05WOXdXRmQyZHhIMFJHb0FqVGFYbFF1VlkxUWM0MEstaGc5cVBWc09TMXBVWg?oc=5",
+          "publishedAt": "2026-12-18T04:06:41.000Z",
+          "source": "JTBC"
+        },
+        {
+          "title": "영화 '국제시장2' 웃음과 갈등, 세월의 흐름 담은 보도스틸 12종 전격 공개! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ENndTSzZXSkdyaWF0aktZUGhRaktpdkc4ZmNEc1NGb3RFYVJFanhkcG1aMkFKRDlsbHVUdkNJc0NhVEFscWkzLTg3MXJBbUYtS3paOWY0LTlnWWtnR3lGeWFOOA?oc=5",
+          "publishedAt": "2026-12-18T01:48:28.000Z",
+          "source": "RNX뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        },
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
+      "score": 3
+    },
+    {
       "key": "달의여행",
       "title": "달의 여행",
       "events": [
@@ -181,94 +286,34 @@
       "score": 3
     },
     {
-      "key": "천천히강렬하게",
-      "title": "천천히 강렬하게",
+      "key": "강렬",
+      "title": "강렬",
       "events": [
-        "casting"
+        "poster",
+        "trailer"
       ],
       "sourceCount": 2,
       "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-09T00:11:00.000Z",
-      "latestAt": "2026-12-18T05:56:00.000Z",
-      "fresh": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-18T08:49:00.000Z",
+      "latestAt": "2026-12-18T09:51:51.000Z",
+      "fresh": true,
       "articles": [
         {
-          "title": "‘천천히 강렬하게’ 노희경 작가, ‘유퀴즈’ 출연 확정 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lQVA5Ui0wdlZBTkJ3Wk9HR05DbFF4aFVXTjJtZjJQLVMzS2tJemtMQ0ZBVUFTcjNSWWIwQUZITnNTUTY4c1lhUlcta19GaXl3V3ZtVw?oc=5",
-          "publishedAt": "2026-12-18T05:56:00.000Z",
-          "source": "이투데이"
+          "title": "[SBS 각성] 입시지옥에 뻗은 구원의 손길! ‘강렬’ 첫 티저 포스터 공개! - 뉴스다",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vc3MtYmhVX2ZmTGRHSGxEZGN3U0lKbzRwdTRPbWZNeDdoODAxUld1U3VBX1BjOTA2Y0xpZmFuN2Y2cUF1al8tZDJWQUhmOUpyajRnNFN6aE8ySXRVc1pZ?oc=5",
+          "publishedAt": "2026-12-18T09:51:51.000Z",
+          "source": "뉴스다"
         },
         {
-          "title": "'천천히 강렬하게' 노희경 작가, '유퀴즈' 출연 확정⋯1월 6일 방송 - 조이뉴스24",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkeHRjVHBjNGdqVkE2LU5aNGVYUnhHTTVrTGRxWTAxRlFxV2RoNUFHM1Mtd2ZHdVQtZ0Y1ZWFfLUc5SnpVenhPRVdfeXBkSE0?oc=5",
-          "publishedAt": "2026-12-18T00:08:00.000Z",
-          "source": "조이뉴스24"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "3shMuDe5Bo4",
-          "title": "문전박대 전문 작곡가, 석길여 | 천천히 강렬하게 | 넷플릭스",
-          "publishedAt": "2026-12-18T08:00:00.000Z",
-          "channel": "Netflix Korea",
-          "url": "https://www.youtube.com/watch?v=3shMuDe5Bo4"
-        }
-      ],
-      "competitorVideos": [
-        {
-          "videoId": "KcAKHhMzsN0",
-          "title": "《천천히 강렬하게 파트 2》 선공개 떴다..🔥 드디어 재회한 첫사랑 \"방민자&손재관\"ㄷㄷ 근데 동구랑 사이를 갈라놓는다고..? (+ 1-8화 리뷰 및 떡밥 분석)",
-          "publishedAt": "2026-12-15T09:20:16.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=KcAKHhMzsN0"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "key": "국제시장2",
-      "title": "국제시장2",
-      "events": [
-        "still"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-09T23:02:54.000Z",
-      "latestAt": "2026-12-18T06:59:19.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "'국제시장2' 이성민x강하늘, 2002 월드컵까지…스틸 첫 공개 - 맥스무비",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2M2ljNHFLZEZIaXBSbmdoZ0FGaUV0Z0p3bG1ON1ZqT1BwbW84NWNvX3JOSFZSbmw3SXlSWG5wdnZ4R0VyYWF3TlpSU1FhVmRKbGFuZXdTLUhOYnFoa1Z0TURTUVgzMEw5TUNZ?oc=5",
-          "publishedAt": "2026-12-18T06:59:19.000Z",
-          "source": "맥스무비"
-        },
-        {
-          "title": "영화 '국제시장2' 웃음과 갈등, 세월의 흐름 담은 보도스틸 12종 전격 공개! - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ENndTSzZXSkdyaWF0aktZUGhRaktpdkc4ZmNEc1NGb3RFYVJFanhkcG1aMkFKRDlsbHVUdkNJc0NhVEFscWkzLTg3MXJBbUYtS3paOWY0LTlnWWtnR3lGeWFOOA?oc=5",
-          "publishedAt": "2026-12-18T01:48:28.000Z",
-          "source": "RNX뉴스"
+          "title": "[SBS 각성] 입시지옥에 뻗은 구원의 손길! ‘강렬’ 첫 티저 포스터 공개! - OTN뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VWEFfN1R4R0lQZ0xhdWswMGxfX293ZXZmdXNpcHQzUjhiR3Z3ckVXMjQyWXk5Y05UczFOYjd5R0lhTE1oN01vMHhTajBVX090YmRGQmF4QmFEWXZYX1EwZm12Q3NaamdP?oc=5",
+          "publishedAt": "2026-12-18T08:49:24.000Z",
+          "source": "OTN뉴스"
         }
       ],
       "officialVideos": [],
-      "competitorVideos": [
-        {
-          "videoId": "Zej8JJnlNKs",
-          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
-          "publishedAt": "2026-12-14T07:05:00.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
-        },
-        {
-          "videoId": "UEYSa2QHF30",
-          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
-          "publishedAt": "2026-11-26T09:59:37.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
-        }
-      ],
+      "competitorVideos": [],
       "score": 2
     },
     {
@@ -300,31 +345,6 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
-    },
-    {
-      "key": "강렬",
-      "title": "강렬",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-18T08:49:00.000Z",
-      "latestAt": "2026-12-18T08:49:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "[SBS 각성] 입시지옥에 뻗은 구원의 손길! ‘강렬’ 첫 티저 포스터 공개! - 문화매일신문",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92dC1VUkZkaHJtWndfU1ZKRzhVRnM5Q0hhbTRBZnU3OHB0azVxUVVqZUNPTklCdzNXNkRZRE9ma1ZDbFF2OHhRNXBwaw?oc=5",
-          "publishedAt": "2026-12-18T08:49:00.000Z",
-          "source": "문화매일신문"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
     },
     {
       "key": "고딩형사",
