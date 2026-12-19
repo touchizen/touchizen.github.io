@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-19T04:58:09.351Z",
+  "updatedAt": "2026-12-19T09:07:40.422Z",
   "works": [
     {
       "key": "각성",
@@ -59,6 +59,70 @@
       "score": 6
     },
     {
+      "key": "국제시장2",
+      "title": "국제시장2",
+      "events": [
+        "still",
+        "release"
+      ],
+      "sourceCount": 6,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:02:54.000Z",
+      "latestAt": "2026-12-18T06:59:19.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'국제시장2' 이성민x강하늘, 2002 월드컵까지…스틸 첫 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2M2ljNHFLZEZIaXBSbmdoZ0FGaUV0Z0p3bG1ON1ZqT1BwbW84NWNvX3JOSFZSbmw3SXlSWG5wdnZ4R0VyYWF3TlpSU1FhVmRKbGFuZXdTLUhOYnFoa1Z0TURTUVgzMEw5TUNZ?oc=5",
+          "publishedAt": "2026-12-18T06:59:19.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "‘국제시장2’, 다시 뜨겁게 울릴 가족 이야기…이성민·강하늘 스틸 공개 - 일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GeVZaU1E4Wm9yd0hUV3ZqNWZwbkdhR0czMDFpQWxaRmhIRmR2VmJaUms0TEJqazlzdVc2TVFEU3VlUld2TUNCSUN6XzlNTWtSb3Bpcm1fcE12dDg?oc=5",
+          "publishedAt": "2026-12-18T04:50:00.000Z",
+          "source": "일간스포츠"
+        },
+        {
+          "title": "돌아온 1400만 영화…‘국제시장2’ 내년 설 개봉 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xUlZZNzBxSkpTRVA2Z3VUS05JR0cyXzhQLXpRMGxBM05WOXdXRmQyZHhIMFJHb0FqVGFYbFF1VlkxUWM0MEstaGc5cVBWc09TMXBVWg?oc=5",
+          "publishedAt": "2026-12-18T04:06:41.000Z",
+          "source": "JTBC"
+        },
+        {
+          "title": "‘국제시장2’ 보도스틸 12종 공개…웃음·갈등·세월 담겼다 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kUWsxVHp5QVdVRFNzRG9tcXQzMnhwYklUTU5vcVFaclFZZ19ON3BhRndVOFRNN2p0THlpWlAtYWdIMFA4S3Z6NUMwQnlVRUNWYU80SGp6UC1jSUhaLWk2THdhV2JHNnNYWS1z0gFvQVVfeXFMUHJCbFZnV0ZxM2gtb2JCYXo2cTJQMmhVWUFELXFhRHRvX3AzMkhMSzhsanlOQ25STkpvREs0SklsYjJHYk1yd3ltSS1OUndPemNUUm9hYTNBaVdPMXUzckdpTHpVMW03S3QwSmpfUElN?oc=5",
+          "publishedAt": "2026-12-18T02:07:00.000Z",
+          "source": "한스경제"
+        },
+        {
+          "title": "영화 '국제시장2' 웃음과 갈등, 세월의 흐름 담은 보도스틸 12종 전격 공개! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ENndTSzZXSkdyaWF0aktZUGhRaktpdkc4ZmNEc1NGb3RFYVJFanhkcG1aMkFKRDlsbHVUdkNJc0NhVEFscWkzLTg3MXJBbUYtS3paOWY0LTlnWWtnR3lGeWFOOA?oc=5",
+          "publishedAt": "2026-12-18T01:48:28.000Z",
+          "source": "RNX뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        },
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
+      "score": 6
+    },
+    {
       "key": "2026mbc연기대상",
       "title": "2026 MBC 연기대상",
       "events": [
@@ -100,64 +164,6 @@
         }
       ],
       "competitorVideos": [],
-      "score": 4
-    },
-    {
-      "key": "국제시장2",
-      "title": "국제시장2",
-      "events": [
-        "still",
-        "release"
-      ],
-      "sourceCount": 4,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-09T23:02:54.000Z",
-      "latestAt": "2026-12-18T06:59:19.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "'국제시장2' 이성민x강하늘, 2002 월드컵까지…스틸 첫 공개 - 맥스무비",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2M2ljNHFLZEZIaXBSbmdoZ0FGaUV0Z0p3bG1ON1ZqT1BwbW84NWNvX3JOSFZSbmw3SXlSWG5wdnZ4R0VyYWF3TlpSU1FhVmRKbGFuZXdTLUhOYnFoa1Z0TURTUVgzMEw5TUNZ?oc=5",
-          "publishedAt": "2026-12-18T06:59:19.000Z",
-          "source": "맥스무비"
-        },
-        {
-          "title": "‘국제시장2’, 다시 뜨겁게 울릴 가족 이야기…이성민·강하늘 스틸 공개 - 일간스포츠",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GeVZaU1E4Wm9yd0hUV3ZqNWZwbkdhR0czMDFpQWxaRmhIRmR2VmJaUms0TEJqazlzdVc2TVFEU3VlUld2TUNCSUN6XzlNTWtSb3Bpcm1fcE12dDg?oc=5",
-          "publishedAt": "2026-12-18T04:50:00.000Z",
-          "source": "일간스포츠"
-        },
-        {
-          "title": "돌아온 1400만 영화…‘국제시장2’ 내년 설 개봉 확정 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xUlZZNzBxSkpTRVA2Z3VUS05JR0cyXzhQLXpRMGxBM05WOXdXRmQyZHhIMFJHb0FqVGFYbFF1VlkxUWM0MEstaGc5cVBWc09TMXBVWg?oc=5",
-          "publishedAt": "2026-12-18T04:06:41.000Z",
-          "source": "JTBC"
-        },
-        {
-          "title": "영화 '국제시장2' 웃음과 갈등, 세월의 흐름 담은 보도스틸 12종 전격 공개! - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ENndTSzZXSkdyaWF0aktZUGhRaktpdkc4ZmNEc1NGb3RFYVJFanhkcG1aMkFKRDlsbHVUdkNJc0NhVEFscWkzLTg3MXJBbUYtS3paOWY0LTlnWWtnR3lGeWFOOA?oc=5",
-          "publishedAt": "2026-12-18T01:48:28.000Z",
-          "source": "RNX뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [
-        {
-          "videoId": "Zej8JJnlNKs",
-          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
-          "publishedAt": "2026-12-14T07:05:00.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
-        },
-        {
-          "videoId": "UEYSa2QHF30",
-          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
-          "publishedAt": "2026-11-26T09:59:37.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
-        }
-      ],
       "score": 4
     },
     {

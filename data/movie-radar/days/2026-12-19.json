@@ -1,7 +1,31 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T04:58:09.351Z",
+  "updatedAt": "2026-12-19T09:07:40.422Z",
   "works": [
+    {
+      "key": "너의그라운드",
+      "title": "너의 그라운드",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T15:09:53.000Z",
+      "latestAt": "2026-12-19T08:27:45.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘너의 그라운드’ 촬영 현장 스틸 공개…25일 첫 방송 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XUXBJQkdiY0d4aGE2Rnhud2V2QkVlZG1JdWR1R0VLOG1rV1JsRk1tMDhSaXNjazRNT2djVmhmNHNoSlJqOFVXMmZVbw?oc=5",
+          "publishedAt": "2026-12-19T08:27:45.000Z",
+          "source": "재경일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
     {
       "key": "뒤틀린사랑",
       "title": "뒤틀린 사랑",
@@ -56,6 +80,30 @@
           "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
         }
       ],
+      "score": 1
+    },
+    {
+      "key": "카우몰",
+      "title": "카우몰",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-19T05:46:58.000Z",
+      "latestAt": "2026-12-19T05:46:58.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'카우몰' 에스쿱스→오너, 현장 스틸 사진 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Lc0hOWk1kTmY0WHZFSVVvNUt4WmtEV3B3bmF3R0RvYUxPZmtZNDVtYmxPaTVZdjFyVGJJVW9KTU9YYlh1MlVheWdMNnNSbEhPM3BFRjZYemROLVl1WmRtWmRwZ3I?oc=5",
+          "publishedAt": "2026-12-19T05:46:58.000Z",
+          "source": "bnt뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
       "score": 1
     },
     {
