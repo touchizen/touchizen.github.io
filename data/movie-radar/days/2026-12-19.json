@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19T04:58:09.351Z",
+  "works": [
+    {
+      "key": "뒤틀린사랑",
+      "title": "뒤틀린 사랑",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-19T01:53:00.000Z",
+      "latestAt": "2026-12-19T01:53:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "도파민 터진다…넷플릭스, 성인 로맨스 ‘뒤틀린 사랑’ 제작 확정 - 일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PUHhXWEdoUVFfT3ZfTFQ0QkhXQnpRQUUwSE9IOXVZUUZVNXcxV1VnLUFnZnlpMl9YR2xxQk5FU1JtV2tHNEl3WF9RVjdlQzlpdkJSOHNXWEFUb1U?oc=5",
+          "publishedAt": "2026-12-19T01:53:00.000Z",
+          "source": "일간스포츠"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "범죄도시5",
+      "title": "범죄도시5",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-13T11:28:00.000Z",
+      "latestAt": "2026-12-19T04:10:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'범죄도시5', 2027년 개봉 확정... 한국 영화 최초 시리즈 4연속 천만 돌파할까 - 금강일보",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKTE9OdmpJQmoyb2pvN3dBZGxtV3BUSjZzU2FPbWx2M0stVUp5YVhqRnhBY3h3TmVPUVJkUkdMTGQtcTFSWUNmOTRXbk5kX3RaMzZhWlJzek9BQ212R2ZfWktmRFQ2SEZj?oc=5",
+          "publishedAt": "2026-12-19T04:10:00.000Z",
+          "source": "금강일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "key": "투셰",
+      "title": "투셰",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-18T01:46:08.000Z",
+      "latestAt": "2026-12-19T01:42:45.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "극단 소년, 창단 10주년 신작 '투셰' 캐스팅 공개…11월 28일 개막 - 국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aX2pZb1lxMlpOYzN5OUZ3eDRaRXdwcXMxRkNFUmtIWEpZNXlkb3JURUFiRnYxMFVqdUUtWlNvVGhVWkFQeUNHR0MxSFgwTmdMemxLdjZBSWR5ZGZFSy1teUExa1FRTHNaQk8tWVlR?oc=5",
+          "publishedAt": "2026-12-19T01:42:45.000Z",
+          "source": "국제뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "현혹",
+      "title": "현혹",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-06T23:06:00.000Z",
+      "latestAt": "2026-12-19T02:30:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "디즈니+, 김선호 홀리는 뱀파이어 수지 '현혹' 메인 예고편 공개 - 금강일보",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxYWdHTnVndWo2RjFKQlFvZWVQcXZMVDdkVE04VGxBRjNaNGdkV0dTaEpRYWIwVnlFWmdtalE0aXM3eW8tTzhxRnpNMkE2QTRNQTNfODNZRzhtLTBZVDlBX3A4WmhhbFFI?oc=5",
+          "publishedAt": "2026-12-19T02:30:00.000Z",
+          "source": "금강일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "31SMcLqAGOE",
+          "title": "와.. 《현혹》 반전 정체 지렸다..🔥 흡혈귀 사냥꾼 진린 '김선호' X 뱀파이어 '수지'의 시대를 뛰어넘는 사랑 이야기ㄷㄷ (+ 1,2월 한국영화 라인업)",
+          "publishedAt": "2026-12-17T10:30:05.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=31SMcLqAGOE"
+        },
+        {
+          "videoId": "uBBrjNHDkag",
+          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
+          "publishedAt": "2026-12-03T09:11:04.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
+        },
+        {
+          "videoId": "xrLG11PW-ZQ",
+          "title": "와..  《현혹》 첫 영상 떴다..🔥 디즈니+가 '재혼황후' 다음 작으로 선택한 [수지, 김선호] 조합의 역대급 실사화 드라마ㄷㄷ 싱크로율 지리네..? (+ 수지 실조찬)",
+          "publishedAt": "2026-11-25T07:15:45.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=xrLG11PW-ZQ"
+        }
+      ],
+      "score": 1
+    }
+  ]
+}

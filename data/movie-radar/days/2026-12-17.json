@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-19T00:07:36.942Z",
+  "updatedAt": "2026-12-19T04:58:09.351Z",
   "works": [
     {
       "key": "뜨거운안녕",
@@ -557,6 +557,30 @@
       "score": 1
     },
     {
+      "key": "대통령김대중",
+      "title": "대통령 김대중",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-17T05:35:22.000Z",
+      "latestAt": "2026-12-17T05:35:22.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "명필름, 영화 ‘대통령 김대중’ 국정 5년 스틸 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MNHJmZmdWZ3JzUkJzZlFsUU9TRzluZ2ZOSEJaMDNXU29mUHYzZ3R1a3NHNXhBZkk4UnhobE9fV2lrLUVKa2tuTXdhT1B5cUFhWERuNVFROTVOS05ic3ZqTVdUWHBIOXBzb3VqeNIBb0FVX3lxTE42aWx6SWUzRWZQYkxjSWN3eTdPdE1UZExPTTNnZ3hKdkZzbExWMng3MzJrXzdFcEZhUDQzRXp4ZU9pVHptMDQyN3RVSDlCTEVXaUt1VFdBSm9qRVhfWFh0M0VUSng2Qm9pQTZoUlJTNA?oc=5",
+          "publishedAt": "2026-12-17T05:35:22.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "동상이몽2",
       "title": "동상이몽2",
       "events": [
@@ -670,6 +694,30 @@
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyQ01aM3VtS1FLb3haTndTWVFhSDJ3Y2JESTRGSWMzZm1GUlRWUWg3WjM1N0U1TlpBWVkxNG04UHFleUdNbGdvUG5Nbmx4NUR0?oc=5",
           "publishedAt": "2026-12-17T01:14:18.000Z",
           "source": "CTN"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "이상가족",
+      "title": "이상 가족",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-17T05:36:26.000Z",
+      "latestAt": "2026-12-17T05:36:26.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "시네마 달, ‘이상 가족’ 2027년 1월 개봉… 보도스틸 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45RHdaLWU4OWgzdFYxZmRpZjRDUzJ3ekliNXNnV1J6TXlucFJUSzNRZ0tFNXEzRTU1YmFOSzZrWDZ0OGJ0VXRpclVQVGk3OW9VMEJFYWVwU1QyNUJMNmdVaFRIRWtSdWluZUpR0gFvQVVfeXFMTm5tRHc2MF9naXVhZjZ0VjBYa0trSnlCbnVZSUNRWmlad0hxazVSNDNDSXhOb1k4ejRUSFhHLVU2dUVOSXpiRnV2bmtxcFl4bkw4Y2w5akpLZkQ0SWtJTnJUbnQxUUxBeVRCZEE2ZWJr?oc=5",
+          "publishedAt": "2026-12-17T05:36:26.000Z",
+          "source": "한스경제"
         }
       ],
       "officialVideos": [],
