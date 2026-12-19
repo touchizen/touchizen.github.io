@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T09:07:40.422Z",
+  "updatedAt": "2026-12-19T14:57:16.050Z",
   "works": [
     {
       "key": "너의그라운드",
@@ -20,6 +20,30 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XUXBJQkdiY0d4aGE2Rnhud2V2QkVlZG1JdWR1R0VLOG1rV1JsRk1tMDhSaXNjazRNT2djVmhmNHNoSlJqOFVXMmZVbw?oc=5",
           "publishedAt": "2026-12-19T08:27:45.000Z",
           "source": "재경일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "달의여행",
+      "title": "달의 여행",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-18T00:10:04.000Z",
+      "latestAt": "2026-12-19T10:27:52.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "노재원·김소혜 주연 '달의 여행', 英 런던 촬영 종료…첫 만남 스틸 공개 - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFRDNCd053YmhJN25RRTRVZDZpbC0tcy1iM1dmTzV5TnYtUUN4SktTUHRjbVZMcmtQMXh4M3UyZTlsVUpfYy0xc3dYNHFqQVFwWFdaR1JSNA?oc=5",
+          "publishedAt": "2026-12-19T10:27:52.000Z",
+          "source": "뉴스1"
         }
       ],
       "officialVideos": [],
@@ -80,6 +104,30 @@
           "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
         }
       ],
+      "score": 1
+    },
+    {
+      "key": "시청률271글로벌133개국1위",
+      "title": "시청률 27.1%→글로벌 133개국 1위",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-19T11:31:09.000Z",
+      "latestAt": "2026-12-19T11:31:09.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘시청률 27.1%→글로벌 133개국 1위’…흥행 주역들 뭉치더니 예고편만 1000만 뷰 터진 韓 영화 - TV리포트",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hZHdEZ29LUVdHLW9sMUEyemxSVkItNGxXQW9hMGlldmpsTEtCNnVReUVDSHVpeE9vRFZqWTJLSnpZaGFIbWdwVy04eVJIdjBWMTBlQklSX0V3LTdINk9JanJlc9IBaEFVX3lxTE4xeU1fRURyLWpzTG5XZHNRUmRrM2IzTFNhOG1uUGp1eFVGWjluN3YtMzJ1NFdYMVpZVURPYW9IZlp0clRCTkloT1BzQUxEUE9CQWJBWFEyeGw1RklzSHowRmYxQlBWdkpn?oc=5",
+          "publishedAt": "2026-12-19T11:31:09.000Z",
+          "source": "TV리포트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
       "score": 1
     },
     {

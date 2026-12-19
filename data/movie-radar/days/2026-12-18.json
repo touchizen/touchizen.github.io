@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-19T09:07:40.422Z",
+  "updatedAt": "2026-12-19T14:57:16.050Z",
   "works": [
     {
       "key": "각성",
@@ -359,6 +359,51 @@
       "score": 2
     },
     {
+      "key": "재혼황후",
+      "title": "재혼 황후",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-17T23:17:06.000Z",
+      "latestAt": "2026-12-18T00:05:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "무비에슈와 미나비에·도인리…MBC 방송연예대상, ‘재혼황후’ 패러디 티저 공개 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KemhVTFh4ZDFFaTlNcHgwMXFPa0RQaHlNOTNzLTRJcmVFekh4QkNBUGxqNzFZdUNFejRxb3U2WWNwV1NzNnd1eEl5YW9idl9iN0ZWSGZYT0RSNmhYZ2fSAWNBVV95cUxPRjRGSUF1RzVFbm5GanUxRUxmOGlnbTE5SGsxaFZKalZTa2xkZEM4b3hxRnpZNWdUUU1RbUtyaTBGa1JldEtqZEZSWFBmNERCQ2p3NEJoM2JwdjNyTmt0RU1oOUE?oc=5",
+          "publishedAt": "2026-12-18T00:05:00.000Z",
+          "source": "스포츠경향"
+        },
+        {
+          "title": "전현무·장도연·리센느 미나미, ‘재혼 황후’ 패러디…MBC 방송연예대상 티저 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4bURUcEsxT25YZE9IMnZXby1nWTdrYkpjQS1PTzMwSXJ4d3FGMXdLQjM0QnZoU1VNMHY0ZHZmcEZhdXlDbUczU040dnZLd1N5cW1LLTRPcll4NVpOUEZ4aEYwX2lSQQ?oc=5",
+          "publishedAt": "2026-12-17T23:17:06.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "xrLG11PW-ZQ",
+          "title": "와..  《현혹》 첫 영상 떴다..🔥 디즈니+가 '재혼황후' 다음 작으로 선택한 [수지, 김선호] 조합의 역대급 실사화 드라마ㄷㄷ 싱크로율 지리네..? (+ 수지 실조찬)",
+          "publishedAt": "2026-11-25T07:15:45.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=xrLG11PW-ZQ"
+        },
+        {
+          "videoId": "I8lldils_mw",
+          "title": "와.. 또 봐도 웃기네ㅋㅋㅋ 《재혼황후》 재밌는 애드립 장면 및 NG 비하인드 총정리💥",
+          "publishedAt": "2026-11-23T09:15:30.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=I8lldils_mw"
+        }
+      ],
+      "score": 2
+    },
+    {
       "key": "고딩형사",
       "title": "고딩형사",
       "events": [
@@ -669,45 +714,6 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "재혼황후",
-      "title": "재혼황후",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-18T00:05:00.000Z",
-      "latestAt": "2026-12-18T00:05:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "무비에슈와 미나비에·도인리…MBC 방송연예대상, ‘재혼황후’ 패러디 티저 공개 - 스포츠경향",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KemhVTFh4ZDFFaTlNcHgwMXFPa0RQaHlNOTNzLTRJcmVFekh4QkNBUGxqNzFZdUNFejRxb3U2WWNwV1NzNnd1eEl5YW9idl9iN0ZWSGZYT0RSNmhYZ2fSAWNBVV95cUxPRjRGSUF1RzVFbm5GanUxRUxmOGlnbTE5SGsxaFZKalZTa2xkZEM4b3hxRnpZNWdUUU1RbUtyaTBGa1JldEtqZEZSWFBmNERCQ2p3NEJoM2JwdjNyTmt0RU1oOUE?oc=5",
-          "publishedAt": "2026-12-18T00:05:00.000Z",
-          "source": "스포츠경향"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [
-        {
-          "videoId": "xrLG11PW-ZQ",
-          "title": "와..  《현혹》 첫 영상 떴다..🔥 디즈니+가 '재혼황후' 다음 작으로 선택한 [수지, 김선호] 조합의 역대급 실사화 드라마ㄷㄷ 싱크로율 지리네..? (+ 수지 실조찬)",
-          "publishedAt": "2026-11-25T07:15:45.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=xrLG11PW-ZQ"
-        },
-        {
-          "videoId": "I8lldils_mw",
-          "title": "와.. 또 봐도 웃기네ㅋㅋㅋ 《재혼황후》 재밌는 애드립 장면 및 NG 비하인드 총정리💥",
-          "publishedAt": "2026-11-23T09:15:30.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=I8lldils_mw"
-        }
-      ],
       "score": 1
     },
     {
