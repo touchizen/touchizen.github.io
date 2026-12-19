@@ -156,7 +156,7 @@
   "language": "Python"
  },
  "Agents365-ai/drawio-skill": {
-  "description": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.",
+  "description": "Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift and PR diffs, CI architecture tests, git-history timelapse, whiteboard derasterize, HTML/PPTX/Mermaid exports.",
   "language": "Python"
  },
  "AgnesAI-Labs/AgnesAI-Models": {
@@ -643,6 +643,10 @@
   "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
   "language": "Python"
  },
+ "DEEIX-AI/Winc": {
+  "description": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+  "language": "Rust"
+ },
  "DIYgod/RSSHub": {
   "description": "🧡 Everything is RSSible",
   "language": "TypeScript"
@@ -772,11 +776,11 @@
   "language": "Python"
  },
  "EL4CTEO/fast-anything": {
-  "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+  "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
   "language": "Rust"
  },
  "Ebony-Vinyl/dsh-our-free-model": {
-  "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+  "description": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.",
   "language": "JavaScript"
  },
  "EbookFoundation/free-programming-books": {
@@ -3219,6 +3223,10 @@
   "description": "Anthropic's Interactive Prompt Engineering Tutorial",
   "language": "Jupyter Notebook"
  },
+ "anthropics/rattle": {
+  "description": "",
+  "language": "Rust"
+ },
  "anthropics/sandbox-runtime": {
   "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
   "language": "TypeScript"
@@ -3993,7 +4001,7 @@
  },
  "clash-verge-rev/clash-verge-rev": {
   "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-  "language": "TypeScript"
+  "language": "Rust"
  },
  "clashbk/clash": {
   "description": "Clash官网各版本Clash下载地址及备份下载地址",
@@ -4389,7 +4397,7 @@
  },
  "deusyu/harness-engineering": {
   "description": "Harness Engineering（驭缰工程）中文学习档案：概念笔记、一手翻译与实践记录 · Chinese study archive",
-  "language": "Shell"
+  "language": "JavaScript"
  },
  "dexhunter/seedance2-skill": {
   "description": "skill to create best prompts for generating videos with seedance2.0",
@@ -4696,7 +4704,7 @@
   "language": "Rust"
  },
  "ersinkoc/phonebox": {
-  "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+  "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
   "language": "JavaScript"
  },
  "esengine/DeepSeek-Reasonix": {
@@ -5155,6 +5163,10 @@
   "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
   "language": "Java"
  },
+ "github/github-mcp-server": {
+  "description": "GitHub's official MCP Server",
+  "language": "Go"
+ },
  "github/gitignore": {
   "description": "A collection of useful .gitignore templates",
   "language": null
@@ -5604,7 +5616,7 @@
   "language": "Swift"
  },
  "huami1314/GestaltX": {
-  "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+  "description": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
   "language": "Swift"
  },
  "huamidev/GestaltX": {
@@ -8936,7 +8948,7 @@
   "language": "Rust"
  },
  "tabler/tabler": {
-  "description": "Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL.",
+  "description": "Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 7000+ icons, dark mode, RTL.",
   "language": "TypeScript"
  },
  "taigrr/spank": {
