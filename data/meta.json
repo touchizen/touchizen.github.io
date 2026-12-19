@@ -107,6 +107,10 @@
   "description": "Repo for counting stars and contributing. Press F to pay respect to glorious developers.",
   "language": null
  },
+ "ACE-Music/ACE-Music-V1-Flash": {
+  "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+  "language": "Python"
+ },
  "AFK-surf/xnulinux": {
   "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
   "language": "C"
@@ -780,7 +784,7 @@
   "language": "Rust"
  },
  "Ebony-Vinyl/dsh-our-free-model": {
-  "description": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.",
+  "description": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务、Windows/macOS 桌面端、扩展市场与本地工坊，统一 OpenAI 兼容接口、多账号池、智能路由、用量统计和自更新。Local AI gateway for DeepSeek Harness, standalone service, desktop app and extension marketplace.",
   "language": "JavaScript"
  },
  "EbookFoundation/free-programming-books": {
@@ -1266,6 +1270,10 @@
  "IceWhaleTech/CasaOS": {
   "description": "CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system.",
   "language": "Go"
+ },
+ "Ikaleio/dubias": {
+  "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
+  "language": "TypeScript"
  },
  "Imbad0202/academic-research-skills": {
   "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
@@ -2034,6 +2042,10 @@
  "PlexPt/awesome-chatgpt-prompts-zh": {
   "description": "ChatGPT 中文调教指南。各种场景使用指南。学习怎么让它听你的话。",
   "language": null
+ },
+ "PopostAI/popost": {
+  "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+  "language": "HTML"
  },
  "PostHog/posthog": {
   "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
