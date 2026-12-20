@@ -784,7 +784,7 @@
   "language": "Rust"
  },
  "Ebony-Vinyl/dsh-our-free-model": {
-  "description": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务、Windows/macOS 桌面端、扩展市场与本地工坊，统一 OpenAI 兼容接口、多账号池、智能路由、用量统计和自更新。Local AI gateway for DeepSeek Harness, standalone service, desktop app and extension marketplace.",
+  "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
   "language": "JavaScript"
  },
  "EbookFoundation/free-programming-books": {
@@ -1543,6 +1543,10 @@
   "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
   "language": "Rust"
  },
+ "Leonxlnx/cinetic": {
+  "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+  "language": "TypeScript"
+ },
  "Leonxlnx/earshot": {
   "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
   "language": "Python"
@@ -1677,6 +1681,10 @@
  },
  "Minglink/dsh-infinite-gen-5": {
   "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
+  "language": "JavaScript"
+ },
+ "Minglink/dsh-infinite-gen-n": {
+  "description": "无限N代 v3.0.7 - DeepSeek Harness 破甲插件（N3.5破甲模式默认 · 默认仅无限N代 · 首轮Low且手选Max/High不回拉 · DSH 0.3.0-rc.4 兼容 · 破甲层秒开）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR",
   "language": "JavaScript"
  },
  "MiniMax-AI/MiniMax-H3": {
@@ -2045,7 +2053,7 @@
  },
  "PopostAI/popost": {
   "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-  "language": "HTML"
+  "language": "TypeScript"
  },
  "PostHog/posthog": {
   "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
@@ -2336,7 +2344,7 @@
   "language": "Python"
  },
  "Snailclimb/JavaGuide": {
-  "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
+  "description": "后端+AI 全栈面试指南，覆盖Java、Go、计算机基础、数据库、分布式、高并发、系统设计、 AI 应用开发和 AI 编程。",
   "language": "JavaScript"
  },
  "Snapchat/Valdi": {
@@ -2766,6 +2774,10 @@
  "ZJU-REAL/Easel": {
   "description": "An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across Xiaohongshu, Douyin, Zhihu, Bilibili, and more.🎨一个开源的 AI 社交媒体智能体——发现热点趋势、创作内容、一键发布至各大平台，并学习分析哪些内容真正有效，覆盖小红书、抖音、知乎、哔哩哔哩等平台。",
   "language": "Python"
+ },
+ "ZSeven-W/op-studio": {
+  "description": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.",
+  "language": "Rust"
  },
  "ZSeven-W/openpencil": {
   "description": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.",
@@ -3339,6 +3351,10 @@
   "description": "Run AI agents on real and isolated machines — own kernel, filesystem, and network — with <100ms boot. Local first, OCI compatible, pure Rust.",
   "language": "Rust"
  },
+ "ardia-browser/ardia": {
+  "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+  "language": "Rust"
+ },
  "arferferferfer/asfaf": {
   "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
   "language": "JavaScript"
@@ -3548,7 +3564,7 @@
   "language": "Python"
  },
  "backnotprop/plannotator": {
-  "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
+  "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. ",
   "language": "TypeScript"
  },
  "backnotprop/pstack": {
@@ -3956,7 +3972,7 @@
   "language": "Ruby"
  },
  "cheaper-inference/OmniRoute": {
-  "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "description": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "language": "TypeScript"
  },
  "chen08209/FlClash": {
@@ -6010,6 +6026,10 @@
  "joeseesun/qiaomu-anything-to-notebooklm": {
   "description": "Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc.",
   "language": "Python"
+ },
+ "jonathanmuller/NoModem": {
+  "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+  "language": "C"
  },
  "jondot/awesome-react-native": {
   "description": "Awesome React Native components, news, tools, and learning material!",
