@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-20T00:07:34.937Z",
+  "updatedAt": "2026-12-20T04:48:10.322Z",
   "works": [
     {
       "key": "구미호뎐",
@@ -58,10 +58,10 @@
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "film",
+      "kind": "unknown",
       "firstSeenAt": "2026-12-18T00:10:04.000Z",
       "latestAt": "2026-12-19T10:27:52.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "노재원·김소혜 주연 '달의 여행', 英 런던 촬영 종료…첫 만남 스틸 공개 - 뉴스1",
@@ -189,7 +189,7 @@
       "kind": "unknown",
       "firstSeenAt": "2026-12-18T01:46:08.000Z",
       "latestAt": "2026-12-19T01:42:45.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "극단 소년, 창단 10주년 신작 '투셰' 캐스팅 공개…11월 28일 개막 - 국제뉴스",

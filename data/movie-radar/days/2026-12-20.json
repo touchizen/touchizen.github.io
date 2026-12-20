@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T04:48:10.322Z",
+  "works": [
+    {
+      "key": "박한후의매니저",
+      "title": "박한후의 매니저",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-20T00:27:07.000Z",
+      "latestAt": "2026-12-20T01:35:03.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "경원X박상하, 새 BL 드라마 ‘박한후의 매니저’ 메인 포스터·티저 공개! 연쇄살인범을 쫓는 두 남자의 위험한 로맨스! - www.rnx.kr",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oSGU4LU0tdzlDd1pnZ3NzZVk3eDF3UHpVQkxuYXRiRU02WUJJdjNXTEhKZkdROHhneWRvOUtlOHlmd2Z0NzU3cFMyZGIxR3BRdHR2TndEZklOSGFhaVVsVjJ3?oc=5",
+          "publishedAt": "2026-12-20T01:35:03.000Z",
+          "source": "www.rnx.kr"
+        },
+        {
+          "title": "이경원X박상하, BL 드라마 ‘박한후의 매니저’ 포스터 공개...연쇄살인범 추격 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11TTZGTDFoUnlIQ1MxczhPMEg3NzFleEk3bzRJNVlUaU9vUmhKaHFzU0Q0V3Btd3d5SHRoM0Z5OG40WDFTaGxPSEEzNHRCcGVJRnNhanRQR0xmRnNFVkowWkwzaUtsUQ?oc=5",
+          "publishedAt": "2026-12-20T00:27:07.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    }
+  ]
+}
