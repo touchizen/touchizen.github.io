@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T04:48:10.322Z",
+  "updatedAt": "2026-12-20T09:07:37.460Z",
   "works": [
     {
       "key": "박한후의매니저",
@@ -13,14 +13,14 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-20T00:27:07.000Z",
-      "latestAt": "2026-12-20T01:35:03.000Z",
+      "latestAt": "2026-12-20T06:56:00.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "경원X박상하, 새 BL 드라마 ‘박한후의 매니저’ 메인 포스터·티저 공개! 연쇄살인범을 쫓는 두 남자의 위험한 로맨스! - www.rnx.kr",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oSGU4LU0tdzlDd1pnZ3NzZVk3eDF3UHpVQkxuYXRiRU02WUJJdjNXTEhKZkdROHhneWRvOUtlOHlmd2Z0NzU3cFMyZGIxR3BRdHR2TndEZklOSGFhaVVsVjJ3?oc=5",
-          "publishedAt": "2026-12-20T01:35:03.000Z",
-          "source": "www.rnx.kr"
+          "title": "이경원X박상하, 새 BL 드라마 ‘박한후의 매니저’ 메인 포스터·티저 공개 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zTFQ1U3FsRXVLRUI3N2VkeEctdHZHVmV2MkZPb2V1VkN5VlBIUUl6WGhVcWE5MFhYZzAzWnlQU0JjQmgtdUVvOUlvV1o5Q3Zidy1ubEJFX2VadURORmfSAWNBVV95cUxPYmh4ZkZkMGhNaXUyQk1SZk1FMnBrYThDTnYyblljTnhfMnktNW82ckJZMFdjb1NkM294ajdBaVAxRjhBcEZ2U0RxNzk2M2lFMS1BRUVZS2JRaXF4cHJ3bGgwam8?oc=5",
+          "publishedAt": "2026-12-20T06:56:00.000Z",
+          "source": "스포츠경향"
         },
         {
           "title": "이경원X박상하, BL 드라마 ‘박한후의 매니저’ 포스터 공개...연쇄살인범 추격 - 싱글리스트",
@@ -32,6 +32,54 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "2026mbc연기대상",
+      "title": "2026 MBC 연기대상",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-18T00:20:26.000Z",
+      "latestAt": "2026-12-20T07:57:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘2026 MBC 연기대상’ 30일 개최…아이유 불참 속 티저로 본 MBC 드라마 총결산 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LdUVCd1d0dDRnRVVNZmtXS3VPLXpCV1JuQmVHM19zWWtpVHhVWXZVcElqaFY4YkNER3dCeTJ5M2oyVjhXXzdYNVNvQVdqU2szR2RoOW5R?oc=5",
+          "publishedAt": "2026-12-20T07:57:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "가정교사히트맨reborn",
+      "title": "가정교사 히트맨 REBORN!",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-20T08:07:08.000Z",
+      "latestAt": "2026-12-20T08:07:08.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'가정교사 히트맨 REBORN!' 마지막 방영 후 16년 만에 신작 애니메이션 제작 확정 - Hypebeast.KR",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ0xSakd3RXBNQXp1a1JvM25HeHNibmV4VVJIeTNhdjRQNVhSbDVad1k3RVZfTlJJSFVQUFA0cjZfaFJiandKMnJqMm0zNHV2eXp3WmFocGluMVVsYUdjSHBickNPaUlMN1h4bGE3OEcxZzk0UUZjeGc4YThEZ3JKaVhabFhNMDIxQU5Xd1N3eTZqYUFMOEE?oc=5",
+          "publishedAt": "2026-12-20T08:07:08.000Z",
+          "source": "Hypebeast.KR"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     }
   ]
 }

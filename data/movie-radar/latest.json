@@ -1,7 +1,84 @@
 {
-  "generatedAt": "2026-12-20T04:48:10.322Z",
+  "generatedAt": "2026-12-20T09:07:37.460Z",
   "windowHours": 48,
   "works": [
+    {
+      "key": "너의그라운드",
+      "title": "너의 그라운드",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T15:09:53.000Z",
+      "latestAt": "2026-12-19T08:27:45.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘너의 그라운드’ 촬영 현장 스틸 공개…25일 첫 방송 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XUXBJQkdiY0d4aGE2Rnhud2V2QkVlZG1JdWR1R0VLOG1rV1JsRk1tMDhSaXNjazRNT2djVmhmNHNoSlJqOFVXMmZVbw?oc=5",
+          "publishedAt": "2026-12-19T08:27:45.000Z",
+          "source": "재경일보"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "55kRA9yKx74",
+          "title": "[너의 그라운드 3차티저] 한효주X공명, 전소영X유지훈, 크리스마스에 찾아오는 그라운드 힐링 로맨스!, MBC 261225 방송",
+          "publishedAt": "2026-12-16T23:00:24.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=55kRA9yKx74"
+        },
+        {
+          "videoId": "M6j4wXGRJ18",
+          "title": "[너의 그라운드 3차티저] 한효주X공명, 전소영X유지훈, 크리스마스에 찾아오는 그라운드 힐링 로맨스!, MBC 261225 방송",
+          "publishedAt": "2026-12-16T23:00:23.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=M6j4wXGRJ18"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "2026mbc연기대상",
+      "title": "2026 MBC 연기대상",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-18T00:20:26.000Z",
+      "latestAt": "2026-12-20T07:57:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘2026 MBC 연기대상’ 30일 개최…아이유 불참 속 티저로 본 MBC 드라마 총결산 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LdUVCd1d0dDRnRVVNZmtXS3VPLXpCV1JuQmVHM19zWWtpVHhVWXZVcElqaFY4YkNER3dCeTJ5M2oyVjhXXzdYNVNvQVdqU2szR2RoOW5R?oc=5",
+          "publishedAt": "2026-12-20T07:57:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "‘2026 MBC 연기대상’ 티저 공개…아이유·지성·유연석 명장면 AI로 되감았다 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55eXB2VmNsTjFheTNhSHVLU2tQa213cFBYUE9Pa0hYY3M5MTdOanZRMVlRRzlsSVlxRkFZTnptbVkxQ3FtcHVDSmdxdnVRUmMwdFhtN09R?oc=5",
+          "publishedAt": "2026-12-18T13:04:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "aLCLD8U0l7c",
+          "title": "[2026 MBC 연기대상 예고] 올 한 해를 빛낸 드라마 총출동! 대망의 대상 주인공은?, MBC 261230 방송",
+          "publishedAt": "2026-12-18T00:00:26.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=aLCLD8U0l7c"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
     {
       "key": "박한후의매니저",
       "title": "박한후의 매니저",
@@ -13,14 +90,14 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-20T00:27:07.000Z",
-      "latestAt": "2026-12-20T01:35:03.000Z",
+      "latestAt": "2026-12-20T06:56:00.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "경원X박상하, 새 BL 드라마 ‘박한후의 매니저’ 메인 포스터·티저 공개! 연쇄살인범을 쫓는 두 남자의 위험한 로맨스! - www.rnx.kr",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oSGU4LU0tdzlDd1pnZ3NzZVk3eDF3UHpVQkxuYXRiRU02WUJJdjNXTEhKZkdROHhneWRvOUtlOHlmd2Z0NzU3cFMyZGIxR3BRdHR2TndEZklOSGFhaVVsVjJ3?oc=5",
-          "publishedAt": "2026-12-20T01:35:03.000Z",
-          "source": "www.rnx.kr"
+          "title": "이경원X박상하, 새 BL 드라마 ‘박한후의 매니저’ 메인 포스터·티저 공개 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zTFQ1U3FsRXVLRUI3N2VkeEctdHZHVmV2MkZPb2V1VkN5VlBIUUl6WGhVcWE5MFhYZzAzWnlQU0JjQmgtdUVvOUlvV1o5Q3Zidy1ubEJFX2VadURORmfSAWNBVV95cUxPYmh4ZkZkMGhNaXUyQk1SZk1FMnBrYThDTnYyblljTnhfMnktNW82ckJZMFdjb1NkM294ajdBaVAxRjhBcEZ2U0RxNzk2M2lFMS1BRUVZS2JRaXF4cHJ3bGgwam8?oc=5",
+          "publishedAt": "2026-12-20T06:56:00.000Z",
+          "source": "스포츠경향"
         },
         {
           "title": "이경원X박상하, BL 드라마 ‘박한후의 매니저’ 포스터 공개...연쇄살인범 추격 - 싱글리스트",
@@ -34,34 +111,28 @@
       "score": 2
     },
     {
-      "key": "2026mbc연기대상",
-      "title": "2026 MBC 연기대상",
+      "key": "가정교사히트맨reborn",
+      "title": "가정교사 히트맨 REBORN!",
       "events": [
-        "trailer"
+        "production"
       ],
-      "sourceCount": 2,
+      "sourceCount": 1,
       "official": false,
       "kind": "drama",
-      "firstSeenAt": "2026-12-18T00:20:26.000Z",
-      "latestAt": "2026-12-18T13:04:00.000Z",
-      "fresh": false,
+      "firstSeenAt": "2026-12-20T08:07:08.000Z",
+      "latestAt": "2026-12-20T08:07:08.000Z",
+      "fresh": true,
       "articles": [
         {
-          "title": "‘2026 MBC 연기대상’ 티저 공개…아이유·지성·유연석 명장면 AI로 되감았다 - 위키트리",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55eXB2VmNsTjFheTNhSHVLU2tQa213cFBYUE9Pa0hYY3M5MTdOanZRMVlRRzlsSVlxRkFZTnptbVkxQ3FtcHVDSmdxdnVRUmMwdFhtN09R?oc=5",
-          "publishedAt": "2026-12-18T13:04:00.000Z",
-          "source": "위키트리"
-        },
-        {
-          "title": "지성→아이유…'2026 MBC 연기대상', 대상 후보 티저 공개 - 더팩트",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnWTRxZGI0QjQtUkNMelVrTnRoMmpVdEs2REIyLTBKNVVCTUpudmNiV3c1TFNXSkFjTTVxaE1DMDE4a0lqSGFrN29YVHJzcGs4OU1xamx3WndXTW9M0gFXQVVfeXFMTTN3OU5uVThXLWpMN0N1dUdKaURBVkk3dXpxT0JNTVJSUktJMzBsZHNwaF90MkpWX2F2a0ZtdFJPVS1CbFVmaUVra2V0eTQyLVF3aW4zdWcw?oc=5",
-          "publishedAt": "2026-12-18T09:05:48.000Z",
-          "source": "더팩트"
+          "title": "'가정교사 히트맨 REBORN!' 마지막 방영 후 16년 만에 신작 애니메이션 제작 확정 - Hypebeast.KR",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ0xSakd3RXBNQXp1a1JvM25HeHNibmV4VVJIeTNhdjRQNVhSbDVad1k3RVZfTlJJSFVQUFA0cjZfaFJiandKMnJqMm0zNHV2eXp3WmFocGluMVVsYUdjSHBickNPaUlMN1h4bGE3OEcxZzk0UUZjeGc4YThEZ3JKaVhabFhNMDIxQU5Xd1N3eTZqYUFMOEE?oc=5",
+          "publishedAt": "2026-12-20T08:07:08.000Z",
+          "source": "Hypebeast.KR"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 2
+      "score": 1
     },
     {
       "key": "시청률271글로벌133개국1위",
@@ -105,6 +176,30 @@
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFRDNCd053YmhJN25RRTRVZDZpbC0tcy1iM1dmTzV5TnYtUUN4SktTUHRjbVZMcmtQMXh4M3UyZTlsVUpfYy0xc3dYNHFqQVFwWFdaR1JSNA?oc=5",
           "publishedAt": "2026-12-19T10:27:52.000Z",
           "source": "뉴스1"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "남벌",
+      "title": "남벌",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-14T19:53:23.000Z",
+      "latestAt": "2026-12-19T03:24:24.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[단독] 고윤정, 영화 ‘남벌’ 출연 확정…이병헌과 첫 호흡 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMikg5BVV95cUxNT0FnQ0xXTVZYRnAxQVU4bm1jVDF4Qkg0N1F0X1U0QnlzYUFYOWtRZE1iem9La0NlYmFUY0N5Mk44UG5sajhhcXhaU21oNnYyUmE0dXJveFNFdlptZ2E3THdhMDlGc05DXzdiN1A0SDZNV3hkbGVXVmZqbE03dktiOVd2UXNKNk1qVHJQX3F1R2ZLS0lUY2hmWjZJbUVYV0lHNlg4elZSeDA0Y2F4WGlDa0c2TEhzdUxZYjZVVHQzSkNEeDhVcFJCRnJzU24waEY2Tl9KOWdjT1RDQW5rd3NiVWNOM2QtZEpVaEIzaVlqMGU4Yi1XM0pHR1JvTUl2UkNoX3ZjMzZ0TERYT1hQaDRxellGZGUxdEJfeXJ1LUVpTzdUeElTQTZYS1NMTVZ3cFBoWFM5U2MwQkJfSW1rLThIM3kzVmk4R3VrbHVkeVVvNWRLZXZWR3QwdDVLOEx2UkU3OVJDdC1lblM3UEdOREI4Ym9haWpXMHM1MGozNXJxYlpfVEd3YTVOZm0xaGUzS2o1RC12Y2V1YUxYYlp5MU1yR1NjT0lMQVc4NkhobTBYRXc3X3QxWEQ1c01PV2xWRXNVODVfSEwxMjN2N0NCZm1wWXF0RmdMZEtnR19pTVZ1T1pvaEJOU0RjbGF1Q2FYSllVc1NxY0g5SHpaNHpLUVhPS3E4ZUdfRVlhRDhRZ0N6Mnc4bGJFcGhRTmxIOVcxTnlDaHB6bXplalJVakhkOFQ1cEoydFVNa29JLVBLenNuUDBSNkFfc0tHYnVKMzhDZS05dWVTT0IxaGY4akIxdE94aW5nNVhlVkxpYXJsR1ZiMVhVby0xYl93NnFzRzZHandmbGVVWnA3ck1lWUVDV0ZSRUpVbXQwMFRWZm5pZEZKamNrUURfZ2gtZG5WelRpdW5CbHpuMmtrY3Q0aVg1R0xQN21RMHA2bUpTRVNzQ3NWNHdGeUpzQzh2dTNtY2ViWUZaRjJSUHBtaFlJaHZWZVQ1WTZaWnk1ckVNYjZycEZLcnhHeGplVWlUWHpkVTZRQkV1Mm56ZWdsYkhLbFlSSEpURWxlNVBidkM5NkRTN2xGMUpnRTF0bVJoQnI5cFJUZmdUSTJaUFI5Y2Rua1p2akxSaUMzTFJ2WGdmZHN0NnF1bXh3Mm53ZUl4OFFqLVZJaERrMlpGRGhOWHB6TXFvU3FDclRpckY5T3gwVHpsTUZCcDZZbnhQYUNZcGYxdnYycGtwWWRsNzVqcHp5amwxeERmM3l0RXpFajBLRmZGcUpZOFgtTnlOUmJDNjJRSm80amhPTE1VNEhaUnpXaENMWmlzZU5RVUIxZ3hER3FYTkRJcVdzeUVmVkp4VXRYMEZDTzVEWmR3M0hnVnZNenpNS2JMbTBBSkE4VGJzdjRsV1VPMFBCTS12bVJ2YTdPMklHTEt6RzhpQ2JCVnhrUlZvNGZVUWYtNnBwN2RiTXVxV0JQOS1FeUFYb1pWaWt0M09QR2h3TDVEQS1BeGdoWTRwZ1M5LUVhalk5b0NTV0pHNE5YdUxrV3p4NTVURGpIc3RxTWVhSXNMMnk2Wm5PckFXUzlaS0Rab1p1Z2t2S3hQSkZfX1VyUjNGRnRtclpuV2NJX2tENFRILTZDTlZoM3YzT3FtWWZuQU0wWjlSZWV1VERwdEttSjgzdFd6Nm9pYkdUVVZEVFY0VFV2WTFBbThQM2E2U0FzQk95dFU4YUV2XzRqUkFuVTJfNUQ1d3EyQmtQaXhxOEJjX29aamN2a1R1ZkV6T2lVZVNQWDc0eGhGLXNSdjYtNHNjTUpWU25fVU80cTU0b2JRNkFPYzlJR0pvZDNXTzJiNWRoOUpJek04YjViOEVKcmd5dmV1cVBnX19aOTV1WnVEZUlyNlp0TzNhdjRmZHoyNnNETDhwbWFqTkZiSWV6M21VYjlETV9tVS1zYmlSVkZoT0cyOFU0TXhhejl1ZDRUaUdUaTlTVU51UHE5STFRcWsxSWdnWTdBN051SGRYNWtoX1hDYjRCY0FVcGVBVHZodnR2b01ZT0tYQ0JrVnlheTdwYUJKdjRQOHB2aUwwb2tZU2JPNmpqLXVNcEk4R2EtcEt2NWpzeHJHTFhac2VMekNFRmNCS0RocG9pSWQwWF85aGZrb01oTVNheEpfX2pCWkI3NTVkYktEdFJmLVZJa05oZkNnWG1qV2FXSUVKbXhQUEhiZzhrU1E3WVZZckUwNXJqdGpPNU1YUl9IZzc1eFcwYjZUM2ZraWdBQldEdzNFRjYteHZTMUdyR3lqY25oS3JIdlFXN0c4bVBObVoxbHZUU2FudnpjSU1NOEU2c1lCMnFKU1VOcFhSNVBtbThJb3NUM2pSa1NQcEVOeHYxTV83NEt4TXFzUTdpT3pab2h6ei1LQnQ0T1BFMWRfNjFn?oc=5",
+          "publishedAt": "2026-12-19T03:24:24.000Z",
+          "source": "JTBC"
         }
       ],
       "officialVideos": [],
@@ -243,7 +338,7 @@
       "kind": "drama",
       "firstSeenAt": "2026-12-18T08:49:00.000Z",
       "latestAt": "2026-12-18T09:51:51.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "[SBS 각성] 입시지옥에 뻗은 구원의 손길! ‘강렬’ 첫 티저 포스터 공개! - 뉴스다",
@@ -303,127 +398,9 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 1
-    },
-    {
-      "key": "각성",
-      "title": "각성",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-09T00:04:45.000Z",
-      "latestAt": "2026-12-18T09:23:18.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "SBS '각성', 2027년 1월 15일 첫 방송… 입시지옥 구원할 사제 히어로 티저 공개 - 스페셜타임스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43bElHcVUxcEpNUEZmTENTaGtRdlV6cm9NYlFxQjJGZUFfYWZOcVJ5SXMxMFZRQnlkblJZRDlhWHFiZ1R5dkxGLTBVZndycW5mLWdDaDdyTUk1c1UtT3lONlhBYkt5X3pyR1BFVDlqYVNzZw?oc=5",
-          "publishedAt": "2026-12-18T09:23:18.000Z",
-          "source": "스페셜타임스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "나니아",
-      "title": "나니아",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-18T08:45:26.000Z",
-      "latestAt": "2026-12-18T08:45:26.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "메릴 스트립 ‘나니아’ 아슬란 캐스팅 반발…남성 성우 교체 청원 확산 - 필더무비",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56dEtMdl96QlBfUktJa1VkeE9scEl0MWN5SmExak5GRkZpM3BXMDR1eEVSTWhDT3lObno3bXpsaE0xd3NVQUwzR1NTRVltb1FxWFZCME5LMjZKbkXSAWBBVV95cUxOUkRhZDgtOTRramt0VU02UDI5aEJibzZnb2VycmJ4NnlxeGUxUWdJeks3UWU1WDhYVnFYQVlWYWFxbFltT0xTMHRrQXVzRTBlZW9WU2xuT19FNU5JRjN2Tzg?oc=5",
-          "publishedAt": "2026-12-18T08:45:26.000Z",
-          "source": "필더무비"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "스틱",
-      "title": "스틱",
-      "events": [
-        "production"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-18T08:43:51.000Z",
-      "latestAt": "2026-12-18T08:43:51.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "애플 TV, 오웬 윌슨의 골프 시리즈 '스틱' 시즌 2 피날레 앞두고 시즌 3 제작 확정 - Hypebeast.KR",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGhwYkRmRTJJdlNpMWIxVFZqcTR5UjQyd2xkVExQek84OWdHaUNKR2NBeldEVUhQeTFtQ3JWWDFvNHRuY01OSFpETmFaUUlTWm9QSngzb3dnQnJnQXVGMWptcG1HcFMyMFB5Zzh3MnAyd041V181ZzJHdERqRXhwSUhYRGNfeDAwRVljRDg1QjF1V2JGXzlVb1dNV29MX3BlUmc?oc=5",
-          "publishedAt": "2026-12-18T08:43:51.000Z",
-          "source": "Hypebeast.KR"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "천천히강렬하게",
-      "title": "천천히 강렬하게",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-09T00:11:00.000Z",
-      "latestAt": "2026-12-18T05:56:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘천천히 강렬하게’ 노희경 작가, ‘유퀴즈’ 출연 확정 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lQVA5Ui0wdlZBTkJ3Wk9HR05DbFF4aFVXTjJtZjJQLVMzS2tJemtMQ0ZBVUFTcjNSWWIwQUZITnNTUTY4c1lhUlcta19GaXl3V3ZtVw?oc=5",
-          "publishedAt": "2026-12-18T05:56:00.000Z",
-          "source": "이투데이"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [
-        {
-          "videoId": "KcAKHhMzsN0",
-          "title": "《천천히 강렬하게 파트 2》 선공개 떴다..🔥 드디어 재회한 첫사랑 \"방민자&손재관\"ㄷㄷ 근데 동구랑 사이를 갈라놓는다고..? (+ 1-8화 리뷰 및 떡밥 분석)",
-          "publishedAt": "2026-12-15T09:20:16.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=KcAKHhMzsN0"
-        }
-      ],
-      "score": 1
     }
   ],
-  "errors": [
-    "CJ ENM Movie: HTTP 503",
-    "플러스엠: HTTP 503",
-    "바이포엠스튜디오: HTTP 503",
-    "Netflix Korea: HTTP 503",
-    "Disney Plus Korea: HTTP 503",
-    "wavve: HTTP 503",
-    "tvN DRAMA: HTTP 503",
-    "KBS Drama: HTTP 503",
-    "MBCdrama: HTTP 503",
-    "JTBC Drama: HTTP 503",
-    "ENA DRAMA: HTTP 503",
-    "ENA: HTTP 503",
-    "스튜디오지니: HTTP 503"
-  ],
+  "errors": [],
   "seen": {
     "2027": "2026-12-08T04:06:11.000Z",
     "리갈하이": "2026-12-05T04:50:10.000Z",
@@ -612,14 +589,15 @@
     "뒤틀린사랑": "2026-12-19T01:53:00.000Z",
     "카우몰": "2026-12-19T05:46:58.000Z",
     "시청률271글로벌133개국1위": "2026-12-19T11:31:09.000Z",
-    "박한후의매니저": "2026-12-20T00:27:07.000Z"
+    "박한후의매니저": "2026-12-20T00:27:07.000Z",
+    "가정교사히트맨reborn": "2026-12-20T08:07:08.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
     "수리남": "2026-12-08T10:49:52.214Z",
     "은퇴요원관리팀": "2026-12-18T05:07:36.489Z",
     "금지된여자": "2026-12-16T11:41:26.673Z",
-    "너의그라운드": "2026-12-20T00:07:34.937Z",
+    "너의그라운드": "2026-12-20T09:07:37.460Z",
     "신병더무비": "2026-12-09T11:07:08.699Z",
     "현혹": "2026-12-19T09:07:40.422Z",
     "꽃은미끼야": "2026-12-19T00:07:36.942Z",
@@ -724,7 +702,7 @@
     "극장판마법소녀마도카마기카": "2026-12-15T09:07:41.503Z",
     "2026kbs연예대상": "2026-12-15T09:07:41.503Z",
     "왕따모두의최애가되다": "2026-12-16T00:07:30.084Z",
-    "남벌": "2026-12-18T00:07:56.388Z",
+    "남벌": "2026-12-20T09:07:37.460Z",
     "파이프라인": "2026-12-16T11:41:26.673Z",
     "6만관객동원": "2026-12-16T11:41:26.673Z",
     "유캔씨에브리씽": "2026-12-16T11:41:26.673Z",
@@ -774,25 +752,26 @@
     "기대해달라": "2026-12-19T04:58:09.351Z",
     "마녀의밤": "2026-12-19T14:57:16.050Z",
     "재혼황후": "2026-12-19T14:57:16.050Z",
-    "달의여행": "2026-12-20T04:48:10.322Z",
-    "2026mbc연기대상": "2026-12-20T04:48:10.322Z",
+    "달의여행": "2026-12-20T09:07:37.460Z",
+    "2026mbc연기대상": "2026-12-20T09:07:37.460Z",
     "베를린국제영화제": "2026-12-20T00:07:34.937Z",
-    "투셰": "2026-12-20T04:48:10.322Z",
+    "투셰": "2026-12-20T09:07:37.460Z",
     "사무라이피의복수": "2026-12-20T00:07:34.937Z",
     "요즘애들": "2026-12-20T00:07:34.937Z",
     "재고문제로인한오해": "2026-12-19T09:07:40.422Z",
     "스틱": "2026-12-20T04:48:10.322Z",
     "나니아": "2026-12-20T04:48:10.322Z",
-    "강렬": "2026-12-20T04:48:10.322Z",
-    "핑계고": "2026-12-20T04:48:10.322Z",
-    "프랑켄슈타인리본컷": "2026-12-20T04:48:10.322Z",
-    "더체어맨": "2026-12-20T04:48:10.322Z",
-    "론스타플러피": "2026-12-20T04:48:10.322Z",
+    "강렬": "2026-12-20T09:07:37.460Z",
+    "핑계고": "2026-12-20T09:07:37.460Z",
+    "프랑켄슈타인리본컷": "2026-12-20T09:07:37.460Z",
+    "더체어맨": "2026-12-20T09:07:37.460Z",
+    "론스타플러피": "2026-12-20T09:07:37.460Z",
     "아시아프린스": "2026-12-19T14:57:16.050Z",
-    "chasingshadows": "2026-12-20T04:48:10.322Z",
-    "뒤틀린사랑": "2026-12-20T04:48:10.322Z",
+    "chasingshadows": "2026-12-20T09:07:37.460Z",
+    "뒤틀린사랑": "2026-12-20T09:07:37.460Z",
     "카우몰": "2026-12-19T09:07:40.422Z",
-    "시청률271글로벌133개국1위": "2026-12-20T04:48:10.322Z",
-    "박한후의매니저": "2026-12-20T04:48:10.322Z"
+    "시청률271글로벌133개국1위": "2026-12-20T09:07:37.460Z",
+    "박한후의매니저": "2026-12-20T09:07:37.460Z",
+    "가정교사히트맨reborn": "2026-12-20T09:07:37.460Z"
   }
 }
