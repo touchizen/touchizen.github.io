@@ -1868,7 +1868,7 @@
   "language": "Python"
  },
  "NousResearch/hermes-agent-self-evolution": {
-  "description": "⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA",
+  "description": "A research toolkit for improving Hermes Agent. Evolve skills, tool descriptions and prompts, then test what changed against held-out tasks and regression checks.",
   "language": "Python"
  },
  "Nutlope/hallmark": {
@@ -2776,7 +2776,7 @@
   "language": "Python"
  },
  "ZSeven-W/op-studio": {
-  "description": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.",
+  "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
   "language": "Rust"
  },
  "ZSeven-W/openpencil": {
@@ -3417,7 +3417,7 @@
  },
  "asgeirtj/system_prompts_leaks": {
   "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-  "language": "JavaScript"
+  "language": "Python"
  },
  "ashemag/human-atlas": {
   "description": "Open-source 3D anatomy explorer: 2,234 selectable BodyParts3D meshes, system layers, search, and exploded views.",
@@ -6208,7 +6208,7 @@
   "language": "Java"
  },
  "khoj-ai/khoj": {
-  "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
+  "description": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)",
   "language": "Python"
  },
  "kilimchoi/engineering-blogs": {
@@ -7088,7 +7088,7 @@
   "language": "TypeScript"
  },
  "modelflare-ai/AnyModelBot": {
-  "description": "🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember you, work in the background, run commands and use your computer. Pay per use.",
+  "description": "🤖 Desktop AI agent • Alternative to Grok Bot, OpenAI dots & Claude Duet. 本地 AI 助手（桌面、微信、飞书机器人）。Modelflare 大模型 API 中转站 · 多模型聚合，可查中转站用量。直连不经中转站。",
   "language": "TypeScript"
  },
  "modem-dev/hunk": {
@@ -9071,6 +9071,10 @@
   "description": "The open source menu bar manager. Home of Thaw and Punkto",
   "language": "Swift"
  },
+ "the-shop/mitnc": {
+  "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+  "language": null
+ },
  "thedaviddias/Front-End-Checklist": {
   "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
   "language": "MDX"
@@ -9858,6 +9862,10 @@
  "xiaoyang111222/cn-math-taxonomy": {
   "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
   "language": "Python"
+ },
+ "xikhar/papercraft": {
+  "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+  "language": "JavaScript"
  },
  "xindoo/agentic-design-patterns": {
   "description": "谷歌新书Agent设计模式(agentic design patterns)最佳中文版，持续优化。附：在线阅读、pdf和epub电子书下载。 ",
