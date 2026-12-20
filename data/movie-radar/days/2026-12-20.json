@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T09:07:37.460Z",
+  "updatedAt": "2026-12-20T15:12:38.299Z",
   "works": [
     {
       "key": "박한후의매니저",
@@ -74,6 +74,31 @@
           "title": "'가정교사 히트맨 REBORN!' 마지막 방영 후 16년 만에 신작 애니메이션 제작 확정 - Hypebeast.KR",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ0xSakd3RXBNQXp1a1JvM25HeHNibmV4VVJIeTNhdjRQNVhSbDVad1k3RVZfTlJJSFVQUFA0cjZfaFJiandKMnJqMm0zNHV2eXp3WmFocGluMVVsYUdjSHBickNPaUlMN1h4bGE3OEcxZzk0UUZjeGc4YThEZ3JKaVhabFhNMDIxQU5Xd1N3eTZqYUFMOEE?oc=5",
           "publishedAt": "2026-12-20T08:07:08.000Z",
+          "source": "Hypebeast.KR"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "원피스필름갓밸리",
+      "title": "원피스 필름 갓 밸리",
+      "events": [
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-20T13:54:44.000Z",
+      "latestAt": "2026-12-20T13:54:44.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘원피스 필름 갓 밸리’, 티저 예고편 공개 및 2027년 8월 개봉 확정 - Hypebeast.KR",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQnh0T0R1Z0drS01NTTB6ejRKQmxUMjgyUFozUFcteGpNc1hfYmdlc3c2U3Nnc2d0VmNnMmZELTZLRHFrcW81Q2JpS0tsRXVSTUJNZnpVSU1tQkh4blhvUlZfdll6VW0zMi1mbWg2dWVEZTY3WWQyc1lTdWtlOFk5YVBhTmJfcGFST1NvZmVJeUE4Rm4zRDFpZHo3WWRZT3hKMExv?oc=5",
+          "publishedAt": "2026-12-20T13:54:44.000Z",
           "source": "Hypebeast.KR"
         }
       ],
