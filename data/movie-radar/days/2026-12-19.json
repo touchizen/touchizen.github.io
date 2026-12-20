@@ -1,7 +1,31 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T14:57:16.050Z",
+  "updatedAt": "2026-12-20T00:07:34.937Z",
   "works": [
+    {
+      "key": "구미호뎐",
+      "title": "구미호뎐",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T05:20:57.000Z",
+      "latestAt": "2026-12-19T14:27:14.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[단독]‘구미호뎐’, 시즌 제작 확정… \"여주인공 바뀐다\" - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaQVpMLWdSaS1kX3R0bEJDTGpQVURZN21MV19LRGdOS0p5MkRHSlNkeUk0N1ZsTFZBaXRkWGdiY2R3cjdQR25UV1lkTzNDRFhUSURLMw?oc=5",
+          "publishedAt": "2026-12-19T14:27:14.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
     {
       "key": "너의그라운드",
       "title": "너의 그라운드",
@@ -116,13 +140,13 @@
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-19T11:31:09.000Z",
-      "latestAt": "2026-12-19T11:31:09.000Z",
+      "latestAt": "2026-12-19T11:46:45.000Z",
       "fresh": true,
       "articles": [
         {
           "title": "‘시청률 27.1%→글로벌 133개국 1위’…흥행 주역들 뭉치더니 예고편만 1000만 뷰 터진 韓 영화 - TV리포트",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hZHdEZ29LUVdHLW9sMUEyemxSVkItNGxXQW9hMGlldmpsTEtCNnVReUVDSHVpeE9vRFZqWTJLSnpZaGFIbWdwVy04eVJIdjBWMTBlQklSX0V3LTdINk9JanJlc9IBaEFVX3lxTE4xeU1fRURyLWpzTG5XZHNRUmRrM2IzTFNhOG1uUGp1eFVGWjluN3YtMzJ1NFdYMVpZVURPYW9IZlp0clRCTkloT1BzQUxEUE9CQWJBWFEyeGw1RklzSHowRmYxQlBWdkpn?oc=5",
-          "publishedAt": "2026-12-19T11:31:09.000Z",
+          "publishedAt": "2026-12-19T11:46:45.000Z",
           "source": "TV리포트"
         }
       ],
