@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:22:10.955Z",
+  "generatedAt": "2026-12-21T09:07:39.620Z",
   "windowHours": 48,
   "works": [
     {
@@ -8,13 +8,25 @@
       "events": [
         "trailer"
       ],
-      "sourceCount": 3,
+      "sourceCount": 5,
       "official": false,
       "kind": "unknown",
       "firstSeenAt": "2026-12-09T00:11:00.000Z",
-      "latestAt": "2026-12-21T01:00:31.000Z",
+      "latestAt": "2026-12-21T08:17:54.000Z",
       "fresh": false,
       "articles": [
+        {
+          "title": "넷플릭스 ‘천천히 강렬하게’, 파트3 예고편 공개…송혜교·공유의 마지막 도전 - 뉴스플릭스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0taTFZLXpIeUJFV1RfQ0FUS0tJV0lDRUFZUGFiNFF6eXJ3VnBGc0pZM1ZhWFl1YzUtZDZHMGxFbTdZSFhCS3NaVGhDZVUtR3pSamE2emMwWjAtdTBrVTZUOWhycHc5OXA4Z3BIUA?oc=5",
+          "publishedAt": "2026-12-21T08:17:54.000Z",
+          "source": "뉴스플릭스"
+        },
+        {
+          "title": "송혜교·공유 ‘천천히 강렬하게’, 파트3 예고편 공개..“우린 잃을 게 없어” - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KdzhBeUJiZXlab2ZvbWZmMHRYWE1oOEFaT2t1UVN2TXZNZXU3b2lsS2tPN1NicE1ETG5SWnFLaWRaa196RzQ4?oc=5",
+          "publishedAt": "2026-12-21T05:28:00.000Z",
+          "source": "브레이크뉴스"
+        },
         {
           "title": "‘천천히 강렬하게’ 파트3 예고편 공개…설현, 험난한 가수 데뷔 - 맥스무비",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZUHVqcmFNOVRHVkJNc3daQWgxTVZSRFA4LTdtR2FSUU5ZS0R2MDFVVC0wdXdTV1RpWEJMdExhckZKTk9LbWFEbkRreHBuRXpIbk1hOU1PLUlfWm1VaTM4ZmxfT1pKZUxUbHVZ?oc=5",
@@ -35,6 +47,13 @@
         }
       ],
       "officialVideos": [
+        {
+          "videoId": "JLLju7ms9Us",
+          "title": "[홍건데] 천강 2편🎙️ 설현이 8개월 동안 연습한 라이브 대공개 | 천천히 강렬하게 홍보하러 온 건 맞는데",
+          "publishedAt": "2026-12-21T09:00:36.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=JLLju7ms9Us"
+        },
         {
           "videoId": "Tq9fzp-Xf0o",
           "title": "천천히 강렬하게 | 파트 3 예고편 | 넷플릭스",
@@ -108,7 +127,7 @@
           "url": "https://www.youtube.com/watch?v=KcAKHhMzsN0"
         }
       ],
-      "score": 12
+      "score": 15
     },
     {
       "key": "의원님이보우하사",
@@ -116,13 +135,19 @@
       "events": [
         "trailer"
       ],
-      "sourceCount": 3,
+      "sourceCount": 4,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-16T07:47:31.000Z",
-      "latestAt": "2026-12-21T02:23:32.000Z",
+      "latestAt": "2026-12-21T05:52:00.000Z",
       "fresh": false,
       "articles": [
+        {
+          "title": "‘의원님이 보우하사’ 박신우·권종관 손잡은 영혼 동맹, 티저로 첫 만남 공개 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpODRqT2ZpdkVhNG1HcXlWZ0wxNFNUZGx6TEhBMzhrLUJ6YVhSRzFqYUlkdUhtSEt3dGZaRWNPNXBLaUhpNWVYVm83M0w5U1lhTUtXcVd3?oc=5",
+          "publishedAt": "2026-12-21T05:52:00.000Z",
+          "source": "위키트리"
+        },
         {
           "title": "김윤석X김선호 '의원님이 보우하사' 첫 티저 공개 - bnt뉴스",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTjUyTXhyckg4UGYwMDV1MElISFdRZmRYNlpUa3kyMzBEWUt3aXFDUmp1Wm5Zd3B0eEJwUDFRbUpqd3haRlJhbTZhVU5jX2dBaDFoaEdKQ3lNSjAySHhqUTltaE0?oc=5",
@@ -144,6 +169,13 @@
       ],
       "officialVideos": [
         {
+          "videoId": "AN8waZhGBTg",
+          "title": "정치 귀신 앞에 나타난 공무원의 정체❓❓ #의원님이보우하사",
+          "publishedAt": "2026-12-21T08:00:04.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=AN8waZhGBTg"
+        },
+        {
           "videoId": "wsoCZC_kvz8",
           "title": "[기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0",
           "publishedAt": "2026-12-20T23:01:28.000Z",
@@ -152,7 +184,7 @@
         }
       ],
       "competitorVideos": [],
-      "score": 4
+      "score": 6
     },
     {
       "key": "구미호뎐연의시작",
@@ -338,45 +370,6 @@
       "score": 3
     },
     {
-      "key": "너의그라운드",
-      "title": "너의 그라운드",
-      "events": [
-        "still"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-06T15:09:53.000Z",
-      "latestAt": "2026-12-19T08:27:45.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘너의 그라운드’ 촬영 현장 스틸 공개…25일 첫 방송 - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XUXBJQkdiY0d4aGE2Rnhud2V2QkVlZG1JdWR1R0VLOG1rV1JsRk1tMDhSaXNjazRNT2djVmhmNHNoSlJqOFVXMmZVbw?oc=5",
-          "publishedAt": "2026-12-19T08:27:45.000Z",
-          "source": "재경일보"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "VoTJsbW1ny4",
-          "title": "[너의 그라운드 하이라이트] 한효주X공명, 하이라이트 대공개!, MBC 261225 방송",
-          "publishedAt": "2026-12-20T23:00:23.000Z",
-          "channel": "MBCdrama",
-          "url": "https://www.youtube.com/watch?v=VoTJsbW1ny4"
-        },
-        {
-          "videoId": "55kRA9yKx74",
-          "title": "[너의 그라운드 3차티저] 한효주X공명, 전소영X유지훈, 크리스마스에 찾아오는 그라운드 힐링 로맨스!, MBC 261225 방송",
-          "publishedAt": "2026-12-16T23:00:24.000Z",
-          "channel": "MBCdrama",
-          "url": "https://www.youtube.com/watch?v=55kRA9yKx74"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 3
-    },
-    {
       "key": "sbs드라마유니버스",
       "title": "SBS 드라마 유니버스",
       "events": [
@@ -386,14 +379,14 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-12T00:52:07.000Z",
-      "latestAt": "2026-12-21T03:50:05.000Z",
+      "latestAt": "2026-12-21T03:12:55.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 한국벤처연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UNFVLelhxMjFoYWVZamVwNjRsbGJLWWlQRjZkOTVsNUh0YnhjeWtUVHVGX2V3R1hndHYzNDhlS2l3blNyODlNbk9RZEtMdmdNSk9hUm9uRXA4QQ?oc=5",
-          "publishedAt": "2026-12-21T03:50:05.000Z",
-          "source": "한국벤처연합뉴스"
+          "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 저널25방송",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LT2txSDktdUpPNGN1Y3J0bTYzNGhmLWY0czlZMkYyX1R0NUZBemZ3cVJDOVE0LTlpM3RicGMwY2F0TjRnSlVxbDllY3lORXpkcjdRT3RZZ3YxakZzaEgxRlhrdW1oSlYya1owcQ?oc=5",
+          "publishedAt": "2026-12-21T03:12:55.000Z",
+          "source": "저널25방송"
         },
         {
           "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 시사일보",
@@ -519,6 +512,30 @@
       "score": 1
     },
     {
+      "key": "미스터리택배",
+      "title": "미스터리 택배",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-14T01:58:04.000Z",
+      "latestAt": "2026-12-21T01:15:20.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "어쩌다 필름, ‘미스터리 택배’ 30일 개봉… 스페셜 스틸 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9raEJ1Q3N4X3lYd1ViaXRoVDQwaGtIemltZGZxMjhvbEpHUmJMQ1NrcHIyczNMUF9BTGxaaUc0dkw1YkxYWHc4eVVLMDk2WndKelJxRmZFa3lHNlJqMS1yVlNWZUxqVl9HX2V6X9IBb0FVX3lxTE1yel9jUWhYLW9LWExMV1ZMSFRMMVdoandnYnVtZDdiQkRDbkNobWFmZktBX1lmWXh2YjFvdm4zdElnb2NJdnMyck52ekJLTnJuZmV1eW5fSi14cGVURTlqLTdWZFRabHhVTGU3NzZWMA?oc=5",
+          "publishedAt": "2026-12-21T01:15:20.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "허깨비",
       "title": "허깨비",
       "events": [
@@ -533,7 +550,7 @@
       "articles": [
         {
           "title": "김종수, 영화 ‘허깨비’ 출연 확정! 남다른 생존 감각을 지닌 산골 심마니 ‘덕구’ 役 - 아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wMTdvQ0lHMjFtVlhqSGU3WmRZN1U0NFFBaTVfWExNSWNkdGR1U2I3d1hQRlMzeVFCLWllTlFsNGM5Smdhc2lVZjA0M196cXFqNXNWWUw2R3ZwSFI5bUNVUTFJT2tjMktEazctajkyZWk3WHhQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pNHZLQk9sUTZwTmUyN052MTZaVTViS0FYRTZRa1pRa2ZKTkdUcVZrbGtZMDYwWmg1NmpFNm1rV3oyWVNQM0VvMGwzTng5Qk9weF9Yek0xNjhQazl4QWR5NVFR?oc=5",
           "publishedAt": "2026-12-21T00:32:03.000Z",
           "source": "아시아뉴스통신"
         }
@@ -1004,10 +1021,10 @@
     "채드파워스": "2026-12-20T17:53:07.000Z",
     "초호화": "2026-12-20T20:30:00.000Z",
     "유퀴즈": "2026-12-20T21:34:00.000Z",
+    "악몽": "2026-12-21T00:28:00.000Z",
     "구미호뎐연의시작": "2026-12-21T00:34:33.000Z",
-    "쇼맨쉽시즌2더무비": "2026-12-21T04:33:24.000Z",
     "더서드페어런트": "2026-12-21T02:23:58.000Z",
-    "악몽": "2026-12-21T00:28:00.000Z"
+    "쇼맨쉽시즌2더무비": "2026-12-21T04:33:24.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
@@ -1016,14 +1033,14 @@
     "금지된여자": "2026-12-16T11:41:26.673Z",
     "너의그라운드": "2026-12-21T05:22:10.955Z",
     "신병더무비": "2026-12-09T11:07:08.699Z",
-    "현혹": "2026-12-21T05:22:10.955Z",
+    "현혹": "2026-12-21T09:07:39.620Z",
     "꽃은미끼야": "2026-12-19T00:07:36.942Z",
     "사짜변호사": "2026-12-08T10:49:52.214Z",
     "궁에는개꽃이산다": "2026-12-09T11:07:08.699Z",
     "젠플루언서": "2026-12-08T10:49:52.214Z",
     "혈육": "2026-12-09T11:07:08.699Z",
     "한산용의출현": "2026-12-08T10:49:52.214Z",
-    "두번째시그널": "2026-12-21T05:22:10.955Z",
+    "두번째시그널": "2026-12-21T09:07:39.620Z",
     "드림메이커": "2026-12-08T10:49:52.214Z",
     "상실의장면": "2026-12-08T10:49:52.214Z",
     "궁개꽃": "2026-12-08T10:49:52.214Z",
@@ -1044,13 +1061,13 @@
     "언더커버지훈쌤": "2026-12-08T10:49:52.214Z",
     "스파이더맨비욘드더스파이더버스": "2026-12-10T09:07:33.017Z",
     "해리포터": "2026-12-12T00:07:31.607Z",
-    "허깨비": "2026-12-21T05:22:10.955Z",
+    "허깨비": "2026-12-21T09:07:39.620Z",
     "송강호동생": "2026-12-10T14:19:41.893Z",
     "파괴지황": "2026-12-11T00:07:28.335Z",
     "송강호와의첫연기호흡": "2026-12-10T14:19:41.893Z",
     "고질라x콩슈퍼노바": "2026-12-12T00:07:31.607Z",
     "각성": "2026-12-20T04:48:10.322Z",
-    "천천히강렬하게": "2026-12-21T05:22:10.955Z",
+    "천천히강렬하게": "2026-12-21T09:07:39.620Z",
     "스마일클리닉": "2026-12-10T14:19:41.893Z",
     "와일드카드": "2026-12-11T00:07:28.335Z",
     "구미호뎐1938": "2026-12-15T00:07:34.933Z",
@@ -1092,15 +1109,15 @@
     "찰나의스토커": "2026-12-14T00:08:02.337Z",
     "동상이몽2": "2026-12-18T15:42:58.003Z",
     "드래곤길들이기2": "2026-12-13T00:07:31.768Z",
-    "블루록": "2026-12-21T05:22:10.955Z",
+    "블루록": "2026-12-21T09:07:39.620Z",
     "녹비홍수": "2026-12-13T00:07:31.768Z",
-    "연기대상": "2026-12-21T05:22:10.955Z",
+    "연기대상": "2026-12-21T09:07:39.620Z",
     "더위쳐4": "2026-12-13T00:07:31.768Z",
     "youarehere": "2026-12-13T00:07:31.768Z",
     "더보이즈": "2026-12-13T00:07:31.768Z",
     "1984년의영광fightfor": "2026-12-13T00:07:31.768Z",
     "굿파트너2": "2026-12-18T00:07:56.388Z",
-    "sbs드라마유니버스": "2026-12-21T05:22:10.955Z",
+    "sbs드라마유니버스": "2026-12-21T09:07:39.620Z",
     "소년일기": "2026-12-14T09:07:30.351Z",
     "1230만": "2026-12-14T09:07:30.351Z",
     "앞집한방옆집양방": "2026-12-14T13:53:43.872Z",
@@ -1113,13 +1130,13 @@
     "2026mbc가요대제전": "2026-12-14T00:08:02.337Z",
     "전현무계획": "2026-12-15T19:28:02.404Z",
     "마법의숲신비한나무의비밀": "2026-12-16T00:07:30.084Z",
-    "미스터리택배": "2026-12-16T00:07:30.084Z",
+    "미스터리택배": "2026-12-21T09:07:39.620Z",
     "고려거란전쟁": "2026-12-16T00:07:30.084Z",
     "슈가케인": "2026-12-16T00:07:30.084Z",
     "극장판마법소녀마도카마기카": "2026-12-15T09:07:41.503Z",
     "2026kbs연예대상": "2026-12-15T09:07:41.503Z",
     "왕따모두의최애가되다": "2026-12-16T00:07:30.084Z",
-    "남벌": "2026-12-21T05:22:10.955Z",
+    "남벌": "2026-12-21T09:07:39.620Z",
     "파이프라인": "2026-12-16T11:41:26.673Z",
     "6만관객동원": "2026-12-16T11:41:26.673Z",
     "유캔씨에브리씽": "2026-12-16T11:41:26.673Z",
@@ -1148,7 +1165,7 @@
     "연애의재발견": "2026-12-17T05:40:35.052Z",
     "더플레이놀이전쟁": "2026-12-16T11:41:26.673Z",
     "증유일개인애아여생명": "2026-12-18T05:07:36.489Z",
-    "의원님이보우하사": "2026-12-21T05:22:10.955Z",
+    "의원님이보우하사": "2026-12-21T09:07:39.620Z",
     "피화": "2026-12-17T05:40:35.052Z",
     "바바라": "2026-12-18T15:42:58.003Z",
     "2026sbs연기대상": "2026-12-18T00:07:56.388Z",
@@ -1169,8 +1186,8 @@
     "기대해달라": "2026-12-19T04:58:09.351Z",
     "마녀의밤": "2026-12-19T14:57:16.050Z",
     "재혼황후": "2026-12-19T14:57:16.050Z",
-    "달의여행": "2026-12-21T05:22:10.955Z",
-    "2026mbc연기대상": "2026-12-21T05:22:10.955Z",
+    "달의여행": "2026-12-21T09:07:39.620Z",
+    "2026mbc연기대상": "2026-12-21T09:07:39.620Z",
     "베를린국제영화제": "2026-12-20T00:07:34.937Z",
     "투셰": "2026-12-20T09:07:37.460Z",
     "사무라이피의복수": "2026-12-20T00:07:34.937Z",
@@ -1187,17 +1204,17 @@
     "chasingshadows": "2026-12-20T09:07:37.460Z",
     "뒤틀린사랑": "2026-12-21T00:07:43.184Z",
     "카우몰": "2026-12-19T09:07:40.422Z",
-    "시청률271글로벌133개국1위": "2026-12-21T05:22:10.955Z",
-    "박한후의매니저": "2026-12-21T05:22:10.955Z",
-    "웅남이": "2026-12-21T05:22:10.955Z",
-    "가정교사히트맨reborn": "2026-12-21T05:22:10.955Z",
-    "원피스필름갓밸리": "2026-12-21T05:22:10.955Z",
-    "채드파워스": "2026-12-21T05:22:10.955Z",
-    "초호화": "2026-12-21T05:22:10.955Z",
-    "유퀴즈": "2026-12-21T05:22:10.955Z",
-    "구미호뎐연의시작": "2026-12-21T05:22:10.955Z",
-    "쇼맨쉽시즌2더무비": "2026-12-21T05:22:10.955Z",
-    "더서드페어런트": "2026-12-21T05:22:10.955Z",
-    "악몽": "2026-12-21T05:22:10.955Z"
+    "시청률271글로벌133개국1위": "2026-12-21T09:07:39.620Z",
+    "박한후의매니저": "2026-12-21T09:07:39.620Z",
+    "웅남이": "2026-12-21T09:07:39.620Z",
+    "가정교사히트맨reborn": "2026-12-21T09:07:39.620Z",
+    "원피스필름갓밸리": "2026-12-21T09:07:39.620Z",
+    "채드파워스": "2026-12-21T09:07:39.620Z",
+    "초호화": "2026-12-21T09:07:39.620Z",
+    "유퀴즈": "2026-12-21T09:07:39.620Z",
+    "악몽": "2026-12-21T09:07:39.620Z",
+    "구미호뎐연의시작": "2026-12-21T09:07:39.620Z",
+    "더서드페어런트": "2026-12-21T09:07:39.620Z",
+    "쇼맨쉽시즌2더무비": "2026-12-21T09:07:39.620Z"
   }
 }

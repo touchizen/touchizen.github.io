@@ -1,7 +1,135 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T05:22:10.955Z",
+  "updatedAt": "2026-12-21T09:07:39.620Z",
   "works": [
+    {
+      "key": "천천히강렬하게",
+      "title": "천천히 강렬하게",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 5,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-09T00:11:00.000Z",
+      "latestAt": "2026-12-21T08:17:54.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "넷플릭스 ‘천천히 강렬하게’, 파트3 예고편 공개…송혜교·공유의 마지막 도전 - 뉴스플릭스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0taTFZLXpIeUJFV1RfQ0FUS0tJV0lDRUFZUGFiNFF6eXJ3VnBGc0pZM1ZhWFl1YzUtZDZHMGxFbTdZSFhCS3NaVGhDZVUtR3pSamE2emMwWjAtdTBrVTZUOWhycHc5OXA4Z3BIUA?oc=5",
+          "publishedAt": "2026-12-21T08:17:54.000Z",
+          "source": "뉴스플릭스"
+        },
+        {
+          "title": "송혜교·공유 ‘천천히 강렬하게’, 파트3 예고편 공개..“우린 잃을 게 없어” - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KdzhBeUJiZXlab2ZvbWZmMHRYWE1oOEFaT2t1UVN2TXZNZXU3b2lsS2tPN1NicE1ETG5SWnFLaWRaa196RzQ4?oc=5",
+          "publishedAt": "2026-12-21T05:28:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "‘천천히 강렬하게’ 파트3 예고편 공개…설현, 험난한 가수 데뷔 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZUHVqcmFNOVRHVkJNc3daQWgxTVZSRFA4LTdtR2FSUU5ZS0R2MDFVVC0wdXdTV1RpWEJMdExhckZKTk9LbWFEbkRreHBuRXpIbk1hOU1PLUlfWm1VaTM4ZmxfT1pKZUxUbHVZ?oc=5",
+          "publishedAt": "2026-12-21T01:00:31.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "'천천히 강렬하게', 파트3 예고편 공개…'모찌' 송혜교·공유의 마지막 이야기 - YTN",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41cjBnR0U5c0pXOG1JcHVEdjQydWJZcV9ieFpPTUkxeGZlaG5sZ2JmeXRTUDRyaEplVkRVY2h6S2dYaklxNzZ2TWMxQnptblFwRVZVYWZPRmtMcXkzMEE?oc=5",
+          "publishedAt": "2026-12-21T00:43:00.000Z",
+          "source": "YTN"
+        },
+        {
+          "title": "'천천히 강렬하게' 파트3 예고편 공개 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uN3lhRUg3VDJxTzZlQ3BBYVB2ZExEaHF0aWdkSFA3RnM3TjEwR0xRcV9OSXM0c1NYS3B3ejRZRTF3Tk1DVnFGenYybTNjM1AwdUQ2RElRNnNEM2dSak1wS2VuQWs?oc=5",
+          "publishedAt": "2026-12-21T00:17:45.000Z",
+          "source": "bnt뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "JLLju7ms9Us",
+          "title": "[홍건데] 천강 2편🎙️ 설현이 8개월 동안 연습한 라이브 대공개 | 천천히 강렬하게 홍보하러 온 건 맞는데",
+          "publishedAt": "2026-12-21T09:00:36.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=JLLju7ms9Us"
+        },
+        {
+          "videoId": "Tq9fzp-Xf0o",
+          "title": "천천히 강렬하게 | 파트 3 예고편 | 넷플릭스",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=Tq9fzp-Xf0o"
+        }
+      ],
+      "competitorVideos": [
+        {
+          "videoId": "KcAKHhMzsN0",
+          "title": "《천천히 강렬하게 파트 2》 선공개 떴다..🔥 드디어 재회한 첫사랑 \"방민자&손재관\"ㄷㄷ 근데 동구랑 사이를 갈라놓는다고..? (+ 1-8화 리뷰 및 떡밥 분석)",
+          "publishedAt": "2026-12-15T09:20:16.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=KcAKHhMzsN0"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "key": "의원님이보우하사",
+      "title": "의원님이 보우하사",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 4,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-16T07:47:31.000Z",
+      "latestAt": "2026-12-21T05:52:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘의원님이 보우하사’ 박신우·권종관 손잡은 영혼 동맹, 티저로 첫 만남 공개 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpODRqT2ZpdkVhNG1HcXlWZ0wxNFNUZGx6TEhBMzhrLUJ6YVhSRzFqYUlkdUhtSEt3dGZaRWNPNXBLaUhpNWVYVm83M0w5U1lhTUtXcVd3?oc=5",
+          "publishedAt": "2026-12-21T05:52:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "김윤석X김선호 '의원님이 보우하사' 첫 티저 공개 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTjUyTXhyckg4UGYwMDV1MElISFdRZmRYNlpUa3kyMzBEWUt3aXFDUmp1Wm5Zd3B0eEJwUDFRbUpqd3haRlJhbTZhVU5jX2dBaDFoaEdKQ3lNSjAySHhqUTltaE0?oc=5",
+          "publishedAt": "2026-12-21T02:23:32.000Z",
+          "source": "bnt뉴스"
+        },
+        {
+          "title": "김윤석·김선호 ‘의원님이 보우하사’, 첫 만남 티저 공개..“내가 보여?” - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1paDloaldOTmdTbzdkQkpqR29lOVV6bC1GQktBOFkxTzg4X29YMERta3hfazdjTnJ1ZGZaamNneF93UQ?oc=5",
+          "publishedAt": "2026-12-21T01:48:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "김윤석, 김선호에게만 보이는 귀신 된다…'의원님이 보우하사' 첫 티저 공개 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BWHJ1bGMzTnVsOHItcFJoNTRrazFmd3lQejQ1OG14TjhMcmdwbjc1S1J5VEd1NUNoeE84SjZWOUtfY1VjTU96b1VMU1hjeTg0UDNRTkNUOHZwS3lQ?oc=5",
+          "publishedAt": "2026-12-20T23:16:00.000Z",
+          "source": "뉴스핌"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "AN8waZhGBTg",
+          "title": "정치 귀신 앞에 나타난 공무원의 정체❓❓ #의원님이보우하사",
+          "publishedAt": "2026-12-21T08:00:04.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=AN8waZhGBTg"
+        },
+        {
+          "videoId": "wsoCZC_kvz8",
+          "title": "[기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0",
+          "publishedAt": "2026-12-20T23:01:28.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=wsoCZC_kvz8"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 6
+    },
     {
       "key": "구미호뎐연의시작",
       "title": "구미호뎐 연의 시작",
@@ -45,102 +173,6 @@
         }
       ],
       "competitorVideos": [],
-      "score": 4
-    },
-    {
-      "key": "의원님이보우하사",
-      "title": "의원님이 보우하사",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 3,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-16T07:47:31.000Z",
-      "latestAt": "2026-12-21T02:23:32.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "김윤석X김선호 '의원님이 보우하사' 첫 티저 공개 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTjUyTXhyckg4UGYwMDV1MElISFdRZmRYNlpUa3kyMzBEWUt3aXFDUmp1Wm5Zd3B0eEJwUDFRbUpqd3haRlJhbTZhVU5jX2dBaDFoaEdKQ3lNSjAySHhqUTltaE0?oc=5",
-          "publishedAt": "2026-12-21T02:23:32.000Z",
-          "source": "bnt뉴스"
-        },
-        {
-          "title": "김윤석·김선호 ‘의원님이 보우하사’, 첫 만남 티저 공개..“내가 보여?” - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1paDloaldOTmdTbzdkQkpqR29lOVV6bC1GQktBOFkxTzg4X29YMERta3hfazdjTnJ1ZGZaamNneF93UQ?oc=5",
-          "publishedAt": "2026-12-21T01:48:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "김윤석, 김선호에게만 보이는 귀신 된다…'의원님이 보우하사' 첫 티저 공개 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BWHJ1bGMzTnVsOHItcFJoNTRrazFmd3lQejQ1OG14TjhMcmdwbjc1S1J5VEd1NUNoeE84SjZWOUtfY1VjTU96b1VMU1hjeTg0UDNRTkNUOHZwS3lQ?oc=5",
-          "publishedAt": "2026-12-20T23:16:00.000Z",
-          "source": "뉴스핌"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "wsoCZC_kvz8",
-          "title": "[기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0",
-          "publishedAt": "2026-12-20T23:01:28.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=wsoCZC_kvz8"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 4
-    },
-    {
-      "key": "천천히강렬하게",
-      "title": "천천히 강렬하게",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 3,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-09T00:11:00.000Z",
-      "latestAt": "2026-12-21T01:00:31.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘천천히 강렬하게’ 파트3 예고편 공개…설현, 험난한 가수 데뷔 - 맥스무비",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZUHVqcmFNOVRHVkJNc3daQWgxTVZSRFA4LTdtR2FSUU5ZS0R2MDFVVC0wdXdTV1RpWEJMdExhckZKTk9LbWFEbkRreHBuRXpIbk1hOU1PLUlfWm1VaTM4ZmxfT1pKZUxUbHVZ?oc=5",
-          "publishedAt": "2026-12-21T01:00:31.000Z",
-          "source": "맥스무비"
-        },
-        {
-          "title": "'천천히 강렬하게', 파트3 예고편 공개…'모찌' 송혜교·공유의 마지막 이야기 - YTN",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41cjBnR0U5c0pXOG1JcHVEdjQydWJZcV9ieFpPTUkxeGZlaG5sZ2JmeXRTUDRyaEplVkRVY2h6S2dYaklxNzZ2TWMxQnptblFwRVZVYWZPRmtMcXkzMEE?oc=5",
-          "publishedAt": "2026-12-21T00:43:00.000Z",
-          "source": "YTN"
-        },
-        {
-          "title": "'천천히 강렬하게' 파트3 예고편 공개 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uN3lhRUg3VDJxTzZlQ3BBYVB2ZExEaHF0aWdkSFA3RnM3TjEwR0xRcV9OSXM0c1NYS3B3ejRZRTF3Tk1DVnFGenYybTNjM1AwdUQ2RElRNnNEM2dSak1wS2VuQWs?oc=5",
-          "publishedAt": "2026-12-21T00:17:45.000Z",
-          "source": "bnt뉴스"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "Tq9fzp-Xf0o",
-          "title": "천천히 강렬하게 | 파트 3 예고편 | 넷플릭스",
-          "publishedAt": "2026-12-21T00:00:00.000Z",
-          "channel": "Netflix Korea",
-          "url": "https://www.youtube.com/watch?v=Tq9fzp-Xf0o"
-        }
-      ],
-      "competitorVideos": [
-        {
-          "videoId": "KcAKHhMzsN0",
-          "title": "《천천히 강렬하게 파트 2》 선공개 떴다..🔥 드디어 재회한 첫사랑 \"방민자&손재관\"ㄷㄷ 근데 동구랑 사이를 갈라놓는다고..? (+ 1-8화 리뷰 및 떡밥 분석)",
-          "publishedAt": "2026-12-15T09:20:16.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=KcAKHhMzsN0"
-        }
-      ],
       "score": 4
     },
     {
@@ -223,14 +255,14 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-12T00:52:07.000Z",
-      "latestAt": "2026-12-21T03:50:05.000Z",
+      "latestAt": "2026-12-21T03:12:55.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 한국벤처연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UNFVLelhxMjFoYWVZamVwNjRsbGJLWWlQRjZkOTVsNUh0YnhjeWtUVHVGX2V3R1hndHYzNDhlS2l3blNyODlNbk9RZEtMdmdNSk9hUm9uRXA4QQ?oc=5",
-          "publishedAt": "2026-12-21T03:50:05.000Z",
-          "source": "한국벤처연합뉴스"
+          "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 저널25방송",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LT2txSDktdUpPNGN1Y3J0bTYzNGhmLWY0czlZMkYyX1R0NUZBemZ3cVJDOVE0LTlpM3RicGMwY2F0TjRnSlVxbDllY3lORXpkcjdRT3RZZ3YxakZzaEgxRlhrdW1oSlYya1owcQ?oc=5",
+          "publishedAt": "2026-12-21T03:12:55.000Z",
+          "source": "저널25방송"
         },
         {
           "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 시사일보",
@@ -285,6 +317,30 @@
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYlZmcEJSWjlwMVl4Z3VQUXJLdjFRUUhQSjlwaGxfbnZLWV9RaFBBci0yd0NnTDQ5ZmhzTnZtVk5tbzZpcWxfUWgwMEpwbGFCTmpfUzd5U0VQTkQ4U2lndGRZTnhWd3VyU2N0VXE5cS1jdXFxNHY1c2d6WlZmTEF1RGVveFdJbzJpMnpudzA4SDVyTXJTOERrQl9wTkp4cVJTUVZGV2s2RjRtajZyanNORkl3d0I1Zw?oc=5",
           "publishedAt": "2026-12-21T02:23:58.000Z",
           "source": "Hypebeast.KR"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "미스터리택배",
+      "title": "미스터리 택배",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-14T01:58:04.000Z",
+      "latestAt": "2026-12-21T01:15:20.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "어쩌다 필름, ‘미스터리 택배’ 30일 개봉… 스페셜 스틸 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9raEJ1Q3N4X3lYd1ViaXRoVDQwaGtIemltZGZxMjhvbEpHUmJMQ1NrcHIyczNMUF9BTGxaaUc0dkw1YkxYWHc4eVVLMDk2WndKelJxRmZFa3lHNlJqMS1yVlNWZUxqVl9HX2V6X9IBb0FVX3lxTE1yel9jUWhYLW9LWExMV1ZMSFRMMVdoandnYnVtZDdiQkRDbkNobWFmZktBX1lmWXh2YjFvdm4zdElnb2NJdnMyck52ekJLTnJuZmV1eW5fSi14cGVURTlqLTdWZFRabHhVTGU3NzZWMA?oc=5",
+          "publishedAt": "2026-12-21T01:15:20.000Z",
+          "source": "한스경제"
         }
       ],
       "officialVideos": [],
@@ -451,7 +507,7 @@
       "articles": [
         {
           "title": "김종수, 영화 ‘허깨비’ 출연 확정! 남다른 생존 감각을 지닌 산골 심마니 ‘덕구’ 役 - 아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wMTdvQ0lHMjFtVlhqSGU3WmRZN1U0NFFBaTVfWExNSWNkdGR1U2I3d1hQRlMzeVFCLWllTlFsNGM5Smdhc2lVZjA0M196cXFqNXNWWUw2R3ZwSFI5bUNVUTFJT2tjMktEazctajkyZWk3WHhQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pNHZLQk9sUTZwTmUyN052MTZaVTViS0FYRTZRa1pRa2ZKTkdUcVZrbGtZMDYwWmg1NmpFNm1rV3oyWVNQM0VvMGwzTng5Qk9weF9Yek0xNjhQazl4QWR5NVFR?oc=5",
           "publishedAt": "2026-12-21T00:32:03.000Z",
           "source": "아시아뉴스통신"
         }
