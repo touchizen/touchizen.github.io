@@ -264,7 +264,7 @@
   "language": "Swift"
  },
  "Albert-Weasker/niubigeo": {
-  "description": "Open-source AI brand visibility and competitor reports. Official website: https://niubigeo.ai/ | Paid services: AI testing by real people and GEO optimization. Pricing: https://niubigeo.ai/pricing",
+  "description": "Zero-backend GEO CLI, TypeScript SDK & AI visibility workbench for niubigeo.ai (Cloud SaaS + Platform API + Global Human AI Testing).",
   "language": "TypeScript"
  },
  "AlexAnys/awesome-openclaw-usecases-zh": {
@@ -1660,7 +1660,7 @@
   "language": "TypeScript"
  },
  "MengTo/Skills": {
-  "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+  "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
   "language": "HTML"
  },
  "MengTo/threeui": {
@@ -5335,6 +5335,10 @@
   "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
   "language": "Python"
  },
+ "google/GNM": {
+  "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+  "language": "Python"
+ },
  "google/agents-cli": {
   "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
   "language": "Python"
@@ -8640,7 +8644,7 @@
   "language": "Shell"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "language": "Python"
  },
  "siddharthvaddem/openscreen": {
@@ -10130,6 +10134,10 @@
  "zenstory-ai/drama-skills": {
   "description": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics",
   "language": "Python"
+ },
+ "zenstory-ai/oh-story": {
+  "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+  "language": "JavaScript"
  },
  "zenstory-ai/oh-story-claudecode": {
   "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
