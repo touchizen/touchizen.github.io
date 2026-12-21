@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T15:12:38.299Z",
+  "updatedAt": "2026-12-21T00:07:43.184Z",
   "works": [
     {
       "key": "박한후의매니저",
@@ -75,6 +75,30 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ0xSakd3RXBNQXp1a1JvM25HeHNibmV4VVJIeTNhdjRQNVhSbDVad1k3RVZfTlJJSFVQUFA0cjZfaFJiandKMnJqMm0zNHV2eXp3WmFocGluMVVsYUdjSHBickNPaUlMN1h4bGE3OEcxZzk0UUZjeGc4YThEZ3JKaVhabFhNMDIxQU5Xd1N3eTZqYUFMOEE?oc=5",
           "publishedAt": "2026-12-20T08:07:08.000Z",
           "source": "Hypebeast.KR"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "웅남이",
+      "title": "웅남이",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-20T03:24:57.000Z",
+      "latestAt": "2026-12-20T03:24:57.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "오달수, 개그맨 박성광 장편 데뷔작 ‘웅남이’ 출연 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPYlRud2U4blpQZEM1TzFwclA5YU1jcG9Ec0dtRVR6b1BGd0tnTGFsbFdyVkFTcXFTSC1vSnlVNU4tZmhOS0FXTmpUR3ZuYUp3cmNBYQ?oc=5",
+          "publishedAt": "2026-12-20T03:24:57.000Z",
+          "source": "JTBC"
         }
       ],
       "officialVideos": [],

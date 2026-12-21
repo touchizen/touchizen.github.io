@@ -1,7 +1,84 @@
 {
-  "generatedAt": "2026-12-20T15:12:38.299Z",
+  "generatedAt": "2026-12-21T00:07:43.184Z",
   "windowHours": 48,
   "works": [
+    {
+      "key": "연기대상",
+      "title": "연기대상",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-11T02:22:24.000Z",
+      "latestAt": "2026-12-21T00:05:46.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "SBS '연기대상' 임지연·소지섭·김지원·장나라, 대상 후보 티저 공개 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95NkI5SnNUSWVDZzZEWFlHZk13c1BCOFBFdm5LVGZLRUxmVU9EektxUmt4d1hwV294Z0t0WGZEa3FrdWpVVG5sMUJhbUtPYzBEUnpVeFhKRl95WlVFUjFOV2VndHg?oc=5",
+          "publishedAt": "2026-12-21T00:05:46.000Z",
+          "source": "bnt뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "0r7UTn8cMxg",
+          "title": "[2차 티저] 임지연×소지섭×김지원×장나라, 대상은 누구인가?_‘2026 SBS 연기대상’ 12/31[목] 방송",
+          "publishedAt": "2026-12-21T00:00:11.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=0r7UTn8cMxg"
+        },
+        {
+          "videoId": "aLCLD8U0l7c",
+          "title": "[2026 MBC 연기대상 예고] 올 한 해를 빛낸 드라마 총출동! 대망의 대상 주인공은?, MBC 261230 방송",
+          "publishedAt": "2026-12-18T00:00:26.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=aLCLD8U0l7c"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "의원님이보우하사",
+      "title": "의원님이 보우하사",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-16T07:47:31.000Z",
+      "latestAt": "2026-12-20T23:37:25.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "\"내가 보여?\"… '의원님이 보우하사' 귀신 김윤석X심드렁 김선호, 기묘한 첫 만남 티저 공개 - 뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92SzhRMHlRT1FtZ2hmWDJMNmppTm96U29JNTVtemJyaEdoS19BS0pkZzFHMHgtTGJBa1EyRXRLZGZnWmtzQkt4NlB4UmIyVWxpRXZ0eHdJRE1yVTVFZHY1TmUtNE9ndDRGc083Yg?oc=5",
+          "publishedAt": "2026-12-20T23:37:25.000Z",
+          "source": "뉴스버즈"
+        },
+        {
+          "title": "김윤석, 김선호에게만 보이는 귀신 된다…'의원님이 보우하사' 첫 티저 공개 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BWHJ1bGMzTnVsOHItcFJoNTRrazFmd3lQejQ1OG14TjhMcmdwbjc1S1J5VEd1NUNoeE84SjZWOUtfY1VjTU96b1VMU1hjeTg0UDNRTkNUOHZwS3lQ?oc=5",
+          "publishedAt": "2026-12-20T23:16:00.000Z",
+          "source": "뉴스핌"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "wsoCZC_kvz8",
+          "title": "[기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0",
+          "publishedAt": "2026-12-20T23:01:28.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=wsoCZC_kvz8"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
+    },
     {
       "key": "너의그라운드",
       "title": "너의 그라운드",
@@ -24,18 +101,18 @@
       ],
       "officialVideos": [
         {
+          "videoId": "VoTJsbW1ny4",
+          "title": "[너의 그라운드 하이라이트] 한효주X공명, 하이라이트 대공개!, MBC 261225 방송",
+          "publishedAt": "2026-12-20T23:00:23.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=VoTJsbW1ny4"
+        },
+        {
           "videoId": "55kRA9yKx74",
           "title": "[너의 그라운드 3차티저] 한효주X공명, 전소영X유지훈, 크리스마스에 찾아오는 그라운드 힐링 로맨스!, MBC 261225 방송",
           "publishedAt": "2026-12-16T23:00:24.000Z",
           "channel": "MBCdrama",
           "url": "https://www.youtube.com/watch?v=55kRA9yKx74"
-        },
-        {
-          "videoId": "M6j4wXGRJ18",
-          "title": "[너의 그라운드 3차티저] 한효주X공명, 전소영X유지훈, 크리스마스에 찾아오는 그라운드 힐링 로맨스!, MBC 261225 방송",
-          "publishedAt": "2026-12-16T23:00:23.000Z",
-          "channel": "MBCdrama",
-          "url": "https://www.youtube.com/watch?v=M6j4wXGRJ18"
         }
       ],
       "competitorVideos": [],
@@ -105,6 +182,126 @@
       "score": 2
     },
     {
+      "key": "블루록",
+      "title": "블루 록",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-11T00:30:21.000Z",
+      "latestAt": "2026-12-20T23:03:10.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘블루 록’ 타카하시 후미야→앤팀 케이…실사 영화 캐스팅 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XQzF3MTJFcmhXU3hjbEVWSk9hcTBHSzZVNGdrWUR0dFh6RHpUczQtNUlSLVhOVnI1bGh4Wjk5SEJpOUtZSC1aWmlKbWxQR0FYOGhTV3dwVWw4NGFXWGRrcUtyOHpyZw?oc=5",
+          "publishedAt": "2026-12-20T23:03:10.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "유퀴즈",
+      "title": "유 퀴즈",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-20T21:34:00.000Z",
+      "latestAt": "2026-12-20T21:34:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "노희경 작가 ‘유 퀴즈’ 출연 확정…1월 6일 방송 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwQnllaWRWTEphdm9IY1NHVmdlY25IVHFwXzBZSEZIQlhPSlBnTFlYYktueG45VXFsMjFuUWZFRnZBUmVVN1N0bFlIZw?oc=5",
+          "publishedAt": "2026-12-20T21:34:00.000Z",
+          "source": "재경일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "초호화",
+      "title": "초호화",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-20T20:30:00.000Z",
+      "latestAt": "2026-12-20T20:30:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "톱배우 2명 동시 출격… 첫방도 전에 난리 난 ‘초호화’ 캐스팅 한국 드라마 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JYkxZamVCVzVHcmNHNzl4cEg3OFFLVURNMDBCamkyMVk4NzYyOVFVM2pzeE8wTWtzTzc1QzZhQTNMRDFPUU00eWx2empLdXBIWHJwVkh3?oc=5",
+          "publishedAt": "2026-12-20T20:30:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "채드파워스",
+      "title": "채드 파워스",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-20T17:53:07.000Z",
+      "latestAt": "2026-12-20T17:53:07.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "디즈니+, 글렌 파월의 코미디 시리즈 《채드 파워스》 마지막 시즌 제작 확정 - Sortir à Paris",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm9qcnQ0bVpyVkxVbzhIOS1WRDNuWjBsRi1IVWpVcFNYNzFTbjBKbVZNM0N3a0ZtVWZoeWdzMzZ3Z0VzX1J0NlRENDZWRHFPMWU2TXB2Z3A3LW1UUENfX0VQdThaWmpfTEdud0tqa2lTSVdKN1hpTUw2aGlKMC1WaHRfUC1QdV9mcmFNbTBKQ1FLOVhIZVptWTJIeXJpN0ZObmJYXzVBQTZJSWlJay1KcGczWkRUMml3MUYtZHJiRlRLSndUc2xqN2xrdGRUVlQ4TnZZa3hLanNZYkhMb1BHTDdXakpvRE5LTWp0M09mMnh2aUcz?oc=5",
+          "publishedAt": "2026-12-20T17:53:07.000Z",
+          "source": "Sortir à Paris"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "남벌",
+      "title": "남벌",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-14T19:53:23.000Z",
+      "latestAt": "2026-12-20T17:11:58.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[단독] 고윤정, 영화 ‘남벌’ 출연 확정…이병헌과 첫 호흡 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMikg5BVV95cUxNT0FnQ0xXTVZYRnAxQVU4bm1jVDF4Qkg0N1F0X1U0QnlzYUFYOWtRZE1iem9La0NlYmFUY0N5Mk44UG5sajhhcXhaU21oNnYyUmE0dXJveFNFdlptZ2E3THdhMDlGc05DXzdiN1A0SDZNV3hkbGVXVmZqbE03dktiOVd2UXNKNk1qVHJQX3F1R2ZLS0lUY2hmWjZJbUVYV0lHNlg4elZSeDA0Y2F4WGlDa0c2TEhzdUxZYjZVVHQzSkNEeDhVcFJCRnJzU24waEY2Tl9KOWdjT1RDQW5rd3NiVWNOM2QtZEpVaEIzaVlqMGU4Yi1XM0pHR1JvTUl2UkNoX3ZjMzZ0TERYT1hQaDRxellGZGUxdEJfeXJ1LUVpTzdUeElTQTZYS1NMTVZ3cFBoWFM5U2MwQkJfSW1rLThIM3kzVmk4R3VrbHVkeVVvNWRLZXZWR3QwdDVLOEx2UkU3OVJDdC1lblM3UEdOREI4Ym9haWpXMHM1MGozNXJxYlpfVEd3YTVOZm0xaGUzS2o1RC12Y2V1YUxYYlp5MU1yR1NjT0lMQVc4NkhobTBYRXc3X3QxWEQ1c01PV2xWRXNVODVfSEwxMjN2N0NCZm1wWXF0RmdMZEtnR19pTVZ1T1pvaEJOU0RjbGF1Q2FYSllVc1NxY0g5SHpaNHpLUVhPS3E4ZUdfRVlhRDhRZ0N6Mnc4bGJFcGhRTmxIOVcxTnlDaHB6bXplalJVakhkOFQ1cEoydFVNa29JLVBLenNuUDBSNkFfc0tHYnVKMzhDZS05dWVTT0IxaGY4akIxdE94aW5nNVhlVkxpYXJsR1ZiMVhVby0xYl93NnFzRzZHandmbGVVWnA3ck1lWUVDV0ZSRUpVbXQwMFRWZm5pZEZKamNrUURfZ2gtZG5WelRpdW5CbHpuMmtrY3Q0aVg1R0xQN21RMHA2bUpTRVNzQ3NWNHdGeUpzQzh2dTNtY2ViWUZaRjJSUHBtaFlJaHZWZVQ1WTZaWnk1ckVNYjZycEZLcnhHeGplVWlUWHpkVTZRQkV1Mm56ZWdsYkhLbFlSSEpURWxlNVBidkM5NkRTN2xGMUpnRTF0bVJoQnI5cFJUZmdUSTJaUFI5Y2Rua1p2akxSaUMzTFJ2WGdmZHN0NnF1bXh3Mm53ZUl4OFFqLVZJaERrMlpGRGhOWHB6TXFvU3FDclRpckY5T3gwVHpsTUZCcDZZbnhQYUNZcGYxdnYycGtwWWRsNzVqcHp5amwxeERmM3l0RXpFajBLRmZGcUpZOFgtTnlOUmJDNjJRSm80amhPTE1VNEhaUnpXaENMWmlzZU5RVUIxZ3hER3FYTkRJcVdzeUVmVkp4VXRYMEZDTzVEWmR3M0hnVnZNenpNS2JMbTBBSkE4VGJzdjRsV1VPMFBCTS12bVJ2YTdPMklHTEt6RzhpQ2JCVnhrUlZvNGZVUWYtNnBwN2RiTXVxV0JQOS1FeUFYb1pWaWt0M09QR2h3TDVEQS1BeGdoWTRwZ1M5LUVhalk5b0NTV0pHNE5YdUxrV3p4NTVURGpIc3RxTWVhSXNMMnk2Wm5PckFXUzlaS0Rab1p1Z2t2S3hQSkZfX1VyUjNGRnRtclpuV2NJX2tENFRILTZDTlZoM3YzT3FtWWZuQU0wWjlSZWV1VERwdEttSjgzdFd6Nm9pYkdUVVZEVFY0VFV2WTFBbThQM2E2U0FzQk95dFU4YUV2XzRqUkFuVTJfNUQ1d3EyQmtQaXhxOEJjX29aamN2a1R1ZkV6T2lVZVNQWDc0eGhGLXNSdjYtNHNjTUpWU25fVU80cTU0b2JRNkFPYzlJR0pvZDNXTzJiNWRoOUpJek04YjViOEVKcmd5dmV1cVBnX19aOTV1WnVEZUlyNlp0TzNhdjRmZHoyNnNETDhwbWFqTkZiSWV6M21VYjlETV9tVS1zYmlSVkZoT0cyOFU0TXhhejl1ZDRUaUdUaTlTVU51UHE5STFRcWsxSWdnWTdBN051SGRYNWtoX1hDYjRCY0FVcGVBVHZodnR2b01ZT0tYQ0JrVnlheTdwYUJKdjRQOHB2aUwwb2tZU2JPNmpqLXVNcEk4R2EtcEt2NWpzeHJHTFhac2VMekNFRmNCS0RocG9pSWQwWF85aGZrb01oTVNheEpfX2pCWkI3NTVkYktEdFJmLVZJa05oZkNnWG1qV2FXSUVKbXhQUEhiZzhrU1E3WVZZckUwNXJqdGpPNU1YUl9IZzc1eFcwYjZUM2ZraWdBQldEdzNFRjYteHZTMUdyR3lqY25oS3JIdlFXN0c4bVBObVoxbHZUU2FudnpjSU1NOEU2c1lCMnFKU1VOcFhSNVBtbThJb3NUM2pSa1NQcEVOeHYxTV83NEt4TXFzUTdpT3pab2h6ei1LQnQ0T1BFMWRfNjFn?oc=5",
+          "publishedAt": "2026-12-20T17:11:58.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "원피스필름갓밸리",
       "title": "원피스 필름 갓 밸리",
       "events": [
@@ -154,6 +351,30 @@
       "score": 1
     },
     {
+      "key": "웅남이",
+      "title": "웅남이",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-20T03:24:57.000Z",
+      "latestAt": "2026-12-20T03:24:57.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "오달수, 개그맨 박성광 장편 데뷔작 ‘웅남이’ 출연 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPYlRud2U4blpQZEM1TzFwclA5YU1jcG9Ec0dtRVR6b1BGd0tnTGFsbFdyVkFTcXFTSC1vSnlVNU4tZmhOS0FXTmpUR3ZuYUp3cmNBYQ?oc=5",
+          "publishedAt": "2026-12-20T03:24:57.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "시청률271글로벌133개국1위",
       "title": "시청률 27.1%→글로벌 133개국 1위",
       "events": [
@@ -195,30 +416,6 @@
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFRDNCd053YmhJN25RRTRVZDZpbC0tcy1iM1dmTzV5TnYtUUN4SktTUHRjbVZMcmtQMXh4M3UyZTlsVUpfYy0xc3dYNHFqQVFwWFdaR1JSNA?oc=5",
           "publishedAt": "2026-12-19T10:27:52.000Z",
           "source": "뉴스1"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "남벌",
-      "title": "남벌",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-14T19:53:23.000Z",
-      "latestAt": "2026-12-19T03:24:24.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "[단독] 고윤정, 영화 ‘남벌’ 출연 확정…이병헌과 첫 호흡 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMikg5BVV95cUxNT0FnQ0xXTVZYRnAxQVU4bm1jVDF4Qkg0N1F0X1U0QnlzYUFYOWtRZE1iem9La0NlYmFUY0N5Mk44UG5sajhhcXhaU21oNnYyUmE0dXJveFNFdlptZ2E3THdhMDlGc05DXzdiN1A0SDZNV3hkbGVXVmZqbE03dktiOVd2UXNKNk1qVHJQX3F1R2ZLS0lUY2hmWjZJbUVYV0lHNlg4elZSeDA0Y2F4WGlDa0c2TEhzdUxZYjZVVHQzSkNEeDhVcFJCRnJzU24waEY2Tl9KOWdjT1RDQW5rd3NiVWNOM2QtZEpVaEIzaVlqMGU4Yi1XM0pHR1JvTUl2UkNoX3ZjMzZ0TERYT1hQaDRxellGZGUxdEJfeXJ1LUVpTzdUeElTQTZYS1NMTVZ3cFBoWFM5U2MwQkJfSW1rLThIM3kzVmk4R3VrbHVkeVVvNWRLZXZWR3QwdDVLOEx2UkU3OVJDdC1lblM3UEdOREI4Ym9haWpXMHM1MGozNXJxYlpfVEd3YTVOZm0xaGUzS2o1RC12Y2V1YUxYYlp5MU1yR1NjT0lMQVc4NkhobTBYRXc3X3QxWEQ1c01PV2xWRXNVODVfSEwxMjN2N0NCZm1wWXF0RmdMZEtnR19pTVZ1T1pvaEJOU0RjbGF1Q2FYSllVc1NxY0g5SHpaNHpLUVhPS3E4ZUdfRVlhRDhRZ0N6Mnc4bGJFcGhRTmxIOVcxTnlDaHB6bXplalJVakhkOFQ1cEoydFVNa29JLVBLenNuUDBSNkFfc0tHYnVKMzhDZS05dWVTT0IxaGY4akIxdE94aW5nNVhlVkxpYXJsR1ZiMVhVby0xYl93NnFzRzZHandmbGVVWnA3ck1lWUVDV0ZSRUpVbXQwMFRWZm5pZEZKamNrUURfZ2gtZG5WelRpdW5CbHpuMmtrY3Q0aVg1R0xQN21RMHA2bUpTRVNzQ3NWNHdGeUpzQzh2dTNtY2ViWUZaRjJSUHBtaFlJaHZWZVQ1WTZaWnk1ckVNYjZycEZLcnhHeGplVWlUWHpkVTZRQkV1Mm56ZWdsYkhLbFlSSEpURWxlNVBidkM5NkRTN2xGMUpnRTF0bVJoQnI5cFJUZmdUSTJaUFI5Y2Rua1p2akxSaUMzTFJ2WGdmZHN0NnF1bXh3Mm53ZUl4OFFqLVZJaERrMlpGRGhOWHB6TXFvU3FDclRpckY5T3gwVHpsTUZCcDZZbnhQYUNZcGYxdnYycGtwWWRsNzVqcHp5amwxeERmM3l0RXpFajBLRmZGcUpZOFgtTnlOUmJDNjJRSm80amhPTE1VNEhaUnpXaENMWmlzZU5RVUIxZ3hER3FYTkRJcVdzeUVmVkp4VXRYMEZDTzVEWmR3M0hnVnZNenpNS2JMbTBBSkE4VGJzdjRsV1VPMFBCTS12bVJ2YTdPMklHTEt6RzhpQ2JCVnhrUlZvNGZVUWYtNnBwN2RiTXVxV0JQOS1FeUFYb1pWaWt0M09QR2h3TDVEQS1BeGdoWTRwZ1M5LUVhalk5b0NTV0pHNE5YdUxrV3p4NTVURGpIc3RxTWVhSXNMMnk2Wm5PckFXUzlaS0Rab1p1Z2t2S3hQSkZfX1VyUjNGRnRtclpuV2NJX2tENFRILTZDTlZoM3YzT3FtWWZuQU0wWjlSZWV1VERwdEttSjgzdFd6Nm9pYkdUVVZEVFY0VFV2WTFBbThQM2E2U0FzQk95dFU4YUV2XzRqUkFuVTJfNUQ1d3EyQmtQaXhxOEJjX29aamN2a1R1ZkV6T2lVZVNQWDc0eGhGLXNSdjYtNHNjTUpWU25fVU80cTU0b2JRNkFPYzlJR0pvZDNXTzJiNWRoOUpJek04YjViOEVKcmd5dmV1cVBnX19aOTV1WnVEZUlyNlp0TzNhdjRmZHoyNnNETDhwbWFqTkZiSWV6M21VYjlETV9tVS1zYmlSVkZoT0cyOFU0TXhhejl1ZDRUaUdUaTlTVU51UHE5STFRcWsxSWdnWTdBN051SGRYNWtoX1hDYjRCY0FVcGVBVHZodnR2b01ZT0tYQ0JrVnlheTdwYUJKdjRQOHB2aUwwb2tZU2JPNmpqLXVNcEk4R2EtcEt2NWpzeHJHTFhac2VMekNFRmNCS0RocG9pSWQwWF85aGZrb01oTVNheEpfX2pCWkI3NTVkYktEdFJmLVZJa05oZkNnWG1qV2FXSUVKbXhQUEhiZzhrU1E3WVZZckUwNXJqdGpPNU1YUl9IZzc1eFcwYjZUM2ZraWdBQldEdzNFRjYteHZTMUdyR3lqY25oS3JIdlFXN0c4bVBObVoxbHZUU2FudnpjSU1NOEU2c1lCMnFKU1VOcFhSNVBtbThJb3NUM2pSa1NQcEVOeHYxTV83NEt4TXFzUTdpT3pab2h6ei1LQnQ0T1BFMWRfNjFn?oc=5",
-          "publishedAt": "2026-12-19T03:24:24.000Z",
-          "source": "JTBC"
         }
       ],
       "officialVideos": [],
@@ -441,14 +638,18 @@
     "시청률271글로벌133개국1위": "2026-12-19T11:31:09.000Z",
     "박한후의매니저": "2026-12-20T00:27:07.000Z",
     "가정교사히트맨reborn": "2026-12-20T08:07:08.000Z",
-    "원피스필름갓밸리": "2026-12-20T13:54:44.000Z"
+    "원피스필름갓밸리": "2026-12-20T13:54:44.000Z",
+    "유퀴즈": "2026-12-20T21:34:00.000Z",
+    "초호화": "2026-12-20T20:30:00.000Z",
+    "채드파워스": "2026-12-20T17:53:07.000Z",
+    "웅남이": "2026-12-20T03:24:57.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
     "수리남": "2026-12-08T10:49:52.214Z",
     "은퇴요원관리팀": "2026-12-18T05:07:36.489Z",
     "금지된여자": "2026-12-16T11:41:26.673Z",
-    "너의그라운드": "2026-12-20T15:12:38.299Z",
+    "너의그라운드": "2026-12-21T00:07:43.184Z",
     "신병더무비": "2026-12-09T11:07:08.699Z",
     "현혹": "2026-12-19T09:07:40.422Z",
     "꽃은미끼야": "2026-12-19T00:07:36.942Z",
@@ -526,9 +727,9 @@
     "찰나의스토커": "2026-12-14T00:08:02.337Z",
     "동상이몽2": "2026-12-18T15:42:58.003Z",
     "드래곤길들이기2": "2026-12-13T00:07:31.768Z",
-    "블루록": "2026-12-18T00:07:56.388Z",
+    "블루록": "2026-12-21T00:07:43.184Z",
     "녹비홍수": "2026-12-13T00:07:31.768Z",
-    "연기대상": "2026-12-13T00:07:31.768Z",
+    "연기대상": "2026-12-21T00:07:43.184Z",
     "더위쳐4": "2026-12-13T00:07:31.768Z",
     "youarehere": "2026-12-13T00:07:31.768Z",
     "더보이즈": "2026-12-13T00:07:31.768Z",
@@ -553,7 +754,7 @@
     "극장판마법소녀마도카마기카": "2026-12-15T09:07:41.503Z",
     "2026kbs연예대상": "2026-12-15T09:07:41.503Z",
     "왕따모두의최애가되다": "2026-12-16T00:07:30.084Z",
-    "남벌": "2026-12-20T15:12:38.299Z",
+    "남벌": "2026-12-21T00:07:43.184Z",
     "파이프라인": "2026-12-16T11:41:26.673Z",
     "6만관객동원": "2026-12-16T11:41:26.673Z",
     "유캔씨에브리씽": "2026-12-16T11:41:26.673Z",
@@ -582,7 +783,7 @@
     "연애의재발견": "2026-12-17T05:40:35.052Z",
     "더플레이놀이전쟁": "2026-12-16T11:41:26.673Z",
     "증유일개인애아여생명": "2026-12-18T05:07:36.489Z",
-    "의원님이보우하사": "2026-12-19T00:07:36.942Z",
+    "의원님이보우하사": "2026-12-21T00:07:43.184Z",
     "피화": "2026-12-17T05:40:35.052Z",
     "바바라": "2026-12-18T15:42:58.003Z",
     "2026sbs연기대상": "2026-12-18T00:07:56.388Z",
@@ -603,8 +804,8 @@
     "기대해달라": "2026-12-19T04:58:09.351Z",
     "마녀의밤": "2026-12-19T14:57:16.050Z",
     "재혼황후": "2026-12-19T14:57:16.050Z",
-    "달의여행": "2026-12-20T15:12:38.299Z",
-    "2026mbc연기대상": "2026-12-20T15:12:38.299Z",
+    "달의여행": "2026-12-21T00:07:43.184Z",
+    "2026mbc연기대상": "2026-12-21T00:07:43.184Z",
     "베를린국제영화제": "2026-12-20T00:07:34.937Z",
     "투셰": "2026-12-20T09:07:37.460Z",
     "사무라이피의복수": "2026-12-20T00:07:34.937Z",
@@ -619,11 +820,15 @@
     "론스타플러피": "2026-12-20T09:07:37.460Z",
     "아시아프린스": "2026-12-19T14:57:16.050Z",
     "chasingshadows": "2026-12-20T09:07:37.460Z",
-    "뒤틀린사랑": "2026-12-20T15:12:38.299Z",
+    "뒤틀린사랑": "2026-12-21T00:07:43.184Z",
     "카우몰": "2026-12-19T09:07:40.422Z",
-    "시청률271글로벌133개국1위": "2026-12-20T15:12:38.299Z",
-    "박한후의매니저": "2026-12-20T15:12:38.299Z",
-    "가정교사히트맨reborn": "2026-12-20T15:12:38.299Z",
-    "원피스필름갓밸리": "2026-12-20T15:12:38.299Z"
+    "시청률271글로벌133개국1위": "2026-12-21T00:07:43.184Z",
+    "박한후의매니저": "2026-12-21T00:07:43.184Z",
+    "가정교사히트맨reborn": "2026-12-21T00:07:43.184Z",
+    "원피스필름갓밸리": "2026-12-21T00:07:43.184Z",
+    "유퀴즈": "2026-12-21T00:07:43.184Z",
+    "초호화": "2026-12-21T00:07:43.184Z",
+    "채드파워스": "2026-12-21T00:07:43.184Z",
+    "웅남이": "2026-12-21T00:07:43.184Z"
   }
 }
