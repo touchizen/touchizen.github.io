@@ -1,7 +1,122 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T09:07:39.620Z",
+  "updatedAt": "2026-12-21T18:52:09.503Z",
   "works": [
+    {
+      "key": "두번째시그널",
+      "title": "두번째 시그널",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-07T02:26:00.000Z",
+      "latestAt": "2026-12-21T03:56:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘두번째 시그널’ 6회 스틸 공개, 수갑 찬 이제훈과 무전기 든 김혜수…배금주 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lVnFqcVdlaWpGZDVFYWV0ZXZER0VZWC1uR0lDQ3VIVGVWQ0phWElXX2VGN1pwYWItbXpKUFNpbThYdmtxMnhoYlNWMktEZy1uZk5XRHFR?oc=5",
+          "publishedAt": "2026-12-21T03:56:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "김혜수·이제훈 ‘두번째 시그널’, 6회 스틸 공개..“배금주 믿으면 안 돼요” - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wRk9iR1dpQ0o0aTBfaUtMeVpkSVJ3Ql9jOUJLcC1KQUdWakU2UXJkdHpSZlFZOTBDZUE0elhFSXNlQQ?oc=5",
+          "publishedAt": "2026-12-21T01:48:00.000Z",
+          "source": "브레이크뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "tdU66BBLeSM",
+          "title": "[7화 예고] 안재홍과의 무전 후 습격당한 김혜수?! 거대한 괴물이 되어가는 조우진을 막을 수 있을까? #두번째시그널",
+          "publishedAt": "2026-12-21T14:19:27.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=tdU66BBLeSM"
+        },
+        {
+          "videoId": "Dwxbu0a_GnM",
+          "title": "6화 하이라이트 | 또다시 수사망을 벗어난 이교신을 위한 차수현의 선택 #두번째시그널",
+          "publishedAt": "2026-12-21T14:12:23.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=Dwxbu0a_GnM"
+        },
+        {
+          "videoId": "Ht5QNSZrZ8E",
+          "title": "6화 하이라이트 | 이교신을 속여 백성진을 제거한 배금주 #두번째시그널",
+          "publishedAt": "2026-12-21T14:09:12.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=Ht5QNSZrZ8E"
+        },
+        {
+          "videoId": "7cJNyWb_EVA",
+          "title": "2002년 배금주와의 무전을 마지막으로 사라진 차수현 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T14:03:25.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=7cJNyWb_EVA"
+        },
+        {
+          "videoId": "3b-ZSwfJLYY",
+          "title": "수많은 이들의 눈물, 이교신의 죄를 밝힐 기회를 얻은 차수현 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T13:49:06.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=3b-ZSwfJLYY"
+        },
+        {
+          "videoId": "KThyXlbt0PM",
+          "title": "이교신을 잡을 수 있는 증거를 찾은 차수현X박해영 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T13:43:30.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=KThyXlbt0PM"
+        },
+        {
+          "videoId": "hES-wVW9aXw",
+          "title": "\"목걸이를 확인해 보세요\" 배금주의 말에 속아 백성진을 죽인 이교신 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T13:24:39.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=hES-wVW9aXw"
+        },
+        {
+          "videoId": "2Ca9jf0z21E",
+          "title": "(충격) 배금주를 잡으려고 병원에 불을 지른 백성진 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T13:21:14.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=2Ca9jf0z21E"
+        },
+        {
+          "videoId": "lrnH2rTrEm0",
+          "title": "배금주, 무전기를 가지고 이교신을 찾아간 이유 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T13:12:48.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=lrnH2rTrEm0"
+        },
+        {
+          "videoId": "hOUWR_2_urU",
+          "title": "불신하는 배금주에게 지진을 예고한 차수현 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T13:05:50.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=hOUWR_2_urU"
+        },
+        {
+          "videoId": "MwLtvn9eSlw",
+          "title": "배금주가 무전을 듣고 피해자를 놓아준 결과 #두번째시그널",
+          "publishedAt": "2026-12-21T10:31:25.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=MwLtvn9eSlw"
+        },
+        {
+          "videoId": "KU_RJeTzhPU",
+          "title": "박해영과의 무전으로 살인 누명 피한 배금주 #두번째시그널",
+          "publishedAt": "2026-12-21T10:30:28.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=KU_RJeTzhPU"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 14
+    },
     {
       "key": "천천히강렬하게",
       "title": "천천히 강렬하게",
@@ -176,44 +291,6 @@
       "score": 4
     },
     {
-      "key": "두번째시그널",
-      "title": "두번째 시그널",
-      "events": [
-        "still"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-07T02:26:00.000Z",
-      "latestAt": "2026-12-21T03:56:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘두번째 시그널’ 6회 스틸 공개, 수갑 찬 이제훈과 무전기 든 김혜수…배금주 - 위키트리",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lVnFqcVdlaWpGZDVFYWV0ZXZER0VZWC1uR0lDQ3VIVGVWQ0phWElXX2VGN1pwYWItbXpKUFNpbThYdmtxMnhoYlNWMktEZy1uZk5XRHFR?oc=5",
-          "publishedAt": "2026-12-21T03:56:00.000Z",
-          "source": "위키트리"
-        },
-        {
-          "title": "김혜수·이제훈 ‘두번째 시그널’, 6회 스틸 공개..“배금주 믿으면 안 돼요” - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wRk9iR1dpQ0o0aTBfaUtMeVpkSVJ3Ql9jOUJLcC1KQUdWakU2UXJkdHpSZlFZOTBDZUE0elhFSXNlQQ?oc=5",
-          "publishedAt": "2026-12-21T01:48:00.000Z",
-          "source": "브레이크뉴스"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "vyv_ftBjmPo",
-          "title": "[스페셜 선공개] 안재홍 한 명 잡기 위해 할머니가 계신 요양원에 불을 지른 백성진?! #두번째시그널",
-          "publishedAt": "2026-12-20T23:30:24.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=vyv_ftBjmPo"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 3
-    },
-    {
       "key": "연기대상",
       "title": "연기대상",
       "events": [
@@ -246,6 +323,58 @@
       "score": 2
     },
     {
+      "key": "현혹",
+      "title": "현혹",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-06T23:06:00.000Z",
+      "latestAt": "2026-12-21T14:26:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘현혹’ 수지·김선호, 웹툰 찢고 나왔나…홍작가가 직접 다시 그린 포스터 반응 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fM20xM184T3FnVDJKRVhxUkFYeEpHeTdscDFMWklTVG16MENfbTVMZmVwVmV2M0hOei1Rd252QXhwRmZJRHVvOHFZanRpaWhTc1lMWWV3?oc=5",
+          "publishedAt": "2026-12-21T14:26:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "'현혹' 원작자 홍작가 협업 스페셜 포스터 공개 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90OGVHcGVuRG1GelU1VDdJYmZQYTJxcE1ZTklLeFV6emZzUjgybUppVUFEMGhiZ0paeXh0YXNZOXpFMGExRy1oLXlCYzNWS05RM2l5Wk1zaW5tVFdJV1loU1N1Y2Q?oc=5",
+          "publishedAt": "2026-12-21T05:03:49.000Z",
+          "source": "bnt뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "31SMcLqAGOE",
+          "title": "와.. 《현혹》 반전 정체 지렸다..🔥 흡혈귀 사냥꾼 진린 '김선호' X 뱀파이어 '수지'의 시대를 뛰어넘는 사랑 이야기ㄷㄷ (+ 1,2월 한국영화 라인업)",
+          "publishedAt": "2026-12-17T10:30:05.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=31SMcLqAGOE"
+        },
+        {
+          "videoId": "uBBrjNHDkag",
+          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
+          "publishedAt": "2026-12-03T09:11:04.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
+        },
+        {
+          "videoId": "xrLG11PW-ZQ",
+          "title": "와..  《현혹》 첫 영상 떴다..🔥 디즈니+가 '재혼황후' 다음 작으로 선택한 [수지, 김선호] 조합의 역대급 실사화 드라마ㄷㄷ 싱크로율 지리네..? (+ 수지 실조찬)",
+          "publishedAt": "2026-11-25T07:15:45.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=xrLG11PW-ZQ"
+        }
+      ],
+      "score": 2
+    },
+    {
       "key": "sbs드라마유니버스",
       "title": "SBS 드라마 유니버스",
       "events": [
@@ -255,14 +384,14 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-12T00:52:07.000Z",
-      "latestAt": "2026-12-21T03:12:55.000Z",
+      "latestAt": "2026-12-21T03:12:00.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 저널25방송",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LT2txSDktdUpPNGN1Y3J0bTYzNGhmLWY0czlZMkYyX1R0NUZBemZ3cVJDOVE0LTlpM3RicGMwY2F0TjRnSlVxbDllY3lORXpkcjdRT3RZZ3YxakZzaEgxRlhrdW1oSlYya1owcQ?oc=5",
-          "publishedAt": "2026-12-21T03:12:55.000Z",
-          "source": "저널25방송"
+          "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 경기평화신문",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZMW9sNGZsemRmZ1pkaHdmOVN3QlJlbEpFNUpRRUlaVk9CbTd2X011VFcydjUwWXJVbW1ycWIyMTlkdTNwT251ajV3?oc=5",
+          "publishedAt": "2026-12-21T03:12:00.000Z",
+          "source": "경기평화신문"
         },
         {
           "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 시사일보",
@@ -514,52 +643,6 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "현혹",
-      "title": "현혹",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-06T23:06:00.000Z",
-      "latestAt": "2026-12-21T05:03:49.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "'현혹' 원작자 홍작가 협업 스페셜 포스터 공개 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90OGVHcGVuRG1GelU1VDdJYmZQYTJxcE1ZTklLeFV6emZzUjgybUppVUFEMGhiZ0paeXh0YXNZOXpFMGExRy1oLXlCYzNWS05RM2l5Wk1zaW5tVFdJV1loU1N1Y2Q?oc=5",
-          "publishedAt": "2026-12-21T05:03:49.000Z",
-          "source": "bnt뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [
-        {
-          "videoId": "31SMcLqAGOE",
-          "title": "와.. 《현혹》 반전 정체 지렸다..🔥 흡혈귀 사냥꾼 진린 '김선호' X 뱀파이어 '수지'의 시대를 뛰어넘는 사랑 이야기ㄷㄷ (+ 1,2월 한국영화 라인업)",
-          "publishedAt": "2026-12-17T10:30:05.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=31SMcLqAGOE"
-        },
-        {
-          "videoId": "uBBrjNHDkag",
-          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
-          "publishedAt": "2026-12-03T09:11:04.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
-        },
-        {
-          "videoId": "xrLG11PW-ZQ",
-          "title": "와..  《현혹》 첫 영상 떴다..🔥 디즈니+가 '재혼황후' 다음 작으로 선택한 [수지, 김선호] 조합의 역대급 실사화 드라마ㄷㄷ 싱크로율 지리네..? (+ 수지 실조찬)",
-          "publishedAt": "2026-11-25T07:15:45.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=xrLG11PW-ZQ"
-        }
-      ],
       "score": 1
     }
   ]

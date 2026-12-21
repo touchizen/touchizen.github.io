@@ -1,14 +1,129 @@
 {
-  "generatedAt": "2026-12-21T09:07:39.620Z",
+  "generatedAt": "2026-12-21T18:52:09.503Z",
   "windowHours": 48,
   "works": [
+    {
+      "key": "두번째시그널",
+      "title": "두번째 시그널",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-07T02:26:00.000Z",
+      "latestAt": "2026-12-21T03:56:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘두번째 시그널’ 6회 스틸 공개, 수갑 찬 이제훈과 무전기 든 김혜수…배금주 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lVnFqcVdlaWpGZDVFYWV0ZXZER0VZWC1uR0lDQ3VIVGVWQ0phWElXX2VGN1pwYWItbXpKUFNpbThYdmtxMnhoYlNWMktEZy1uZk5XRHFR?oc=5",
+          "publishedAt": "2026-12-21T03:56:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "김혜수·이제훈 ‘두번째 시그널’, 6회 스틸 공개..“배금주 믿으면 안 돼요” - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wRk9iR1dpQ0o0aTBfaUtMeVpkSVJ3Ql9jOUJLcC1KQUdWakU2UXJkdHpSZlFZOTBDZUE0elhFSXNlQQ?oc=5",
+          "publishedAt": "2026-12-21T01:48:00.000Z",
+          "source": "브레이크뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "tdU66BBLeSM",
+          "title": "[7화 예고] 안재홍과의 무전 후 습격당한 김혜수?! 거대한 괴물이 되어가는 조우진을 막을 수 있을까? #두번째시그널",
+          "publishedAt": "2026-12-21T14:19:27.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=tdU66BBLeSM"
+        },
+        {
+          "videoId": "Dwxbu0a_GnM",
+          "title": "6화 하이라이트 | 또다시 수사망을 벗어난 이교신을 위한 차수현의 선택 #두번째시그널",
+          "publishedAt": "2026-12-21T14:12:23.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=Dwxbu0a_GnM"
+        },
+        {
+          "videoId": "Ht5QNSZrZ8E",
+          "title": "6화 하이라이트 | 이교신을 속여 백성진을 제거한 배금주 #두번째시그널",
+          "publishedAt": "2026-12-21T14:09:12.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=Ht5QNSZrZ8E"
+        },
+        {
+          "videoId": "7cJNyWb_EVA",
+          "title": "2002년 배금주와의 무전을 마지막으로 사라진 차수현 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T14:03:25.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=7cJNyWb_EVA"
+        },
+        {
+          "videoId": "3b-ZSwfJLYY",
+          "title": "수많은 이들의 눈물, 이교신의 죄를 밝힐 기회를 얻은 차수현 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T13:49:06.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=3b-ZSwfJLYY"
+        },
+        {
+          "videoId": "KThyXlbt0PM",
+          "title": "이교신을 잡을 수 있는 증거를 찾은 차수현X박해영 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T13:43:30.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=KThyXlbt0PM"
+        },
+        {
+          "videoId": "hES-wVW9aXw",
+          "title": "\"목걸이를 확인해 보세요\" 배금주의 말에 속아 백성진을 죽인 이교신 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T13:24:39.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=hES-wVW9aXw"
+        },
+        {
+          "videoId": "2Ca9jf0z21E",
+          "title": "(충격) 배금주를 잡으려고 병원에 불을 지른 백성진 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T13:21:14.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=2Ca9jf0z21E"
+        },
+        {
+          "videoId": "lrnH2rTrEm0",
+          "title": "배금주, 무전기를 가지고 이교신을 찾아간 이유 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T13:12:48.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=lrnH2rTrEm0"
+        },
+        {
+          "videoId": "hOUWR_2_urU",
+          "title": "불신하는 배금주에게 지진을 예고한 차수현 #두번째시그널 | tvN 261221 방송",
+          "publishedAt": "2026-12-21T13:05:50.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=hOUWR_2_urU"
+        },
+        {
+          "videoId": "MwLtvn9eSlw",
+          "title": "배금주가 무전을 듣고 피해자를 놓아준 결과 #두번째시그널",
+          "publishedAt": "2026-12-21T10:31:25.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=MwLtvn9eSlw"
+        },
+        {
+          "videoId": "KU_RJeTzhPU",
+          "title": "박해영과의 무전으로 살인 누명 피한 배금주 #두번째시그널",
+          "publishedAt": "2026-12-21T10:30:28.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=KU_RJeTzhPU"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 14
+    },
     {
       "key": "천천히강렬하게",
       "title": "천천히 강렬하게",
       "events": [
         "trailer"
       ],
-      "sourceCount": 5,
+      "sourceCount": 4,
       "official": false,
       "kind": "unknown",
       "firstSeenAt": "2026-12-09T00:11:00.000Z",
@@ -20,12 +135,6 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0taTFZLXpIeUJFV1RfQ0FUS0tJV0lDRUFZUGFiNFF6eXJ3VnBGc0pZM1ZhWFl1YzUtZDZHMGxFbTdZSFhCS3NaVGhDZVUtR3pSamE2emMwWjAtdTBrVTZUOWhycHc5OXA4Z3BIUA?oc=5",
           "publishedAt": "2026-12-21T08:17:54.000Z",
           "source": "뉴스플릭스"
-        },
-        {
-          "title": "송혜교·공유 ‘천천히 강렬하게’, 파트3 예고편 공개..“우린 잃을 게 없어” - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KdzhBeUJiZXlab2ZvbWZmMHRYWE1oOEFaT2t1UVN2TXZNZXU3b2lsS2tPN1NicE1ETG5SWnFLaWRaa196RzQ4?oc=5",
-          "publishedAt": "2026-12-21T05:28:00.000Z",
-          "source": "브레이크뉴스"
         },
         {
           "title": "‘천천히 강렬하게’ 파트3 예고편 공개…설현, 험난한 가수 데뷔 - 맥스무비",
@@ -47,6 +156,13 @@
         }
       ],
       "officialVideos": [
+        {
+          "videoId": "serLpu608ek",
+          "title": "이제부터가 진짜 우리들의 이야기 | 천천히 강렬하게 | 넷플릭스",
+          "publishedAt": "2026-12-21T12:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=serLpu608ek"
+        },
         {
           "videoId": "JLLju7ms9Us",
           "title": "[홍건데] 천강 2편🎙️ 설현이 8개월 동안 연습한 라이브 대공개 | 천천히 강렬하게 홍보하러 온 건 맞는데",
@@ -102,20 +218,6 @@
           "publishedAt": "2026-12-19T04:00:00.000Z",
           "channel": "Netflix Korea",
           "url": "https://www.youtube.com/watch?v=pQPxxY6HEEw"
-        },
-        {
-          "videoId": "3shMuDe5Bo4",
-          "title": "문전박대 전문 작곡가, 석길여 | 천천히 강렬하게 | 넷플릭스",
-          "publishedAt": "2026-12-18T08:00:00.000Z",
-          "channel": "Netflix Korea",
-          "url": "https://www.youtube.com/watch?v=3shMuDe5Bo4"
-        },
-        {
-          "videoId": "tGlzpTt-JeU",
-          "title": "[홍건데] 실세 막내가 말아주는 천강 리뷰 | 천천히 강렬하게 홍보하러 온 건 맞는데",
-          "publishedAt": "2026-12-17T14:05:28.000Z",
-          "channel": "Netflix Korea",
-          "url": "https://www.youtube.com/watch?v=tGlzpTt-JeU"
         }
       ],
       "competitorVideos": [
@@ -127,109 +229,7 @@
           "url": "https://www.youtube.com/watch?v=KcAKHhMzsN0"
         }
       ],
-      "score": 15
-    },
-    {
-      "key": "의원님이보우하사",
-      "title": "의원님이 보우하사",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 4,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-16T07:47:31.000Z",
-      "latestAt": "2026-12-21T05:52:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘의원님이 보우하사’ 박신우·권종관 손잡은 영혼 동맹, 티저로 첫 만남 공개 - 위키트리",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpODRqT2ZpdkVhNG1HcXlWZ0wxNFNUZGx6TEhBMzhrLUJ6YVhSRzFqYUlkdUhtSEt3dGZaRWNPNXBLaUhpNWVYVm83M0w5U1lhTUtXcVd3?oc=5",
-          "publishedAt": "2026-12-21T05:52:00.000Z",
-          "source": "위키트리"
-        },
-        {
-          "title": "김윤석X김선호 '의원님이 보우하사' 첫 티저 공개 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTjUyTXhyckg4UGYwMDV1MElISFdRZmRYNlpUa3kyMzBEWUt3aXFDUmp1Wm5Zd3B0eEJwUDFRbUpqd3haRlJhbTZhVU5jX2dBaDFoaEdKQ3lNSjAySHhqUTltaE0?oc=5",
-          "publishedAt": "2026-12-21T02:23:32.000Z",
-          "source": "bnt뉴스"
-        },
-        {
-          "title": "김윤석·김선호 ‘의원님이 보우하사’, 첫 만남 티저 공개..“내가 보여?” - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1paDloaldOTmdTbzdkQkpqR29lOVV6bC1GQktBOFkxTzg4X29YMERta3hfazdjTnJ1ZGZaamNneF93UQ?oc=5",
-          "publishedAt": "2026-12-21T01:48:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "김윤석, 김선호에게만 보이는 귀신 된다…'의원님이 보우하사' 첫 티저 공개 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BWHJ1bGMzTnVsOHItcFJoNTRrazFmd3lQejQ1OG14TjhMcmdwbjc1S1J5VEd1NUNoeE84SjZWOUtfY1VjTU96b1VMU1hjeTg0UDNRTkNUOHZwS3lQ?oc=5",
-          "publishedAt": "2026-12-20T23:16:00.000Z",
-          "source": "뉴스핌"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "AN8waZhGBTg",
-          "title": "정치 귀신 앞에 나타난 공무원의 정체❓❓ #의원님이보우하사",
-          "publishedAt": "2026-12-21T08:00:04.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=AN8waZhGBTg"
-        },
-        {
-          "videoId": "wsoCZC_kvz8",
-          "title": "[기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0",
-          "publishedAt": "2026-12-20T23:01:28.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=wsoCZC_kvz8"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 6
-    },
-    {
-      "key": "구미호뎐연의시작",
-      "title": "구미호뎐 연의 시작",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 3,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-21T00:34:33.000Z",
-      "latestAt": "2026-12-21T00:54:16.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "‘구미호뎐: 연의 시작’ 이연·은초 포스터 공개 - 톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pNksyMkJxTkdESXp5NURxZWNEbWFUbUpGR1VLTnBaclcxQWkwdkxna2t5MDlwRFVCOWVPMjRJNEthNVhRQW50ak1ZOV9lZEJCTzhQaGFKMlVGdnhWaVJySkIybkVvSEFHQ183UGsxdTZJUQ?oc=5",
-          "publishedAt": "2026-12-21T00:54:16.000Z",
-          "source": "톱스타뉴스"
-        },
-        {
-          "title": "'구미호뎐 연의 시작' 예고편 공개 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VcGpMZVRpNklzbUpNZGVnUEFmOV9RVWlvNlBoNmRWcmVxbVhYekJpVEc0bk9mckV1U3B2dWVMR1Q3aW9JbDE3RXl6Sl9VM0E4dm1CaFhIdlBIbWp6dE5SV0thRUU?oc=5",
-          "publishedAt": "2026-12-21T00:37:51.000Z",
-          "source": "bnt뉴스"
-        },
-        {
-          "title": "‘구미호뎐: 연의 시작’ 이연·은초 2인 포스터 공개....위태로운 악연의 시작 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqd250bENrX2hnTzFzUHcySk42RlVPMEpFZWw4ZTBuLXoyVklkN0dfMDAyOXhhYlRWOWFERWtMdjZFLWhtN1ViT2Y3SGtVNkQzUDZJdndOQVh2UGdZYUlISEpHUUJrUQ?oc=5",
-          "publishedAt": "2026-12-21T00:34:33.000Z",
-          "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "U_WjAVckE-w",
-          "title": "[구미호뎐 : 연의 시작] 산신이 되기 전 이연, 홍주, 무영의 뜨거운 우정과 성장 그리고 끝내 엇갈린 운명 | 예고 | TVING",
-          "publishedAt": "2026-12-21T00:40:02.000Z",
-          "channel": "TVING",
-          "url": "https://www.youtube.com/watch?v=U_WjAVckE-w"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 4
+      "score": 13
     },
     {
       "key": "현혹",
@@ -237,13 +237,19 @@
       "events": [
         "poster"
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "official": false,
       "kind": "unknown",
       "firstSeenAt": "2026-12-06T23:06:00.000Z",
-      "latestAt": "2026-12-21T05:03:49.000Z",
+      "latestAt": "2026-12-21T14:26:00.000Z",
       "fresh": false,
       "articles": [
+        {
+          "title": "‘현혹’ 수지·김선호, 웹툰 찢고 나왔나…홍작가가 직접 다시 그린 포스터 반응 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fM20xM184T3FnVDJKRVhxUkFYeEpHeTdscDFMWklTVG16MENfbTVMZmVwVmV2M0hOei1Rd252QXhwRmZJRHVvOHFZanRpaWhTc1lMWWV3?oc=5",
+          "publishedAt": "2026-12-21T14:26:00.000Z",
+          "source": "위키트리"
+        },
         {
           "title": "'현혹' 원작자 홍작가 협업 스페셜 포스터 공개 - bnt뉴스",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90OGVHcGVuRG1GelU1VDdJYmZQYTJxcE1ZTklLeFV6emZzUjgybUppVUFEMGhiZ0paeXh0YXNZOXpFMGExRy1oLXlCYzNWS05RM2l5Wk1zaW5tVFdJV1loU1N1Y2Q?oc=5",
@@ -290,45 +296,7 @@
           "url": "https://www.youtube.com/watch?v=xrLG11PW-ZQ"
         }
       ],
-      "score": 3
-    },
-    {
-      "key": "두번째시그널",
-      "title": "두번째 시그널",
-      "events": [
-        "still"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-07T02:26:00.000Z",
-      "latestAt": "2026-12-21T03:56:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘두번째 시그널’ 6회 스틸 공개, 수갑 찬 이제훈과 무전기 든 김혜수…배금주 - 위키트리",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lVnFqcVdlaWpGZDVFYWV0ZXZER0VZWC1uR0lDQ3VIVGVWQ0phWElXX2VGN1pwYWItbXpKUFNpbThYdmtxMnhoYlNWMktEZy1uZk5XRHFR?oc=5",
-          "publishedAt": "2026-12-21T03:56:00.000Z",
-          "source": "위키트리"
-        },
-        {
-          "title": "김혜수·이제훈 ‘두번째 시그널’, 6회 스틸 공개..“배금주 믿으면 안 돼요” - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wRk9iR1dpQ0o0aTBfaUtMeVpkSVJ3Ql9jOUJLcC1KQUdWakU2UXJkdHpSZlFZOTBDZUE0elhFSXNlQQ?oc=5",
-          "publishedAt": "2026-12-21T01:48:00.000Z",
-          "source": "브레이크뉴스"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "vyv_ftBjmPo",
-          "title": "[스페셜 선공개] 안재홍 한 명 잡기 위해 할머니가 계신 요양원에 불을 지른 백성진?! #두번째시그널",
-          "publishedAt": "2026-12-20T23:30:24.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=vyv_ftBjmPo"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 3
+      "score": 4
     },
     {
       "key": "연기대상",
@@ -370,6 +338,37 @@
       "score": 3
     },
     {
+      "key": "쇼맨쉽시즌2더무비",
+      "title": "쇼맨쉽 시즌2 더 무비",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-21T04:33:24.000Z",
+      "latestAt": "2026-12-21T17:00:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "박지현 영화 '쇼맨쉽 시즌2 더 무비', 티저 포스터 공개 - 비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpT2xkeHNiWlQ1MUNsQUtNRl9mRTE5OFktSDJERncxTWdXdThNM2dHTDAzWDBPSk44aWtkbkhJS3Z4TkU5SWRZTWo5Ulg1Zmxvd3lHY213?oc=5",
+          "publishedAt": "2026-12-21T17:00:00.000Z",
+          "source": "비즈엔터"
+        },
+        {
+          "title": "박지현, 첫 공연 실황 영화 '쇼맨쉽 시즌2 더 무비' 내달 개봉…티저 포스터 공개 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kOE0xSzN3UHJuck5qanJLSmFabEIybElRY1NUTFdlYWdRSXliT2ViU0wzNGlXMmRLWjVBanRJM1ZHbF9xVjlCTU83Tk1nVlRYWVhF?oc=5",
+          "publishedAt": "2026-12-21T04:33:24.000Z",
+          "source": "entersia.net"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "sbs드라마유니버스",
       "title": "SBS 드라마 유니버스",
       "events": [
@@ -379,14 +378,14 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-12T00:52:07.000Z",
-      "latestAt": "2026-12-21T03:12:55.000Z",
+      "latestAt": "2026-12-21T03:12:00.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 저널25방송",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LT2txSDktdUpPNGN1Y3J0bTYzNGhmLWY0czlZMkYyX1R0NUZBemZ3cVJDOVE0LTlpM3RicGMwY2F0TjRnSlVxbDllY3lORXpkcjdRT3RZZ3YxakZzaEgxRlhrdW1oSlYya1owcQ?oc=5",
-          "publishedAt": "2026-12-21T03:12:55.000Z",
-          "source": "저널25방송"
+          "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 경기평화신문",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZMW9sNGZsemRmZ1pkaHdmOVN3QlJlbEpFNUpRRUlaVk9CbTd2X011VFcydjUwWXJVbW1ycWIyMTlkdTNwT251ajV3?oc=5",
+          "publishedAt": "2026-12-21T03:12:00.000Z",
+          "source": "경기평화신문"
         },
         {
           "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 시사일보",
@@ -463,24 +462,72 @@
       "score": 2
     },
     {
-      "key": "쇼맨쉽시즌2더무비",
-      "title": "쇼맨쉽 시즌2 더 무비",
+      "key": "엑소시스트마터스",
+      "title": "엑소시스트: 마터스",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-21T16:32:13.000Z",
+      "latestAt": "2026-12-21T16:32:13.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "스칼렛 요한슨, 영화 '엑소시스트: 마터스' 새 예고편서 13년 전 사건 재조명 - Hypebeast.KR",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPanVrUmxDODRqZmhoaXkzUlVGNEc3MmZLMVNPS05Zc19iMkNzVy0zUmJRY3NEMVk2WXNQbmpMaEk4ejJZaWZrdGEzXzJpNjkwVlJvMl9IVERHS2NqUW41TjBFbmQ3REJ3dWp2ZkRmdUtXM3FCaEhMWU9JbW1BRGlEekVYZlJ6R05EMFlRRkE0WE8zUHMydXo0?oc=5",
+          "publishedAt": "2026-12-21T16:32:13.000Z",
+          "source": "Hypebeast.KR"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "을앗차차",
+      "title": "을앗차차",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-17T01:06:00.000Z",
+      "latestAt": "2026-12-21T15:00:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "유지안, 드라마 '을앗차차' 캐스팅 - 아시아뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SX3JZOVpndGtzQkZwTkp5Mm5xaTlpTXlWaEFDQ3JiZS1WVmowS2RobjRyNTlYSHRSVlpUUWFrN1ZYNnJaY29RLTVLVDM1MFdhOVpSZngyZzktUUE4?oc=5",
+          "publishedAt": "2026-12-21T15:00:00.000Z",
+          "source": "아시아뉴스통신"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "구미호뎐연의시작",
+      "title": "구미호뎐 : 연의 시작",
       "events": [
         "poster",
         "trailer"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-21T04:33:24.000Z",
-      "latestAt": "2026-12-21T04:33:24.000Z",
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-21T00:34:33.000Z",
+      "latestAt": "2026-12-21T10:35:46.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "박지현, 첫 공연 실황 영화 '쇼맨쉽 시즌2 더 무비' 내달 개봉…티저 포스터 공개 - entersia.net",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kOE0xSzN3UHJuck5qanJLSmFabEIybElRY1NUTFdlYWdRSXliT2ViU0wzNGlXMmRLWjVBanRJM1ZHbF9xVjlCTU83Tk1nVlRYWVhF?oc=5",
-          "publishedAt": "2026-12-21T04:33:24.000Z",
-          "source": "entersia.net"
+          "title": "티빙 애니메이션 '구미호뎐 : 연의 시작', 2인 포스터·예고편 공개 - 파이낸셜신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6Q1NsZHlEQzZkeks5ZG9heUVPTFBkei1qenRFQjgweUhRSWY3UlFHNkQ1WWdTSlhQWFNBdjV6NlVYYkg1QUpxclZkVWZ2MmxXQnN1Z09hdERHNGxWV1dpWi13T2FqYThNd1Q4?oc=5",
+          "publishedAt": "2026-12-21T10:35:46.000Z",
+          "source": "파이낸셜신문"
         }
       ],
       "officialVideos": [],
@@ -656,30 +703,6 @@
       "score": 1
     },
     {
-      "key": "채드파워스",
-      "title": "채드 파워스",
-      "events": [
-        "production"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-20T17:53:07.000Z",
-      "latestAt": "2026-12-20T17:53:07.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "디즈니+, 글렌 파월의 코미디 시리즈 《채드 파워스》 마지막 시즌 제작 확정 - Sortir à Paris",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUm9qcnQ0bVpyVkxVbzhIOS1WRDNuWjBsRi1IVWpVcFNYNzFTbjBKbVZNM0N3a0ZtVWZoeWdzMzZ3Z0VzX1J0NlRENDZWRHFPMWU2TXB2Z3A3LW1UUENfX0VQdThaWmpfTEdud0tqa2lTSVdKN1hpTUw2aGlKMC1WaHRfUC1QdV9mcmFNbTBKQ1FLOVhIZVptWTJIeXJpN0ZObmJYXzVBQTZJSWlJay1KcGczWkRUMml3MUYtZHJiRlRLSndUc2xqN2xrdGRUVlQ4TnZZa3hLanNZYkhMb1BHTDdXakpvRE5LTWp0M09mMnh2aUcz?oc=5",
-          "publishedAt": "2026-12-20T17:53:07.000Z",
-          "source": "Sortir à Paris"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "남벌",
       "title": "남벌",
       "events": [
@@ -697,6 +720,30 @@
           "url": "https://news.google.com/rss/articles/CBMikg5BVV95cUxNT0FnQ0xXTVZYRnAxQVU4bm1jVDF4Qkg0N1F0X1U0QnlzYUFYOWtRZE1iem9La0NlYmFUY0N5Mk44UG5sajhhcXhaU21oNnYyUmE0dXJveFNFdlptZ2E3THdhMDlGc05DXzdiN1A0SDZNV3hkbGVXVmZqbE03dktiOVd2UXNKNk1qVHJQX3F1R2ZLS0lUY2hmWjZJbUVYV0lHNlg4elZSeDA0Y2F4WGlDa0c2TEhzdUxZYjZVVHQzSkNEeDhVcFJCRnJzU24waEY2Tl9KOWdjT1RDQW5rd3NiVWNOM2QtZEpVaEIzaVlqMGU4Yi1XM0pHR1JvTUl2UkNoX3ZjMzZ0TERYT1hQaDRxellGZGUxdEJfeXJ1LUVpTzdUeElTQTZYS1NMTVZ3cFBoWFM5U2MwQkJfSW1rLThIM3kzVmk4R3VrbHVkeVVvNWRLZXZWR3QwdDVLOEx2UkU3OVJDdC1lblM3UEdOREI4Ym9haWpXMHM1MGozNXJxYlpfVEd3YTVOZm0xaGUzS2o1RC12Y2V1YUxYYlp5MU1yR1NjT0lMQVc4NkhobTBYRXc3X3QxWEQ1c01PV2xWRXNVODVfSEwxMjN2N0NCZm1wWXF0RmdMZEtnR19pTVZ1T1pvaEJOU0RjbGF1Q2FYSllVc1NxY0g5SHpaNHpLUVhPS3E4ZUdfRVlhRDhRZ0N6Mnc4bGJFcGhRTmxIOVcxTnlDaHB6bXplalJVakhkOFQ1cEoydFVNa29JLVBLenNuUDBSNkFfc0tHYnVKMzhDZS05dWVTT0IxaGY4akIxdE94aW5nNVhlVkxpYXJsR1ZiMVhVby0xYl93NnFzRzZHandmbGVVWnA3ck1lWUVDV0ZSRUpVbXQwMFRWZm5pZEZKamNrUURfZ2gtZG5WelRpdW5CbHpuMmtrY3Q0aVg1R0xQN21RMHA2bUpTRVNzQ3NWNHdGeUpzQzh2dTNtY2ViWUZaRjJSUHBtaFlJaHZWZVQ1WTZaWnk1ckVNYjZycEZLcnhHeGplVWlUWHpkVTZRQkV1Mm56ZWdsYkhLbFlSSEpURWxlNVBidkM5NkRTN2xGMUpnRTF0bVJoQnI5cFJUZmdUSTJaUFI5Y2Rua1p2akxSaUMzTFJ2WGdmZHN0NnF1bXh3Mm53ZUl4OFFqLVZJaERrMlpGRGhOWHB6TXFvU3FDclRpckY5T3gwVHpsTUZCcDZZbnhQYUNZcGYxdnYycGtwWWRsNzVqcHp5amwxeERmM3l0RXpFajBLRmZGcUpZOFgtTnlOUmJDNjJRSm80amhPTE1VNEhaUnpXaENMWmlzZU5RVUIxZ3hER3FYTkRJcVdzeUVmVkp4VXRYMEZDTzVEWmR3M0hnVnZNenpNS2JMbTBBSkE4VGJzdjRsV1VPMFBCTS12bVJ2YTdPMklHTEt6RzhpQ2JCVnhrUlZvNGZVUWYtNnBwN2RiTXVxV0JQOS1FeUFYb1pWaWt0M09QR2h3TDVEQS1BeGdoWTRwZ1M5LUVhalk5b0NTV0pHNE5YdUxrV3p4NTVURGpIc3RxTWVhSXNMMnk2Wm5PckFXUzlaS0Rab1p1Z2t2S3hQSkZfX1VyUjNGRnRtclpuV2NJX2tENFRILTZDTlZoM3YzT3FtWWZuQU0wWjlSZWV1VERwdEttSjgzdFd6Nm9pYkdUVVZEVFY0VFV2WTFBbThQM2E2U0FzQk95dFU4YUV2XzRqUkFuVTJfNUQ1d3EyQmtQaXhxOEJjX29aamN2a1R1ZkV6T2lVZVNQWDc0eGhGLXNSdjYtNHNjTUpWU25fVU80cTU0b2JRNkFPYzlJR0pvZDNXTzJiNWRoOUpJek04YjViOEVKcmd5dmV1cVBnX19aOTV1WnVEZUlyNlp0TzNhdjRmZHoyNnNETDhwbWFqTkZiSWV6M21VYjlETV9tVS1zYmlSVkZoT0cyOFU0TXhhejl1ZDRUaUdUaTlTVU51UHE5STFRcWsxSWdnWTdBN051SGRYNWtoX1hDYjRCY0FVcGVBVHZodnR2b01ZT0tYQ0JrVnlheTdwYUJKdjRQOHB2aUwwb2tZU2JPNmpqLXVNcEk4R2EtcEt2NWpzeHJHTFhac2VMekNFRmNCS0RocG9pSWQwWF85aGZrb01oTVNheEpfX2pCWkI3NTVkYktEdFJmLVZJa05oZkNnWG1qV2FXSUVKbXhQUEhiZzhrU1E3WVZZckUwNXJqdGpPNU1YUl9IZzc1eFcwYjZUM2ZraWdBQldEdzNFRjYteHZTMUdyR3lqY25oS3JIdlFXN0c4bVBObVoxbHZUU2FudnpjSU1NOEU2c1lCMnFKU1VOcFhSNVBtbThJb3NUM2pSa1NQcEVOeHYxTV83NEt4TXFzUTdpT3pab2h6ei1LQnQ0T1BFMWRfNjFn?oc=5",
           "publishedAt": "2026-12-20T17:11:58.000Z",
           "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "냉장고를부탁해",
+      "title": "냉장고를 부탁해",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-20T14:10:00.000Z",
+      "latestAt": "2026-12-20T14:10:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "페이커·아이유, ‘냉장고를 부탁해’ 동반 출연 확정 - Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Gc2RjQmkzQzJGcS03T1NUbnZCZERnN3h2bDhWcmZtT0djUGpyQVZPYjZVVlVJcjFfZHhYekROTy16OVVJdFlmRHlhcl82S0VTX04xWmc3OEEyMEktdlJPZHdRM0E?oc=5",
+          "publishedAt": "2026-12-20T14:10:00.000Z",
+          "source": "Dosya Haber"
         }
       ],
       "officialVideos": [],
@@ -770,54 +817,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPYlRud2U4blpQZEM1TzFwclA5YU1jcG9Ec0dtRVR6b1BGd0tnTGFsbFdyVkFTcXFTSC1vSnlVNU4tZmhOS0FXTmpUR3ZuYUp3cmNBYQ?oc=5",
           "publishedAt": "2026-12-20T03:24:57.000Z",
           "source": "JTBC"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "시청률271글로벌133개국1위",
-      "title": "시청률 27.1%→글로벌 133개국 1위",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-19T11:31:09.000Z",
-      "latestAt": "2026-12-19T11:46:45.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "‘시청률 27.1%→글로벌 133개국 1위’…흥행 주역들 뭉치더니 예고편만 1000만 뷰 터진 韓 영화 - TV리포트",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hZHdEZ29LUVdHLW9sMUEyemxSVkItNGxXQW9hMGlldmpsTEtCNnVReUVDSHVpeE9vRFZqWTJLSnpZaGFIbWdwVy04eVJIdjBWMTBlQklSX0V3LTdINk9JanJlc9IBaEFVX3lxTE4xeU1fRURyLWpzTG5XZHNRUmRrM2IzTFNhOG1uUGp1eFVGWjluN3YtMzJ1NFdYMVpZVURPYW9IZlp0clRCTkloT1BzQUxEUE9CQWJBWFEyeGw1RklzSHowRmYxQlBWdkpn?oc=5",
-          "publishedAt": "2026-12-19T11:46:45.000Z",
-          "source": "TV리포트"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "달의여행",
-      "title": "달의 여행",
-      "events": [
-        "still"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-18T00:10:04.000Z",
-      "latestAt": "2026-12-19T10:27:52.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "노재원·김소혜 주연 '달의 여행', 英 런던 촬영 종료…첫 만남 스틸 공개 - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFRDNCd053YmhJN25RRTRVZDZpbC0tcy1iM1dmTzV5TnYtUUN4SktTUHRjbVZMcmtQMXh4M3UyZTlsVUpfYy0xc3dYNHFqQVFwWFdaR1JSNA?oc=5",
-          "publishedAt": "2026-12-19T10:27:52.000Z",
-          "source": "뉴스1"
         }
       ],
       "officialVideos": [],
@@ -1024,7 +1023,9 @@
     "악몽": "2026-12-21T00:28:00.000Z",
     "구미호뎐연의시작": "2026-12-21T00:34:33.000Z",
     "더서드페어런트": "2026-12-21T02:23:58.000Z",
-    "쇼맨쉽시즌2더무비": "2026-12-21T04:33:24.000Z"
+    "쇼맨쉽시즌2더무비": "2026-12-21T04:33:24.000Z",
+    "엑소시스트마터스": "2026-12-21T16:32:13.000Z",
+    "냉장고를부탁해": "2026-12-20T14:10:00.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
@@ -1033,14 +1034,14 @@
     "금지된여자": "2026-12-16T11:41:26.673Z",
     "너의그라운드": "2026-12-21T05:22:10.955Z",
     "신병더무비": "2026-12-09T11:07:08.699Z",
-    "현혹": "2026-12-21T09:07:39.620Z",
+    "현혹": "2026-12-21T18:52:09.503Z",
     "꽃은미끼야": "2026-12-19T00:07:36.942Z",
     "사짜변호사": "2026-12-08T10:49:52.214Z",
     "궁에는개꽃이산다": "2026-12-09T11:07:08.699Z",
     "젠플루언서": "2026-12-08T10:49:52.214Z",
     "혈육": "2026-12-09T11:07:08.699Z",
     "한산용의출현": "2026-12-08T10:49:52.214Z",
-    "두번째시그널": "2026-12-21T09:07:39.620Z",
+    "두번째시그널": "2026-12-21T18:52:09.503Z",
     "드림메이커": "2026-12-08T10:49:52.214Z",
     "상실의장면": "2026-12-08T10:49:52.214Z",
     "궁개꽃": "2026-12-08T10:49:52.214Z",
@@ -1061,13 +1062,13 @@
     "언더커버지훈쌤": "2026-12-08T10:49:52.214Z",
     "스파이더맨비욘드더스파이더버스": "2026-12-10T09:07:33.017Z",
     "해리포터": "2026-12-12T00:07:31.607Z",
-    "허깨비": "2026-12-21T09:07:39.620Z",
+    "허깨비": "2026-12-21T18:52:09.503Z",
     "송강호동생": "2026-12-10T14:19:41.893Z",
     "파괴지황": "2026-12-11T00:07:28.335Z",
     "송강호와의첫연기호흡": "2026-12-10T14:19:41.893Z",
     "고질라x콩슈퍼노바": "2026-12-12T00:07:31.607Z",
     "각성": "2026-12-20T04:48:10.322Z",
-    "천천히강렬하게": "2026-12-21T09:07:39.620Z",
+    "천천히강렬하게": "2026-12-21T18:52:09.503Z",
     "스마일클리닉": "2026-12-10T14:19:41.893Z",
     "와일드카드": "2026-12-11T00:07:28.335Z",
     "구미호뎐1938": "2026-12-15T00:07:34.933Z",
@@ -1109,15 +1110,15 @@
     "찰나의스토커": "2026-12-14T00:08:02.337Z",
     "동상이몽2": "2026-12-18T15:42:58.003Z",
     "드래곤길들이기2": "2026-12-13T00:07:31.768Z",
-    "블루록": "2026-12-21T09:07:39.620Z",
+    "블루록": "2026-12-21T18:52:09.503Z",
     "녹비홍수": "2026-12-13T00:07:31.768Z",
-    "연기대상": "2026-12-21T09:07:39.620Z",
+    "연기대상": "2026-12-21T18:52:09.503Z",
     "더위쳐4": "2026-12-13T00:07:31.768Z",
     "youarehere": "2026-12-13T00:07:31.768Z",
     "더보이즈": "2026-12-13T00:07:31.768Z",
     "1984년의영광fightfor": "2026-12-13T00:07:31.768Z",
     "굿파트너2": "2026-12-18T00:07:56.388Z",
-    "sbs드라마유니버스": "2026-12-21T09:07:39.620Z",
+    "sbs드라마유니버스": "2026-12-21T18:52:09.503Z",
     "소년일기": "2026-12-14T09:07:30.351Z",
     "1230만": "2026-12-14T09:07:30.351Z",
     "앞집한방옆집양방": "2026-12-14T13:53:43.872Z",
@@ -1130,13 +1131,13 @@
     "2026mbc가요대제전": "2026-12-14T00:08:02.337Z",
     "전현무계획": "2026-12-15T19:28:02.404Z",
     "마법의숲신비한나무의비밀": "2026-12-16T00:07:30.084Z",
-    "미스터리택배": "2026-12-21T09:07:39.620Z",
+    "미스터리택배": "2026-12-21T18:52:09.503Z",
     "고려거란전쟁": "2026-12-16T00:07:30.084Z",
     "슈가케인": "2026-12-16T00:07:30.084Z",
     "극장판마법소녀마도카마기카": "2026-12-15T09:07:41.503Z",
     "2026kbs연예대상": "2026-12-15T09:07:41.503Z",
     "왕따모두의최애가되다": "2026-12-16T00:07:30.084Z",
-    "남벌": "2026-12-21T09:07:39.620Z",
+    "남벌": "2026-12-21T18:52:09.503Z",
     "파이프라인": "2026-12-16T11:41:26.673Z",
     "6만관객동원": "2026-12-16T11:41:26.673Z",
     "유캔씨에브리씽": "2026-12-16T11:41:26.673Z",
@@ -1174,7 +1175,7 @@
     "트와이스디스이즈포유": "2026-12-17T05:40:35.052Z",
     "저스트메이크업": "2026-12-17T05:40:35.052Z",
     "지우러가는길": "2026-12-19T00:07:36.942Z",
-    "을앗차차": "2026-12-20T00:07:34.937Z",
+    "을앗차차": "2026-12-21T18:52:09.503Z",
     "팀크로스": "2026-12-17T05:40:35.052Z",
     "레프로프3나폴레옹시대의불라르": "2026-12-19T00:07:36.942Z",
     "크리스탈레이크": "2026-12-19T00:07:36.942Z",
@@ -1187,7 +1188,7 @@
     "마녀의밤": "2026-12-19T14:57:16.050Z",
     "재혼황후": "2026-12-19T14:57:16.050Z",
     "달의여행": "2026-12-21T09:07:39.620Z",
-    "2026mbc연기대상": "2026-12-21T09:07:39.620Z",
+    "2026mbc연기대상": "2026-12-21T18:52:09.503Z",
     "베를린국제영화제": "2026-12-20T00:07:34.937Z",
     "투셰": "2026-12-20T09:07:37.460Z",
     "사무라이피의복수": "2026-12-20T00:07:34.937Z",
@@ -1205,16 +1206,18 @@
     "뒤틀린사랑": "2026-12-21T00:07:43.184Z",
     "카우몰": "2026-12-19T09:07:40.422Z",
     "시청률271글로벌133개국1위": "2026-12-21T09:07:39.620Z",
-    "박한후의매니저": "2026-12-21T09:07:39.620Z",
-    "웅남이": "2026-12-21T09:07:39.620Z",
-    "가정교사히트맨reborn": "2026-12-21T09:07:39.620Z",
-    "원피스필름갓밸리": "2026-12-21T09:07:39.620Z",
+    "박한후의매니저": "2026-12-21T18:52:09.503Z",
+    "웅남이": "2026-12-21T18:52:09.503Z",
+    "가정교사히트맨reborn": "2026-12-21T18:52:09.503Z",
+    "원피스필름갓밸리": "2026-12-21T18:52:09.503Z",
     "채드파워스": "2026-12-21T09:07:39.620Z",
-    "초호화": "2026-12-21T09:07:39.620Z",
-    "유퀴즈": "2026-12-21T09:07:39.620Z",
-    "악몽": "2026-12-21T09:07:39.620Z",
-    "구미호뎐연의시작": "2026-12-21T09:07:39.620Z",
-    "더서드페어런트": "2026-12-21T09:07:39.620Z",
-    "쇼맨쉽시즌2더무비": "2026-12-21T09:07:39.620Z"
+    "초호화": "2026-12-21T18:52:09.503Z",
+    "유퀴즈": "2026-12-21T18:52:09.503Z",
+    "악몽": "2026-12-21T18:52:09.503Z",
+    "구미호뎐연의시작": "2026-12-21T18:52:09.503Z",
+    "더서드페어런트": "2026-12-21T18:52:09.503Z",
+    "쇼맨쉽시즌2더무비": "2026-12-21T18:52:09.503Z",
+    "엑소시스트마터스": "2026-12-21T18:52:09.503Z",
+    "냉장고를부탁해": "2026-12-21T18:52:09.503Z"
   }
 }

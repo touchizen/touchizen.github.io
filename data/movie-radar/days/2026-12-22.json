@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-21T18:52:09.503Z",
+  "works": [
+    {
+      "key": "쇼맨쉽시즌2더무비",
+      "title": "쇼맨쉽 시즌2 더 무비",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-21T04:33:24.000Z",
+      "latestAt": "2026-12-21T17:00:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "박지현 영화 '쇼맨쉽 시즌2 더 무비', 티저 포스터 공개 - 비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpT2xkeHNiWlQ1MUNsQUtNRl9mRTE5OFktSDJERncxTWdXdThNM2dHTDAzWDBPSk44aWtkbkhJS3Z4TkU5SWRZTWo5Ulg1Zmxvd3lHY213?oc=5",
+          "publishedAt": "2026-12-21T17:00:00.000Z",
+          "source": "비즈엔터"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "엑소시스트마터스",
+      "title": "엑소시스트: 마터스",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-21T16:32:13.000Z",
+      "latestAt": "2026-12-21T16:32:13.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "스칼렛 요한슨, 영화 '엑소시스트: 마터스' 새 예고편서 13년 전 사건 재조명 - Hypebeast.KR",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPanVrUmxDODRqZmhoaXkzUlVGNEc3MmZLMVNPS05Zc19iMkNzVy0zUmJRY3NEMVk2WXNQbmpMaEk4ejJZaWZrdGEzXzJpNjkwVlJvMl9IVERHS2NqUW41TjBFbmQ3REJ3dWp2ZkRmdUtXM3FCaEhMWU9JbW1BRGlEekVYZlJ6R05EMFlRRkE0WE8zUHMydXo0?oc=5",
+          "publishedAt": "2026-12-21T16:32:13.000Z",
+          "source": "Hypebeast.KR"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "을앗차차",
+      "title": "을앗차차",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-17T01:06:00.000Z",
+      "latestAt": "2026-12-21T15:00:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "유지안, 드라마 '을앗차차' 캐스팅 - 아시아뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SX3JZOVpndGtzQkZwTkp5Mm5xaTlpTXlWaEFDQ3JiZS1WVmowS2RobjRyNTlYSHRSVlpUUWFrN1ZYNnJaY29RLTVLVDM1MFdhOVpSZngyZzktUUE4?oc=5",
+          "publishedAt": "2026-12-21T15:00:00.000Z",
+          "source": "아시아뉴스통신"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}

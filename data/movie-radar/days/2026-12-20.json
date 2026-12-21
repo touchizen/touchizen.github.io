@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-21T09:07:39.620Z",
+  "updatedAt": "2026-12-21T18:52:09.503Z",
   "works": [
     {
       "key": "박한후의매니저",
@@ -75,6 +75,30 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ0xSakd3RXBNQXp1a1JvM25HeHNibmV4VVJIeTNhdjRQNVhSbDVad1k3RVZfTlJJSFVQUFA0cjZfaFJiandKMnJqMm0zNHV2eXp3WmFocGluMVVsYUdjSHBickNPaUlMN1h4bGE3OEcxZzk0UUZjeGc4YThEZ3JKaVhabFhNMDIxQU5Xd1N3eTZqYUFMOEE?oc=5",
           "publishedAt": "2026-12-20T08:07:08.000Z",
           "source": "Hypebeast.KR"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "냉장고를부탁해",
+      "title": "냉장고를 부탁해",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-20T14:10:00.000Z",
+      "latestAt": "2026-12-20T14:10:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "페이커·아이유, ‘냉장고를 부탁해’ 동반 출연 확정 - Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Gc2RjQmkzQzJGcS03T1NUbnZCZERnN3h2bDhWcmZtT0djUGpyQVZPYjZVVlVJcjFfZHhYekROTy16OVVJdFlmRHlhcl82S0VTX04xWmc3OEEyMEktdlJPZHdRM0E?oc=5",
+          "publishedAt": "2026-12-20T14:10:00.000Z",
+          "source": "Dosya Haber"
         }
       ],
       "officialVideos": [],
