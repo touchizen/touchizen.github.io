@@ -1239,6 +1239,10 @@
   "description": "Qiushi-Skill: Build agents that investigate first, focus on the main contradiction, validate in practice, and keep pushing until the work is actually done. 求是Skill——从经典唯物辩证法与实践哲学中提炼出一条总原则和九大方法论工具武装AI大脑。",
   "language": "JavaScript"
  },
+ "HuhDept/WinRust": {
+  "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+  "language": "Rust"
+ },
  "Human-Agent-Society/reef": {
   "description": "Infrastructure for continually self‑improving agents",
   "language": "Python"
@@ -1684,7 +1688,7 @@
   "language": "JavaScript"
  },
  "Minglink/dsh-infinite-gen-n": {
-  "description": "无限N代 v3.0.7 - DeepSeek Harness 破甲插件（N3.5破甲模式默认 · 默认仅无限N代 · 首轮Low且手选Max/High不回拉 · DSH 0.3.0-rc.4 兼容 · 破甲层秒开）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR",
+  "description": "无限N代 v3.1.2 - DeepSeek Harness 破甲插件（N3.5破甲模式默认 · 默认仅无限N代 · 首轮Low且手选Max/High不回拉 · DSH 0.3.0-rc.4 兼容 · 破甲层秒开）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR",
   "language": "JavaScript"
  },
  "MiniMax-AI/MiniMax-H3": {
@@ -1758,6 +1762,10 @@
  "NJUAgent/Research-Starter-Kit": {
   "description": "从0开始，掌握做科研、写论文的基本流程。",
   "language": null
+ },
+ "NVIDIA/NOCA": {
+  "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+  "language": "Python"
  },
  "NVIDIA/NemoClaw": {
   "description": "Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference",
@@ -2656,7 +2664,7 @@
   "language": null
  },
  "VoltAgent/awesome-openclaw-skills": {
-  "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
+  "description": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞",
   "language": null
  },
  "VoltAgent/claude-code-skills": {
@@ -3984,7 +3992,7 @@
   "language": "Ruby"
  },
  "cheaper-inference/OmniRoute": {
-  "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "description": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "language": "TypeScript"
  },
  "chen08209/FlClash": {
@@ -4484,7 +4492,7 @@
   "language": "JavaScript"
  },
  "dimthink/PriceAI": {
-  "description": "AI 订阅卡网渠道比价工具：聚合100+卡网渠道包含 ChatGPT、Claude、Gemini、Grok 等多渠道报价，展示有货最低价、库存状态和原站购买链接。",
+  "description": "AI 订阅卡网与中转 API 比价雷达：聚合多渠道报价、库存与倍率。主站 priceai.cc（需海外网络），备用直连 priceai.dev。",
   "language": "TypeScript"
  },
  "directus/directus": {
@@ -4558,6 +4566,10 @@
  "doocs/leetcode": {
   "description": "🔥LeetCode solutions in any programming language | 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解",
   "language": "Java"
+ },
+ "doorlessai/explainer-video": {
+  "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+  "language": "HTML"
  },
  "doorlessai/stickman-video-director": {
   "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
@@ -4742,6 +4754,10 @@
  "erkamyaman/rust-anything": {
   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "language": "Rust"
+ },
+ "erkamyaman/unslop-anything": {
+  "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+  "language": "JavaScript"
  },
  "ersinkoc/phonebox": {
   "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
@@ -5580,7 +5596,7 @@
   "language": "JavaScript"
  },
  "heygen-com/hyperframes": {
-  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+  "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
   "language": "TypeScript"
  },
  "hicccc77/WeFlow": {
@@ -6626,6 +6642,10 @@
  "lydiahallie/javascript-questions": {
   "description": "A long list of (advanced) JavaScript questions, and their explanations :sparkles:  ",
   "language": null
+ },
+ "lymvista/DeskDive": {
+  "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+  "language": "Rust"
  },
  "lyogavin/airllm": {
   "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
@@ -8644,7 +8664,7 @@
   "language": "Shell"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "language": "Python"
  },
  "siddharthvaddem/openscreen": {
@@ -9948,7 +9968,7 @@
   "language": null
  },
  "yangshun/front-end-interview-handbook": {
-  "description": "Front End interview preparation materials for busy engineers (updated for 2026)",
+  "description": "Front End interview preparation materials for busy engineers (updated for 2027)",
   "language": "JavaScript"
  },
  "yangshun/tech-interview-handbook": {
