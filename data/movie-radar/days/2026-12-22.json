@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T09:07:36.482Z",
+  "updatedAt": "2026-12-22T16:39:33.937Z",
   "works": [
     {
       "key": "국제시장2",
@@ -10,7 +10,7 @@
         "trailer",
         "release"
       ],
-      "sourceCount": 15,
+      "sourceCount": 16,
       "official": true,
       "kind": "film",
       "firstSeenAt": "2026-12-09T23:02:54.000Z",
@@ -65,7 +65,7 @@
           "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
         }
       ],
-      "score": 17
+      "score": 18
     },
     {
       "key": "피라밋",
@@ -77,14 +77,14 @@
       "official": true,
       "kind": "drama",
       "firstSeenAt": "2026-12-21T23:02:17.000Z",
-      "latestAt": "2026-12-22T02:34:38.000Z",
+      "latestAt": "2026-12-22T09:45:00.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "새 금토드라마 '피라밋', 윤계상-최대훈-강한나-추자현 4人 주연 캐스팅 확정! 명품 배우들의 폭발적 연기 시너지 예고! - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSZ1p2eWtlX2RYWEtfOWktOW5wN0JpNWxUM2hwSjVFMjN4SkZZU0xMQW1QQ281RGFydWh4UlhnS0p6R2xlcks2cFJVbW14Zy1NRTlmdkNqNmRMNy1ONVdEaUptSQ?oc=5",
-          "publishedAt": "2026-12-22T02:34:38.000Z",
-          "source": "RNX뉴스"
+          "title": "‘피라밋’ 윤계상-최대훈-강한나-추자현, 주연 캐스팅 확정 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LNS1WTFBUNmdIZVBSVXJoZjM2elRlMy0zUWRTaFdKT042NXlRVFYzYmJ3aFlvVVlQQjNLMklpd3lSWWJxR3hyN2ZoWlFDdllvRGpyQ25QRUFvT01UNGfSAWNBVV95cUxQSHM3bTU4R0RXNVM1d0VuTHlON1JCRjFKbHpqTzJ6R2tfQ2w2a0o5bjNnWldoOHJWUDNaMzNCQ0p0Y2plZmNxeWZxT1pCcms1ZF9pQ2RUU3RuOUtjUS1IMHVFY0U?oc=5",
+          "publishedAt": "2026-12-22T09:45:00.000Z",
+          "source": "스포츠경향"
         },
         {
           "title": "'피라밋', 주연 캐스팅 확정…\"윤계상, 금융 사기범 연기\" - 디스패치",
@@ -99,21 +99,115 @@
           "source": "브레이크뉴스"
         },
         {
+          "title": "윤계상·최대훈·강한나·추자현, SBS '피라밋' 출연 확정…내년 방송 - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fSVBobUJLTjFoaVJIRFUxYnd0d1RwS0d4LWRXNWF2R2wtWXRlakw4QXVzcjB6MHVndFBHRG9CXzkzcENPV1lRVkthTEx0bmVfNmxvWVZUZDh2Zw?oc=5",
+          "publishedAt": "2026-12-22T00:46:12.000Z",
+          "source": "파이낸셜뉴스"
+        },
+        {
           "title": "윤계상·최대훈·강한나·추자현, SBS '피라밋' 출연 확정…내년 방송 - 뉴시스",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWMWZrSVQ5bWZ2TlpWeDlpV2NGMi1Vam1wZ1JyYmwzMXZIOFRySERSbzViSlVkaUFFaXpmVXI2ZGJNOHQybmpDdlpOckJWTkplTTh0dUpmTk5mUk14YkNxZVlkNDBPYkExYVEzOTBsWFFXd1FQbVN1ZtIBeEFVX3lxTFBWMWZrSVQ5bWZ2TlpWeDlpV2NGMi1Vam1wZ1JyYmwzMXZIOFRySERSbzViSlVkaUFFaXpmVXI2ZGJNOHQybmpDdlpOckJWTkplTTh0dUpmTk5mUk14YkNxZVlkNDBPYkExYVEzOTBsWFFXd1FQbVN1Zg?oc=5",
           "publishedAt": "2026-12-22T00:45:33.000Z",
           "source": "뉴시스"
-        },
-        {
-          "title": "윤계상·최대훈·강한나·추자현, SBS '피라밋' 출연 확정…연기 시너지 예고 - 아주경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZblZyNy1obzBUVzZrVzR1MDl5VWw3eV9oVm1mNnNGMmVwVWFRTWhFbFQ4ejBOSHlrejVEYUVwV1RUUUNFeEl2N0hOdk1Nb3IwNk43dDd1akxsZw?oc=5",
-          "publishedAt": "2026-12-22T00:10:59.000Z",
-          "source": "아주경제"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
       "score": 12
+    },
+    {
+      "key": "너의그라운드",
+      "title": "너의 그라운드",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T15:09:53.000Z",
+      "latestAt": "2026-12-22T00:50:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "천주안, MBC '너의 그라운드' 출연 확정…공명 절친 변신 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MUS1WSXNUbUtPUWdORFpxbTV5OTYtSThOOGRSMU1iWTROQTBhVkRjbWg4dkdOaU9tSGpXd25jYWZBanplWnEzZkRzR3VrOFhZbGczNw?oc=5",
+          "publishedAt": "2026-12-22T00:50:00.000Z",
+          "source": "iMBC 연예"
+        },
+        {
+          "title": "천주안, '너의 그라운드' 출연 확정… 공명과 호흡 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qZFpaX0hBVjlrYXRweTNlNElvTFJMOF9CU0N3bkJ5Wm5vdWNGdFBVQU9yQWJTd0N4SDlyRGRsZkV4NkRHcThuSlNrZE8wTlZNS3JJejdCMkQ0akJhTl84Wk9YUEg?oc=5",
+          "publishedAt": "2026-12-22T00:33:56.000Z",
+          "source": "bnt뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "kD63wJ8uOSY",
+          "title": "[너의 그라운드] 《제작발표회》 작품을 위해 준비한 것은?, MBC 261225 방송",
+          "publishedAt": "2026-12-22T11:22:53.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=kD63wJ8uOSY"
+        },
+        {
+          "videoId": "BjWbXGc-5oM",
+          "title": "[너의 그라운드] 《제작발표회》 작품 관전 포인트, MBC 261225 방송",
+          "publishedAt": "2026-12-22T11:12:45.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=BjWbXGc-5oM"
+        },
+        {
+          "videoId": "Fhw4Lsc_Cfg",
+          "title": "[너의 그라운드] 《제작발표회》 캐릭터를 준비하면서 어려웠던 점은?, MBC 261225 방송",
+          "publishedAt": "2026-12-22T11:07:28.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=Fhw4Lsc_Cfg"
+        },
+        {
+          "videoId": "oPjKE_KuzRI",
+          "title": "[너의 그라운드] 《제작발표회》 공명과의 연기 호흡은?, MBC 261225 방송",
+          "publishedAt": "2026-12-22T11:02:17.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=oPjKE_KuzRI"
+        },
+        {
+          "videoId": "UqnRIJY8ZC0",
+          "title": "[너의 그라운드] 《제작발표회》 영입하고 싶은 실제 선수가 있다면?, MBC 261225 방송",
+          "publishedAt": "2026-12-22T10:52:42.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=UqnRIJY8ZC0"
+        },
+        {
+          "videoId": "sf3FuFR-AVk",
+          "title": "[너의 그라운드] 《제작발표회》 한효주&김신록의 케미는?, MBC 261225 방송",
+          "publishedAt": "2026-12-22T10:37:28.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=sf3FuFR-AVk"
+        },
+        {
+          "videoId": "WuqGQGBcJJ8",
+          "title": "[너의 그라운드] 《제작발표회》 기대하는 스코어는?, MBC 261225 방송",
+          "publishedAt": "2026-12-22T10:32:20.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=WuqGQGBcJJ8"
+        },
+        {
+          "videoId": "nRohDHHIt_w",
+          "title": "[너의 그라운드] 《제작발표회》 전달하고픈 메시지는?, MBC 261225 방송",
+          "publishedAt": "2026-12-22T10:27:41.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=nRohDHHIt_w"
+        },
+        {
+          "videoId": "8yl7ZK8iegM",
+          "title": "[너의 그라운드] 《제작발표회》 타 작품과의 차별점은?, MBC 261225 방송",
+          "publishedAt": "2026-12-22T10:17:56.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=8yl7ZK8iegM"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 11
     },
     {
       "key": "터치미낫",
@@ -210,36 +304,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zMlRxUWxwdFNwMTd5X3NBTXItQTgwMUl3OXMtcnRJU0JROThwVUxfbzRxS0s0eHNBcHZ0QjNUa1BiaUMwM0RoZnYtMWhSTE1KSXV6bUpJQmlicmxRYk1vZEpuSFNXQQ?oc=5",
           "publishedAt": "2026-12-22T01:26:54.000Z",
           "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 2
-    },
-    {
-      "key": "너의그라운드",
-      "title": "너의 그라운드",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-06T15:09:53.000Z",
-      "latestAt": "2026-12-22T00:50:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "천주안, MBC '너의 그라운드' 출연 확정…공명 절친 변신 - iMBC 연예",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MUS1WSXNUbUtPUWdORFpxbTV5OTYtSThOOGRSMU1iWTROQTBhVkRjbWg4dkdOaU9tSGpXd25jYWZBanplWnEzZkRzR3VrOFhZbGczNw?oc=5",
-          "publishedAt": "2026-12-22T00:50:00.000Z",
-          "source": "iMBC 연예"
-        },
-        {
-          "title": "천주안, '너의 그라운드' 출연 확정… 공명과 호흡 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qZFpaX0hBVjlrYXRweTNlNElvTFJMOF9CU0N3bkJ5Wm5vdWNGdFBVQU9yQWJTd0N4SDlyRGRsZkV4NkRHcThuSlNrZE8wTlZNS3JJejdCMkQ0akJhTl84Wk9YUEg?oc=5",
-          "publishedAt": "2026-12-22T00:33:56.000Z",
-          "source": "bnt뉴스"
         }
       ],
       "officialVideos": [],
@@ -644,6 +708,30 @@
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBETXBmelRZTU1xRHJVSWl0TzdsUWZ6TDc5QUEtSEdyRzlJd3Q3ZWtnZ2NhNVJlbDczR095aXVaZmZuMzl2Y3Q5NVBYNk9majFHamIxSUJTSlc4MFBZQnZzc05nYw?oc=5",
           "publishedAt": "2026-12-22T02:22:16.000Z",
           "source": "RNX뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "하렘의남자들",
+      "title": "하렘의 남자들",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-16T00:06:25.000Z",
+      "latestAt": "2026-12-22T09:02:50.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "킥더허들 덱스, 넷플릭스 ‘하렘의 남자들’ 출연 확정…수지와 판타지 로맨스 호흡 - 더퍼블릭",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92RndpQmx0NW1vUnlRMVRfMU5uZ0pBRklqVmZlRldvZkowMEdVMjhKTXVRLTFRTkxPbXRUc0xvWTF0eEFiS3N2YXFWREpZS0JJelRMQkpUZVpqRFc2WnVfd2tQdXdWcFdJY1hB0gFvQVVfeXFMTmo4bktIbkpsa2hDa3dBU0VGdnZ5YzQtLU02N1lyem1PcWJrYnlGWGxoN2tTZHpsSmJ4X3cxNXBDSkxuSmpDNldkU0xXYlpiRmRXZ0ZrZjhMWmllSWFfSTRsem41S2FQb3JjYVlCVG1Z?oc=5",
+          "publishedAt": "2026-12-22T09:02:50.000Z",
+          "source": "더퍼블릭"
         }
       ],
       "officialVideos": [],
