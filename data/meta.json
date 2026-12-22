@@ -376,7 +376,7 @@
   "language": "Python"
  },
  "AstrBotDevs/AstrBot": {
-  "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
+  "description": "在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
   "language": "Python"
  },
  "Augani/openreel-video": {
@@ -1564,7 +1564,7 @@
   "language": "JavaScript"
  },
  "LewisOrton/tailremote": {
-  "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+  "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
   "language": "C"
  },
  "LiamGvchi/gc-minimal-zine-poster": {
@@ -2160,7 +2160,7 @@
   "language": "Jupyter Notebook"
  },
  "QwenLM/Qwen3-TTS": {
-  "description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Cloud, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.",
+  "description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.",
   "language": "Python"
  },
  "QwenLM/Qwen3.8": {
@@ -3916,7 +3916,7 @@
   "language": "HTML"
  },
  "ccch1mneyyy/dsh-Go": {
-  "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+  "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
   "language": "Dart"
  },
  "ccch1mneyyy/dsh-TUI": {
@@ -4216,7 +4216,7 @@
   "language": "TypeScript"
  },
  "curl/curl": {
-  "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
+  "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
   "language": "C"
  },
  "cursor/cookbook": {
@@ -9980,7 +9980,7 @@
   "language": "PHP"
  },
  "yarnpkg/yarn": {
-  "description": "The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry",
+  "description": "The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/zpm",
   "language": "JavaScript"
  },
  "yc-software/qm": {
