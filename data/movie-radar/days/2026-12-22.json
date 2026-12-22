@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T06:35:48.241Z",
+  "updatedAt": "2026-12-22T09:07:36.482Z",
   "works": [
     {
       "key": "국제시장2",
@@ -10,16 +10,28 @@
         "trailer",
         "release"
       ],
-      "sourceCount": 12,
-      "official": false,
+      "sourceCount": 15,
+      "official": true,
       "kind": "film",
       "firstSeenAt": "2026-12-09T23:02:54.000Z",
-      "latestAt": "2026-12-22T05:21:00.000Z",
+      "latestAt": "2026-12-22T07:25:36.000Z",
       "fresh": false,
       "articles": [
         {
+          "title": "이성민·강하늘 ‘국민 부자’ 예고... ‘국제시장2’ 1월 27일 개봉 확정 - 인사이트",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoRmZPTmV3X2Z3VUtPcXdGaHhDT1hCX2pSaG1GR2tkQUoxYnF6bEJpOU9FMi1wcU5iZGFBQlRCRmRfNWdwdkJ4YTJwT2JGUQ?oc=5",
+          "publishedAt": "2026-12-22T07:25:36.000Z",
+          "source": "인사이트"
+        },
+        {
+          "title": "‘국제시장2’, 2027년 1월 27일 개봉 확정…이성민·강하늘 부자 호흡 - 이뉴스코리아",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92eWp3MW80X3RvMXJJS09vX0FwX2VUYmhicVZkUDB1RVpmRlhNZVVrY2ktMVN6SjFrcEt0T2NRbVFwYzV2MG84UThOZ2hqRk0?oc=5",
+          "publishedAt": "2026-12-22T07:06:00.000Z",
+          "source": "이뉴스코리아"
+        },
+        {
           "title": "이성민·강하늘 주연 '국제시장2', 내년 1월 27일 개봉 확정 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zdjhTZGxRaHF6V0xtMVlya2NRNk9FbFIwanBLb3hoZlBsSlhCNUFLbUFYeG9aTF9fREY5amNmd3QzcU5IeGJ6RnpvQzlFYXQ1NmFOT2RhREVuVkZlM1EzU2ZkM0ZKT3E4TWRNNzN3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jajV1RFl5WndERTlOcktjalppaFlaaUd5OFoxcUw2ZHo2V1V5VHpBaGRsMDNuVWgza21aM3VPYTJTbGZyamtFT0NMcHJiOHZPYzQxcg?oc=5",
           "publishedAt": "2026-12-22T05:21:00.000Z",
           "source": "이투데이"
         },
@@ -34,18 +46,6 @@
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkb1hMdGxlUnZLR1QxajZ0dFZKVGYyejdXRy04T3ZQNVRfN29XMExGMFRpdzU3NFBBUjF0TkNwYWs4OTZMQmRF?oc=5",
           "publishedAt": "2026-12-22T01:54:00.000Z",
           "source": "브레이크뉴스"
-        },
-        {
-          "title": "이성민·강하늘, 뜨거운 부자 케미…'국제시장2' 1월 27일 개봉 확정 - iMBC 연예",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04VndPaFRHdzBYOE4xeGF3THFuaWJ2QTFUTEJzcFd5STlubzM3UDJkOUttYXUzbGJpckpwLXJxOGxSX0MweXE3SXYxMFVNc0RFOF9oMg?oc=5",
-          "publishedAt": "2026-12-22T01:16:00.000Z",
-          "source": "iMBC 연예"
-        },
-        {
-          "title": "이성민·강하늘 '국제시장2', 1월 27일 개봉 확정 - 더팩트",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZNy1UaUhXTUpCRWtYbVRiYmZEVFJpSE5rYThJUjlBbXFnWElLaXYzVExFZHVZU013X3VKOWpxY2hteFNpX1dta25aeTFXbWVNQURWV0x0Z1VQN0xO0gFXQVVfeXFMTWpEb015azdHY2JhaEJ4czNiQnByRFVweWpaQnVudGNNenU1a29xaHFQSEtnMzBOOWFYdE9yWGVGdVFZREEzY3VFS0Ftem9sYnFZeUdhNFE0?oc=5",
-          "publishedAt": "2026-12-22T00:37:45.000Z",
-          "source": "더팩트"
         }
       ],
       "officialVideos": [],
@@ -65,7 +65,7 @@
           "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
         }
       ],
-      "score": 12
+      "score": 17
     },
     {
       "key": "피라밋",
@@ -87,7 +87,7 @@
           "source": "RNX뉴스"
         },
         {
-          "title": "'피라밋', 주연 캐스팅 확정…\"윤계상, 형사→사기범 된다\" - 디스패치",
+          "title": "'피라밋', 주연 캐스팅 확정…\"윤계상, 금융 사기범 연기\" - 디스패치",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZeFlCT25RSjdSZ3NtQm14bXZXOUtHQWZINkpsNWNDQzEyOFlOT1VsZVBMTnJzMTBTd2RIOXZGRU9heXV5aXpLSUxR?oc=5",
           "publishedAt": "2026-12-22T01:44:00.000Z",
           "source": "디스패치"
@@ -152,6 +152,39 @@
       "score": 5
     },
     {
+      "key": "가족계획",
+      "title": "가족계획",
+      "events": [
+        "still",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T04:50:28.000Z",
+      "latestAt": "2026-12-22T04:50:28.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[보도자료] ‘가족계획’ 시즌2, 시청시간 1.5배 터지며 속설 깼다! 3-4화 예고편 & 예고 스틸 공개! - 쿠팡 뉴스룸",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEY05sN3ItRGRGSG5uTGRCZGJqakJvRmhnMjIzaExMajZFR3NiVWlUZ19zOGZrNGExaGVZQmpPREJDUTA5VmdDWXd4T0hURTY2MlE?oc=5",
+          "publishedAt": "2026-12-22T04:50:28.000Z",
+          "source": "쿠팡 뉴스룸"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "TF3YlXRO-ZY",
+          "title": "새 식구가 된 박병은, 이 삼촌 좀 수상하다.  [가족계획 시즌2] 3-4화 예고편",
+          "publishedAt": "2026-12-21T23:00:20.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=TF3YlXRO-ZY"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "극장판약사의혼잣말망비의비보",
       "title": "극장판 약사의 혼잣말: 망비의 비보",
       "events": [
@@ -212,6 +245,143 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "슈퍼펫원더독vs데빌캣",
+      "title": "슈퍼펫: 원더독 VS 데빌캣",
+      "events": [
+        "poster",
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-22T05:08:11.000Z",
+      "latestAt": "2026-12-22T08:18:26.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘슈퍼펫: 원더독 VS 데빌캣’, 내년 2월 국내 개봉 확정…메인 포스터 공개 - 뉴스플릭스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jamJLTUlITWU3YUROYzNPeDZuTmZqZ1hGODZiR2U0ZWs1OG9kVTdTX0FTNTB3RkUzOFFndmhmdWRDaWhEejBtVHQwSmJTRVN4WTBZb3JIdjJyTlhFT1FObVByMWR4Q3Uzc1VPWg?oc=5",
+          "publishedAt": "2026-12-22T08:18:26.000Z",
+          "source": "뉴스플릭스"
+        },
+        {
+          "title": "2월 개봉 '슈퍼펫: 원더독 VS 데빌캣' 메인 포스터 공개! - 뉴스인",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBScEJJREVsWGVuQWE5WmNxQXhOc2FTdkNNNDkxc2NvOEVmWlZMT0l0aXdTOE1qRjZPeG1adk5uemlSM0RoMW1iSHlGdTZaVzVBTjB2T0lsUmFwUnRERmFFWUE0UFFPY2J2QzFR?oc=5",
+          "publishedAt": "2026-12-22T05:08:11.000Z",
+          "source": "뉴스인"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "신병더무비",
+      "title": "신병 더 무비",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-06T22:34:58.000Z",
+      "latestAt": "2026-12-22T06:20:43.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "환자복 입고 뭉친 신병즈…‘신병 더 무비’, 케미 스틸 공개 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GbDVzSURNMnZmZGVQUGk0THdWY0QzdWlKX1ZEX3UwRHNrQXlaQ3VJNmtEcmNwRmw0cXhZdGE2Qy1tOVhzVWFnYzg4YXFfRGc2OTl3?oc=5",
+          "publishedAt": "2026-12-22T06:20:43.000Z",
+          "source": "entersia.net"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "sO6fKgpN84Q",
+          "title": "[신병 더 무비: 군병원에 귀신이 산다] 신병즈의 릴레이 영화 소개",
+          "publishedAt": "2026-12-22T09:00:39.000Z",
+          "channel": "스튜디오지니",
+          "url": "https://www.youtube.com/watch?v=sO6fKgpN84Q"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "가족계획2",
+      "title": "가족계획2",
+      "events": [
+        "still",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T06:59:38.000Z",
+      "latestAt": "2026-12-22T06:59:38.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[쿠팡플레이] '가족계획2', 3·4화 예고편·스틸 공개…전작 보다 뜨거운 반응 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sSzZWNHJvdDFTbFdfU0N2bng0QlRxejhqYnYyWFZOb2NkbmxfUFRoTEFHczBPd25aUVROZ2h5QzBhVjY5OFdvU3NPdUdMREpPSktN?oc=5",
+          "publishedAt": "2026-12-22T06:59:38.000Z",
+          "source": "entersia.net"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "각성",
+      "title": "각성",
+      "events": [
+        "still",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T00:04:45.000Z",
+      "latestAt": "2026-12-22T07:03:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "SBS ‘각성’ 오예주, 시골 전교 1등서 욕망의 전학생으로…첫 스틸·티저 공개 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01Rm9EUHFsTzRXaUlLOXZONVp6dU1rYjlETlhuSWg2cTVKVG1SZ0NjcHVONS1BaFh6YzlTcnkzVjFtNmctN2dVbU8wVDZNMldzSGU5akFB?oc=5",
+          "publishedAt": "2026-12-22T07:03:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "겨울날들",
+      "title": "겨울날들",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-17T05:35:43.000Z",
+      "latestAt": "2026-12-22T07:33:30.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "시네마토그래프, 영화 ‘겨울날들’ 12월 30일 개봉 확정 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfaXhmQkNpci1CTGd4bTdwMkVaLWh4aG0ya2gtTXdqTzdoRmRJWXo4ZVRLY1g3bmxlekJQNmNaaU5iaW42NFVkUGw0cHpsSWtrS2laVVJqV3lzeTUwY0NaMTB1NUFNbWVuRFZ30gFvQVVfeXFMUGhVNld5SllaQURtdTVrTkhydVl0cktoa2xEVWVEc1R4LU16Vm9FSkRSc0pNZnVpWGtBUk1QVkt0ekVsSGt0bUI5OEMwUEhNN0VPZjJhSXFwNGktbEltQURNQ0E1bV9wWnJhSmIzV0hZ?oc=5",
+          "publishedAt": "2026-12-22T07:33:30.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "국민부자",
@@ -336,30 +506,6 @@
       "score": 1
     },
     {
-      "key": "슈퍼펫원더독vs데빌캣",
-      "title": "슈퍼펫: 원더독 VS 데빌캣",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-22T05:08:11.000Z",
-      "latestAt": "2026-12-22T05:08:11.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "2월 개봉 '슈퍼펫: 원더독 VS 데빌캣' 메인 포스터 공개! - 뉴스인",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBScEJJREVsWGVuQWE5WmNxQXhOc2FTdkNNNDkxc2NvOEVmWlZMT0l0aXdTOE1qRjZPeG1adk5uemlSM0RoMW1iSHlGdTZaVzVBTjB2T0lsUmFwUnRERmFFWUE0UFFPY2J2QzFR?oc=5",
-          "publishedAt": "2026-12-22T05:08:11.000Z",
-          "source": "뉴스인"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "실연당한사람들을위한일곱시조찬모임",
       "title": "실연당한 사람들을 위한 일곱 시 조찬모임",
       "events": [
@@ -450,6 +596,30 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96b0hxZi1TT0QtWEctZDRrQUJ2Zld0S2pxUkU3OXlFTHRtNmVrbXAwVzNRYWpWRzFPUlVNMU1LRlNxeDVfRFlpQUw1NHJBOW4wWHUyTVRBaGo?oc=5",
           "publishedAt": "2026-12-22T02:14:00.000Z",
           "source": "ABEMA TIMES"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "이상가족",
+      "title": "이상 가족",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-17T05:36:26.000Z",
+      "latestAt": "2026-12-22T07:31:16.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "시네마 달, ‘이상 가족’ 메인 예고편 공개… 1월 개봉 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0RDV3ZThYTFllR0thU3U1MGN5YkZDTUNnNDNoVHNxN2lEbTNiNmVKbXhVQlNtdGo3NVRMVVVDQ1JsNnh5YTRSSmg1dHd4LUlYV05HYUpJWVhnb1ltWWQyeExfdnA5cEk4OXBV0gFvQVVfeXFMT3MzWGhoakdCd0NxVlAtel9kdGdSYjZ4dlZDdUVxazdoZnlMNEs1SHhMSkVNU2lfakRmQTJYOG1WQjVadmtvQWl0clRfMVNwSkZ2X0JOS2FzamRWUzRwSXkyNXRObDRlcWhwOUVxUDBv?oc=5",
+          "publishedAt": "2026-12-22T07:31:16.000Z",
+          "source": "한스경제"
         }
       ],
       "officialVideos": [],
