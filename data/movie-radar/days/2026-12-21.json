@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T18:52:09.503Z",
+  "updatedAt": "2026-12-22T00:07:36.904Z",
   "works": [
     {
       "key": "두번째시그널",
@@ -323,6 +323,38 @@
       "score": 2
     },
     {
+      "key": "오리샤의후예",
+      "title": "오리샤의 후예",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-17T06:14:00.000Z",
+      "latestAt": "2026-12-21T01:14:44.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "롯데엔터테인먼트, 1월 20일 개봉 ‘오리샤의 후예’ 스틸 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lOXAxUnFzMlh0ZE9qVkdwakF1X2Vvck9Yc2Z0YzJ0VDU2LTkyMzFXbFJ0Z0M0YlVpVXhza3RtQURMQ0pUWURnc2RhcmxORmRURHlxeDc3XzB6QTJBR3RjbDlFOFdZTndVRmNxS9IBb0FVX3lxTE1nSDFJQVVFcWF2VU1MR1VYbUVQNmpOOEMxcFFIN2VlOC1WLUtIOC13Q19GUXV6SExQZXFLNjk2WFROV3IyY1FCMHQ5cURXR1kyc1l3MHB3QzYtVVFkZXFCdlAtVUtwWTlrQkpzOE9OTQ?oc=5",
+          "publishedAt": "2026-12-21T01:14:44.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "O-8pfCf3E-Y",
+          "title": "[오리샤의 후예: 피와 뼈의 아이들] 라이언 쿠글러 감독의 특별한 부탁!",
+          "publishedAt": "2026-12-21T01:00:08.000Z",
+          "channel": "롯데엔터테인먼트",
+          "url": "https://www.youtube.com/watch?v=O-8pfCf3E-Y"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "현혹",
       "title": "현혹",
       "events": [
@@ -384,25 +416,73 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-12T00:52:07.000Z",
-      "latestAt": "2026-12-21T03:12:00.000Z",
+      "latestAt": "2026-12-21T03:45:09.000Z",
       "fresh": false,
       "articles": [
+        {
+          "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 프레스뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JbVZhbW1PU3N5ZF9fZS1OUE1TZzMzQ1BzOEVObVNXOXhQNk1ZeWZHWHllNUhtY1FHc3Vyay1Gdk05OFdKODd3WExLcEl0d3JiOHRjck5vaXFhMEoxMXhvMVRfS1dDYVdEd3g2edIBUkFVX3lxTE1PZVNHMlg4aENUSVNqZ1gyQlVXY19xNzg3OGlCUlhIUHlOdE5WTjZyTDJwbzRobVFwWFpjNjd0dFZ0VXkxTUxYRnh0SG5vS1hCVVE?oc=5",
+          "publishedAt": "2026-12-21T03:45:09.000Z",
+          "source": "프레스뉴스"
+        },
         {
           "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 경기평화신문",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZMW9sNGZsemRmZ1pkaHdmOVN3QlJlbEpFNUpRRUlaVk9CbTd2X011VFcydjUwWXJVbW1ycWIyMTlkdTNwT251ajV3?oc=5",
           "publishedAt": "2026-12-21T03:12:00.000Z",
           "source": "경기평화신문"
-        },
-        {
-          "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 시사일보",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwdmZWRDc0UW5ZYWYxdC1HWFl5aGJsYzhiRjM3ME9jbUM3MldmZjEtbk1KaTB5YTFSamJTNlY4UTJ0LS0tWmJRbU1rcHM?oc=5",
-          "publishedAt": "2026-12-21T03:12:00.000Z",
-          "source": "시사일보"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "109876543210",
+      "title": "10,9,8,7,6,5,4,3,2,1,0",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-21T08:12:10.000Z",
+      "latestAt": "2026-12-21T08:12:10.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "이주영, 이번엔 로드무비 로맨스다… 영화 ‘10,9,8,7,6,5,4,3,2,1,0’ 출연 확정 - 데일리스포츠한국",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82NDVDbnU0RXZoRHAwbHR0aTZld09vaTJhSXJLU054TkJwOVh0VkRKTU9Id2xSYWFZcTZ2ZTI4MjNtTjRfeUFZdXJqa0FlN3BlOE9Qb2Z4eHNGUjFLTUhmX2pPYXRZbW5Ua3RUaE5KWUV5YnF4cUgtMm8yUdIBf0FVX3lxTE1LRWdXdDBTcUltUVFBajFoWVZGd1pRWVQtdUZoTjZKQ0YyM3JRcldiTlFiSEd5RjBaTm01dlNHbjR3bGVWc2JpR3pXM2ZPTTVkcmw3a0hIX1R6eVpORENwdEQ3QlJKN1lUNW9xRzVBbEhPMnRVZEdKczJKTFdxQ0U?oc=5",
+          "publishedAt": "2026-12-21T08:12:10.000Z",
+          "source": "데일리스포츠한국"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "검은악마",
+      "title": "검은 악마",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-21T12:00:00.000Z",
+      "latestAt": "2026-12-21T12:00:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "《검은 악마》, 첫 번째 스틸컷과 극장 개봉일 공개 - Sortir à Paris",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONGtoZHMyZHZTMlNZVDBhWTd2ZEY4YnlkZHdBd1NlY3kyOU5fZFV4a3J4NmNIaXEyZUwwUTUtVXZDODNXQUlJXzNDWkpNNnpKeG1GbEQyQ2NPcnJ6UHhEbWd0SDY3eVNQSVBLZkwzN3E0NDgycVZuUnBhdF9MOGtuRmZQczdPMnRoUEtOSE55WV9jZHVQeGVMT3ZtaXRQTzJoOHpKSDFPVzR2TUI1LUx2OVp4NVd5Wm1XVTYwWWRpQmM0d0ZYVWltVlplTFdTaHppV0RIUVI3RUVmWExpVTdVN1o3WHFNVnJfeWt3b1Y0S0hIUVREaEd2YlhBeURYaTJmM1VEOQ?oc=5",
+          "publishedAt": "2026-12-21T12:00:00.000Z",
+          "source": "Sortir à Paris"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "남벌",

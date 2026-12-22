@@ -1,7 +1,167 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-21T18:52:09.503Z",
+  "updatedAt": "2026-12-22T00:07:36.904Z",
   "works": [
+    {
+      "key": "피라밋",
+      "title": "피라밋",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 5,
+      "official": true,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-21T23:02:17.000Z",
+      "latestAt": "2026-12-21T23:35:23.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "윤계상→추자현, SBS 새 금토드라마 '피라밋' 화려한 캐스팅 라인업 완성 - m.ctnews.kr",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtXzBNb1FXek0weURUV0R0Sjhpa3JkTkIyaU9HMXVKbHZLSzdQQVpkRENNZTRKbE1rcWtNY3k3Q2R3V1hlSDYyMU1uU0tRSVdr?oc=5",
+          "publishedAt": "2026-12-21T23:35:23.000Z",
+          "source": "m.ctnews.kr"
+        },
+        {
+          "title": "[공식] 윤계상·최대훈·강한나·추자현, ‘피라밋’ 출연확정 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81b0RubWZHM1dGMDktQkVsdm9Ucm1rRy1ndThHZ3hvVkFzbzhvbTRsdWdubXFXbldsNk8zVkdLNVZfd3lhQnJWT1hqN3A1VVlRWEI0SWFIQy1IVjA2djZLc1RTdUNEQVo3REkyZjRB?oc=5",
+          "publishedAt": "2026-12-21T23:14:57.000Z",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "[공식] 윤계상·최대훈·강한나·추자현, SBS 금토극 ‘피라밋’ 출연 확정 - OSEN",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qT0lvWGJvNzFyZ2o3VjJSaXFXb0RsWDZRTDRmRzFqQkEzUjVGYlJ4ZnVlcE9HazJPcGxvOXRVdmJ5aHE2QnRPcnVqZ28yYjV4bHpqTA?oc=5",
+          "publishedAt": "2026-12-21T23:13:00.000Z",
+          "source": "OSEN"
+        },
+        {
+          "title": "윤계상·최대훈·강한나·추자현, '피라밋' 출연 확정…박경수作 호흡(공식) - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aakVlQ0czS1J5Nnl1N1N1ODAxeHV5Y2ozZmotUnM5MVAwaHdSOTJKMlZEVVNDS2E2YmlqRmpRUUVoUE10X0p0R3h4SmJCek0?oc=5",
+          "publishedAt": "2026-12-21T23:04:00.000Z",
+          "source": "조이뉴스24"
+        },
+        {
+          "title": "윤계상·최대훈·강한나·추자현, SBS ‘피라밋’ 출연 확정...박경수 작가 신작 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OdHREcEpPSEFsUmVtT1pmdVJQMEQ2bnYwZjhLZkFuV1FkQlNzaGZwcC1IU2oySVB5c0F4ajAxdEN5QVg2TjVlWFZJN3ZzVWdMREpVX3ByZktEWDBmSi1QZTE4SzduQQ?oc=5",
+          "publishedAt": "2026-12-21T23:02:17.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 7
+    },
+    {
+      "key": "국제시장2",
+      "title": "국제시장2",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 5,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:02:54.000Z",
+      "latestAt": "2026-12-21T23:43:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "1427만 흥행 잇는다…‘국제시장2’ 내년 1월 27일 개봉 확정 - 일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zRzk1Wk5KXzZ5cGJKdXZEeDlMYzl0cGI5WFJoWVNWckR0cWprNTdHMHFlc0twVVpLXzJQdHBwZGFaOWlfLWIxNURPU2xWWlNtQ3pyRGdNc3JvRkU?oc=5",
+          "publishedAt": "2026-12-21T23:43:00.000Z",
+          "source": "일간스포츠"
+        },
+        {
+          "title": "'국제시장2' 1월 27일 개봉 확정… 이성민X강하늘, 새 '국민부자' 티저 포스터 공개 - 뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91N0hVSDh4NlYtbXBsNFIxM1JVOExwY2VfMFlpbklKX040WWZnZy01R0NmQzhmcEhMNTJvYi02ZmhIT2xOUnVwQmxiLUVVSGx4cTVJR2xwa3lvOHNxdlRfalJnRDN4UktDNDlhcw?oc=5",
+          "publishedAt": "2026-12-21T23:24:15.000Z",
+          "source": "뉴스버즈"
+        },
+        {
+          "title": "‘국제시장2’ 이성민X강하늘, 내년 1월27일 개봉 확정 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MNGlPMmxSd0s0WGpjbGJQcDlLNl9pOVhHNTV1dVptc0V4OTY4Wnd2dWQ2NjR3V01sMk9vSkVoeTUycEZKT0x6WjBZNDJpLXJzMnBZNzdxZVp0SE1xMnfSAWNBVV95cUxObkk1ajNVeHhCckRQVkF3S3VVWkZ1R2piZXg4ZzdNUFdyMWJEUl9SeUdlM05KTk96ZWhhTVJoQ1owQWo3N25ZMU5RMmxhNVN0V3EzNWx0NVNkbm1MaWhGQUV2aE0?oc=5",
+          "publishedAt": "2026-12-21T23:22:00.000Z",
+          "source": "스포츠경향"
+        },
+        {
+          "title": "‘국제시장2’, 1월 27일 개봉 확정…이성민X강하늘 부자 호흡 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DM2ZCRGNrMWVpcFUzQ1JMM2s4c015T0V0eU9aSEZCaEpndDJsSGNQRlp0TjF2SnpiNUJLNXdfMW1INVhLbkhKWF8zVDZrQzVoY2Y1Y0IzZ3o4V09yZk5pLVNUSVJ5UUhuenNLb3Jn?oc=5",
+          "publishedAt": "2026-12-21T23:14:46.000Z",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "이성민x강하늘 '국제시장2', 1월 27일 개봉 확정 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtbHE2amlIYlBNQTRrazZKdE43ZzRqM19CN3FhN25Hbl9RcVhXYVp3UFRXbUU0eDF4V0FVRjF4ejZKeDB2YmlnOEZVLTNSM3M?oc=5",
+          "publishedAt": "2026-12-21T23:13:00.000Z",
+          "source": "조이뉴스24"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        },
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "key": "국민부자",
+      "title": "국민부자",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-09T23:54:10.000Z",
+      "latestAt": "2026-12-21T23:24:15.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'국제시장2' 1월 27일 개봉 확정… 이성민X강하늘, 새 '국민부자' 티저 포스터 공개 - 뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91N0hVSDh4NlYtbXBsNFIxM1JVOExwY2VfMFlpbklKX040WWZnZy01R0NmQzhmcEhMNTJvYi02ZmhIT2xOUnVwQmxiLUVVSGx4cTVJR2xwa3lvOHNxdlRfalJnRDN4UktDNDlhcw?oc=5",
+          "publishedAt": "2026-12-21T23:24:15.000Z",
+          "source": "뉴스버즈"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "디스이즈포유",
+      "title": "디스 이즈 포... 유",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-16T23:32:36.000Z",
+      "latestAt": "2026-12-21T23:40:02.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "트와이스 실황 영화 ‘디스 이즈 포... 유’, 포스터 공개...O2 아레나 열기 가득 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5taDZKbFdHN3RCMzRZYjdKYW5lUzFUTEVpcWk0cTVhUFhqeHV5WnRhUmxscmhmazhiN3k4a3VwRnVOOXdPSW9aTXlVeV8tTEd2VGJMaGZGNlg5WFJLT3VvZXg1bFBWUQ?oc=5",
+          "publishedAt": "2026-12-21T23:40:02.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
     {
       "key": "쇼맨쉽시즌2더무비",
       "title": "쇼맨쉽 시즌2 더 무비",
@@ -21,6 +181,30 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpT2xkeHNiWlQ1MUNsQUtNRl9mRTE5OFktSDJERncxTWdXdThNM2dHTDAzWDBPSk44aWtkbkhJS3Z4TkU5SWRZTWo5Ulg1Zmxvd3lHY213?oc=5",
           "publishedAt": "2026-12-21T17:00:00.000Z",
           "source": "비즈엔터"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "실연당한사람들을위한일곱시조찬모임",
+      "title": "실연당한 사람들을 위한 일곱 시 조찬모임",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-21T23:09:03.000Z",
+      "latestAt": "2026-12-21T23:09:03.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘실연당한 사람들을 위한 일곱 시 조찬모임’ 수지X이진욱, 이별의 상처 보듬는 특별한 만남…뜻밖의 동행 담은 스토리 포스터 공개 - 비욘드포스트",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUU3FUdWhpTlA2WmZzU3dVcnRGNzFfZzI2MXR0dEVVTWUxY0RXaXJIR3VJN01oWUNIYndRRnJWbmdYeElQRmpwSTE0UFBPZ2QyNzdSSGNUSUNpOHlWVXJNZ2J0b3EwekN2clBCLXNBX0RqQUVwTHMwLTlHVGs?oc=5",
+          "publishedAt": "2026-12-21T23:09:03.000Z",
+          "source": "비욘드포스트"
         }
       ],
       "officialVideos": [],
@@ -69,6 +253,30 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SX3JZOVpndGtzQkZwTkp5Mm5xaTlpTXlWaEFDQ3JiZS1WVmowS2RobjRyNTlYSHRSVlpUUWFrN1ZYNnJaY29RLTVLVDM1MFdhOVpSZngyZzktUUE4?oc=5",
           "publishedAt": "2026-12-21T15:00:00.000Z",
           "source": "아시아뉴스통신"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "터치미낫",
+      "title": "터치 미 낫",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T00:05:20.000Z",
+      "latestAt": "2026-12-22T00:05:20.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "안재현, '터치 미 낫' 주연 캐스팅 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14U0RNcUN6U3o5U3kwT3JhV1N6MzJuLU5rV0d0UkxNclEwandpS1pSRm85SV9FbkxxaXNEQVk2WmxjVnBrYmw3cVJuWGFiOHNsWXZkM19HSG5hWjQ3Q3hPZkpPN2M?oc=5",
+          "publishedAt": "2026-12-22T00:05:20.000Z",
+          "source": "bnt뉴스"
         }
       ],
       "officialVideos": [],
