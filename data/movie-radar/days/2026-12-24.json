@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-23T16:30:01.822Z",
+  "works": [
+    {
+      "key": "고멘나사이",
+      "title": "고멘나사이",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-23T11:51:05.000Z",
+      "latestAt": "2026-12-23T16:02:40.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "아역배우 김건희, 백동철 감독 영화 ‘고멘나사이’ 출연 확정 - 뉴스21일간",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54bng4QzJ1N1RlX0xaZ3pnSHVZMFpBTHl6OHhqSWF0Z3M2S1c4RExyb0pyRHc5WDM0b19BY3FJTFBBSktaR2NiRngtYUdlaDAwa1E?oc=5",
+          "publishedAt": "2026-12-23T16:02:40.000Z",
+          "source": "뉴스21일간"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "미스터바코드",
+      "title": "미스터 바코드",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-22T23:01:34.000Z",
+      "latestAt": "2026-12-23T15:00:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "김무열, ‘미스터 바코드’ 주연 캐스팅 확정! 비밀첩보암살요원 ‘윤정국’ 役 - 아시아뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6YVE1UktrSW8xOThMaFpxQU1vZ1RZYnpQQ0RSYjJCSzNab0RiYjFfeHBwWWNZak5sS0Nod25rOGNVcFlyRldrZEdaZ2FwWFAzMmY3bkN5YndKaGdRSERHbTlVUndUYmxXYzVEdlJJS2VXTHFN?oc=5",
+          "publishedAt": "2026-12-23T15:00:00.000Z",
+          "source": "아시아뉴스통신"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}
