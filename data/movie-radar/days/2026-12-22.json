@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-23T05:50:57.526Z",
+  "updatedAt": "2026-12-23T09:07:40.516Z",
   "works": [
     {
       "key": "국제시장2",
@@ -87,6 +87,12 @@
           "source": "스포츠경향"
         },
         {
+          "title": "윤계상·최대훈·강한나·추자현, ‘피라밋’ 출연 확정 - 데일리스포츠한국",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmeW5RQnh4TlVSUFp5dDV6WjhoMXlHbWNFLVF5cVZLVXNkbzVQeEJuY0F6YVdDUTZtMHpFbkRBOG9DbjRtQ1otbUI1RjhWMlNobkY1RXMycFZTc3FzZjVjcXNEUzlGUG43Q1duOGgtbGdxeThsX0hwUVNxONIBf0FVX3lxTFBmLU9qWndDZWZzNXM1RllOX3U5MUUyWHNwRFJVajV1VU5ndk1jU0c1Yjd4YnRwaGJLclFkNDVZVWs2eU1fbVIwVFZhX0tJbnhlTm5aX0NkVXBoVktfVmt4OHgxT0FSUFRVSW02amR3bGFUamlpZ3U1WTFvSldsalU?oc=5",
+          "publishedAt": "2026-12-22T01:50:19.000Z",
+          "source": "데일리스포츠한국"
+        },
+        {
           "title": "'피라밋', 주연 캐스팅 확정…\"윤계상, 금융 사기범 연기\" - 디스패치",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZeFlCT25RSjdSZ3NtQm14bXZXOUtHQWZINkpsNWNDQzEyOFlOT1VsZVBMTnJzMTBTd2RIOXZGRU9heXV5aXpLSUxR?oc=5",
           "publishedAt": "2026-12-22T01:44:00.000Z",
@@ -99,14 +105,8 @@
           "source": "브레이크뉴스"
         },
         {
-          "title": "윤계상·최대훈·강한나·추자현, SBS '피라밋' 출연 확정…내년 방송 - 파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fSVBobUJLTjFoaVJIRFUxYnd0d1RwS0d4LWRXNWF2R2wtWXRlakw4QXVzcjB6MHVndFBHRG9CXzkzcENPV1lRVkthTEx0bmVfNmxvWVZUZDh2Zw?oc=5",
-          "publishedAt": "2026-12-22T00:46:12.000Z",
-          "source": "파이낸셜뉴스"
-        },
-        {
           "title": "윤계상·최대훈·강한나·추자현, SBS '피라밋' 출연 확정…내년 방송 - 뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWMWZrSVQ5bWZ2TlpWeDlpV2NGMi1Vam1wZ1JyYmwzMXZIOFRySERSbzViSlVkaUFFaXpmVXI2ZGJNOHQybmpDdlpOckJWTkplTTh0dUpmTk5mUk14YkNxZVlkNDBPYkExYVEzOTBsWFFXd1FQbVN1ZtIBeEFVX3lxTFBWMWZrSVQ5bWZ2TlpWeDlpV2NGMi1Vam1wZ1JyYmwzMXZIOFRySERSbzViSlVkaUFFaXpmVXI2ZGJNOHQybmpDdlpOckJWTkplTTh0dUpmTk5mUk14YkNxZVlkNDBPYkExYVEzOTBsWFFXd1FQbVN1Zg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tWHdtQ3VGN1JZdWQwYXpvdmdZMExacEVGbi1nV3I3cGNNMG5FZFBqSlQ4dGFoTm92cnpURUpFVlVhM3FXSTRWdUtBMHpha3pfOS1ldHQ1VzF0b3Nha2hJUtIBeEFVX3lxTFBWMWZrSVQ5bWZ2TlpWeDlpV2NGMi1Vam1wZ1JyYmwzMXZIOFRySERSbzViSlVkaUFFaXpmVXI2ZGJNOHQybmpDdlpOckJWTkplTTh0dUpmTk5mUk14YkNxZVlkNDBPYkExYVEzOTBsWFFXd1FQbVN1Zg?oc=5",
           "publishedAt": "2026-12-22T00:45:33.000Z",
           "source": "뉴시스"
         }
@@ -244,6 +244,48 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 5
+    },
+    {
+      "key": "골드디거",
+      "title": "골드디거",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 4,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-16T01:18:19.000Z",
+      "latestAt": "2026-12-22T07:39:57.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "김희애·노상현, 아슬아슬한 밀착…‘골드디거’ 메인 포스터 눈길 - 스포츠월드",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oSTlwR3pOYWxIeHBobUxFZ2puYXN2XzJEcURXd2lnMGFqc1MtUDd6Q2dLeUFKYnZzSVRyLXhqNUJlZnFXVEotZFJSdmtXOEVWNk9PcGJEQkpObGRNcFdoeWZn?oc=5",
+          "publishedAt": "2026-12-22T07:39:57.000Z",
+          "source": "스포츠월드"
+        },
+        {
+          "title": "김희애·노상현, 아슬아슬한 관계…\\'골드디거\\' 메인 포스터 공개 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBycU9leWJGYUZ5WlJUeHJIcVdZZUJWS1N4VlB4M3dTQ25Way1NWEFocWhPa0RuWlhkM1V2UWtyZjI5cEJKUW93NWpIWFlDR1hQc2xBRXFMZGRpLXNIMzJBTTlRRjVJTHJ6RG5F?oc=5",
+          "publishedAt": "2026-12-22T05:01:36.000Z",
+          "source": "티브이데일리"
+        },
+        {
+          "title": "노상현, 김희애 끌어안고 단추까지…‘골드디거’ 파격 포스터 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TLXZ1bFlDSlpfcHlpV0U5aGhmZWM2RnRRS21DYV83TFVic2w5VS10b1VDSFR0LVk3YUk1eGx0TE9Ga1kxVU5HVEZfazVrVHczTUJCWkJ6c2ZzeGd3dW8tQWhQS2RQMkNpSmpKLXNR?oc=5",
+          "publishedAt": "2026-12-22T01:09:19.000Z",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "'골드디거' 김희애·노상현, 파격 포스터 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95RlFmY2hEeDVtaEI3VFcyLVZic2hnWk1qdlJlM1pBUkRuamJEUWxtQ0EzSmxVclRILTBTSVNnOXVpV1NnRjNsMG83bEROUllrSWozRWhKYnFSTzgtM2hGbTNZNks?oc=5",
+          "publishedAt": "2026-12-22T01:04:45.000Z",
+          "source": "bnt뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 4
     },
     {
       "key": "가족계획",

@@ -1,7 +1,55 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T05:50:57.526Z",
+  "updatedAt": "2026-12-23T09:07:40.516Z",
   "works": [
+    {
+      "key": "미스터바코드",
+      "title": "미스터 바코드",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 9,
+      "official": true,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-22T23:01:34.000Z",
+      "latestAt": "2026-12-23T07:23:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "허성태, '미스터 바코드' 출연 확정…김무열·이선빈과 비밀 암살팀 결성 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OSHozQVoyQkE5dDczN05ZLWs3U21Bd1V5eEdHYTAxYVB1NnVjSXpKZnFFNXlINXd5Ti1QTXNTeU9tamo4VlJveGxmWlhsOVJuV2VFbzViOEFPcXJp?oc=5",
+          "publishedAt": "2026-12-23T07:23:00.000Z",
+          "source": "뉴스핌"
+        },
+        {
+          "title": "허성태, SBS ‘미스터 바코드’ 출연 확정…조창수 역 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42OEF2MkFvTE5wblFEQ21hN28xaUJfSU43OTBXVFdidEk0N2hyTGFhdkM5MldnY1Jna1JvZHBnN0E1anRRRXhTcHBZdw?oc=5",
+          "publishedAt": "2026-12-23T03:00:43.000Z",
+          "source": "재경일보"
+        },
+        {
+          "title": "김무열, '미스터 바코드' 은퇴 요원 겸 편의점 점장 '윤정국' 역 캐스팅 - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jVlh1WS1CdnAySlFHb3FGTWZDVk44SHpYUEloT0c4U2JBYzRZckh1Q1ZVTjVwZnhOcGkyQWl1WmM3VGhpbEhLOGIzTC1PcWRhVGJ6VHBBUjYxRTlQbFNYUS04WHNjTzJOODE5SkRqTG13MC1V?oc=5",
+          "publishedAt": "2026-12-23T00:54:07.000Z",
+          "source": "스타데일리뉴스"
+        },
+        {
+          "title": "김무열, '미스터 바코드' 출연 확정…전직 암살요원 변신 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pR0hKdmg5TnNXbGVJVThDb2t5dDk1TndtXzhPdGNDeXJLOTJJZWZBc2E0aVp4UXRwZmRSLUFUNTdRVHJzZnpLZ1QtaU9wUnVxVEFvSHRnYlM1QUdN?oc=5",
+          "publishedAt": "2026-12-23T00:12:00.000Z",
+          "source": "뉴스핌"
+        },
+        {
+          "title": "장률, 조직 보스 된다… \\'미스터 바코드\\' 출연 확정 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWaC1IWG1WR2VjcHBXaXZIb1JfRFN4LUozNWMyNnVHV3prUTA0SlAxSFJUeFFENlAyd29hYzJUdlVYdk5SbE5HWmhSNHhZbmVmZm8zbml3U3Y5bndVcERnZ1p4SkpWbjRtTEIw?oc=5",
+          "publishedAt": "2026-12-23T00:05:02.000Z",
+          "source": "티브이데일리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 11
+    },
     {
       "key": "젤다의전설",
       "title": "젤다의 전설",
@@ -10,13 +58,31 @@
         "trailer",
         "release"
       ],
-      "sourceCount": 9,
+      "sourceCount": 11,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-22T17:02:09.000Z",
-      "latestAt": "2026-12-23T05:03:42.000Z",
+      "latestAt": "2026-12-23T06:37:28.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "드디어 공개된 '젤다의 전설' 영화 예고편, 과연 인기 있을까? - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QdFluQzRRazQ2eUM4VkNja0ExOTE0N2Z4Yk1fZzluNTNSaVZtdzhINnpDa1ZhUjBtcnh3?oc=5",
+          "publishedAt": "2026-12-23T06:37:28.000Z",
+          "source": "Howl.link"
+        },
+        {
+          "title": "닌텐도, 실사 영화 ‘젤다의 전설’ 첫 예고편 공개…내년 봄 국내 개봉 - 메트로신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ldF9mbkNKcDQ3RGRkVVB1WmtXU0xUV1VyRURNVUhyRm5meVVLS3lIa2FpN2hLMzU5V0owOHVJWHFESUYwcTB1OW1hbWlHMVdWVXU5c1A4Sk1KN0FqdGNHYw?oc=5",
+          "publishedAt": "2026-12-23T06:00:34.000Z",
+          "source": "메트로신문"
+        },
+        {
+          "title": "‘젤다의 전설’ 첫 실사 영화, 내년 4월 개봉 확정..하이랄 누비는 링크 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PQUdJMlE2ZnRJNjdOUVZIOGJHY1NIVm9aLXl3V0R3LTh3enltZWN2VGRiVS16VlVSazczckdJTmtMUQ?oc=5",
+          "publishedAt": "2026-12-23T05:14:00.000Z",
+          "source": "브레이크뉴스"
+        },
         {
           "title": "게임 속 하이랄이 실사로...영화 ‘젤다의 전설’ 첫 예고편 공개 - PNN",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4weGJuWEVVUmJoOWpORkJGY0JLZzh2aWJMTmFwZmREZ1M3bUY5cXlxbVJYVkpZNlVLcW4wYXNheWdtSmJTQk4yMkxwdDhnbHc1aFNySTRad3FRaGo3N0w2MVFwT2pBRzVD?oc=5",
@@ -28,77 +94,115 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56NHFpVWZEaENwTWhGWWUxZHhVNVZJcFZUZUg5cmtYM0xib0t2YllSM2NrVkZ3TXBSdl9rMko5akNQOVNZOW41eldoYm9HbllyLXRlQmZ0UElRLUUzX0QzLWNRLUFpTk5YYkZheQ?oc=5",
           "publishedAt": "2026-12-23T02:41:02.000Z",
           "source": "재팬코리아데일리"
-        },
-        {
-          "title": "소니 픽쳐스, ‘젤다의 전설’ 2027년 4월 개봉 확정 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDZ19TRUEyUmFkV3BXY3dLNGt6bExkb0UyOW95eFVnSFBKbElfcm5aaG9ESnI1LVE1bDhWZnBUc0lZRU1ZN1ZrSDJNUG1SMXJOMUpRVlNoSHZCXy1rT0o5WWxGMm1DcUtLTUItWdIBb0FVX3lxTE92M1FUV3EwOXQ1UGNQMkRpT29Ec0ktNnpCVXJodUo0cFgtNG50X1ZUVDZPdmlhNDdBVkxzSnlpWEVoTjNjU2lfV0dsczV6RWplZUxBWk1nOGVSZ3dfSEhfc0dYWktheDVyZ3BsTTBkdw?oc=5",
-          "publishedAt": "2026-12-23T02:35:43.000Z",
-          "source": "한스경제"
-        },
-        {
-          "title": "‘젤다의 전설’ 실사영화 첫 예고편 공개…한국 개봉일 2027년 4월 28일 - https://www.diarypoint.com/",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83cXZWSkE2bGFIWnctVzMwODMwYW53UFI3eTJpV0gxUUNycXVhUlJKWk8tLUN0SWs3LWExYnVxeVIxaTB3a0daS00xekpTM2Rwa05hRTZ4ckxWLTg2aXFFYlh3ZW5tQWhHd2t3?oc=5",
-          "publishedAt": "2026-12-23T02:08:00.000Z",
-          "source": "https://www.diarypoint.com/"
-        },
-        {
-          "title": "닌텐도, 실사 영화 ‘젤다의 전설’ 첫 예고편 공개…새해 4월 28일 국내 개봉 - 지디넷코리아",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40QXp0WEV2cExfVHFWcU83aVNBSnc2bWhCU252YjliQ21jelNkREF4TVpadGx4bF9LNGVGaVhucEJOOF9zdjRISmJFVmUtOF9jOFY3MnJR?oc=5",
-          "publishedAt": "2026-12-23T01:18:35.000Z",
-          "source": "지디넷코리아"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 9
+      "score": 11
     },
     {
-      "key": "미스터바코드",
-      "title": "미스터바코드",
+      "key": "피라밋",
+      "title": "피라밋",
       "events": [
         "casting"
       ],
-      "sourceCount": 6,
+      "sourceCount": 9,
       "official": true,
       "kind": "drama",
-      "firstSeenAt": "2026-12-22T23:01:34.000Z",
-      "latestAt": "2026-12-23T00:54:07.000Z",
+      "firstSeenAt": "2026-12-21T23:02:17.000Z",
+      "latestAt": "2026-12-23T07:40:00.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "김무열, '미스터 바코드' 은퇴 요원 겸 편의점 점장 '윤정국' 역 캐스팅 - 스타데일리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jVlh1WS1CdnAySlFHb3FGTWZDVk44SHpYUEloT0c4U2JBYzRZckh1Q1ZVTjVwZnhOcGkyQWl1WmM3VGhpbEhLOGIzTC1PcWRhVGJ6VHBBUjYxRTlQbFNYUS04WHNjTzJOODE5SkRqTG13MC1V?oc=5",
-          "publishedAt": "2026-12-23T00:54:07.000Z",
-          "source": "스타데일리뉴스"
+          "title": "강한나, '피라밋' 출연 확정…윤계상·최대훈과 호흡 - 비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGbGRRZVRuaDhFWHNCZnN0Wl90Z29FbTdwLXFCb0ZtTHVWRjJuaE5LN1A5d29zc2ZGdk84ejYzblpIUTJRaFBMMVpram1DVHVrbkdRQW53?oc=5",
+          "publishedAt": "2026-12-23T07:40:00.000Z",
+          "source": "비즈엔터"
         },
         {
-          "title": "장률, 조직 보스 된다… \\'미스터 바코드\\' 출연 확정 - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWaC1IWG1WR2VjcHBXaXZIb1JfRFN4LUozNWMyNnVHV3prUTA0SlAxSFJUeFFENlAyd29hYzJUdlVYdk5SbE5HWmhSNHhZbmVmZm8zbml3U3Y5bndVcERnZ1p4SkpWbjRtTEIw?oc=5",
-          "publishedAt": "2026-12-23T00:05:02.000Z",
+          "title": "강한나, SBS 새 금토극 '피라밋' 출연 확정 - 라온신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KNVQyZmtoUVo1cmtEaTRpdFpJZmM2NmoycXNRN2dHU0hac0FqSkx0UFdHeVJsUlRQRzVaRmg1dTA4NlVSNzBlTUVrcW1CYUNNTWVkVGhzU2M4MWlMTjN1cw?oc=5",
+          "publishedAt": "2026-12-23T07:05:31.000Z",
+          "source": "라온신문"
+        },
+        {
+          "title": "강한나, SBS \\'피라밋\\' 출연 확정…최대훈·윤계상과 호흡 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Cd3FfdDNHekdfSDBkRXIta3ZQMWtXQzBTOThST3d5aWh1ekUyRnZnbXNkWmdkZHdDVDh5VmotYXlvTzNhSVNjNFhpU1B0eHBzTmh0dHVjX2xSNXIxelZkaVp4bXNmMWFXdDdz?oc=5",
+          "publishedAt": "2026-12-23T04:04:17.000Z",
           "source": "티브이데일리"
         },
         {
-          "title": "\"편의점 아저씨가 내 히어로?\"…'미스터 바코드' 김무열·이선빈·허성태·장률 캐스팅 - 조이뉴스24",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lbndxdU9XNXVaR05QSjlJMUsyeGdNUTFtUUF6cWctTjdtQkNHa1JLVklyLWxiTTZITm5zU1JsbHVFZVFPZkFkc3I4dFFYemc?oc=5",
-          "publishedAt": "2026-12-22T23:21:00.000Z",
-          "source": "조이뉴스24"
+          "title": "강한나, ‘피라밋’ 출연 확정! 투자 전문 회사 오너 김도희 役 낙점 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1halRJZWltZjVQcm9FbEFVNERydGtYYW5jZlVHbkRVcWlUMXN1UVJVNE1JcjJIQmRJbzc5Tm5LSVdsbUJlUkw1bl9TdnZqUzJUR2VDVDVMTkNrMUdIdUHSAWNBVV95cUxNbl8yM1FrSmxEZEhoaFJVODNLRFpFdWh3cGhic0IxYUNUOHhsTnNibmFmSC1LZ2cyelplX2tocmFQTkVta0FqR1E4VXYwVlJBR0FWOU1yeDFIMlB0MGhqX1U1RWc?oc=5",
+          "publishedAt": "2026-12-23T01:33:00.000Z",
+          "source": "스포츠경향"
         },
         {
-          "title": "김무열, 편의점 아저씨 된 전직 암살요원…‘미스터 바코드’ 출연 확정 - 매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BZ1BTUkdMbUxUY3lybFdjYWdvOU03RUtxM1RWZzF4SElpV0JCZ0Z0VURQUG9GWGZ5NHZMZTVRMkhJdXNPeHhmbzI4SGdSSGJFY0MzbUhyUFlGNWF3dDQyREJ4U05BQQ?oc=5",
-          "publishedAt": "2026-12-22T23:09:54.000Z",
-          "source": "매일경제"
-        },
-        {
-          "title": "‘미스터바코드’ 김무열 이선빈 허성태 장률 캐스팅 확정 [공식] - 뉴스엔",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WYi0xeXVNa1BkSURNSDNLUE9IRTNPcTNCWmxJRnkyQ21lM1B2TGJ0QTNfd3h4Z3YxZ1NkUElBRnd1am1id3BIZ1VlVnNYYUxBSWx4ZG5TaWFOc1dDWXEtZWtfdWQxRU9DaGVDZ05PNVZlYy1pVkM5X28zNA?oc=5",
-          "publishedAt": "2026-12-22T23:04:07.000Z",
-          "source": "뉴스엔"
+          "title": "강한나, 금융 사기범 금고지기 됐다…‘피라밋’ 출연확정 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CSFFjWWtiMzVzNmRNRjR3b01pUHY3UzlkS3NYQ2xHQmZxRVl1dFZzUFZFOFdqWkcxUi05UndhLUtvcWkyTmNJTzhINEpPa0VkdDdwRHZIUnVWdHotYjlzN0RvdE13V3NhRkNSZXlR?oc=5",
+          "publishedAt": "2026-12-23T00:50:18.000Z",
+          "source": "스포츠동아"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 8
+      "score": 11
+    },
+    {
+      "key": "골드디거",
+      "title": "골드디거",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 6,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-16T01:18:19.000Z",
+      "latestAt": "2026-12-23T05:47:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘골드디거’ 2차 티저 공개, 김희애 거울 속 공허함 깨운 노상현의 등장 담겼다 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BMGhLUG8teVdLMFd3Y3NvS1NHaTlLclBQY1djTGNydkU0c29keGdZOXotekV4Mkl4TkJubnBVeFNxb0YtT2xHVEhaMkpyTXliTjd5dVV3?oc=5",
+          "publishedAt": "2026-12-23T05:47:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "치명적 연하남 노상현에 빠진 김희애…‘골드디거’ 2차 티저 공개 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14TXI0RmJRTTI5b0F5SVF6dnFMeUVtbklSUFM5NHZYaDdEYUxRUjdoQUVQS2JRODc5bWt0dlhZZ0lwX1RmYzlPcmhPaUE0T2syaVNwZjlHMzZnWUZsVWVFSUJlNGZiSGs2dEtqeE9n?oc=5",
+          "publishedAt": "2026-12-23T05:41:53.000Z",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "김희애·노상현 ‘골드디거’, 2차 티저 공개..“상관없는 건, 너 때문이다” - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAyVV9HWWtNZG1rU3ZfWWdPQ1liY29WcGVQd0Z4bWZpSnJab2ZjR05fc29mVkNnNUhFSy1YNHU3N2FEUQ?oc=5",
+          "publishedAt": "2026-12-23T05:34:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "김희애·노상현 ‘골드디거’ 2차 티저 공개 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aMGNWLWUxRTBfWDBaa28zOTZTcW1pV1pwbnROaWhVMlBmX1lSNmd1cmhNbUNCSm13cmdjOElDYWhUX0FCeUVfWFdTbkZPcFltSlhMQUhNMzRwd0JOYktJZ2pqcWVwYnVSbjZLQldsNzEwdw?oc=5",
+          "publishedAt": "2026-12-23T01:17:57.000Z",
+          "source": "톱스타뉴스"
+        },
+        {
+          "title": "'골드디거' 김희애, 노상현에 고백… 2차 티저 공개 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHWHhRX2lINWtUam9rcDE3ZTY0OVVwUU51dThsbld1dUtjQlBkd0I1YlBNTUdOZml4akR0Nk5CQ1JuS014aUgzWUNwZ0g2ZHJIMm9ON2p5Mjl4Q2FRSGJjcW1YTTE?oc=5",
+          "publishedAt": "2026-12-23T01:17:22.000Z",
+          "source": "bnt뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "4_tZFqXChYk",
+          "title": "[2차 티저] 세상이 나를 향해 손가락질하는 게 보여 | 〈골드디거〉 1/23(토) 밤 10시 40분 첫 방송",
+          "publishedAt": "2026-12-23T01:00:18.000Z",
+          "channel": "JTBC Drama",
+          "url": "https://www.youtube.com/watch?v=4_tZFqXChYk"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 7
     },
     {
       "key": "신병",
@@ -120,39 +224,176 @@
           "source": "일간스포츠"
         }
       ],
-      "officialVideos": [],
+      "officialVideos": [
+        {
+          "videoId": "97eiAoOveEY",
+          "title": "고순조가 뭐야? | 신병 더 무비: 군병원에 귀신이 산다",
+          "publishedAt": "2026-12-23T07:00:29.000Z",
+          "channel": "스튜디오지니",
+          "url": "https://www.youtube.com/watch?v=97eiAoOveEY"
+        }
+      ],
       "competitorVideos": [],
-      "score": 3
+      "score": 4
     },
     {
-      "key": "피라밋",
-      "title": "피라밋",
+      "key": "환승연애5",
+      "title": "환승연애5",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T23:06:00.000Z",
+      "latestAt": "2026-12-23T00:38:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'환승연애5', 1월 27일 공개 확정…'환연앓이' 예고 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xaXZuVV9VVGRBVHFfTjZKN0tKcF81NmlKblZ0aXRSeEhTZWV2ZVpnNHI4T1V4X3F4QzlwdGI1YkJxLWJ4dDR5NzVxbnN0RVpBajVwdVZmR2hKOGR5?oc=5",
+          "publishedAt": "2026-12-23T00:38:00.000Z",
+          "source": "뉴스핌"
+        },
+        {
+          "title": "‘환승연애5’, 1월 27일 첫 공개 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YWV8zbnRnOTh4cE1SVzlpZjZGbHlDdDRrVGJsUGs0bGpjZlRjcV9BRzBqV0VWNHIwOWw2cW5pbWlMc2k0WlRkbTZsNzBkdVUybC0teA?oc=5",
+          "publishedAt": "2026-12-22T23:06:00.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "IxhZO0L2jCg",
+          "title": "🆕 다섯 번째 조각이 도착했습니다 | TVING | #환승연애5",
+          "publishedAt": "2026-12-22T23:00:10.000Z",
+          "channel": "TVING",
+          "url": "https://www.youtube.com/watch?v=IxhZO0L2jCg"
+        },
+        {
+          "videoId": "4DHpQpiRKQM",
+          "title": "[환승연애5] 🆕 다섯 번째 조각이 도착했습니다 | 컴백 예고편 | TVING",
+          "publishedAt": "2026-12-22T23:00:02.000Z",
+          "channel": "TVING",
+          "url": "https://www.youtube.com/watch?v=4DHpQpiRKQM"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 4
+    },
+    {
+      "key": "시고르아모르",
+      "title": "시고르 아모르",
       "events": [
         "casting"
       ],
       "sourceCount": 2,
       "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-21T23:02:17.000Z",
-      "latestAt": "2026-12-23T00:33:46.000Z",
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T00:55:29.000Z",
+      "latestAt": "2026-12-23T06:39:10.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "강한나, '피라밋' 출연 확정 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kWVc3Q0w3VnduVXFxc3UxV3FVU0VpZk93ZU1vbEs4ZWxwM2hXaVo3WW1oOUMzek1nQ0xlVEFOSUNhTUxtb1JfeU9YOTRFUDZSeUg5WEcwM21OeFJfdWhnUzNTY0s?oc=5",
-          "publishedAt": "2026-12-23T00:33:46.000Z",
-          "source": "bnt뉴스"
+          "title": "배우 유지연, ‘시고르 아모르’ 출연 확정…단팥빵 가게 사장 남옥경 변신 - 뉴스플릭스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IOWNFY0plQ3M0czdPeklsNm1yd1UtcV94alk1OGtqZmY5cWdtREdrUkdpZmtDLUQ4V1E3MFFabUY2RG5tckVRUzJNM1hUY09MVUVOYnRwTkItVkpUTEdGSFotYVg1VVpYRk5feA?oc=5",
+          "publishedAt": "2026-12-23T06:39:10.000Z",
+          "source": "뉴스플릭스"
         },
         {
-          "title": "SBS드라마 '피라밋'.. 윤계상-최대훈-강한나-추자현 캐스팅 - KBS연예",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2cEpnM0JSU19rMk9MZkh3bWJ0cEVkNTBoYTJ3cnlnNzJOVFNLcW41UjM2T0x5RkZoZy1fNW1xTHVrbmc2MmZEc3IwVy1CSkplak9rTWRPR3NMdGxlMkE?oc=5",
-          "publishedAt": "2026-12-22T23:20:23.000Z",
-          "source": "KBS연예"
+          "title": "유지연, ‘시고르 아모르’ 출연 확정...단아한 매력의 단팥빵 가게 사장 변신 - 아시아뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TRGxpMXRXckFNVDhTTE9BV2xReXNERUswUElEV1NFa2JXa2dxZElEUUoxMl9hZDNSeEFkRFFiZkJ1QmE4c2d2OUVHM3ctTl85OTVzUDJLWTZXMTEzalZCa0ZveVZNX3VjYjByQ0VKeVhmdGNs?oc=5",
+          "publishedAt": "2026-12-23T00:55:29.000Z",
+          "source": "아시아뉴스통신"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "은혜로운",
+      "title": "은혜로운",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T03:23:56.000Z",
+      "latestAt": "2026-12-23T07:37:06.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "새 금토드라마 '각성' '구마 사제' 이준혁, 드디어 베일 벗는다! '은혜로운' 첫 스틸 공개! - 인천타임스",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMZzFjcng3ZTlIWmFSODlMYWl3TUoyWWxldlhwQk1fUFMyUkxpLVB4Z1o2S283RFNOaGhVMnRGNnNkcHRFcEF5RjBGaTBQeGUwRFhqRjNn?oc=5",
+          "publishedAt": "2026-12-23T07:37:06.000Z",
+          "source": "인천타임스"
+        },
+        {
+          "title": "[SBS 각성] 새 금토드라마 '각성' '구마 사제' 이준혁, 드디어 베일 벗는다! '은혜로운' 첫 스틸 공개! - 경남도민뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkU0VSWjBvQ3N3bnVGdHJoTUVsQnZSZ0w1WDY1M0hzdFVhV1V0eVhvTDhBMk05SmJ0ZDdPVjR4TUtrSEpZLWEzaWp0TXpCUEh2T3d5bC0zSEJvY0w5UDNvN25odw?oc=5",
+          "publishedAt": "2026-12-23T03:50:14.000Z",
+          "source": "경남도민뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "idol",
+      "title": "IDOL",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T04:13:47.000Z",
+      "latestAt": "2026-12-23T05:27:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'IDOL'S TABLE', 시즌2 제작 확정 \"스키즈 필릭스 초대하고파\" - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yMFU5UnFDQzJxeEZNNzlCMVdzeHRXR1VIUjdqaVk2VFBXTnV2bTMzT3RjdW0wdGZEOHZ4VjVfUGNTaFl1R2R6WV9YTEhFdDQ?oc=5",
+          "publishedAt": "2026-12-23T05:27:00.000Z",
+          "source": "조이뉴스24"
+        },
+        {
+          "title": "‘IDOL’S TABLE’ 시즌2 제작 확정 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04WS0zeTZDSDliSjl3UW1pWnJvTnM1UzFBNXdyVC1uNHlkMjdCUjQ0UDZjbmFmQWlFS3Y5WjNMc2JHbmVvLVVIUXg0OHAwV2txUHBqNW10NlEtUS1nV3c4eDkyRUxHazNKcnlaMkVMVXJRUQ?oc=5",
+          "publishedAt": "2026-12-23T04:13:47.000Z",
+          "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "2026sbs연예대상",
+      "title": "2026 SBS 연예대상",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-21T08:00:00.000Z",
+      "latestAt": "2026-12-23T02:00:15.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "차태현·전현무·주우재, ‘김부장’ 패러디…‘2026 SBS 연예대상’ 2차 티저 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHTDJENUtzd2g1UkFtZzVBVFdhNUQzWncxeHZnR3d4RExwbHpVTEw3TUh4eHRoVGlzbTk2bng4RWd5d01XS1hXVlE2eWkzWnJfaGhqWFN4NTQzS1hRQ0tpVDFhLWRkdw?oc=5",
+          "publishedAt": "2026-12-23T02:00:15.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "구기동프렌즈2",
@@ -172,6 +413,30 @@
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5a3lmVW1uUzhLM0xJYXVzWFhScTJWRnhscU81ODQ5azRvQjFGWlVqX3Q3WWRyUkFrc0VEU05nQmhYd25DUTNRQUlpaGUwTG5Dc3RxbkZUbVNNdHpvN0ZyU1lQZzFyU3RaSFZmQVZFU2o3NEtk?oc=5",
           "publishedAt": "2026-12-22T23:43:27.000Z",
           "source": "스타데일리뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "구마사제",
+      "title": "구마 사제",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T08:16:25.000Z",
+      "latestAt": "2026-12-23T08:16:25.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "SBS '각성', 2027년 1월 15일 첫 방송… 이준혁 '구마 사제' 첫 스틸 공개 - 스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OdHdqaFNLMGViSWViOFZ5bTdXUDE1clJlVVFVdmdRaDljRXp2UU9CdGF3TnBVYjdfNG5meXNXNUw2SWp0cGtXWnRWMFZSd0NnYXlXdmxrdjh5Rnlwc0loVUlrZ0lnMHNvbUREUHdGTXlEbG8?oc=5",
+          "publishedAt": "2026-12-23T08:16:25.000Z",
+          "source": "스페셜타임스"
         }
       ],
       "officialVideos": [],
@@ -204,6 +469,30 @@
       "score": 1
     },
     {
+      "key": "남벌",
+      "title": "남벌",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-14T19:53:23.000Z",
+      "latestAt": "2026-12-23T03:45:24.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[단독] 고윤정, 영화 ‘남벌’ 출연 확정…이병헌과 첫 호흡 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMikg5BVV95cUxNT0FnQ0xXTVZYRnAxQVU4bm1jVDF4Qkg0N1F0X1U0QnlzYUFYOWtRZE1iem9La0NlYmFUY0N5Mk44UG5sajhhcXhaU21oNnYyUmE0dXJveFNFdlptZ2E3THdhMDlGc05DXzdiN1A0SDZNV3hkbGVXVmZqbE03dktiOVd2UXNKNk1qVHJQX3F1R2ZLS0lUY2hmWjZJbUVYV0lHNlg4elZSeDA0Y2F4WGlDa0c2TEhzdUxZYjZVVHQzSkNEeDhVcFJCRnJzU24waEY2Tl9KOWdjT1RDQW5rd3NiVWNOM2QtZEpVaEIzaVlqMGU4Yi1XM0pHR1JvTUl2UkNoX3ZjMzZ0TERYT1hQaDRxellGZGUxdEJfeXJ1LUVpTzdUeElTQTZYS1NMTVZ3cFBoWFM5U2MwQkJfSW1rLThIM3kzVmk4R3VrbHVkeVVvNWRLZXZWR3QwdDVLOEx2UkU3OVJDdC1lblM3UEdOREI4Ym9haWpXMHM1MGozNXJxYlpfVEd3YTVOZm0xaGUzS2o1RC12Y2V1YUxYYlp5MU1yR1NjT0lMQVc4NkhobTBYRXc3X3QxWEQ1c01PV2xWRXNVODVfSEwxMjN2N0NCZm1wWXF0RmdMZEtnR19pTVZ1T1pvaEJOU0RjbGF1Q2FYSllVc1NxY0g5SHpaNHpLUVhPS3E4ZUdfRVlhRDhRZ0N6Mnc4bGJFcGhRTmxIOVcxTnlDaHB6bXplalJVakhkOFQ1cEoydFVNa29JLVBLenNuUDBSNkFfc0tHYnVKMzhDZS05dWVTT0IxaGY4akIxdE94aW5nNVhlVkxpYXJsR1ZiMVhVby0xYl93NnFzRzZHandmbGVVWnA3ck1lWUVDV0ZSRUpVbXQwMFRWZm5pZEZKamNrUURfZ2gtZG5WelRpdW5CbHpuMmtrY3Q0aVg1R0xQN21RMHA2bUpTRVNzQ3NWNHdGeUpzQzh2dTNtY2ViWUZaRjJSUHBtaFlJaHZWZVQ1WTZaWnk1ckVNYjZycEZLcnhHeGplVWlUWHpkVTZRQkV1Mm56ZWdsYkhLbFlSSEpURWxlNVBidkM5NkRTN2xGMUpnRTF0bVJoQnI5cFJUZmdUSTJaUFI5Y2Rua1p2akxSaUMzTFJ2WGdmZHN0NnF1bXh3Mm53ZUl4OFFqLVZJaERrMlpGRGhOWHB6TXFvU3FDclRpckY5T3gwVHpsTUZCcDZZbnhQYUNZcGYxdnYycGtwWWRsNzVqcHp5amwxeERmM3l0RXpFajBLRmZGcUpZOFgtTnlOUmJDNjJRSm80amhPTE1VNEhaUnpXaENMWmlzZU5RVUIxZ3hER3FYTkRJcVdzeUVmVkp4VXRYMEZDTzVEWmR3M0hnVnZNenpNS2JMbTBBSkE4VGJzdjRsV1VPMFBCTS12bVJ2YTdPMklHTEt6RzhpQ2JCVnhrUlZvNGZVUWYtNnBwN2RiTXVxV0JQOS1FeUFYb1pWaWt0M09QR2h3TDVEQS1BeGdoWTRwZ1M5LUVhalk5b0NTV0pHNE5YdUxrV3p4NTVURGpIc3RxTWVhSXNMMnk2Wm5PckFXUzlaS0Rab1p1Z2t2S3hQSkZfX1VyUjNGRnRtclpuV2NJX2tENFRILTZDTlZoM3YzT3FtWWZuQU0wWjlSZWV1VERwdEttSjgzdFd6Nm9pYkdUVVZEVFY0VFV2WTFBbThQM2E2U0FzQk95dFU4YUV2XzRqUkFuVTJfNUQ1d3EyQmtQaXhxOEJjX29aamN2a1R1ZkV6T2lVZVNQWDc0eGhGLXNSdjYtNHNjTUpWU25fVU80cTU0b2JRNkFPYzlJR0pvZDNXTzJiNWRoOUpJek04YjViOEVKcmd5dmV1cVBnX19aOTV1WnVEZUlyNlp0TzNhdjRmZHoyNnNETDhwbWFqTkZiSWV6M21VYjlETV9tVS1zYmlSVkZoT0cyOFU0TXhhejl1ZDRUaUdUaTlTVU51UHE5STFRcWsxSWdnWTdBN051SGRYNWtoX1hDYjRCY0FVcGVBVHZodnR2b01ZT0tYQ0JrVnlheTdwYUJKdjRQOHB2aUwwb2tZU2JPNmpqLXVNcEk4R2EtcEt2NWpzeHJHTFhac2VMekNFRmNCS0RocG9pSWQwWF85aGZrb01oTVNheEpfX2pCWkI3NTVkYktEdFJmLVZJa05oZkNnWG1qV2FXSUVKbXhQUEhiZzhrU1E3WVZZckUwNXJqdGpPNU1YUl9IZzc1eFcwYjZUM2ZraWdBQldEdzNFRjYteHZTMUdyR3lqY25oS3JIdlFXN0c4bVBObVoxbHZUU2FudnpjSU1NOEU2c1lCMnFKU1VOcFhSNVBtbThJb3NUM2pSa1NQcEVOeHYxTV83NEt4TXFzUTdpT3pab2h6ei1LQnQ0T1BFMWRfNjFn?oc=5",
+          "publishedAt": "2026-12-23T03:45:24.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "드립걸즈2027",
       "title": "드립걸즈 2027",
       "events": [
@@ -228,6 +517,30 @@
       "score": 1
     },
     {
+      "key": "러브액츄얼리",
+      "title": "러브 액츄얼리",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-23T08:17:28.000Z",
+      "latestAt": "2026-12-23T08:17:28.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "크리스마스 명작 '러브 액츄얼리' 오늘 재개봉…새 포스터 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KR3ZXQ1VzYl9aY3NKcVEtbFNrVlBaR0dnNmVsUGxEN0JGYzVCeDMyWHFtRXpZbEhDcHFlTk1RWGFTaldJVF8ydjczMWZEX2tGT1BxZF9mTk9CcXpSSlItN2w1Q21ENXl5U2hr?oc=5",
+          "publishedAt": "2026-12-23T08:17:28.000Z",
+          "source": "맥스무비"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "마침내성리",
       "title": "마침내 성리",
       "events": [
@@ -242,7 +555,7 @@
       "articles": [
         {
           "title": "성리 영화 '마침내 성리' 티저 공개 - 비즈엔터",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ocEtkWDI4YVZ3VGpTak9udXB6Z09BUGVMeU16TWlReEZhRzNzd0JQcGI5VUR6UjEzNnhJQ3JkcWhSMy1ydXBMeV9aSTlEa05PT2VMQk53?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83aGl0NVpvRS15RmdDQnVEM19nNkdGc0ZmS2trWXMyNDJ1bzJVQmR1aURFdVh3UHpIcWpMR2RiOW10TnZ0UVM4ZnlHckM4ZFFfTDBGWjJfUzJZbW9reF8tY1J1Q2h0ZUhWSlo4TkdrWlc?oc=5",
           "publishedAt": "2026-12-22T22:00:00.000Z",
           "source": "비즈엔터"
         }
@@ -276,23 +589,95 @@
       "score": 1
     },
     {
-      "key": "은혜로운",
-      "title": "은혜로운",
+      "key": "신랑수업",
+      "title": "신랑수업",
       "events": [
-        "still"
+        "production"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-23T03:23:56.000Z",
-      "latestAt": "2026-12-23T03:23:56.000Z",
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T06:28:00.000Z",
+      "latestAt": "2026-12-23T06:28:00.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "[SBS 각성] 새 금토드라마 '각성' '구마 사제' 이준혁, 드디어 베일 벗는다! '은혜로운' 첫 스틸 공개! - OTN뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2Y1VDcDFfaGZDS1l4MDFKWmFGcE9nR2ZzVjVpMl9HV3VoYkhSYmVzckM5WVBRX2hHOVRfOWJCYkhlVFc1UkhJZFJZVURLWEdhQ2gxT0VrYmhZVUp1OGYwaVlVNHd0WXFQ?oc=5",
-          "publishedAt": "2026-12-23T03:23:56.000Z",
-          "source": "OTN뉴스"
+          "title": "‘신랑수업’, 스핀오프 제작 확정..김요한♥오연희·이태성♥류효영 출연 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54YU9QUnNfMnhSWWpIYW1pRzVTanQ4UDR3ajUyMDNHVFcybzlvUk5JZ0Vyd2tuaE5KRC00T3pDM1M2R1l6SGhn?oc=5",
+          "publishedAt": "2026-12-23T06:28:00.000Z",
+          "source": "브레이크뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "신랑수업2",
+      "title": "신랑수업2",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T08:49:48.000Z",
+      "latestAt": "2026-12-23T08:49:48.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘신랑수업2’ 스핀오프 제작 확정…1월 8일 첫방 - 스포츠월드",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IUHdlSmFvaEo1SFFSWmF6b2JFd3hMc3NQWWN5blZsWW5ZVktvNHZ6TlViNDJ2U2xlTlFqLUEtZ3V4dFUxUTdWZmx0YWlyX2N0TWpOMEkzS0o4eVV0T2hpNEJB?oc=5",
+          "publishedAt": "2026-12-23T08:49:48.000Z",
+          "source": "스포츠월드"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "신랑수업결혼할결심",
+      "title": "신랑수업-결혼할 결심",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T02:41:48.000Z",
+      "latestAt": "2026-12-23T02:41:48.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘신랑수업-결혼할 결심’ 제작 확정…두 커플의 현실 로맨스 펼쳐진다 - 씨원뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51b0lQQjJMc1kyZHRtUS1DYmZ6OS1sRmtkMmRQVjQ3c2pFM1VCVFFaVURrTTdlOEc0VzZwLVlwVzc1SGpuOERqMWFQNW4wWVdMRkRISGZmX2FpdFFObjJ3N1ZKWnNBeXc?oc=5",
+          "publishedAt": "2026-12-23T02:41:48.000Z",
+          "source": "씨원뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "아이돌스테이블",
+      "title": "아이돌스 테이블",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T04:26:14.000Z",
+      "latestAt": "2026-12-23T04:26:14.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'아이돌스 테이블', 시즌2 제작 확정… 조가영 PD \"가족같은 유대감 큰 수확\" [일문일답] - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54SlBxc3RKQ2p1NkpHc2poZWVaanZaSUNnMEd1RkhLZXExdkRGQmFrTHVEX3dILU1lVnFUZUN0b3N1d3QyNFdGckZKRGFIblpZdGV0X1B0Q3RGZlRJWEpuOTRZXzBZMFpfOE84?oc=5",
+          "publishedAt": "2026-12-23T04:26:14.000Z",
+          "source": "티브이데일리"
         }
       ],
       "officialVideos": [],
@@ -372,6 +757,30 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QeGZVQjZFTnpsR3ZtWmFybHA3WGJyTHk4VGpicldod3c4elkyVnU3X0lqQ0dtNEhzS3lPTDUtdHVBVXB2cUc5cHZJTVBDVzRLYnVV?oc=5",
           "publishedAt": "2026-12-23T00:29:24.000Z",
           "source": "entersia.net"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "sbs연예대상",
+      "title": "SBS 연예대상",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T04:56:07.000Z",
+      "latestAt": "2026-12-23T04:56:07.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'SBS 연예대상', 전현무·주우재·차태현 '김부장' 패러디 티저 공개 - 더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HVXBFdU01c1ZWMHF0alJYOWJ6Wk9aNnlWTmxlbW9WZTZxNll2VzNVLURNdUdMbXprS1RqNzlRaDF3azRoNUxlOTdEVGNlQU43dnBHUmU1TTI2Y2pq0gFXQVVfeXFMUDZSMlF1dDBuY2dxZklNTHhyZ2RpQ3lVaE9yYmFCVEhjdjBOTmlaNEQ5dXBxUEc1c0t0OERJaTR3TXY1V0tZLXl0eU43MFUwRVF5a19fMm1z?oc=5",
+          "publishedAt": "2026-12-23T04:56:07.000Z",
+          "source": "더팩트"
         }
       ],
       "officialVideos": [],
