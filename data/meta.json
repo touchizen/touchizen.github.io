@@ -376,7 +376,7 @@
   "language": "Python"
  },
  "AstrBotDevs/AstrBot": {
-  "description": "在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
+  "description": "在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
   "language": "Python"
  },
  "Augani/openreel-video": {
@@ -2356,7 +2356,7 @@
   "language": "Python"
  },
  "Snailclimb/JavaGuide": {
-  "description": "后端+AI 全栈面试指南，覆盖Java、Go、计算机基础、数据库、分布式、高并发、系统设计、 AI 应用开发和 AI 编程。",
+  "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。",
   "language": "JavaScript"
  },
  "Snapchat/Valdi": {
@@ -3180,7 +3180,7 @@
   "language": "TypeScript"
  },
  "anhao/ai-pose-gallery-zh": {
-  "description": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
+  "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
   "language": "TypeScript"
  },
  "animate-css/animate.css": {
@@ -3992,7 +3992,7 @@
   "language": "Ruby"
  },
  "cheaper-inference/OmniRoute": {
-  "description": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "language": "TypeScript"
  },
  "chen08209/FlClash": {
@@ -4066,6 +4066,10 @@
  "cline/cline": {
   "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
   "language": "TypeScript"
+ },
+ "clipy-recorder/clipy": {
+  "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+  "language": "Rust"
  },
  "cloudflare/agentic-inbox": {
   "description": "A self-hosted email client with an AI agent, running entirely on Cloudflare Workers",
@@ -6475,6 +6479,10 @@
   "description": "Lightpanda: the headless browser designed for AI and automation",
   "language": "Zig"
  },
+ "liguobao/ds-harness-remote": {
+  "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
+  "language": "TypeScript"
+ },
  "lijigang/ljg-skills": {
   "description": "",
   "language": "TypeScript"
@@ -7636,7 +7644,7 @@
   "language": null
  },
  "open-gsd/gsd-core": {
-  "description": "Git. Ship. Done - Core",
+  "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
   "language": "JavaScript"
  },
  "open-guides/og-aws": {
@@ -7765,6 +7773,10 @@
  },
  "opengeos/GeoLibre": {
   "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
+  "language": "TypeScript"
+ },
+ "openhackai/OpenHack": {
+  "description": "The #1 Open Source Pentest Harness",
   "language": "TypeScript"
  },
  "openinterpreter/openinterpreter": {
@@ -7900,8 +7912,8 @@
   "language": "Python"
  },
  "paullarionov/claude-certified-architect": {
-  "description": "This repository contains study materials for the **Claude Certified Architect — Foundations** certification.",
-  "language": "HTML"
+  "description": "Free practice tests for the 5 Claude certification exams: 260 explained questions, timed exams, study guide in 18 languages. Practice at claude-guides.com/practice",
+  "language": "Python"
  },
  "payloadcms/payload": {
   "description": "Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless CMS or for building powerful applications.",
@@ -8461,7 +8473,7 @@
  },
  "s1dashu/ip-as-logo-skill": {
   "description": "A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos.",
-  "language": null
+  "language": "Python"
  },
  "saadeghi/daisyui": {
   "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
@@ -8474,6 +8486,10 @@
  "sahat/hackathon-starter": {
   "description": "A boilerplate for Node.js web applications",
   "language": "JavaScript"
+ },
+ "sai2fast/zword": {
+  "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+  "language": "Rust"
  },
  "sanbuphy/learn-coding-agent": {
   "description": "Research on Coding Agents",
@@ -8664,7 +8680,7 @@
   "language": "Shell"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "language": "Python"
  },
  "siddharthvaddem/openscreen": {
@@ -9156,7 +9172,7 @@
   "language": "TypeScript"
  },
  "tiann/iDroid": {
-  "description": "Open an app. You're in iOS.",
+  "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
   "language": "C++"
  },
  "tidain/YunX-Desktop": {
