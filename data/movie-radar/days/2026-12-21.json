@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-23T00:07:37.465Z",
+  "updatedAt": "2026-12-23T05:50:57.526Z",
   "works": [
     {
       "key": "두번째시그널",
@@ -454,6 +454,30 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82NDVDbnU0RXZoRHAwbHR0aTZld09vaTJhSXJLU054TkJwOVh0VkRKTU9Id2xSYWFZcTZ2ZTI4MjNtTjRfeUFZdXJqa0FlN3BlOE9Qb2Z4eHNGUjFLTUhmX2pPYXRZbW5Ua3RUaE5KWUV5YnF4cUgtMm8yUdIBf0FVX3lxTE1LRWdXdDBTcUltUVFBajFoWVZGd1pRWVQtdUZoTjZKQ0YyM3JRcldiTlFiSEd5RjBaTm01dlNHbjR3bGVWc2JpR3pXM2ZPTTVkcmw3a0hIX1R6eVpORENwdEQ3QlJKN1lUNW9xRzVBbEhPMnRVZEdKczJKTFdxQ0U?oc=5",
           "publishedAt": "2026-12-21T08:12:10.000Z",
           "source": "데일리스포츠한국"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "2026sbs연예대상",
+      "title": "2026 SBS 연예대상",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-21T08:00:00.000Z",
+      "latestAt": "2026-12-21T08:00:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "차태현·전현무·주우재, ‘김부장’ 패러디…‘2026 SBS 연예대상’ 2차 티저 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHTDJENUtzd2g1UkFtZzVBVFdhNUQzWncxeHZnR3d4RExwbHpVTEw3TUh4eHRoVGlzbTk2bng4RWd5d01XS1hXVlE2eWkzWnJfaGhqWFN4NTQzS1hRQ0tpVDFhLWRkdw?oc=5",
+          "publishedAt": "2026-12-21T08:00:00.000Z",
+          "source": "싱글리스트"
         }
       ],
       "officialVideos": [],
