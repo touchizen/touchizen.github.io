@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-22T16:39:33.937Z",
+  "updatedAt": "2026-12-23T00:07:37.465Z",
   "works": [
     {
       "key": "두번째시그널",
@@ -416,20 +416,20 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-12T00:52:07.000Z",
-      "latestAt": "2026-12-21T03:45:09.000Z",
+      "latestAt": "2026-12-21T03:12:00.000Z",
       "fresh": false,
       "articles": [
-        {
-          "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 프레스뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JbVZhbW1PU3N5ZF9fZS1OUE1TZzMzQ1BzOEVObVNXOXhQNk1ZeWZHWHllNUhtY1FHc3Vyay1Gdk05OFdKODd3WExLcEl0d3JiOHRjck5vaXFhMEoxMXhvMVRfS1dDYVdEd3g2edIBUkFVX3lxTE1PZVNHMlg4aENUSVNqZ1gyQlVXY19xNzg3OGlCUlhIUHlOdE5WTjZyTDJwbzRobVFwWFpjNjd0dFZ0VXkxTUxYRnh0SG5vS1hCVVE?oc=5",
-          "publishedAt": "2026-12-21T03:45:09.000Z",
-          "source": "프레스뉴스"
-        },
         {
           "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 문화매일신문",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WODQzS2ppSHZmcV9rbENLMnVobV9IeGZfUXZQY0E5Y0dPbU9SVlgxVTBNVFBBZlR6SkJzRjFYanBGdG9Jc3VLLW5rTQ?oc=5",
           "publishedAt": "2026-12-21T03:12:00.000Z",
           "source": "문화매일신문"
+        },
+        {
+          "title": "[2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! - 시사일보",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwdmZWRDc0UW5ZYWYxdC1HWFl5aGJsYzhiRjM3ME9jbUM3MldmZjEtbk1KaTB5YTFSamJTNlY4UTJ0LS0tWmJRbU1rcHM?oc=5",
+          "publishedAt": "2026-12-21T03:12:00.000Z",
+          "source": "시사일보"
         }
       ],
       "officialVideos": [],

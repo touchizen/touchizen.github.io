@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T16:39:33.937Z",
+  "updatedAt": "2026-12-23T00:07:37.465Z",
   "works": [
     {
       "key": "국제시장2",
@@ -10,13 +10,19 @@
         "trailer",
         "release"
       ],
-      "sourceCount": 16,
+      "sourceCount": 17,
       "official": true,
       "kind": "film",
       "firstSeenAt": "2026-12-09T23:02:54.000Z",
-      "latestAt": "2026-12-22T07:25:36.000Z",
+      "latestAt": "2026-12-22T11:47:09.000Z",
       "fresh": false,
       "articles": [
+        {
+          "title": "'국제시장2' 1월 27일 개봉 확정…1,427만 흥행 신화 잇는다 - 뉴스에듀신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43N0UyX2o2TXNJSHRrX2dfVUFCSUpzT21wY3AycUNDMzFpU2ZsYnVkZUdRTFJDajlGamZHOEt1aThwaE1pREFNd3FtLTdVU3JYRmY4aDlBZnRvLTdsT2RtWC1yRHBZQWxLMzFBedIBcEFVX3lxTE1WRWhaNlh1dnRVVWxpenM2cWx6QlRBMnhZRDdlMUp1X0kzOEtvcXpObldnc1RITG95alpfYVNMNk4tYWV0T2hVMFZnejBnT3AxODJkNTMwX3JPS1FrNGJpc0w0eHpJdGhNWEE5ZkxSX2w?oc=5",
+          "publishedAt": "2026-12-22T11:47:09.000Z",
+          "source": "뉴스에듀신문"
+        },
         {
           "title": "이성민·강하늘 ‘국민 부자’ 예고... ‘국제시장2’ 1월 27일 개봉 확정 - 인사이트",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoRmZPTmV3X2Z3VUtPcXdGaHhDT1hCX2pSaG1GR2tkQUoxYnF6bEJpOU9FMi1wcU5iZGFBQlRCRmRfNWdwdkJ4YTJwT2JGUQ?oc=5",
@@ -40,12 +46,6 @@
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vb1p2VW4tRXVGVWVsUktqandRTVFvOGo0R0hleFVlTU9kVGUwT3VETDA4elQzZmVkVWtiOXlvQXB3c0paVFRqa0xWOHJXQQ?oc=5",
           "publishedAt": "2026-12-22T04:31:37.000Z",
           "source": "전자신문"
-        },
-        {
-          "title": "강하늘 등에 업힌 이성민..‘국제시장2’, 내년 1월 27일 개봉 확정 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkb1hMdGxlUnZLR1QxajZ0dFZKVGYyejdXRy04T3ZQNVRfN29XMExGMFRpdzU3NFBBUjF0TkNwYWs4OTZMQmRF?oc=5",
-          "publishedAt": "2026-12-22T01:54:00.000Z",
-          "source": "브레이크뉴스"
         }
       ],
       "officialVideos": [],
@@ -65,7 +65,7 @@
           "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
         }
       ],
-      "score": 18
+      "score": 19
     },
     {
       "key": "피라밋",
@@ -632,7 +632,7 @@
       "articles": [
         {
           "title": "유지안, 드라마 '을앗차차' 캐스팅 - 아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SX3JZOVpndGtzQkZwTkp5Mm5xaTlpTXlWaEFDQ3JiZS1WVmowS2RobjRyNTlYSHRSVlpUUWFrN1ZYNnJaY29RLTVLVDM1MFdhOVpSZngyZzktUUE4?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GOVk5aUdlaXB6TlFuOUNSd3lkeDZuWmhSM1kzdERVRHJZeEZZR0lSaXQ4RHp4X1FRajFzeTIzZHZJNlliakZlVWpHTktWZi1vT2hxb3JlSURiMnJEcjZpQ0dR?oc=5",
           "publishedAt": "2026-12-21T15:00:00.000Z",
           "source": "아시아뉴스통신"
         }

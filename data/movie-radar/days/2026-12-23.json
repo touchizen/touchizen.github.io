@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T00:07:37.465Z",
+  "works": [
+    {
+      "key": "미스터바코드",
+      "title": "미스터 바코드",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 5,
+      "official": true,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-22T23:01:34.000Z",
+      "latestAt": "2026-12-22T23:30:55.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[공식] 김무열·이선빈·허성태·장률, ‘미스터 바코드’ 출연확정 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92ai1JOG5rb3BnNEdQX0lLR09YSTdpeGZ0Uy1oaWpsY2JRdDVQWFdxbFFwUDU1Qi1Mem9uaUtEYWtvTW5kRk96cjB6aWZUbUpuSHVHNFQ4QUptSjlSX3dZTkNhMFNXeHRzQTFuZ3ZR?oc=5",
+          "publishedAt": "2026-12-22T23:30:55.000Z",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "\"편의점 아저씨가 내 히어로?\"…'미스터 바코드' 김무열·이선빈·허성태·장률 캐스팅 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lbndxdU9XNXVaR05QSjlJMUsyeGdNUTFtUUF6cWctTjdtQkNHa1JLVklyLWxiTTZITm5zU1JsbHVFZVFPZkFkc3I4dFFYemc?oc=5",
+          "publishedAt": "2026-12-22T23:21:00.000Z",
+          "source": "조이뉴스24"
+        },
+        {
+          "title": "김무열, 편의점 아저씨 된 전직 암살요원…‘미스터 바코드’ 출연 확정 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BZ1BTUkdMbUxUY3lybFdjYWdvOU03RUtxM1RWZzF4SElpV0JCZ0Z0VURQUG9GWGZ5NHZMZTVRMkhJdXNPeHhmbzI4SGdSSGJFY0MzbUhyUFlGNWF3dDQyREJ4U05BQQ?oc=5",
+          "publishedAt": "2026-12-22T23:09:54.000Z",
+          "source": "매일경제"
+        },
+        {
+          "title": "‘미스터바코드’ 김무열 이선빈 허성태 장률 캐스팅 확정 [공식] - 뉴스엔",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WYi0xeXVNa1BkSURNSDNLUE9IRTNPcTNCWmxJRnkyQ21lM1B2TGJ0QTNfd3h4Z3YxZ1NkUElBRnd1am1id3BIZ1VlVnNYYUxBSWx4ZG5TaWFOc1dDWXEtZWtfdWQxRU9DaGVDZ05PNVZlYy1pVkM5X28zNA?oc=5",
+          "publishedAt": "2026-12-22T23:04:07.000Z",
+          "source": "뉴스엔"
+        },
+        {
+          "title": "김무열·이선빈·허성태·장률, SBS ‘미스터 바코드’ 출연 확정…내년 하반기 방송 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iQjk2U1hsWXY4amhUVlpKbzY3TkV6UUpJeU91V0M1Q0tVck5Cd3NoT1JFbFkzZWdaVHl6MVptRmg5MnczWTUzMDVNVUpEOEx4UjY1aTFNV2R4cU92d1JqaWVBODJKdw?oc=5",
+          "publishedAt": "2026-12-22T23:01:34.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 7
+    },
+    {
+      "key": "젤다의전설",
+      "title": "젤다의 전설",
+      "events": [
+        "poster",
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-22T17:02:09.000Z",
+      "latestAt": "2026-12-22T23:56:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "실사 영화 '젤다의 전설', 내년 4월 개봉…첫 예고편 공개 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pNkhZNVV5RndHNTU3aGxWVWtLSmdZaTRxVkRCRlhURmlURVlVWHd4enR4NXRiQTVKTDFUMG9hWkh4V1NvUjhzY1I3R1Z3a3VvUXBLWkF3QWQtUFh1?oc=5",
+          "publishedAt": "2026-12-22T23:56:00.000Z",
+          "source": "뉴스핌"
+        },
+        {
+          "title": "실사 영화 ‘젤다의 전설’ 극장 개봉 확정…포스터·예고편 첫 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04YkdJUS1KQW1zVUdXS2FWWUJaci1HLUlNak5vcDB4NHc5ZDZwMlNPeHA3WVYxeXd1anF5Y2VoZjlDTGh4SGh2SHV2NnA5aFpjRlJIaG1KZ3ZUZmpLSnhaeEl1YjhDUQ?oc=5",
+          "publishedAt": "2026-12-22T22:43:30.000Z",
+          "source": "싱글리스트"
+        },
+        {
+          "title": "실사로 구현된 하이랄 왕국, 닌텐도 '젤다의 전설' 영화 첫 예고편 공개 - 디시인사이드",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mQTNlM19MSmdKaGVPSVpMZGxEZ3JjRHlUdlhMNXliNVhoSFZvdEtpOVMweWJUVlN1NXZzQzd6X3FkeGJPaXQtUEdkWUxlUXZjRFA1Yko5SQ?oc=5",
+          "publishedAt": "2026-12-22T17:02:09.000Z",
+          "source": "디시인사이드"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "구기동프렌즈2",
+      "title": "구기동 프렌즈2",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T23:43:27.000Z",
+      "latestAt": "2026-12-22T23:43:27.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "장근석, '구기동 프렌즈2' 출연 확정…시즌1 이어 합류 - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5a3lmVW1uUzhLM0xJYXVzWFhScTJWRnhscU81ODQ5azRvQjFGWlVqX3Q3WWRyUkFrc0VEU05nQmhYd25DUTNRQUlpaGUwTG5Dc3RxbkZUbVNNdHpvN0ZyU1lQZzFyU3RaSFZmQVZFU2o3NEtk?oc=5",
+          "publishedAt": "2026-12-22T23:43:27.000Z",
+          "source": "스타데일리뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "극장판브레드이발소브레드와윌크의타임머신",
+      "title": "극장판 브레드이발소: 브레드와 윌크의 타임머신",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-22T22:46:35.000Z",
+      "latestAt": "2026-12-22T22:46:35.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'극장판 브레드이발소: 브레드와 윌크의 타임머신' 포스터·예고편 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93MEtTOXFKMzhGXzdtUUZPblZ0U0hjRDZQQWU2ZXNGMGV4dkNKOHpmSlA4aVEybllKekxKSHJ5aXE5d01VaGlqTzdrWWt2cjVTeHl0TV9FWWhUY2hyV2tPZ0xVNndSQQ?oc=5",
+          "publishedAt": "2026-12-22T22:46:35.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "마침내성리",
+      "title": "마침내 성리",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-22T22:00:00.000Z",
+      "latestAt": "2026-12-22T22:00:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "성리 영화 '마침내 성리' 티저 공개 - 비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ocEtkWDI4YVZ3VGpTak9udXB6Z09BUGVMeU16TWlReEZhRzNzd0JQcGI5VUR6UjEzNnhJQ3JkcWhSMy1ydXBMeV9aSTlEa05PT2VMQk53?oc=5",
+          "publishedAt": "2026-12-22T22:00:00.000Z",
+          "source": "비즈엔터"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "피라밋",
+      "title": "피라밋",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-21T23:02:17.000Z",
+      "latestAt": "2026-12-22T23:20:23.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "SBS드라마 '피라밋'.. 윤계상-최대훈-강한나-추자현 캐스팅 - KBS연예",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2cEpnM0JSU19rMk9MZkh3bWJ0cEVkNTBoYTJ3cnlnNzJOVFNLcW41UjM2T0x5RkZoZy1fNW1xTHVrbmc2MmZEc3IwVy1CSkplak9rTWRPR3NMdGxlMkE?oc=5",
+          "publishedAt": "2026-12-22T23:20:23.000Z",
+          "source": "KBS연예"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}
