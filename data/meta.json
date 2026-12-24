@@ -524,7 +524,7 @@
   "language": "TypeScript"
  },
  "CherryHQ/cherry-studio": {
-  "description": "Your AI workspace for models, agents, and productivity.",
+  "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
   "language": "TypeScript"
  },
  "ChiefGyk3D/Clouds-Against-Humanity": {
@@ -4488,7 +4488,7 @@
   "language": "TypeScript"
  },
  "different-ai/openwork": {
-  "description": "The open-source alternative to Claude Cowork (powered by opencode)",
+  "description": "The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)",
   "language": "TypeScript"
  },
  "diffusionstudio/lottie": {
@@ -7687,6 +7687,10 @@
   "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
   "language": "Svelte"
  },
+ "openBitFun/OpenBitFun": {
+  "description": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.",
+  "language": "Rust"
+ },
  "openJiuwen-ai/jiuwenswarm": {
   "description": "JiuwenSwarm is an intelligent AI Agent built on openJiuwen. It extends the powerful capabilities of large language models directly to your fingertips through various communication apps you use daily.",
   "language": "Python"
@@ -9044,7 +9048,7 @@
   "language": "Rust"
  },
  "t8y2/motty": {
-  "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+  "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
   "language": "Go"
  },
  "tabler/tabler": {
