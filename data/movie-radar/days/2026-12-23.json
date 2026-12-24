@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-24T05:55:48.429Z",
+  "updatedAt": "2026-12-24T09:07:37.759Z",
   "works": [
     {
       "key": "미스터바코드",
@@ -264,10 +264,10 @@
           "source": "뉴스핌"
         },
         {
-          "title": "'의원님이 보우하사' 운명적 동행 티저 공개! 김윤석, 김선호에게 ‘착붙’ 내겐 너무 버거운 ‘의원님 키링’ - 뉴스팟",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5fTmVuX0JELXJ5Zzc5cGV6cWRwQVh5UHJIcFlNb25Ib2J4S2E3bmRNQzV0Z09oLXFzdnppOXpBbHphQUU?oc=5",
+          "title": "'의원님이 보우하사' 운명적 동행 티저 공개! 김윤석, 김선호에게 ‘착붙’ 내겐 너무 버거운 ‘의원님 키링’ - 강건문화뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9xbkw3Q1VOYUtLNG9SM1VVdzdhaHoyckp6WkRsdlFJbW1SOHllVFhvaERDNWpfVnlrQXFMTGdn?oc=5",
           "publishedAt": "2026-12-23T01:30:00.000Z",
-          "source": "뉴스팟"
+          "source": "강건문화뉴스"
         },
         {
           "title": "‘의원님이 보우하사’ 김윤석·김선호, 운명적 동행 티저 “너, 정치를 해야겠다” - 싱글리스트",
@@ -330,6 +330,49 @@
           "url": "https://www.youtube.com/watch?v=4DHpQpiRKQM"
         }
       ],
+      "competitorVideos": [],
+      "score": 4
+    },
+    {
+      "key": "효녀구복이",
+      "title": "효녀 구복이",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 4,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T00:16:52.000Z",
+      "latestAt": "2026-12-23T06:11:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘효녀 구복이’ 김시은, 핑크 한복 입고 바다 위로 훌쩍…심청 떠올린 티저 포스터 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJanJTQmYweXVqcTdMT1VNQ3pMTzlQNDdiSVIwMjVKSWRQbU5tbVIzdW84MGkwMnpiOUxTeWlPQWhyNE1qSlJXLURNQVBJNklXTlpZRVBB?oc=5",
+          "publishedAt": "2026-12-23T06:11:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "김시은 ‘효녀 구복이’, 티저 포스터 공개..한복 입고 바다 날아오른 막내딸 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE43U01Dak5OMHY4cW1OYl9JTTNwNkZoZXJHeEE1Q2hzT0MyRmdqb0JzSm5tTEdxMmdrd3J3TTctM1FlZw?oc=5",
+          "publishedAt": "2026-12-23T04:12:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "'효녀 구복이' 김시은, 핑크빛 한복 입고 하늘로 비상…티저 포스터 공개 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QMW1GbVU5bUI5a3RmcjRTX3YyenVzbTVkYmhPbHpwYmxsTzJDMnMzRndRdEpSNkZONzVkSzJBQVpvUG5oX1dRMU9QUlFLUGVUcTFYYVhDWUYzbVpKeTNQZg?oc=5",
+          "publishedAt": "2026-12-23T00:50:00.000Z",
+          "source": "iMBC 연예"
+        },
+        {
+          "title": "김시은·서준영·심혜진 ‘효녀 구복이’, 1월 18일 첫 방송…티저 포스터 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNVE1lY0ZrS0ppUXVLSE9XVk9YMWx5WDFTNVo4cWV6S0U1UWl1cFZLdjJrX2JyYllhNW9JQ1RwTGoxME5NWGFpdjdWY2Fla3ZxZkpuZ09fRzFlVUJncDRqTG1JMUhXUQ?oc=5",
+          "publishedAt": "2026-12-23T00:16:52.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
       "competitorVideos": [],
       "score": 4
     },
@@ -546,7 +589,22 @@
         }
       ],
       "officialVideos": [],
-      "competitorVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        },
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
       "score": 1
     },
     {
@@ -661,7 +719,7 @@
       "articles": [
         {
           "title": "성리 영화 '마침내 성리' 티저 공개 - 비즈엔터",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ocEtkWDI4YVZ3VGpTak9udXB6Z09BUGVMeU16TWlReEZhRzNzd0JQcGI5VUR6UjEzNnhJQ3JkcWhSMy1ydXBMeV9aSTlEa05PT2VMQk53?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83aGl0NVpvRS15RmdDQnVEM19nNkdGc0ZmS2trWXMyNDJ1bzJVQmR1aURFdVh3UHpIcWpMR2RiOW10TnZ0UVM4ZnlHckM4ZFFfTDBGWjJfUzJZbW9reF8tY1J1Q2h0ZUhWSlo4TkdrWlc?oc=5",
           "publishedAt": "2026-12-22T22:00:00.000Z",
           "source": "비즈엔터"
         }
