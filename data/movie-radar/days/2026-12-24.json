@@ -1,7 +1,178 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-23T16:30:01.822Z",
+  "updatedAt": "2026-12-24T00:07:36.606Z",
   "works": [
+    {
+      "key": "지옥에서온판사2",
+      "title": "지옥에서 온 판사2",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 6,
+      "official": true,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T23:01:41.000Z",
+      "latestAt": "2026-12-23T23:44:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘지옥에서 온 판사2’ 내년 방송…박신혜·김건우 출연 확정 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0cUpEN2RVNFVodmotYzZQcXUxYXZkUU9vSWw4eFFNbDZNQ3hUNlNubWxSS3B6Wmp5YVlKT1B4TTNkRDk0OGtFWUxPTQ?oc=5",
+          "publishedAt": "2026-12-23T23:44:00.000Z",
+          "source": "재경일보"
+        },
+        {
+          "title": "박신혜, 둘째 득녀 3개월만에 좋은 소식 전했다…‘지옥에서 온 판사2’ 출연 확정[공식] - OSEN",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mN09BZWRlaTh4b0JvZlhKNkRMbFExOTBtWkUzMXIwaEJkanlJVTNPLUVrMkt4OHRlVU11elBkcWNuSEt2Rm56Mzh1VGp5dlZ3WFhz?oc=5",
+          "publishedAt": "2026-12-23T23:26:00.000Z",
+          "source": "OSEN"
+        },
+        {
+          "title": "'지옥에서 온 판사2' 박신혜X김건우 캐스팅 확정… 2027년 더 독해져 돌아온다 - 뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTTWNTSVVuZFBCVGtCUUo0d2k3Q0xoX0Z4NGpQY25DV2ZoVVpMWFhLd3l3OVkyQWVXZF9fRHJ3OXBiUEZYNENDalhWeldzcFdfVVpSTjlmWjB3QThVTk5teUxjZkpPLUdxS3g2VA?oc=5",
+          "publishedAt": "2026-12-23T23:20:28.000Z",
+          "source": "뉴스버즈"
+        },
+        {
+          "title": "박신혜·김건우, '지옥에서 온 판사2' 캐스팅 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sbFJLZFo1d0JvZGRLMVpnUGFBWi1NbktKY3NPVTI4RHpxaVU0SXhSTzA1SlVxOUZmWDdOZjc4aDVUd3c0UEx2bEZfelNjeEhVaDVPUmRrMWFiZWZXUWZYQ0RwVnM?oc=5",
+          "publishedAt": "2026-12-23T23:10:37.000Z",
+          "source": "bnt뉴스"
+        },
+        {
+          "title": "‘지옥에서 온 판사2’ 박신혜X김건우 출연 확정, 시즌1 남주 김재영은 빠졌다 - 뉴스엔",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmOFBJQnowMnJsMy1weWFyS2pyeGU1VTRub0tzRDl1R0pHRHVRVUxyTEMzVGJRVkg1Ul9LZnhVN2U4WEVNM1hRdFozdEhDNDJqdG9vaGdBRWFnNmFhSXdsNlhQZFU2dWpkNGY0?oc=5",
+          "publishedAt": "2026-12-23T23:05:29.000Z",
+          "source": "뉴스엔"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 8
+    },
+    {
+      "key": "가토",
+      "title": "가토",
+      "events": [
+        "poster",
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-23T23:02:32.000Z",
+      "latestAt": "2026-12-23T23:36:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "디즈니·픽사 신작 '가토', 2027년 3월 10일 개봉 확정…크리스마스 포스터 공개 - 파이낸셜포스트",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40RXY5Y1Yxa2h3RHZfTFRELW1CdjdJLTJ2QVRvMWVYUVZCT2ZZQlVqSzVYSVRQUnRiQUdkWXJUakMtN0lYUXRDbzNqYUF0QlgwMEIwTFM2MmJ5bmt5MkpNOXdPLUpFNGVPTjVGdTZUUlhkSkk2?oc=5",
+          "publishedAt": "2026-12-23T23:36:00.000Z",
+          "source": "파이낸셜포스트"
+        },
+        {
+          "title": "디즈니·픽사 ‘가토’, 내년 3월 10일 개봉…크리스마스 스페셜 포스터 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMMFdjZUtHSjM5WnJMdDRDdU43bkprRTd3a1hyYXE2YWV5VFlqb1dudUlyeE1WbUZ4T3pGc0JOTUZqS09DTC1MTlRPMWRIYTlOaTJrYWpiS3pUMlkyU05XSkZJVTIxZw?oc=5",
+          "publishedAt": "2026-12-23T23:02:32.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "미스터바코드",
+      "title": "미스터 바코드",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-22T23:01:34.000Z",
+      "latestAt": "2026-12-23T21:33:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "장률, ‘미스터 바코드’ 김사랑 역 출연 확정 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvYy1QdE1mZGE3a0lWOTQ1X2h4cjQzd1pkejMxRVBGZVFHN2JueFotVHR5Q0JVNndlVHEyRWctMDBTVlRnSkhRRWJ1UERObjRYZlVQeGFraHFUM0poSWfSAWNBVV95cUxPQkxoVG93RENlLUNYdTVLMTEwQ0dRQ3F0WExRWnJaZ3BvZlhGWjBOQTZPVGRuOXdiQTJtN25CMEhBeXIzS2k4RHZmOGV2UmZ4Yy1ydjZ4Q0EtVTAyQ01LTl83U0k?oc=5",
+          "publishedAt": "2026-12-23T21:33:00.000Z",
+          "source": "스포츠경향"
+        },
+        {
+          "title": "김무열, 드라마‘미스터 바코드’ 주연 캐스팅 - 내외뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zTFg3Ykh3SHotaGdGNFZwc0w0OGpQZEktem1CYXdOMFRITy04ekRDV2JNUGY3Q3BhNGJydVcwUjhBZ2FaeU5LejN3eTFuajZNRHpHeTI4a092cWYtTG4tWnNQd19DTmxUaUFFX9IBcEFVX3lxTE1vcVY2X0hTc1I4OUVFVmowVXR2SGw4QUFoeVluOW56cVpVNEJJR0lQQ1g4dGwycHR5b2Nxel8yeTNpaXJ1Q2dBeWQ0T0F4eHFXZFRyWlhGY3FPMkl3QlNyYTZXak81dnJMamtnemRxdXI?oc=5",
+          "publishedAt": "2026-12-23T20:52:42.000Z",
+          "source": "내외뉴스통신"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "신병더무비",
+      "title": "신병 더 무비",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-06T22:34:58.000Z",
+      "latestAt": "2026-12-23T23:53:43.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘신병 더 무비’ 김민호→류경수, 호평 담긴 리뷰 포스터 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xdm5zNzE2YWsxUVFsWmVqT2ptcnA3b3ZobV9pN3VucUJPQmlXSnk5NHRvbjZGQzdQS01PNGNDLUVxZ1VGd1VIdVplVFBuaTR6MWhXaFIwMVMyRDgyWkV4NVVyYzhxcWNXcktn?oc=5",
+          "publishedAt": "2026-12-23T23:53:43.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "‘신병 더 무비’, 리뷰 포스터 공개…\"코미디·휴먼·공포 오가는 완급 조절\" - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4NTZkV2pmbWIzNk0yOXhSTktIMXEyb0h5cC00TVFlWkpESVJvUF9vSXNiTThZdm1mTGdZelZLWDlGZWVpSE8zajBJVkZuMkkwUFhPOFVrblQ4dEZvY1k0NG1leVBSQQ?oc=5",
+          "publishedAt": "2026-12-23T22:36:31.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "한일무당전",
+      "title": "한일 무당전",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T22:02:58.000Z",
+      "latestAt": "2026-12-23T22:02:58.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘한일 무당전’, 내년 1월 16일 공개 확정...무속인 30인 맞대결 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CYmlQeVJBeFBLY1l5NW5ZSUhQQzZ2VWRVZF9EeGJnQmRyZHVsWGpHMkNsRzcxbDFrSFJWYXBhSTdMTm42bzRvMUtRNnJjRU9VYlRINjM2ZXliVk5kTHZBV04tQlR3dw?oc=5",
+          "publishedAt": "2026-12-23T22:02:58.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "8qRxKQf_rks",
+          "title": "한일전이 되면 달라진다. 이번엔 무속이다 🔥 [한일 무당전] 티저 예고편",
+          "publishedAt": "2026-12-23T22:00:37.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=8qRxKQf_rks"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
     {
       "key": "고멘나사이",
       "title": "고멘나사이",
@@ -17,7 +188,7 @@
       "articles": [
         {
           "title": "아역배우 김건희, 백동철 감독 영화 ‘고멘나사이’ 출연 확정 - 뉴스21일간",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54bng4QzJ1N1RlX0xaZ3pnSHVZMFpBTHl6OHhqSWF0Z3M2S1c4RExyb0pyRHc5WDM0b19BY3FJTFBBSktaR2NiRngtYUdlaDAwa1E?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBub1JGWGVHZms4Wk5mTGk3bHRXbXlDcGRTSU1HTHhmLXNIbk9ndE5VcWpQaklDN2o5R2NQbG1ybDhEY0t2em1rSFBYNUZEdzA?oc=5",
           "publishedAt": "2026-12-23T16:02:40.000Z",
           "source": "뉴스21일간"
         }
@@ -27,23 +198,96 @@
       "score": 1
     },
     {
-      "key": "미스터바코드",
-      "title": "미스터 바코드",
+      "key": "구미호뎐",
+      "title": "구미호뎐",
       "events": [
-        "casting"
+        "production"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-22T23:01:34.000Z",
-      "latestAt": "2026-12-23T15:00:00.000Z",
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T05:20:57.000Z",
+      "latestAt": "2026-12-23T18:39:44.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[단독]‘구미호뎐’, 시즌 제작 확정… \"여주인공 바뀐다\" - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaQVpMLWdSaS1kX3R0bEJDTGpQVURZN21MV19LRGdOS0p5MkRHSlNkeUk0N1ZsTFZBaXRkWGdiY2R3cjdQR25UV1lkTzNDRFhUSURLMw?oc=5",
+          "publishedAt": "2026-12-23T18:39:44.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "금지된여자",
+      "title": "금지된 여자",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-06T15:00:00.000Z",
+      "latestAt": "2026-12-23T23:25:15.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "오윤아·안솔빈 주연 ‘금지된 여자’, 티저 포스터 공개…비밀 간직한 모녀 관계 - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GTF9ObjcwbVNPbE5ZbkF0ejhCcFoxdDdpOW5HUzlqNVZ1eGNndV9uOHd5RHQ5bGRPdHhHYU42NHkxU25QOTBoTlJyRDYyVXNZb2RFeVdhVXNha3BFeE55TEFJaTVIbVIwalk5Q2tua2gzNHZJ?oc=5",
+          "publishedAt": "2026-12-23T23:25:15.000Z",
+          "source": "스타데일리뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "애니씽벗고스트",
+      "title": "애니씽 벗 고스트",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-23T22:00:00.000Z",
+      "latestAt": "2026-12-23T22:00:00.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "김무열, ‘미스터 바코드’ 주연 캐스팅 확정! 비밀첩보암살요원 ‘윤정국’ 役 - 아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6YVE1UktrSW8xOThMaFpxQU1vZ1RZYnpQQ0RSYjJCSzNab0RiYjFfeHBwWWNZak5sS0Nod25rOGNVcFlyRldrZEdaZ2FwWFAzMmY3bkN5YndKaGdRSERHbTlVUndUYmxXYzVEdlJJS2VXTHFN?oc=5",
-          "publishedAt": "2026-12-23T15:00:00.000Z",
-          "source": "아시아뉴스통신"
+          "title": "‘애니씽 벗 고스트’ 예고편 공개, 커리 바커가 ‘옵세션’ 흥행 전에 찍은 영화 - Martin Cid Magazine",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXVfcGc3eng1UHAyWno1TVZtWWtXVE1WTXRpOU9wTUFhb1NncDZ4RWw2aTJkeG1yanhwZGtudzlyVWxKWDNval8ydlJiTFpfT2VRYUVEMkVRMlIwTzIzUDBxUV9RWWRKVDhjeGtPQ3ZEQTdXbkhVR1JSQkgyVFhDMUpuTEczQQ?oc=5",
+          "publishedAt": "2026-12-23T22:00:00.000Z",
+          "source": "Martin Cid Magazine"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "옵세션",
+      "title": "옵세션",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-23T17:48:06.000Z",
+      "latestAt": "2026-12-23T17:48:06.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘옵세션’ 감독의 신작 공포 영화…’애니씽 벗 고스트’ 예고편 공개 - 필더무비",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02SUNhNGF3Vi1FTmRYVUVxQ3Y0aWx0d1BmZnNrOUhyT1ZHUG5kdDVzb0NobmhBRHhnNkxQUnF4VXluQlROX3FJQzM2V3Rmd181MllERmo0eGFxVk3SAWBBVV95cUxOUmZ0ZDNSZ0x5bFFibFRWUUdEV1dpdHl6VU1rZEE5cEZ2T1Y1VmxRQzAtNFVMWFoxVGZIVDIwQlJCUm5qUHpNZVY4SXExUTdVQUNMelpXZ3JyeVJlLWhUeUI?oc=5",
+          "publishedAt": "2026-12-23T17:48:06.000Z",
+          "source": "필더무비"
         }
       ],
       "officialVideos": [],

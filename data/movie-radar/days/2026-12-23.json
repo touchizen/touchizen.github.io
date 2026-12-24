@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T16:30:01.822Z",
+  "updatedAt": "2026-12-24T00:07:36.606Z",
   "works": [
     {
       "key": "미스터바코드",
@@ -8,13 +8,19 @@
       "events": [
         "casting"
       ],
-      "sourceCount": 9,
+      "sourceCount": 10,
       "official": true,
       "kind": "drama",
       "firstSeenAt": "2026-12-22T23:01:34.000Z",
-      "latestAt": "2026-12-23T07:23:00.000Z",
+      "latestAt": "2026-12-23T07:42:59.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "허성태, SBS 새 드라마 ‘미스터 바코드’ 출연 확정 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SdDJLcEMzbXRLbXZBdDJSTkpqMmVVTmZhWDNIWEh0a01tblhINEpndG9ObVcwazZLX05IRjBKYnZFT0xCalZwcVp5OFh1dXB2TnZIWV82TTk0V1JzOEhEMGozTFplY1lLWm9J0gFvQVVfeXFMUFRkWGVTSGlyUnNYX3NZMGR0b3dCMWlUbWpsbGtZSnAzbEEyUUdoLUQ0UzVwc2FJT29CS25fNktteGowYTdfM1V2Y1dXTXdYVTU1Vzc2SnkxSUlCdGkzZnBmdlJxSkwta0NiZ2Z2b3JJ?oc=5",
+          "publishedAt": "2026-12-23T07:42:59.000Z",
+          "source": "한스경제"
+        },
         {
           "title": "허성태, '미스터 바코드' 출연 확정…김무열·이선빈과 비밀 암살팀 결성 - 뉴스핌",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OSHozQVoyQkE5dDczN05ZLWs3U21Bd1V5eEdHYTAxYVB1NnVjSXpKZnFFNXlINXd5Ti1QTXNTeU9tamo4VlJveGxmWlhsOVJuV2VFbzViOEFPcXJp?oc=5",
@@ -38,17 +44,11 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pR0hKdmg5TnNXbGVJVThDb2t5dDk1TndtXzhPdGNDeXJLOTJJZWZBc2E0aVp4UXRwZmRSLUFUNTdRVHJzZnpLZ1QtaU9wUnVxVEFvSHRnYlM1QUdN?oc=5",
           "publishedAt": "2026-12-23T00:12:00.000Z",
           "source": "뉴스핌"
-        },
-        {
-          "title": "장률, 조직 보스 된다… \\'미스터 바코드\\' 출연 확정 - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWaC1IWG1WR2VjcHBXaXZIb1JfRFN4LUozNWMyNnVHV3prUTA0SlAxSFJUeFFENlAyd29hYzJUdlVYdk5SbE5HWmhSNHhZbmVmZm8zbml3U3Y5bndVcERnZ1p4SkpWbjRtTEIw?oc=5",
-          "publishedAt": "2026-12-23T00:05:02.000Z",
-          "source": "티브이데일리"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 11
+      "score": 12
     },
     {
       "key": "젤다의전설",
@@ -58,7 +58,7 @@
         "trailer",
         "release"
       ],
-      "sourceCount": 11,
+      "sourceCount": 12,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-22T17:02:09.000Z",
@@ -98,7 +98,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 11
+      "score": 12
     },
     {
       "key": "피라밋",
@@ -111,7 +111,7 @@
       "kind": "drama",
       "firstSeenAt": "2026-12-21T23:02:17.000Z",
       "latestAt": "2026-12-23T07:40:00.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "강한나, '피라밋' 출연 확정…윤계상·최대훈과 호흡 - 비즈엔터",
@@ -468,7 +468,7 @@
       "articles": [
         {
           "title": "배우 김경룡, 백동철 감독의 장편영화 ‘고멘나사이’ 출연 확정 - 뉴스21일간",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrRTRsaUhzZFFBTGlESUtGblpqMzItcXVQQ3c4WFNlZFRpcU1aYUlvZmpqX0dsQUZRY0hRN1VPZ0RtWGR0clN4Q2tuZ3ROdw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWTkFueVYzMnN6dWtzVmFXTXFqWk15WVBkT19FOXc0SVlUTDE0TGlRejB0MlRldFNMWm41aERSZ0k4WUZYb3hvUUdjbVN5YUk?oc=5",
           "publishedAt": "2026-12-23T11:51:05.000Z",
           "source": "뉴스21일간"
         }
@@ -676,7 +676,7 @@
       "articles": [
         {
           "title": "성리 영화 '마침내 성리' 티저 공개 - 비즈엔터",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83aGl0NVpvRS15RmdDQnVEM19nNkdGc0ZmS2trWXMyNDJ1bzJVQmR1aURFdVh3UHpIcWpMR2RiOW10TnZ0UVM4ZnlHckM4ZFFfTDBGWjJfUzJZbW9reF8tY1J1Q2h0ZUhWSlo4TkdrWlc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ocEtkWDI4YVZ3VGpTak9udXB6Z09BUGVMeU16TWlReEZhRzNzd0JQcGI5VUR6UjEzNnhJQ3JkcWhSMy1ydXBMeV9aSTlEa05PT2VMQk53?oc=5",
           "publishedAt": "2026-12-22T22:00:00.000Z",
           "source": "비즈엔터"
         }
@@ -864,7 +864,7 @@
       "kind": "drama",
       "firstSeenAt": "2026-12-22T00:05:20.000Z",
       "latestAt": "2026-12-23T11:49:49.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "안재현, ‘터치 미 낫’ 출연 확정…3년여 만에 드라마 복귀 - 재경일보",
