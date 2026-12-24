@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T09:07:37.759Z",
+  "updatedAt": "2026-12-24T16:24:03.104Z",
   "works": [
     {
       "key": "지옥에서온판사2",
@@ -8,7 +8,7 @@
       "events": [
         "casting"
       ],
-      "sourceCount": 8,
+      "sourceCount": 9,
       "official": true,
       "kind": "drama",
       "firstSeenAt": "2026-12-23T23:01:41.000Z",
@@ -40,15 +40,15 @@
           "source": "OSEN"
         },
         {
-          "title": "'지옥에서 온 판사2' 박신혜X김건우 캐스팅 확정… 2027년 더 독해져 돌아온다 - 뉴스버즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTTWNTSVVuZFBCVGtCUUo0d2k3Q0xoX0Z4NGpQY25DV2ZoVVpMWFhLd3l3OVkyQWVXZF9fRHJ3OXBiUEZYNENDalhWeldzcFdfVVpSTjlmWjB3QThVTk5teUxjZkpPLUdxS3g2VA?oc=5",
-          "publishedAt": "2026-12-23T23:20:28.000Z",
-          "source": "뉴스버즈"
+          "title": "박신혜·김건우, '지옥에서 온 판사2' 캐스팅…더 독해진 귀환(공식) - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KV0o2NTd6eXlPeWtidTh2UFFCdUZ3Rlhqb1BtMGNaelJ3T1JyOW01Tm1mc3NwaHhncGpISmJnZV9HRFpLbTNkamxDcU5hSkU?oc=5",
+          "publishedAt": "2026-12-23T23:22:00.000Z",
+          "source": "조이뉴스24"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 10
+      "score": 11
     },
     {
       "key": "히든싱어9",
@@ -64,10 +64,10 @@
       "fresh": true,
       "articles": [
         {
-          "title": "'히든싱어9' 제작 확정…전설의 목소리 찾는다 - www.ppss.kr",
+          "title": "'히든싱어9' 제작 확정…전설의 목소리 찾는다 - https://www.ppss.kr/",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hZW9rM1VFSExidkFpbmdpNDIzbTdGVzRBRFgyREZlNzg5N2VxY1dEalM0WWtsaUIyVl9tUzBuRGtka3pQeHVUWW42Ny02c2NmdG96czIxUzQ1bUZMVmZBRWt1dkY?oc=5",
           "publishedAt": "2026-12-24T08:31:08.000Z",
-          "source": "www.ppss.kr"
+          "source": "https://www.ppss.kr/"
         },
         {
           "title": "'히든싱어9' 제작 확정…임영웅·로제·지드래곤 등 역대급 라인업 예고 - Queen 이코노미퀸",
@@ -146,6 +146,30 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 6
+    },
+    {
+      "key": "결혼할결심",
+      "title": "결혼할 결심",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": true,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T21:24:00.000Z",
+      "latestAt": "2026-12-23T21:24:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[공식] 배우 부부 또 탄생하나…이태성♥류효영→김요한♥오연희, '결혼할 결심' 출연 확정 - 텐아시아",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IQXJLbEZ4NEJwcmk5QW5YcWNYd2NvdS1qTi10VFYyMjN2dVEybnlVR0p5MDVidU16Yk16NjBLNU1xNWRpNS1URVZmeFlJdkhSNmtvSHFJZmdkRXM?oc=5",
+          "publishedAt": "2026-12-23T21:24:00.000Z",
+          "source": "텐아시아"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
     },
     {
       "key": "미스터바코드",
@@ -260,6 +284,45 @@
       "score": 3
     },
     {
+      "key": "효녀구복이",
+      "title": "효녀 구복이",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T00:16:52.000Z",
+      "latestAt": "2026-12-24T00:31:38.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘효녀 구복이’ 사랑과 상처, 가족의 욕망과 갈등까지! 천덕꾸러기 막내딸 김시은의 파란만장 인생 압축한 1차 티저 영상 전격 공개 - 아시아뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kT19HNWpwMjZSSXl3T29xUFcxLUl1YXdUTjM2eElBdVpVMkxLdjFPMWs1bzdwamM2RExWRVlvbk1HaVZMX0FsdDZJZndVdEdMaDY4X21TZ1d5d3VXOU1FUTBnVWpsVzk4bGZ3eG1yaWQ2SXdH?oc=5",
+          "publishedAt": "2026-12-24T00:31:38.000Z",
+          "source": "아시아뉴스통신"
+        },
+        {
+          "title": "'효녀 구복이' 티저 포스터 공개 - 내외뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fWnJ4ZFJSUlZ0TU5nRl9XRW1zcUN2NXBrSV9wUGFScG1OaDhFQ2Zud192M1pod2xCbFltRXJzS0J0Njh1aFkwTUV3TENOVnM1TWpJM1BFdDh4N2ZrWEF6MW1yWXFITUdCbk03M9IBcEFVX3lxTE9hNDhnRHdCcmxDUmRVZWRQZ0J1QjBpR1U4VG5tTEUxYlZzSElqWm9RRExfQzFmWG01RTIxWTN1SUtUQW1Ob0kxdENVUEJUNGdqb090OGxvZUlWNml1YW5zY2RzRTlpbF9QYlAxV3hodC0?oc=5",
+          "publishedAt": "2026-12-23T20:50:00.000Z",
+          "source": "내외뉴스통신"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "8GW7eqc8U-M",
+          "title": "[효녀 구복이 1차 티저] 사고뭉치 막내딸 김시은의 반란이 시작된다 , MBC 270118 방송",
+          "publishedAt": "2026-12-24T00:00:30.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=8GW7eqc8U-M"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
       "key": "히든싱어",
       "title": "히든싱어",
       "events": [
@@ -280,7 +343,7 @@
         },
         {
           "title": "‘히든싱어’, 시즌9 제작 확정..김건모·임영웅·제니 등 모창 능력자 모집 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1fVVdhQWtBaDM2RE0wM0hNM0pkQXpsaEFYTklRY3BGLWpfTElWNF83WkpEZ0Jhd0RHY2xybnhlQ3NOdw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42VDVhQnFTQXJDYllrM3RxYlBReHJUTlp1OXFPbUdfMHh2d1RiNmkzSHhqeGJaQjZ6aHptdGUyRW5uYmVBSGprOQ?oc=5",
           "publishedAt": "2026-12-24T06:08:00.000Z",
           "source": "브레이크뉴스"
         },
@@ -294,6 +357,102 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 3
+    },
+    {
+      "key": "가족계획",
+      "title": "가족계획",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T04:50:28.000Z",
+      "latestAt": "2026-12-24T04:31:43.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[보도자료] '가족계획' 시즌2, 3-4화 크리스마스 당일 오전 10시 공개 확정! 크리스마스 아침부터 쫄깃한 재미와 통쾌한 카타르시스 - 쿠팡 뉴스룸",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMkVmcUsySFNMQlhQbkNwSXlzTXBHQ3pOLTZkX2VobjNaTEdxb0ltZ01GWVVhV0ZRX3k0aEhjZ2dncVptRXcwcWh0QkJPODlxZHc?oc=5",
+          "publishedAt": "2026-12-24T04:31:43.000Z",
+          "source": "쿠팡 뉴스룸"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "AIrBnDMNmL8",
+          "title": "형수님. 브레인 해킹, 시작해보시죠 🫡 [가족계획 시즌2] 선공개 영상",
+          "publishedAt": "2026-12-24T11:00:16.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=AIrBnDMNmL8"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "사랑하라거짓된천사들이여",
+      "title": "사랑하라, 거짓된 천사들이여",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-24T14:26:00.000Z",
+      "latestAt": "2026-12-24T14:26:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "넷플릭스 ‘사랑하라, 거짓된 천사들이여’ 티저 공개... 2027년 4월 확정 - 인사이트",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HNm1hdTAzVVNaZW9RLTl3cjNxOVRSWTRYeUFNSXZVeXREQXVtN2lPWVlZZ2ZuNFZ1UnlCT1JQVEJNd1VKRF9XQ0p1cjR5dw?oc=5",
+          "publishedAt": "2026-12-24T14:26:00.000Z",
+          "source": "인사이트"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "PLWlOyFlZAQ",
+          "title": "사랑하라, 거짓된 천사들이여 | 공식 티저 예고편 | 넷플릭스",
+          "publishedAt": "2026-12-24T06:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=PLWlOyFlZAQ"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "삼체",
+      "title": "삼체",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-24T13:47:45.000Z",
+      "latestAt": "2026-12-24T13:47:45.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "넷플릭스 ‘삼체’ 시즌2 예고편 공개…더욱 거대해진 SF 스펙터클 - 필더무비",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10OFJiOFJtQ3RBWF9welU2SUdxNVZqWUk0QUpUa0ZRcDA4UlhVWmdXQkM5dHdfZUdrd1R3VjB4RmlSSUJMM1Y5cV95N0swM19MUEJ6UGNiY25vWHgt0gFiQVVfeXFMTWtJYkthMnNqdV9taUJId0NvWkR0NEJaZFRmRXhDNDAwTVppa01OX2FGSUVybjBncW9LRlBFLXJiT1ZiemxQLUd3STZJY0w1blg4RzU3eXJYVTI4TGktRVF4aXc?oc=5",
+          "publishedAt": "2026-12-24T13:47:45.000Z",
+          "source": "필더무비"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "twz3MjCGD0U",
+          "title": "삼체: 시즌 2 | 공식 예고편 | 넷플릭스",
+          "publishedAt": "2026-12-23T15:00:06.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=twz3MjCGD0U"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
     },
     {
       "key": "의원님이보우하사",
@@ -356,63 +515,6 @@
       ],
       "competitorVideos": [],
       "score": 2
-    },
-    {
-      "key": "효녀구복이",
-      "title": "효녀 구복이",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-23T00:16:52.000Z",
-      "latestAt": "2026-12-23T20:50:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "'효녀 구복이' 티저 포스터 공개 - 내외뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fWnJ4ZFJSUlZ0TU5nRl9XRW1zcUN2NXBrSV9wUGFScG1OaDhFQ2Zud192M1pod2xCbFltRXJzS0J0Njh1aFkwTUV3TENOVnM1TWpJM1BFdDh4N2ZrWEF6MW1yWXFITUdCbk03M9IBcEFVX3lxTE9hNDhnRHdCcmxDUmRVZWRQZ0J1QjBpR1U4VG5tTEUxYlZzSElqWm9RRExfQzFmWG01RTIxWTN1SUtUQW1Ob0kxdENVUEJUNGdqb090OGxvZUlWNml1YW5zY2RzRTlpbF9QYlAxV3hodC0?oc=5",
-          "publishedAt": "2026-12-23T20:50:00.000Z",
-          "source": "내외뉴스통신"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "8GW7eqc8U-M",
-          "title": "[효녀 구복이 1차 티저] 사고뭉치 막내딸 김시은의 반란이 시작된다 , MBC 270118 방송",
-          "publishedAt": "2026-12-24T00:00:30.000Z",
-          "channel": "MBCdrama",
-          "url": "https://www.youtube.com/watch?v=8GW7eqc8U-M"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 2
-    },
-    {
-      "key": "가족계획",
-      "title": "가족계획",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-22T04:50:28.000Z",
-      "latestAt": "2026-12-24T04:31:43.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "[보도자료] '가족계획' 시즌2, 3-4화 크리스마스 당일 오전 10시 공개 확정! 크리스마스 아침부터 쫄깃한 재미와 통쾌한 카타르시스 - 쿠팡 뉴스룸",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMkVmcUsySFNMQlhQbkNwSXlzTXBHQ3pOLTZkX2VobjNaTEdxb0ltZ01GWVVhV0ZRX3k0aEhjZ2dncVptRXcwcWh0QkJPODlxZHc?oc=5",
-          "publishedAt": "2026-12-24T04:31:43.000Z",
-          "source": "쿠팡 뉴스룸"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
     },
     {
       "key": "각성",
@@ -599,6 +701,31 @@
       "score": 1
     },
     {
+      "key": "옐로우레터스",
+      "title": "옐로우 레터스",
+      "events": [
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-24T08:18:04.000Z",
+      "latestAt": "2026-12-24T08:18:04.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "영화사 진진, ‘옐로우 레터스’ 개봉 확정… 예고편 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpVFlBMzVMbkloaUhUaEdEbWJKeGRYNktRWFRVa01mYjRXczI5dVhxT1RtUkp2UURSNVVCRUdjckxsaGhoSGczTjB0S2t3a25kMktQTzZVWDNEZTdTdWFvbmp1OUlaa04zQ2x5ZdIBb0FVX3lxTFBEX0xVQ3FKX3hwYUVvZnQ2XzBBVjJMZnA5THFYZXMybzcyS2dMYksyUXk3QXZKWVh0TFlSY3NQMlFqdk94RXZqWmFuR0pHRkhJdmdXTW9SQk9PekVnemVaX0RHOHJwcHN0SnMyTFM5NA?oc=5",
+          "publishedAt": "2026-12-24T08:18:04.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "옵세션",
       "title": "옵세션",
       "events": [
@@ -640,6 +767,31 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBMmRtbUFKcjExaXJMMFhZN193WFllTlR5Rk1VWjdBTVlvbkkwQWprQ3FDOFFjLUd2MGxYdTJOUmpJbEhtVk9xWXBxaXhyOThjUFNVWTFwRU1zSm02TVhVREU0dUpSeEg4MGJvNUhBb213dw?oc=5",
           "publishedAt": "2026-12-24T04:11:37.000Z",
           "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "젤다의전설",
+      "title": "젤다의 전설",
+      "events": [
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-22T17:02:09.000Z",
+      "latestAt": "2026-12-24T12:32:53.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "전설의 게임 원작 40년을 기다린 블록버스터 '젤다의 전설' 2027년 4월 개봉 확정 & 예고편 공개! - 연예투데이뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vNTJHTkRJZ19uZHJCci00aF9vcGFtdklZaFNqamo2NklYc2VwS3lMbUMzOGd5VmtlNkxDcDhCeGNRMzJxdml6WEplRGlhcjNfa1hTN0ZiTmNvM3FLVWhTcmNWVV9JZUnSAWtBVV95cUxQRk1Nbi1EMGpqMnBMYTk0QTdzYm1QZlR2NFZXNC1GYmJUTGsxVW0wdVV4bmZtQVdrSldVS1NYTEtPMXdBbUFwandzc1A0Sk5OT1BhcC0xbWdzY2xKS2p4ckdpQVdmMXVJSTVDUQ?oc=5",
+          "publishedAt": "2026-12-24T12:32:53.000Z",
+          "source": "연예투데이뉴스"
         }
       ],
       "officialVideos": [],

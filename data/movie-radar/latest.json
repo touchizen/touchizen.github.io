@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:07:37.759Z",
+  "generatedAt": "2026-12-24T16:24:03.104Z",
   "windowHours": 48,
   "works": [
     {
@@ -62,9 +62,15 @@
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-22T17:02:09.000Z",
-      "latestAt": "2026-12-23T14:42:01.000Z",
+      "latestAt": "2026-12-24T12:32:53.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "전설의 게임 원작 40년을 기다린 블록버스터 '젤다의 전설' 2027년 4월 개봉 확정 & 예고편 공개! - 연예투데이뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vNTJHTkRJZ19uZHJCci00aF9vcGFtdklZaFNqamo2NklYc2VwS3lMbUMzOGd5VmtlNkxDcDhCeGNRMzJxdml6WEplRGlhcjNfa1hTN0ZiTmNvM3FLVWhTcmNWVV9JZUnSAWtBVV95cUxQRk1Nbi1EMGpqMnBMYTk0QTdzYm1QZlR2NFZXNC1GYmJUTGsxVW0wdVV4bmZtQVdrSldVS1NYTEtPMXdBbUFwandzc1A0Sk5OT1BhcC0xbWdzY2xKS2p4ckdpQVdmMXVJSTVDUQ?oc=5",
+          "publishedAt": "2026-12-24T12:32:53.000Z",
+          "source": "연예투데이뉴스"
+        },
         {
           "title": "영화 ‘젤다의 전설’ 첫 예고편, 가논돌프도 링크·젤다와 나란히 ‘각성’의 주인공 - Martin Cid Magazine",
           "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMGhMdll5TXRuajBjU1RjTXNOWVlwbEFCc2c3MmFiVXNMaU1tQUEzcmVlSlA4MmZ2d3JDczZnWUxPdWVrUmtRQS1rSzF4cmFDMmJmX3ZGSFZGcTdhVjRCU0VQLVZ0cktaLV9jRi14UERzSF83WVI0RGoyUVlTazkybGlRTlRkMmJkQmNyYlp5RW1kcGJxR3dqMkJ0ZjBGd01qeEx0QUdWMGYteXRmTXVuQnRrY1JreWR0a0lzT1UxbHptQVI0QkJVRkljSmJIZkJhTU5CYUxPMjloNElQUGNmaWtSV3FwRldvU3N0UkF4SG9XemxBb1IxenZtUjNTa1E4eFNQbVotSlVBdnNsNUVBS2JLWQ?oc=5",
@@ -88,12 +94,6 @@
           "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PQUdJMlE2ZnRJNjdOUVZIOGJHY1NIVm9aLXl3V0R3LTh3enltZWN2VGRiVS16VlVSazczckdJTmtMUQ?oc=5",
           "publishedAt": "2026-12-23T05:14:00.000Z",
           "source": "브레이크뉴스"
-        },
-        {
-          "title": "게임 속 하이랄이 실사로...영화 ‘젤다의 전설’ 첫 예고편 공개 - PNN",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4weGJuWEVVUmJoOWpORkJGY0JLZzh2aWJMTmFwZmREZ1M3bUY5cXlxbVJYVkpZNlVLcW4wYXNheWdtSmJTQk4yMkxwdDhnbHc1aFNySTRad3FRaGo3N0w2MVFwT2pBRzVD?oc=5",
-          "publishedAt": "2026-12-23T05:03:42.000Z",
-          "source": "PNN"
         }
       ],
       "officialVideos": [],
@@ -106,7 +106,7 @@
       "events": [
         "casting"
       ],
-      "sourceCount": 8,
+      "sourceCount": 9,
       "official": true,
       "kind": "drama",
       "firstSeenAt": "2026-12-23T23:01:41.000Z",
@@ -138,15 +138,15 @@
           "source": "OSEN"
         },
         {
-          "title": "'지옥에서 온 판사2' 박신혜X김건우 캐스팅 확정… 2027년 더 독해져 돌아온다 - 뉴스버즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTTWNTSVVuZFBCVGtCUUo0d2k3Q0xoX0Z4NGpQY25DV2ZoVVpMWFhLd3l3OVkyQWVXZF9fRHJ3OXBiUEZYNENDalhWeldzcFdfVVpSTjlmWjB3QThVTk5teUxjZkpPLUdxS3g2VA?oc=5",
-          "publishedAt": "2026-12-23T23:20:28.000Z",
-          "source": "뉴스버즈"
+          "title": "박신혜·김건우, '지옥에서 온 판사2' 캐스팅…더 독해진 귀환(공식) - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KV0o2NTd6eXlPeWtidTh2UFFCdUZ3Rlhqb1BtMGNaelJ3T1JyOW01Tm1mc3NwaHhncGpISmJnZV9HRFpLbTNkamxDcU5hSkU?oc=5",
+          "publishedAt": "2026-12-23T23:22:00.000Z",
+          "source": "조이뉴스24"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 10
+      "score": 11
     },
     {
       "key": "피라밋",
@@ -210,10 +210,10 @@
       "fresh": true,
       "articles": [
         {
-          "title": "'히든싱어9' 제작 확정…전설의 목소리 찾는다 - www.ppss.kr",
+          "title": "'히든싱어9' 제작 확정…전설의 목소리 찾는다 - https://www.ppss.kr/",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hZW9rM1VFSExidkFpbmdpNDIzbTdGVzRBRFgyREZlNzg5N2VxY1dEalM0WWtsaUIyVl9tUzBuRGtka3pQeHVUWW42Ny02c2NmdG96czIxUzQ1bUZMVmZBRWt1dkY?oc=5",
           "publishedAt": "2026-12-24T08:31:08.000Z",
-          "source": "www.ppss.kr"
+          "source": "https://www.ppss.kr/"
         },
         {
           "title": "'히든싱어9' 제작 확정…임영웅·로제·지드래곤 등 역대급 라인업 예고 - Queen 이코노미퀸",
@@ -302,6 +302,63 @@
       "score": 8
     },
     {
+      "key": "효녀구복이",
+      "title": "효녀 구복이",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 6,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T00:16:52.000Z",
+      "latestAt": "2026-12-24T00:31:38.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘효녀 구복이’ 사랑과 상처, 가족의 욕망과 갈등까지! 천덕꾸러기 막내딸 김시은의 파란만장 인생 압축한 1차 티저 영상 전격 공개 - 아시아뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kT19HNWpwMjZSSXl3T29xUFcxLUl1YXdUTjM2eElBdVpVMkxLdjFPMWs1bzdwamM2RExWRVlvbk1HaVZMX0FsdDZJZndVdEdMaDY4X21TZ1d5d3VXOU1FUTBnVWpsVzk4bGZ3eG1yaWQ2SXdH?oc=5",
+          "publishedAt": "2026-12-24T00:31:38.000Z",
+          "source": "아시아뉴스통신"
+        },
+        {
+          "title": "'효녀 구복이' 티저 포스터 공개 - 내외뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fWnJ4ZFJSUlZ0TU5nRl9XRW1zcUN2NXBrSV9wUGFScG1OaDhFQ2Zud192M1pod2xCbFltRXJzS0J0Njh1aFkwTUV3TENOVnM1TWpJM1BFdDh4N2ZrWEF6MW1yWXFITUdCbk03M9IBcEFVX3lxTE9hNDhnRHdCcmxDUmRVZWRQZ0J1QjBpR1U4VG5tTEUxYlZzSElqWm9RRExfQzFmWG01RTIxWTN1SUtUQW1Ob0kxdENVUEJUNGdqb090OGxvZUlWNml1YW5zY2RzRTlpbF9QYlAxV3hodC0?oc=5",
+          "publishedAt": "2026-12-23T20:50:00.000Z",
+          "source": "내외뉴스통신"
+        },
+        {
+          "title": "‘효녀 구복이’ 김시은, 핑크 한복 입고 바다 위로 훌쩍…심청 떠올린 티저 포스터 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJanJTQmYweXVqcTdMT1VNQ3pMTzlQNDdiSVIwMjVKSWRQbU5tbVIzdW84MGkwMnpiOUxTeWlPQWhyNE1qSlJXLURNQVBJNklXTlpZRVBB?oc=5",
+          "publishedAt": "2026-12-23T06:11:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "김시은 ‘효녀 구복이’, 티저 포스터 공개..한복 입고 바다 날아오른 막내딸 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE43U01Dak5OMHY4cW1OYl9JTTNwNkZoZXJHeEE1Q2hzT0MyRmdqb0JzSm5tTEdxMmdrd3J3TTctM1FlZw?oc=5",
+          "publishedAt": "2026-12-23T04:12:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "'효녀 구복이' 김시은, 핑크빛 한복 입고 하늘로 비상…티저 포스터 공개 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QMW1GbVU5bUI5a3RmcjRTX3YyenVzbTVkYmhPbHpwYmxsTzJDMnMzRndRdEpSNkZONzVkSzJBQVpvUG5oX1dRMU9QUlFLUGVUcTFYYVhDWUYzbVpKeTNQZg?oc=5",
+          "publishedAt": "2026-12-23T00:50:00.000Z",
+          "source": "iMBC 연예"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "8GW7eqc8U-M",
+          "title": "[효녀 구복이 1차 티저] 사고뭉치 막내딸 김시은의 반란이 시작된다 , MBC 270118 방송",
+          "publishedAt": "2026-12-24T00:00:30.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=8GW7eqc8U-M"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 7
+    },
+    {
       "key": "가토",
       "title": "가토",
       "events": [
@@ -351,118 +408,50 @@
       "score": 6
     },
     {
-      "key": "의원님이보우하사",
-      "title": "의원님이 보우하사",
+      "key": "가족계획",
+      "title": "가족계획",
       "events": [
-        "still",
-        "trailer"
+        "release"
       ],
-      "sourceCount": 5,
+      "sourceCount": 1,
       "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-16T07:47:31.000Z",
-      "latestAt": "2026-12-24T00:25:51.000Z",
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T04:50:28.000Z",
+      "latestAt": "2026-12-24T04:31:43.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "'의원님이 보우하사' 김선호, 캐릭터 스틸 공개 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxWEtwcXFHaUFGZ2EzcXRrUjFrNEhPQmR2aEoycW9BTkVGYy1Sa2lZZ2xHSFo3SXR2UGY3T21nRUY3WnhIUnR0ZnNCeWptMzlEUENUSVk5Y0xJNXF0LWExQ1hIN3Y?oc=5",
-          "publishedAt": "2026-12-24T00:25:51.000Z",
-          "source": "bnt뉴스"
-        },
-        {
-          "title": "'평범과 비범 사이' 김선호, 정치인으로 완벽 변신…'의원님이 보우하사'스틸 공개 - CTN",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBieUVEYk1IUmdpc04xVU9ZcVZtaDBBVjZGX2liLWpFeFdfRWRQNlQ2djQ1T2FBV2k4VTlrM3NTWmhzN05FSmtBOVhSZEVVMzlMS1hB?oc=5",
-          "publishedAt": "2026-12-24T00:14:38.000Z",
-          "source": "CTN"
-        },
-        {
-          "title": "김윤석·김선호, 귀신·공무원 기묘한 동행…'의원님이 보우하사' 티저 공개 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15ZGFMd1BtVXhvSEp0THN0NnFYREdEd2pRTl9ZZlRpNDRTbkx5U01LWlRCZHh5MklFbHJsanJsdjQ0TkhMX0tNbjA2UmlVbjZqZUNoZk9fMmF4UmZT?oc=5",
-          "publishedAt": "2026-12-23T07:12:00.000Z",
-          "source": "뉴스핌"
-        },
-        {
-          "title": "'의원님이 보우하사' 운명적 동행 티저 공개! 김윤석, 김선호에게 ‘착붙’ 내겐 너무 버거운 ‘의원님 키링’ - 강건문화뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9xbkw3Q1VOYUtLNG9SM1VVdzdhaHoyckp6WkRsdlFJbW1SOHllVFhvaERDNWpfVnlrQXFMTGdn?oc=5",
-          "publishedAt": "2026-12-23T01:30:00.000Z",
-          "source": "강건문화뉴스"
-        },
-        {
-          "title": "‘의원님이 보우하사’ 김윤석·김선호, 운명적 동행 티저 “너, 정치를 해야겠다” - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PTmdwZEZKdHpkZW9ERVFLRklvcEQwZi1UMUdnWUhKQTB0OE81aXhsRDZyeENQcFBUcm53UWFnNEQwM055TUo3QTFEdUhUMHB6NWhOdFdzdWsyVlRmNndWaUhoUnJjZw?oc=5",
-          "publishedAt": "2026-12-22T23:11:26.000Z",
-          "source": "싱글리스트"
+          "title": "[보도자료] '가족계획' 시즌2, 3-4화 크리스마스 당일 오전 10시 공개 확정! 크리스마스 아침부터 쫄깃한 재미와 통쾌한 카타르시스 - 쿠팡 뉴스룸",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMkVmcUsySFNMQlhQbkNwSXlzTXBHQ3pOLTZkX2VobjNaTEdxb0ltZ01GWVVhV0ZRX3k0aEhjZ2dncVptRXcwcWh0QkJPODlxZHc?oc=5",
+          "publishedAt": "2026-12-24T04:31:43.000Z",
+          "source": "쿠팡 뉴스룸"
         }
       ],
       "officialVideos": [
         {
-          "videoId": "LC23wQ-Oluo",
-          "title": "귀신과 공무원의 기묘한 동맹(?) 시작✨ #의원님이보우하사",
-          "publishedAt": "2026-12-23T11:00:05.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=LC23wQ-Oluo"
+          "videoId": "AIrBnDMNmL8",
+          "title": "형수님. 브레인 해킹, 시작해보시죠 🫡 [가족계획 시즌2] 선공개 영상",
+          "publishedAt": "2026-12-24T11:00:16.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=AIrBnDMNmL8"
+        },
+        {
+          "videoId": "CHhVriSioTA",
+          "title": "평범한 트리도 영수네 손을 거치면 삐리해진다 🎄[가족계획 시즌2]",
+          "publishedAt": "2026-12-23T03:00:07.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=CHhVriSioTA"
+        },
+        {
+          "videoId": "TF3YlXRO-ZY",
+          "title": "새 식구가 된 박병은, 이 삼촌 좀 수상하다.  [가족계획 시즌2] 3-4화 예고편",
+          "publishedAt": "2026-12-21T23:00:20.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=TF3YlXRO-ZY"
         }
       ],
       "competitorVideos": [],
-      "score": 6
-    },
-    {
-      "key": "효녀구복이",
-      "title": "효녀 구복이",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 5,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-23T00:16:52.000Z",
-      "latestAt": "2026-12-23T20:50:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "'효녀 구복이' 티저 포스터 공개 - 내외뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fWnJ4ZFJSUlZ0TU5nRl9XRW1zcUN2NXBrSV9wUGFScG1OaDhFQ2Zud192M1pod2xCbFltRXJzS0J0Njh1aFkwTUV3TENOVnM1TWpJM1BFdDh4N2ZrWEF6MW1yWXFITUdCbk03M9IBcEFVX3lxTE9hNDhnRHdCcmxDUmRVZWRQZ0J1QjBpR1U4VG5tTEUxYlZzSElqWm9RRExfQzFmWG01RTIxWTN1SUtUQW1Ob0kxdENVUEJUNGdqb090OGxvZUlWNml1YW5zY2RzRTlpbF9QYlAxV3hodC0?oc=5",
-          "publishedAt": "2026-12-23T20:50:00.000Z",
-          "source": "내외뉴스통신"
-        },
-        {
-          "title": "‘효녀 구복이’ 김시은, 핑크 한복 입고 바다 위로 훌쩍…심청 떠올린 티저 포스터 - 위키트리",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJanJTQmYweXVqcTdMT1VNQ3pMTzlQNDdiSVIwMjVKSWRQbU5tbVIzdW84MGkwMnpiOUxTeWlPQWhyNE1qSlJXLURNQVBJNklXTlpZRVBB?oc=5",
-          "publishedAt": "2026-12-23T06:11:00.000Z",
-          "source": "위키트리"
-        },
-        {
-          "title": "김시은 ‘효녀 구복이’, 티저 포스터 공개..한복 입고 바다 날아오른 막내딸 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE43U01Dak5OMHY4cW1OYl9JTTNwNkZoZXJHeEE1Q2hzT0MyRmdqb0JzSm5tTEdxMmdrd3J3TTctM1FlZw?oc=5",
-          "publishedAt": "2026-12-23T04:12:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "'효녀 구복이' 김시은, 핑크빛 한복 입고 하늘로 비상…티저 포스터 공개 - iMBC 연예",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QMW1GbVU5bUI5a3RmcjRTX3YyenVzbTVkYmhPbHpwYmxsTzJDMnMzRndRdEpSNkZONzVkSzJBQVpvUG5oX1dRMU9QUlFLUGVUcTFYYVhDWUYzbVpKeTNQZg?oc=5",
-          "publishedAt": "2026-12-23T00:50:00.000Z",
-          "source": "iMBC 연예"
-        },
-        {
-          "title": "김시은·서준영·심혜진 ‘효녀 구복이’, 1월 18일 첫 방송…티저 포스터 공개 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNVE1lY0ZrS0ppUXVLSE9XVk9YMWx5WDFTNVo4cWV6S0U1UWl1cFZLdjJrX2JyYllhNW9JQ1RwTGoxME5NWGFpdjdWY2Fla3ZxZkpuZ09fRzFlVUJncDRqTG1JMUhXUQ?oc=5",
-          "publishedAt": "2026-12-23T00:16:52.000Z",
-          "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "8GW7eqc8U-M",
-          "title": "[효녀 구복이 1차 티저] 사고뭉치 막내딸 김시은의 반란이 시작된다 , MBC 270118 방송",
-          "publishedAt": "2026-12-24T00:00:30.000Z",
-          "channel": "MBCdrama",
-          "url": "https://www.youtube.com/watch?v=8GW7eqc8U-M"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 6
+      "score": 4
     },
     {
       "key": "신병",
@@ -491,129 +480,10 @@
           "publishedAt": "2026-12-24T09:00:36.000Z",
           "channel": "스튜디오지니",
           "url": "https://www.youtube.com/watch?v=RIecHnIsveY"
-        },
-        {
-          "videoId": "VjqxAA1Po2s",
-          "title": "[신병 더 무비: 군병원에 귀신이 산다] 리뷰 예고편",
-          "publishedAt": "2026-12-23T08:00:06.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=VjqxAA1Po2s"
-        },
-        {
-          "videoId": "97eiAoOveEY",
-          "title": "고순조가 뭐야? | 신병 더 무비: 군병원에 귀신이 산다",
-          "publishedAt": "2026-12-23T07:00:29.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=97eiAoOveEY"
         }
       ],
       "competitorVideos": [],
-      "score": 6
-    },
-    {
-      "key": "가족계획",
-      "title": "가족계획",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-22T04:50:28.000Z",
-      "latestAt": "2026-12-24T04:31:43.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "[보도자료] '가족계획' 시즌2, 3-4화 크리스마스 당일 오전 10시 공개 확정! 크리스마스 아침부터 쫄깃한 재미와 통쾌한 카타르시스 - 쿠팡 뉴스룸",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMkVmcUsySFNMQlhQbkNwSXlzTXBHQ3pOLTZkX2VobjNaTEdxb0ltZ01GWVVhV0ZRX3k0aEhjZ2dncVptRXcwcWh0QkJPODlxZHc?oc=5",
-          "publishedAt": "2026-12-24T04:31:43.000Z",
-          "source": "쿠팡 뉴스룸"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "CHhVriSioTA",
-          "title": "평범한 트리도 영수네 손을 거치면 삐리해진다 🎄[가족계획 시즌2]",
-          "publishedAt": "2026-12-23T03:00:07.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=CHhVriSioTA"
-        },
-        {
-          "videoId": "TF3YlXRO-ZY",
-          "title": "새 식구가 된 박병은, 이 삼촌 좀 수상하다.  [가족계획 시즌2] 3-4화 예고편",
-          "publishedAt": "2026-12-21T23:00:20.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=TF3YlXRO-ZY"
-        },
-        {
-          "videoId": "q_ZOw8-Z3ek",
-          "title": "드디어 다시 모인 영수네 찐 가족 케미를 보여줄게  [가족계획 시즌2] 1-2화 비하인드",
-          "publishedAt": "2026-12-21T04:44:00.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=q_ZOw8-Z3ek"
-        },
-        {
-          "videoId": "VYstfwTNajs",
-          "title": "영수네 가족의 쿠팡플레이 큐레이션 [가족계획 시즌2]",
-          "publishedAt": "2026-12-21T01:00:05.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=VYstfwTNajs"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 5
-    },
-    {
-      "key": "신병더무비",
-      "title": "신병 더 무비",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-06T22:34:58.000Z",
-      "latestAt": "2026-12-23T23:53:43.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘신병 더 무비’ 김민호→류경수, 호평 담긴 리뷰 포스터 공개 - 맥스무비",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xdm5zNzE2YWsxUVFsWmVqT2ptcnA3b3ZobV9pN3VucUJPQmlXSnk5NHRvbjZGQzdQS01PNGNDLUVxZ1VGd1VIdVplVFBuaTR6MWhXaFIwMVMyRDgyWkV4NVVyYzhxcWNXcktn?oc=5",
-          "publishedAt": "2026-12-23T23:53:43.000Z",
-          "source": "맥스무비"
-        },
-        {
-          "title": "‘신병 더 무비’, 리뷰 포스터 공개…\"코미디·휴먼·공포 오가는 완급 조절\" - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4NTZkV2pmbWIzNk0yOXhSTktIMXEyb0h5cC00TVFlWkpESVJvUF9vSXNiTThZdm1mTGdZelZLWDlGZWVpSE8zajBJVkZuMkkwUFhPOFVrblQ4dEZvY1k0NG1leVBSQQ?oc=5",
-          "publishedAt": "2026-12-23T22:36:31.000Z",
-          "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "RIecHnIsveY",
-          "title": "크리스마스 하나도 기대 안되는 신병즈 | 신병 더 무비: 군병원에 귀신이 산다",
-          "publishedAt": "2026-12-24T09:00:36.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=RIecHnIsveY"
-        },
-        {
-          "videoId": "VjqxAA1Po2s",
-          "title": "[신병 더 무비: 군병원에 귀신이 산다] 리뷰 예고편",
-          "publishedAt": "2026-12-23T08:00:06.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=VjqxAA1Po2s"
-        },
-        {
-          "videoId": "97eiAoOveEY",
-          "title": "고순조가 뭐야? | 신병 더 무비: 군병원에 귀신이 산다",
-          "publishedAt": "2026-12-23T07:00:29.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=97eiAoOveEY"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 5
+      "score": 4
     },
     {
       "key": "히든싱어",
@@ -636,7 +506,7 @@
         },
         {
           "title": "‘히든싱어’, 시즌9 제작 확정..김건모·임영웅·제니 등 모창 능력자 모집 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1fVVdhQWtBaDM2RE0wM0hNM0pkQXpsaEFYTklRY3BGLWpfTElWNF83WkpEZ0Jhd0RHY2xybnhlQ3NOdw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42VDVhQnFTQXJDYllrM3RxYlBReHJUTlp1OXFPbUdfMHh2d1RiNmkzSHhqeGJaQjZ6aHptdGUyRW5uYmVBSGprOQ?oc=5",
           "publishedAt": "2026-12-24T06:08:00.000Z",
           "source": "브레이크뉴스"
         },
@@ -688,6 +558,168 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 3
+    },
+    {
+      "key": "신병더무비",
+      "title": "신병 더 무비",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-06T22:34:58.000Z",
+      "latestAt": "2026-12-23T23:53:43.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘신병 더 무비’ 김민호→류경수, 호평 담긴 리뷰 포스터 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xdm5zNzE2YWsxUVFsWmVqT2ptcnA3b3ZobV9pN3VucUJPQmlXSnk5NHRvbjZGQzdQS01PNGNDLUVxZ1VGd1VIdVplVFBuaTR6MWhXaFIwMVMyRDgyWkV4NVVyYzhxcWNXcktn?oc=5",
+          "publishedAt": "2026-12-23T23:53:43.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "‘신병 더 무비’, 리뷰 포스터 공개…\"코미디·휴먼·공포 오가는 완급 조절\" - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4NTZkV2pmbWIzNk0yOXhSTktIMXEyb0h5cC00TVFlWkpESVJvUF9vSXNiTThZdm1mTGdZelZLWDlGZWVpSE8zajBJVkZuMkkwUFhPOFVrblQ4dEZvY1k0NG1leVBSQQ?oc=5",
+          "publishedAt": "2026-12-23T22:36:31.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "RIecHnIsveY",
+          "title": "크리스마스 하나도 기대 안되는 신병즈 | 신병 더 무비: 군병원에 귀신이 산다",
+          "publishedAt": "2026-12-24T09:00:36.000Z",
+          "channel": "스튜디오지니",
+          "url": "https://www.youtube.com/watch?v=RIecHnIsveY"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "결혼할결심",
+      "title": "결혼할 결심",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": true,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T21:24:00.000Z",
+      "latestAt": "2026-12-23T21:24:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[공식] 배우 부부 또 탄생하나…이태성♥류효영→김요한♥오연희, '결혼할 결심' 출연 확정 - 텐아시아",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IQXJLbEZ4NEJwcmk5QW5YcWNYd2NvdS1qTi10VFYyMjN2dVEybnlVR0p5MDVidU16Yk16NjBLNU1xNWRpNS1URVZmeFlJdkhSNmtvSHFJZmdkRXM?oc=5",
+          "publishedAt": "2026-12-23T21:24:00.000Z",
+          "source": "텐아시아"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "시고르아모르",
+      "title": "시고르 아모르",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T00:55:29.000Z",
+      "latestAt": "2026-12-23T06:39:10.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "배우 유지연, ‘시고르 아모르’ 출연 확정…단팥빵 가게 사장 남옥경 변신 - 뉴스플릭스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IOWNFY0plQ3M0czdPeklsNm1yd1UtcV94alk1OGtqZmY5cWdtREdrUkdpZmtDLUQ4V1E3MFFabUY2RG5tckVRUzJNM1hUY09MVUVOYnRwTkItVkpUTEdGSFotYVg1VVpYRk5feA?oc=5",
+          "publishedAt": "2026-12-23T06:39:10.000Z",
+          "source": "뉴스플릭스"
+        },
+        {
+          "title": "유지연, 드라마 ‘시고르 아모르’ 출연 확정! 단아한 매력의 단팥빵 가게 사장 변신 - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUcFdYUEdEcHg5dzdPdnlpVzNfakVLcTAybDV1ZVp6enc5c3RobGNPaDFLVnJSamVOakJYNUp2cnBqSHUxdWNLWkI2bENQTkx0eWg1d01qVGVBS21Lb2pYOGktcw?oc=5",
+          "publishedAt": "2026-12-23T04:11:29.000Z",
+          "source": "RNX뉴스"
+        },
+        {
+          "title": "유지연, ‘시고르 아모르’ 출연 확정..단아한 단팥빵 가게 사장 변신 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ycF9SSEJoemxQdG5WTzVqU0JTTHYzbDZ4QXB0RVZKSVFSU0x6TE96cUxrTDJfYmdGeVBObEZmQnRDUQ?oc=5",
+          "publishedAt": "2026-12-23T01:28:00.000Z",
+          "source": "브레이크뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "사랑하라거짓된천사들이여",
+      "title": "사랑하라, 거짓된 천사들이여",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-24T14:26:00.000Z",
+      "latestAt": "2026-12-24T14:26:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "넷플릭스 ‘사랑하라, 거짓된 천사들이여’ 티저 공개... 2027년 4월 확정 - 인사이트",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HNm1hdTAzVVNaZW9RLTl3cjNxOVRSWTRYeUFNSXZVeXREQXVtN2lPWVlZZ2ZuNFZ1UnlCT1JQVEJNd1VKRF9XQ0p1cjR5dw?oc=5",
+          "publishedAt": "2026-12-24T14:26:00.000Z",
+          "source": "인사이트"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "PLWlOyFlZAQ",
+          "title": "사랑하라, 거짓된 천사들이여 | 공식 티저 예고편 | 넷플릭스",
+          "publishedAt": "2026-12-24T06:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=PLWlOyFlZAQ"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "삼체",
+      "title": "삼체",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-24T13:47:45.000Z",
+      "latestAt": "2026-12-24T13:47:45.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "넷플릭스 ‘삼체’ 시즌2 예고편 공개…더욱 거대해진 SF 스펙터클 - 필더무비",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10OFJiOFJtQ3RBWF9welU2SUdxNVZqWUk0QUpUa0ZRcDA4UlhVWmdXQkM5dHdfZUdrd1R3VjB4RmlSSUJMM1Y5cV95N0swM19MUEJ6UGNiY25vWHgt0gFiQVVfeXFMTWtJYkthMnNqdV9taUJId0NvWkR0NEJaZFRmRXhDNDAwTVppa01OX2FGSUVybjBncW9LRlBFLXJiT1ZiemxQLUd3STZJY0w1blg4RzU3eXJYVTI4TGktRVF4aXc?oc=5",
+          "publishedAt": "2026-12-24T13:47:45.000Z",
+          "source": "필더무비"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "twz3MjCGD0U",
+          "title": "삼체: 시즌 2 | 공식 예고편 | 넷플릭스",
+          "publishedAt": "2026-12-23T15:00:06.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=twz3MjCGD0U"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
     },
     {
       "key": "국제시장2",
@@ -797,36 +829,6 @@
       "score": 2
     },
     {
-      "key": "시고르아모르",
-      "title": "시고르 아모르",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-23T00:55:29.000Z",
-      "latestAt": "2026-12-23T06:39:10.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "배우 유지연, ‘시고르 아모르’ 출연 확정…단팥빵 가게 사장 남옥경 변신 - 뉴스플릭스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IOWNFY0plQ3M0czdPeklsNm1yd1UtcV94alk1OGtqZmY5cWdtREdrUkdpZmtDLUQ4V1E3MFFabUY2RG5tckVRUzJNM1hUY09MVUVOYnRwTkItVkpUTEdGSFotYVg1VVpYRk5feA?oc=5",
-          "publishedAt": "2026-12-23T06:39:10.000Z",
-          "source": "뉴스플릭스"
-        },
-        {
-          "title": "유지연, ‘시고르 아모르’ 출연 확정..단아한 단팥빵 가게 사장 변신 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ycF9SSEJoemxQdG5WTzVqU0JTTHYzbDZ4QXB0RVZKSVFSU0x6TE96cUxrTDJfYmdGeVBObEZmQnRDUQ?oc=5",
-          "publishedAt": "2026-12-23T01:28:00.000Z",
-          "source": "브레이크뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 2
-    },
-    {
       "key": "idol",
       "title": "IDOL",
       "events": [
@@ -855,6 +857,31 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "옐로우레터스",
+      "title": "옐로우 레터스",
+      "events": [
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-24T08:18:04.000Z",
+      "latestAt": "2026-12-24T08:18:04.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "영화사 진진, ‘옐로우 레터스’ 개봉 확정… 예고편 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpVFlBMzVMbkloaUhUaEdEbWJKeGRYNktRWFRVa01mYjRXczI5dVhxT1RtUkp2UURSNVVCRUdjckxsaGhoSGczTjB0S2t3a25kMktQTzZVWDNEZTdTdWFvbmp1OUlaa04zQ2x5ZdIBb0FVX3lxTFBEX0xVQ3FKX3hwYUVvZnQ2XzBBVjJMZnA5THFYZXMybzcyS2dMYksyUXk3QXZKWVh0TFlSY3NQMlFqdk94RXZqWmFuR0pHRkhJdmdXTW9SQk9PekVnemVaX0RHOHJwcHN0SnMyTFM5NA?oc=5",
+          "publishedAt": "2026-12-24T08:18:04.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "트로피",
@@ -1169,6 +1196,30 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KR3ZXQ1VzYl9aY3NKcVEtbFNrVlBaR0dnNmVsUGxEN0JGYzVCeDMyWHFtRXpZbEhDcHFlTk1RWGFTaldJVF8ydjczMWZEX2tGT1BxZF9mTk9CcXpSSlItN2w1Q21ENXl5U2hr?oc=5",
           "publishedAt": "2026-12-23T08:17:28.000Z",
           "source": "맥스무비"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "sbs연예대상",
+      "title": "SBS 연예대상",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T04:56:07.000Z",
+      "latestAt": "2026-12-23T04:56:07.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'SBS 연예대상', 전현무·주우재·차태현 '김부장' 패러디 티저 공개 - 더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HVXBFdU01c1ZWMHF0alJYOWJ6Wk9aNnlWTmxlbW9WZTZxNll2VzNVLURNdUdMbXprS1RqNzlRaDF3azRoNUxlOTdEVGNlQU43dnBHUmU1TTI2Y2pq0gFXQVVfeXFMUDZSMlF1dDBuY2dxZklNTHhyZ2RpQ3lVaE9yYmFCVEhjdjBOTmlaNEQ5dXBxUEc1c0t0OERJaTR3TXY1V0tZLXl0eU43MFUwRVF5a19fMm1z?oc=5",
+          "publishedAt": "2026-12-23T04:56:07.000Z",
+          "source": "더팩트"
         }
       ],
       "officialVideos": [],
@@ -1612,6 +1663,7 @@
     "미스터바코드": "2026-12-22T23:01:34.000Z",
     "환승연애5": "2026-12-22T23:06:00.000Z",
     "구기동프렌즈2": "2026-12-22T23:43:27.000Z",
+    "효녀구복이": "2026-12-23T00:16:52.000Z",
     "드립걸즈2027": "2026-12-23T00:26:47.000Z",
     "발레리나": "2026-12-23T00:30:18.000Z",
     "티저는분위기본예고편은이야기": "2026-12-23T00:45:31.000Z",
@@ -1637,16 +1689,19 @@
     "최종악장울려라유포니엄": "2026-12-24T01:09:44.000Z",
     "히든싱어9": "2026-12-24T02:24:00.000Z",
     "히든싱어": "2026-12-24T02:59:49.000Z",
-    "효녀구복이": "2026-12-23T00:16:52.000Z",
-    "트로피": "2026-12-24T04:47:00.000Z"
+    "트로피": "2026-12-24T04:47:00.000Z",
+    "결혼할결심": "2026-12-23T21:24:00.000Z",
+    "사랑하라거짓된천사들이여": "2026-12-24T14:26:00.000Z",
+    "삼체": "2026-12-24T13:47:45.000Z",
+    "옐로우레터스": "2026-12-24T08:18:04.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
     "수리남": "2026-12-08T10:49:52.214Z",
     "은퇴요원관리팀": "2026-12-18T05:07:36.489Z",
-    "금지된여자": "2026-12-24T09:07:37.759Z",
+    "금지된여자": "2026-12-24T16:24:03.104Z",
     "너의그라운드": "2026-12-24T00:07:36.606Z",
-    "신병더무비": "2026-12-24T09:07:37.759Z",
+    "신병더무비": "2026-12-24T16:24:03.104Z",
     "현혹": "2026-12-23T05:50:57.526Z",
     "꽃은미끼야": "2026-12-19T00:07:36.942Z",
     "사짜변호사": "2026-12-08T10:49:52.214Z",
@@ -1658,7 +1713,7 @@
     "드림메이커": "2026-12-08T10:49:52.214Z",
     "상실의장면": "2026-12-08T10:49:52.214Z",
     "궁개꽃": "2026-12-08T10:49:52.214Z",
-    "뽀로로극장판하늘도시대모험": "2026-12-24T09:07:37.759Z",
+    "뽀로로극장판하늘도시대모험": "2026-12-24T16:24:03.104Z",
     "오세이사": "2026-12-08T10:49:52.214Z",
     "극장판약사의혼잣말망비의비보": "2026-12-24T00:07:36.606Z",
     "더배디스": "2026-12-09T11:07:08.699Z",
@@ -1680,7 +1735,7 @@
     "파괴지황": "2026-12-11T00:07:28.335Z",
     "송강호와의첫연기호흡": "2026-12-10T14:19:41.893Z",
     "고질라x콩슈퍼노바": "2026-12-12T00:07:31.607Z",
-    "각성": "2026-12-24T09:07:37.759Z",
+    "각성": "2026-12-24T16:24:03.104Z",
     "천천히강렬하게": "2026-12-23T05:50:57.526Z",
     "스마일클리닉": "2026-12-10T14:19:41.893Z",
     "와일드카드": "2026-12-11T00:07:28.335Z",
@@ -1701,7 +1756,7 @@
     "로즈오브워": "2026-12-11T09:07:32.915Z",
     "약제사일기": "2026-12-11T14:55:50.054Z",
     "수퍼소닉4": "2026-12-12T00:07:31.607Z",
-    "국제시장2": "2026-12-24T09:07:37.759Z",
+    "국제시장2": "2026-12-24T16:24:03.104Z",
     "낫얼론": "2026-12-12T09:07:31.085Z",
     "두근두근크루즈": "2026-12-12T00:07:31.607Z",
     "국민부자": "2026-12-23T16:30:01.822Z",
@@ -1750,7 +1805,7 @@
     "극장판마법소녀마도카마기카": "2026-12-15T09:07:41.503Z",
     "2026kbs연예대상": "2026-12-15T09:07:41.503Z",
     "왕따모두의최애가되다": "2026-12-16T00:07:30.084Z",
-    "남벌": "2026-12-24T09:07:37.759Z",
+    "남벌": "2026-12-24T16:24:03.104Z",
     "파이프라인": "2026-12-16T11:41:26.673Z",
     "6만관객동원": "2026-12-16T11:41:26.673Z",
     "유캔씨에브리씽": "2026-12-16T11:41:26.673Z",
@@ -1771,7 +1826,7 @@
     "반지의제왕골룸사냥": "2026-12-18T00:07:56.388Z",
     "하램의남자들": "2026-12-18T00:07:56.388Z",
     "소": "2026-12-18T00:07:56.388Z",
-    "골드디거": "2026-12-24T09:07:37.759Z",
+    "골드디거": "2026-12-24T16:24:03.104Z",
     "나니아마법사의조카": "2026-12-19T04:58:09.351Z",
     "마우스": "2026-12-18T00:07:56.388Z",
     "골룸사냥": "2026-12-18T00:07:56.388Z",
@@ -1787,14 +1842,14 @@
     "디스이즈포유": "2026-12-22T09:07:36.482Z",
     "트와이스디스이즈포유": "2026-12-24T00:07:36.606Z",
     "저스트메이크업": "2026-12-17T05:40:35.052Z",
-    "지우러가는길": "2026-12-24T09:07:37.759Z",
+    "지우러가는길": "2026-12-24T16:24:03.104Z",
     "을앗차차": "2026-12-23T05:50:57.526Z",
     "팀크로스": "2026-12-17T05:40:35.052Z",
     "레프로프3나폴레옹시대의불라르": "2026-12-19T00:07:36.942Z",
     "크리스탈레이크": "2026-12-19T00:07:36.942Z",
     "대통령김대중": "2026-12-19T04:58:09.351Z",
     "겨울날들": "2026-12-23T00:07:37.465Z",
-    "이상가족": "2026-12-24T09:07:37.759Z",
+    "이상가족": "2026-12-24T16:24:03.104Z",
     "피지컬아시아": "2026-12-19T04:58:09.351Z",
     "오리샤의후예": "2026-12-23T00:07:37.465Z",
     "기대해달라": "2026-12-19T04:58:09.351Z",
@@ -1831,50 +1886,54 @@
     "구미호뎐연의시작": "2026-12-22T00:07:36.904Z",
     "더서드페어런트": "2026-12-23T00:07:37.465Z",
     "쇼맨쉽시즌2더무비": "2026-12-23T16:30:01.822Z",
-    "2026sbs연예대상": "2026-12-24T09:07:37.759Z",
+    "2026sbs연예대상": "2026-12-24T16:24:03.104Z",
     "109876543210": "2026-12-22T09:07:36.482Z",
     "검은악마": "2026-12-22T09:07:36.482Z",
     "엑소시스트마터스": "2026-12-23T16:30:01.822Z",
-    "피라밋": "2026-12-24T09:07:37.759Z",
+    "피라밋": "2026-12-24T16:24:03.104Z",
     "실연당한사람들을위한일곱시조찬모임": "2026-12-23T16:30:01.822Z",
-    "터치미낫": "2026-12-24T09:07:37.759Z",
+    "터치미낫": "2026-12-24T16:24:03.104Z",
     "이거로저맞지": "2026-12-24T00:07:36.606Z",
-    "가족계획": "2026-12-24T09:07:37.759Z",
+    "가족계획": "2026-12-24T16:24:03.104Z",
     "슈퍼펫원더독vs데빌캣": "2026-12-23T09:07:40.516Z",
     "내가죄인이오": "2026-12-24T00:07:36.606Z",
     "가족계획2": "2026-12-22T09:07:36.482Z",
-    "젤다의전설": "2026-12-24T09:07:37.759Z",
-    "마침내성리": "2026-12-24T09:07:37.759Z",
-    "극장판브레드이발소브레드와윌크의타임머신": "2026-12-24T09:07:37.759Z",
-    "미스터바코드": "2026-12-24T09:07:37.759Z",
+    "젤다의전설": "2026-12-24T16:24:03.104Z",
+    "마침내성리": "2026-12-24T16:24:03.104Z",
+    "극장판브레드이발소브레드와윌크의타임머신": "2026-12-24T16:24:03.104Z",
+    "미스터바코드": "2026-12-24T16:24:03.104Z",
     "환승연애5": "2026-12-23T09:07:40.516Z",
-    "구기동프렌즈2": "2026-12-24T09:07:37.759Z",
+    "구기동프렌즈2": "2026-12-24T16:24:03.104Z",
+    "효녀구복이": "2026-12-24T16:24:03.104Z",
     "드립걸즈2027": "2026-12-23T05:50:57.526Z",
     "발레리나": "2026-12-23T16:30:01.822Z",
-    "티저는분위기본예고편은이야기": "2026-12-24T09:07:37.759Z",
-    "시고르아모르": "2026-12-24T09:07:37.759Z",
-    "신랑수업결혼할결심": "2026-12-24T09:07:37.759Z",
-    "은혜로운": "2026-12-24T09:07:37.759Z",
-    "신병": "2026-12-24T09:07:37.759Z",
-    "idol": "2026-12-24T09:07:37.759Z",
-    "아이돌스테이블": "2026-12-24T09:07:37.759Z",
-    "sbs연예대상": "2026-12-24T05:55:48.429Z",
+    "티저는분위기본예고편은이야기": "2026-12-24T16:24:03.104Z",
+    "시고르아모르": "2026-12-24T16:24:03.104Z",
+    "신랑수업결혼할결심": "2026-12-24T16:24:03.104Z",
+    "은혜로운": "2026-12-24T16:24:03.104Z",
+    "신병": "2026-12-24T16:24:03.104Z",
+    "idol": "2026-12-24T16:24:03.104Z",
+    "아이돌스테이블": "2026-12-24T16:24:03.104Z",
+    "sbs연예대상": "2026-12-24T16:24:03.104Z",
     "신랑수업": "2026-12-24T00:07:36.606Z",
     "구마사제": "2026-12-23T09:07:40.516Z",
-    "러브액츄얼리": "2026-12-24T09:07:37.759Z",
-    "신랑수업2": "2026-12-24T09:07:37.759Z",
-    "코리언즈": "2026-12-24T09:07:37.759Z",
-    "고멘나사이": "2026-12-24T09:07:37.759Z",
-    "옵세션": "2026-12-24T09:07:37.759Z",
-    "김부장": "2026-12-24T09:07:37.759Z",
-    "애니씽벗고스트": "2026-12-24T09:07:37.759Z",
-    "한일무당전": "2026-12-24T09:07:37.759Z",
-    "지옥에서온판사2": "2026-12-24T09:07:37.759Z",
-    "가토": "2026-12-24T09:07:37.759Z",
-    "최종악장울려라유포니엄": "2026-12-24T09:07:37.759Z",
-    "히든싱어9": "2026-12-24T09:07:37.759Z",
-    "히든싱어": "2026-12-24T09:07:37.759Z",
-    "효녀구복이": "2026-12-24T09:07:37.759Z",
-    "트로피": "2026-12-24T09:07:37.759Z"
+    "러브액츄얼리": "2026-12-24T16:24:03.104Z",
+    "신랑수업2": "2026-12-24T16:24:03.104Z",
+    "코리언즈": "2026-12-24T16:24:03.104Z",
+    "고멘나사이": "2026-12-24T16:24:03.104Z",
+    "옵세션": "2026-12-24T16:24:03.104Z",
+    "김부장": "2026-12-24T16:24:03.104Z",
+    "애니씽벗고스트": "2026-12-24T16:24:03.104Z",
+    "한일무당전": "2026-12-24T16:24:03.104Z",
+    "지옥에서온판사2": "2026-12-24T16:24:03.104Z",
+    "가토": "2026-12-24T16:24:03.104Z",
+    "최종악장울려라유포니엄": "2026-12-24T16:24:03.104Z",
+    "히든싱어9": "2026-12-24T16:24:03.104Z",
+    "히든싱어": "2026-12-24T16:24:03.104Z",
+    "트로피": "2026-12-24T16:24:03.104Z",
+    "결혼할결심": "2026-12-24T16:24:03.104Z",
+    "사랑하라거짓된천사들이여": "2026-12-24T16:24:03.104Z",
+    "삼체": "2026-12-24T16:24:03.104Z",
+    "옐로우레터스": "2026-12-24T16:24:03.104Z"
   }
 }
