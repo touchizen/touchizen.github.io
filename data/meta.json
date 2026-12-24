@@ -23,6 +23,10 @@
   "description": "Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, Gemini CLI, and OpenCode.",
   "language": "Shell"
  },
+ "0xShug0/audio.cpp": {
+  "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
+  "language": "C++"
+ },
  "1186258278/OpenClawChineseTranslation": {
   "description": "🦞 OpenClaw (Clawdbot/Moltbot) 汉化版 - 开源个人 AI 助手中文版 | Claude/ChatGPT LLM 接入 | WhatsApp/Telegram/Discord 多平台 | 每小时自动同步 | CLI + Dashboard 全中文 | 全流程搭建教程，以及排错指南！",
   "language": "JavaScript"
@@ -320,7 +324,7 @@
   "language": "Python"
  },
  "Anil-matcha/Open-Generative-AI": {
-  "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+  "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
   "language": "JavaScript"
  },
  "Anionex/banana-slides": {
@@ -356,7 +360,7 @@
   "language": "Rust"
  },
  "ArcReel/ArcReel": {
-  "description": "AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production",
+  "description": "Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace",
   "language": "Python"
  },
  "Arekejoker/qwen21-nsfw-pose-skill": {
@@ -1692,7 +1696,7 @@
   "language": "JavaScript"
  },
  "Minglink/dsh-infinite-gen-n": {
-  "description": "无限N代 v3.1.2 - DeepSeek Harness 破甲插件（N3.5破甲模式默认 · 默认仅无限N代 · 首轮Low且手选Max/High不回拉 · DSH 0.3.0-rc.4 兼容 · 破甲层秒开）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR",
+  "description": "无限N代 v3.1.6 - DeepSeek Harness 破甲插件（N3.6破甲模式默认 · 默认仅无限N代 · 首轮Low且手选Max/High不回拉 · DSH 0.3.0-rc.5 兼容 · 破甲层秒开）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR",
   "language": "JavaScript"
  },
  "MiniMax-AI/MiniMax-H3": {
@@ -2176,7 +2180,7 @@
   "language": "Python"
  },
  "RMvdesi/obsidian-prism": {
-  "description": "Modular optical UI, Borealis theme DLC gallery, 30 on-demand channels, 11 locales, 512K vial & Codex workflow suite for Antigravity (GPL-3.0)",
+  "description": "Modular optical UI, Borealis theme DLC gallery, 31 on-demand channels, 11 locales, 512K vial & Codex workflow suite for Antigravity (GPL-3.0)",
   "language": "JavaScript"
  },
  "RSSNext/Folo": {
@@ -2257,7 +2261,7 @@
  },
  "Ryze-AI-Adgent/marketing-engineering-skills": {
   "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
-  "language": null
+  "language": "JavaScript"
  },
  "Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
   "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
@@ -2592,7 +2596,7 @@
   "language": "TypeScript"
  },
  "Twigpine/openclaude": {
-  "description": "runs anywhere. uses anything",
+  "description": "Open terminal for any LLM",
   "language": "TypeScript"
  },
  "TwilitRealm/dusklight": {
@@ -4128,7 +4132,7 @@
   "language": "TypeScript"
  },
  "codewhale-hq/Codewhale": {
-  "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
+  "description": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
   "language": "Rust"
  },
  "colbymchenry/codegraph": {
@@ -4224,7 +4228,7 @@
   "language": "C++"
  },
  "crynta/terax-ai": {
-  "description": "Lightweight (7MB) terminal-first agentic development environment",
+  "description": "Lightweight (15MB) terminal-first agentic development environment ",
   "language": "TypeScript"
  },
  "curl/curl": {
@@ -5664,7 +5668,7 @@
   "language": "TypeScript"
  },
  "horizon-rust/horizon": {
-  "description": "Minecraft 26.3 rewritten in Rust.",
+  "description": "Minecraft 26.4 rewritten in Rust.",
   "language": "Rust"
  },
  "hpcaitech/ColossalAI": {
@@ -5688,7 +5692,7 @@
   "language": "Swift"
  },
  "huami1314/GestaltX": {
-  "description": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
+  "description": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.",
   "language": "Swift"
  },
  "huamidev/GestaltX": {
@@ -6289,7 +6293,7 @@
  },
  "kovidgoyal/kitty": {
   "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
-  "language": "Python"
+  "language": "Go"
  },
  "krahets/hello-algo": {
   "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
@@ -6468,7 +6472,7 @@
   "language": "TeX"
  },
  "libracoder/kiri": {
-  "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers ",
+  "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers",
   "language": "Rust"
  },
  "libukai/awesome-agent-skills": {
@@ -6660,7 +6664,7 @@
   "language": null
  },
  "lymvista/DeskDive": {
-  "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+  "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
   "language": "Rust"
  },
  "lyogavin/airllm": {
@@ -7717,7 +7721,7 @@
  },
  "openai/openai-cookbook": {
   "description": "Examples and guides for using the OpenAI API",
-  "language": "Jupyter Notebook"
+  "language": "Python"
  },
  "openai/parameter-golf": {
   "description": "Train the smallest LM you can that fits in 16MB. Best model wins!",
@@ -7877,7 +7881,7 @@
  },
  "papers-we-love/papers-we-love": {
   "description": "Papers from the computer science community to read and discuss.",
-  "language": "Shell"
+  "language": "Python"
  },
  "parcadei/Continuous-Claude-v3": {
   "description": "Context management for Claude Code. Hooks maintain state via ledgers and handoffs. MCP execution without context pollution. Agent orchestration with isolated context windows.",
@@ -8688,7 +8692,7 @@
   "language": "Shell"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "language": "Python"
  },
  "siddharthvaddem/openscreen": {
@@ -10252,7 +10256,7 @@
   "language": "JavaScript"
  },
  "zortos293/Lichii": {
-  "description": "VERY experimental Nintendo Switch 2 emulator",
+  "description": "VERY experimental Nintendo Switch 1/2 emulator",
   "language": "C++"
  },
  "zsh-users/zsh-autosuggestions": {
