@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T00:07:36.606Z",
+  "updatedAt": "2026-12-24T05:55:48.429Z",
   "works": [
     {
       "key": "지옥에서온판사2",
@@ -8,13 +8,19 @@
       "events": [
         "casting"
       ],
-      "sourceCount": 6,
+      "sourceCount": 8,
       "official": true,
-      "kind": "unknown",
+      "kind": "drama",
       "firstSeenAt": "2026-12-23T23:01:41.000Z",
-      "latestAt": "2026-12-23T23:44:00.000Z",
+      "latestAt": "2026-12-24T00:38:21.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "'지옥에서 온 판사2' 박신혜-김건우 출연 확정, 2027년 첫 방송 - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YNWtKTTBfRnVqR3Z1bzhMQVJRNmVhX3lValBXYjdGbEdpeGFGbHM5Snl5UVBHalBKdThWOWpFOTN0Wkxvejc3YzJBMW1nVG01WFFHYU02czgxQ3hGX1lVelQyTERNTmpuNDhfS29VeEN0TVdX?oc=5",
+          "publishedAt": "2026-12-24T00:38:21.000Z",
+          "source": "스타데일리뉴스"
+        },
         {
           "title": "‘지옥에서 온 판사2’ 내년 방송…박신혜·김건우 출연 확정 - 재경일보",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0cUpEN2RVNFVodmotYzZQcXUxYXZkUU9vSWw4eFFNbDZNQ3hUNlNubWxSS3B6Wmp5YVlKT1B4TTNkRDk0OGtFWUxPTQ?oc=5",
@@ -22,8 +28,14 @@
           "source": "재경일보"
         },
         {
+          "title": "[공식] 박신혜·김건우, 악인 처벌한다…‘지옥에서 온 판사2’ 출연 확정 - 스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUYmw3ZjNJLW9waGF5a1VFdE1pZ0tsWWtObHRHNFlJd0dzUUR4V1hqbzJWWnd1R0REUjRNNW5BZzI4Y3RHcFV6WUVGdWFRbE0wamc4aXE3Z2U2U3FfS3fSAWNBVV95cUxQbVpwVnVRVGxDQnU0cm9UYXI2RXlSaHNjU0YwMEdqWXF3T3JNSl8yc09RNFFKNnQ4blUwdjFkNmw0QjMyRUxObG11dDNybjV3cHlROHpTQmpYdGZJUkRYRV9DRW8?oc=5",
+          "publishedAt": "2026-12-23T23:31:00.000Z",
+          "source": "스포츠경향"
+        },
+        {
           "title": "박신혜, 둘째 득녀 3개월만에 좋은 소식 전했다…‘지옥에서 온 판사2’ 출연 확정[공식] - OSEN",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mN09BZWRlaTh4b0JvZlhKNkRMbFExOTBtWkUzMXIwaEJkanlJVTNPLUVrMkt4OHRlVU11elBkcWNuSEt2Rm56Mzh1VGp5dlZ3WFhz?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lbFJmMkJrS3gxMVd2UlVFYmFMcnhId20wbTctZi1PbUdUNWdKX1VIVnRBUW5QTldSTU1iRWpZdWQtRXNjVjhUc3R6aGdKWFZLYXpUeg?oc=5",
           "publishedAt": "2026-12-23T23:26:00.000Z",
           "source": "OSEN"
         },
@@ -32,23 +44,59 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTTWNTSVVuZFBCVGtCUUo0d2k3Q0xoX0Z4NGpQY25DV2ZoVVpMWFhLd3l3OVkyQWVXZF9fRHJ3OXBiUEZYNENDalhWeldzcFdfVVpSTjlmWjB3QThVTk5teUxjZkpPLUdxS3g2VA?oc=5",
           "publishedAt": "2026-12-23T23:20:28.000Z",
           "source": "뉴스버즈"
-        },
-        {
-          "title": "박신혜·김건우, '지옥에서 온 판사2' 캐스팅 - bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sbFJLZFo1d0JvZGRLMVpnUGFBWi1NbktKY3NPVTI4RHpxaVU0SXhSTzA1SlVxOUZmWDdOZjc4aDVUd3c0UEx2bEZfelNjeEhVaDVPUmRrMWFiZWZXUWZYQ0RwVnM?oc=5",
-          "publishedAt": "2026-12-23T23:10:37.000Z",
-          "source": "bnt뉴스"
-        },
-        {
-          "title": "‘지옥에서 온 판사2’ 박신혜X김건우 출연 확정, 시즌1 남주 김재영은 빠졌다 - 뉴스엔",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmOFBJQnowMnJsMy1weWFyS2pyeGU1VTRub0tzRDl1R0pHRHVRVUxyTEMzVGJRVkg1Ul9LZnhVN2U4WEVNM1hRdFozdEhDNDJqdG9vaGdBRWFnNmFhSXdsNlhQZFU2dWpkNGY0?oc=5",
-          "publishedAt": "2026-12-23T23:05:29.000Z",
-          "source": "뉴스엔"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 8
+      "score": 10
+    },
+    {
+      "key": "히든싱어9",
+      "title": "히든싱어9",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 5,
+      "official": true,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-24T02:24:00.000Z",
+      "latestAt": "2026-12-24T05:45:16.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'히든싱어9' 제작 확정…임영웅·로제·지드래곤 등 역대급 라인업 예고 - Queen 이코노미퀸",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56UkNEb19hZUxFWU0zVlpRYVJYZl90N2wtalpiaUV2S0JLQ044U3VjRVpsYzFPLXBLMS02NUxVQ2RVaGZ5X0w3S3l6aVgyWnRKZTFWblM4SXlYektvamV2MUJNeEx6YWlI?oc=5",
+          "publishedAt": "2026-12-24T05:45:16.000Z",
+          "source": "Queen 이코노미퀸"
+        },
+        {
+          "title": "[공식] 임영웅·GD·제니 모창능력자 찾는다…‘히든싱어9’ 제작 확정 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95RUpHWjA3SjY0eWM0UFNnTllVMGU3WDAtcjE5WEdNSjlraVpCQXgtYW1kTy1OSDUwNFZFOGQ3MUtaVEVhcVhKSkhrZGNleldTQm5OcThReWROR3oxTDNqTG9aZ3pESnZfVURobktR?oc=5",
+          "publishedAt": "2026-12-24T04:48:18.000Z",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "[공식] GD·제니·임영웅까지…'히든싱어9' 제작 확정 - www.xportsnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jSzRoY3JTUFoybkNwYlI1OWp0RlhNUF9JWVo1MTcwNjN3T2U3RktpSFhneVdRZUhwVTBJM2gwVU9XNXN3M1NlcHM1MVAtTV91QzNNcQ?oc=5",
+          "publishedAt": "2026-12-24T04:45:19.000Z",
+          "source": "www.xportsnews.com"
+        },
+        {
+          "title": "지드래곤, 임영웅 모창 가능?... ‘히든싱어9’ 제작 확정 - 일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rSUQ2VUlQOFNEUzZ3d1VFbmlTbl8xZVF1ZHJvOFFZSXlrV3VxbmNBR2JyV292Y1NxampsS09GQ0NsaDdoMHFEMVBEOGVkVWw3eFJRR0xCR3paV0U?oc=5",
+          "publishedAt": "2026-12-24T04:15:00.000Z",
+          "source": "일간스포츠"
+        },
+        {
+          "title": "박효신·빅뱅→임영웅·장나라, 원조 가수 될까⋯'히든싱어9' 제작 확정 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDYWg2aWFYWnFyVUNSSFRLODl1X21zR0QtSXQ2SUEzZDRGbDBTNmp3NF9YdmtpZ3ozT3V0Q1czQ3FnRERKX1U3ZUotQ3BsQUk?oc=5",
+          "publishedAt": "2026-12-24T02:24:00.000Z",
+          "source": "조이뉴스24"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 7
     },
     {
       "key": "가토",
@@ -57,18 +105,36 @@
         "poster",
         "release"
       ],
-      "sourceCount": 2,
+      "sourceCount": 5,
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-23T23:02:32.000Z",
-      "latestAt": "2026-12-23T23:36:00.000Z",
+      "latestAt": "2026-12-24T04:44:02.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "디즈니·픽사 신작 '가토', 2027년 3월 10일 개봉 확정…크리스마스 포스터 공개 - 파이낸셜포스트",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40RXY5Y1Yxa2h3RHZfTFRELW1CdjdJLTJ2QVRvMWVYUVZCT2ZZQlVqSzVYSVRQUnRiQUdkWXJUakMtN0lYUXRDbzNqYUF0QlgwMEIwTFM2MmJ5bmt5MkpNOXdPLUpFNGVPTjVGdTZUUlhkSkk2?oc=5",
+          "title": "픽사 신작 애니메이션 '가토', 내년 3월 10일 국내 개봉…특별 포스터 공개 - 와이드경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wODR5V2NQOUdJME1DcGcwazlnaVpCLVRKYm9WQjVQUUlzblNIdm93SXB3ZU5KWUlTY1N4SW43YVoyWl9IRFdYcjdOVE4xcENVM09JdDNrQVROb2ZFcVhNWVRCMGlRNjNiTU5aTg?oc=5",
+          "publishedAt": "2026-12-24T04:44:02.000Z",
+          "source": "와이드경제"
+        },
+        {
+          "title": "디즈니·픽사 신작 '가토', 2027년 3월 10일 개봉 확정 - 더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tZW8xV3FTNTdfd1FjXzZEcGlQdVRCNkJEYjgzNVFtMVlpMUNxekpUVEhLaWREc3VTb2ZwRlFVZ2VhTUxjWF9HV2NDV29zWkVPMGstZDRmMFpNRlRX0gFXQVVfeXFMT0dBWl95ejlzN0JselZDei0yaHBjbWozb2ZwSXBNby1NeUwyZzBRWnVIM2lnY3JuYk81dU1OYXZUeEVQZGRzcjhCT3JKbEI3by1mb2pLelFr?oc=5",
+          "publishedAt": "2026-12-24T02:59:36.000Z",
+          "source": "더팩트"
+        },
+        {
+          "title": "디즈니·픽사 '가토' 2027년 3월 10일 국내 개봉 확정 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ib29WY25mOTRwenlpbmoteHV5RXBCR1pEY0hhdGIyTDVyUVloeVdkSDJvYXNEeWVRa2RWTU9uSFBDYUhKN2lSZTJYZVpoeUlRUGYyS0U0cUlZa0lzQTFNaE84MDNMOXlYaDJF?oc=5",
+          "publishedAt": "2026-12-24T01:10:45.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "디즈니·픽사 신작 '가토', 2027년 3월 10일 개봉 확정…크리스마스 포스터 공개 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xeFFSRzNWNWJSSm5nRmdxVndwQW9UR3ZvdlV2NHBIWjRZRE9DaEpvZHptTnh3RDg1SU5pRG5FZ1dQNFNZenM2YnhjNHlORXVwUWFjbg?oc=5",
           "publishedAt": "2026-12-23T23:36:00.000Z",
-          "source": "파이낸셜포스트"
+          "source": "iMBC 연예"
         },
         {
           "title": "디즈니·픽사 ‘가토’, 내년 3월 10일 개봉…크리스마스 스페셜 포스터 공개 - 싱글리스트",
@@ -79,7 +145,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 2
+      "score": 5
     },
     {
       "key": "미스터바코드",
@@ -87,13 +153,19 @@
       "events": [
         "casting"
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-22T23:01:34.000Z",
-      "latestAt": "2026-12-23T21:33:00.000Z",
+      "latestAt": "2026-12-24T03:09:47.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "허성태 ‘미스터 바코드’ 출연 확정…전직 암살팀 리더 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZemVIdWF3ajhXdTRicXJMSXg2dFhXdTROWDNoRWxIM0Y1dWFYRVlWT0pOUlJCU1l2bk15VERxeGczTG42eWdHWEk5Yw?oc=5",
+          "publishedAt": "2026-12-24T03:09:47.000Z",
+          "source": "재경일보"
+        },
         {
           "title": "장률, ‘미스터 바코드’ 김사랑 역 출연 확정 - 스포츠경향",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvYy1QdE1mZGE3a0lWOTQ1X2h4cjQzd1pkejMxRVBGZVFHN2JueFotVHR5Q0JVNndlVHEyRWctMDBTVlRnSkhRRWJ1UERObjRYZlVQeGFraHFUM0poSWfSAWNBVV95cUxPQkxoVG93RENlLUNYdTVLMTEwQ0dRQ3F0WExRWnJaZ3BvZlhGWjBOQTZPVGRuOXdiQTJtN25CMEhBeXIzS2k4RHZmOGV2UmZ4Yy1ydjZ4Q0EtVTAyQ01LTl83U0k?oc=5",
@@ -109,7 +181,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 2
+      "score": 3
     },
     {
       "key": "신병더무비",
@@ -135,6 +207,38 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4NTZkV2pmbWIzNk0yOXhSTktIMXEyb0h5cC00TVFlWkpESVJvUF9vSXNiTThZdm1mTGdZelZLWDlGZWVpSE8zajBJVkZuMkkwUFhPOFVrblQ4dEZvY1k0NG1leVBSQQ?oc=5",
           "publishedAt": "2026-12-23T22:36:31.000Z",
           "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "애니씽벗고스트",
+      "title": "애니씽 벗 고스트",
+      "events": [
+        "poster",
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-23T22:00:00.000Z",
+      "latestAt": "2026-12-24T01:25:20.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "커리 바커 감독의 새로운 공포 '애니씽 벗 고스트', 2027년 5월 19일 개봉 확정! 1차 포스터 및 1차 예고편 전격 공개! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IUHRUZ3FVZGRyWVFfZVJaQlowcHlvbi1rN1FzcFZNNVNuc3Z1U2wtNnZLMmw3VkNEUWhmOW8weHItVFYzeUE0dlV1X2kxb09oX0FUYU1SSGp1RXJWVUpUbVJnMA?oc=5",
+          "publishedAt": "2026-12-24T01:25:20.000Z",
+          "source": "RNX뉴스"
+        },
+        {
+          "title": "‘애니씽 벗 고스트’ 예고편 공개, 커리 바커가 ‘옵세션’ 흥행 전에 찍은 영화 - Martin Cid Magazine",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXVfcGc3eng1UHAyWno1TVZtWWtXVE1WTXRpOU9wTUFhb1NncDZ4RWw2aTJkeG1yanhwZGtudzlyVWxKWDNval8ydlJiTFpfT2VRYUVEMkVRMlIwTzIzUDBxUV9RWWRKVDhjeGtPQ3ZEQTdXbkhVR1JSQkgyVFhDMUpuTEczQQ?oc=5",
+          "publishedAt": "2026-12-23T22:00:00.000Z",
+          "source": "Martin Cid Magazine"
         }
       ],
       "officialVideos": [],
@@ -172,6 +276,30 @@
       ],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "각성",
+      "title": "각성",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T00:04:45.000Z",
+      "latestAt": "2026-12-24T02:09:35.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "우미화, 이번엔 엑소시즘 도전…'각성' 출연 확정 - www.xportsnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IUXlSYUFpTU9CcVg5bTd1bmt3VnFwdXhlS05kR3Y0Q21MaDVxT3hlZ0V5Ym9FWXBFZnBwZUVlTUc4dEJNY2FNQVBxbzg1VTJhWWZoRg?oc=5",
+          "publishedAt": "2026-12-24T02:09:35.000Z",
+          "source": "www.xportsnews.com"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "고멘나사이",
@@ -222,6 +350,30 @@
       "score": 1
     },
     {
+      "key": "국제시장2",
+      "title": "국제시장2",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:02:54.000Z",
+      "latestAt": "2026-12-24T04:18:18.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "이성민·강하늘 ‘국제시장2’, 내년 1월 27일 개봉 확정 - 스포츠월드",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iZDFVMF83MGVVRkdaazN3SWFEbEVsUGoxbU5TNXE5ajE5bGFIaGJ6ZEZzSEVFZVkyQzMzTDJuZEZtVm5NZnR1ckNRWnBOdEs4Z05sM25na0lxdW16V3JkXy1R?oc=5",
+          "publishedAt": "2026-12-24T04:18:18.000Z",
+          "source": "스포츠월드"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "금지된여자",
       "title": "금지된 여자",
       "events": [
@@ -247,23 +399,47 @@
       "score": 1
     },
     {
-      "key": "애니씽벗고스트",
-      "title": "애니씽 벗 고스트",
+      "key": "김부장",
+      "title": "김부장",
       "events": [
         "trailer"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-23T22:00:00.000Z",
-      "latestAt": "2026-12-23T22:00:00.000Z",
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T19:44:50.000Z",
+      "latestAt": "2026-12-23T19:44:50.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "‘애니씽 벗 고스트’ 예고편 공개, 커리 바커가 ‘옵세션’ 흥행 전에 찍은 영화 - Martin Cid Magazine",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXVfcGc3eng1UHAyWno1TVZtWWtXVE1WTXRpOU9wTUFhb1NncDZ4RWw2aTJkeG1yanhwZGtudzlyVWxKWDNval8ydlJiTFpfT2VRYUVEMkVRMlIwTzIzUDBxUV9RWWRKVDhjeGtPQ3ZEQTdXbkhVR1JSQkgyVFhDMUpuTEczQQ?oc=5",
-          "publishedAt": "2026-12-23T22:00:00.000Z",
-          "source": "Martin Cid Magazine"
+          "title": "'2026 SBS 연예대상', 드라마 '김부장' 패러디 2차 티저 공개…차태현·전현무·주우재 출격 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrcXBYX3BZdXhpNXR4SXBSTnRVdDJXSEJpQVZSNjNGVy0wN09HV1FIV0J0VTI1bkswUWF6RU1jMkJIamVnbEhrVzRMMkVLajRMUXlVWDA5cVNWYnVjcWsxSDFvaGxNbjhUem9TUXFn?oc=5",
+          "publishedAt": "2026-12-23T19:44:50.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "뽀로로극장판하늘도시대모험",
+      "title": "뽀로로 극장판 하늘도시 대모험",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-07T08:32:38.000Z",
+      "latestAt": "2026-12-24T00:30:35.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "산타 썰매 올라탄 크롱·루피·에디…'뽀로로 극장판 하늘도시 대모험' 새 포스터 - SBS연예뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoX3hsWndpY2VPRk1sM0Nyb2lDYm42djMtVzJHdG9SbjRnYnkwTWd1UllaXzR1Wkh2U1JiYXBkZldUZG1salU1emMtSXkyN0JqVFE3eHdVZEtldjc5SlZZcGRyNVdCaTBRYjV1bdIBbEFVX3lxTFBoX3hsWndpY2VPRk1sM0Nyb2lDYm42djMtVzJHdG9SbjRnYnkwTWd1UllaXzR1Wkh2U1JiYXBkZldUZG1salU1emMtSXkyN0JqVFE3eHdVZEtldjc5SlZZcGRyNVdCaTBRYjV1bQ?oc=5",
+          "publishedAt": "2026-12-24T00:30:35.000Z",
+          "source": "SBS연예뉴스"
         }
       ],
       "officialVideos": [],
@@ -280,14 +456,86 @@
       "official": false,
       "kind": "film",
       "firstSeenAt": "2026-12-23T17:48:06.000Z",
-      "latestAt": "2026-12-23T17:48:06.000Z",
+      "latestAt": "2026-12-24T00:42:35.000Z",
       "fresh": true,
       "articles": [
         {
           "title": "‘옵세션’ 감독의 신작 공포 영화…’애니씽 벗 고스트’ 예고편 공개 - 필더무비",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02SUNhNGF3Vi1FTmRYVUVxQ3Y0aWx0d1BmZnNrOUhyT1ZHUG5kdDVzb0NobmhBRHhnNkxQUnF4VXluQlROX3FJQzM2V3Rmd181MllERmo0eGFxVk3SAWBBVV95cUxOUmZ0ZDNSZ0x5bFFibFRWUUdEV1dpdHl6VU1rZEE5cEZ2T1Y1VmxRQzAtNFVMWFoxVGZIVDIwQlJCUm5qUHpNZVY4SXExUTdVQUNMelpXZ3JyeVJlLWhUeUI?oc=5",
-          "publishedAt": "2026-12-23T17:48:06.000Z",
+          "publishedAt": "2026-12-24T00:42:35.000Z",
           "source": "필더무비"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "이상가족",
+      "title": "이상 가족",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-17T05:36:26.000Z",
+      "latestAt": "2026-12-24T04:11:37.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "영화 '이상 가족' 메인 예고편 공개 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBMmRtbUFKcjExaXJMMFhZN193WFllTlR5Rk1VWjdBTVlvbkkwQWprQ3FDOFFjLUd2MGxYdTJOUmpJbEhtVk9xWXBxaXhyOThjUFNVWTFwRU1zSm02TVhVREU0dUpSeEg4MGJvNUhBb213dw?oc=5",
+          "publishedAt": "2026-12-24T04:11:37.000Z",
+          "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "최종악장울려라유포니엄",
+      "title": "최종악장 울려라! 유포니엄",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-24T01:09:44.000Z",
+      "latestAt": "2026-12-24T01:09:44.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'울려라! 유포니엄' 마지막 극장판 '최종악장 울려라! 유포니엄' 내년 1월 개봉 확정 - 게임포커스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xRVp4Y1J6M193Vkx0dE93OVVlNFB2N19XQnQzdmd0LWFnQ1dpcUdldkdacVNQbkJpcEJCU1ZnbEZucXRtelViNzJwZDZna2xaRmEwZk1wOGdZNzM0LXJLTQ?oc=5",
+          "publishedAt": "2026-12-24T01:09:44.000Z",
+          "source": "게임포커스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "히든싱어",
+      "title": "히든싱어",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-24T02:59:49.000Z",
+      "latestAt": "2026-12-24T02:59:49.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'히든싱어', 시즌9 제작 확정…싱크로율 99.9% 도전 - 더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HWVFCTXlncnRQQndNb0NoS3EyODJlVDRDNlVYY1VfajkxUnpnUEg2Ty0zUFV0b0M5b3V2MncyQVFyZDhqRXNXTHBYaGo2TU9kQW01QWhWVURsZjhN0gFXQVVfeXFMT3pnWW1hQnN4ZFMyR3BpN1VzdGhJUTBmWlBkSVNKeGF5c1M0MDRmVVc2T1ZaLUQtT3FHZWlVbG9tR3VyaDJYOE5XVDhERW1sTEhUV2czdXFB?oc=5",
+          "publishedAt": "2026-12-24T02:59:49.000Z",
+          "source": "더팩트"
         }
       ],
       "officialVideos": [],

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-24T00:07:36.606Z",
+  "updatedAt": "2026-12-24T05:55:48.429Z",
   "works": [
     {
       "key": "미스터바코드",
@@ -341,7 +341,7 @@
       ],
       "sourceCount": 3,
       "official": false,
-      "kind": "unknown",
+      "kind": "drama",
       "firstSeenAt": "2026-12-23T00:55:29.000Z",
       "latestAt": "2026-12-23T06:39:10.000Z",
       "fresh": true,
@@ -353,16 +353,16 @@
           "source": "뉴스플릭스"
         },
         {
+          "title": "유지연, 드라마 ‘시고르 아모르’ 출연 확정! 단아한 매력의 단팥빵 가게 사장 변신 - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUcFdYUEdEcHg5dzdPdnlpVzNfakVLcTAybDV1ZVp6enc5c3RobGNPaDFLVnJSamVOakJYNUp2cnBqSHUxdWNLWkI2bENQTkx0eWg1d01qVGVBS21Lb2pYOGktcw?oc=5",
+          "publishedAt": "2026-12-23T04:11:29.000Z",
+          "source": "RNX뉴스"
+        },
+        {
           "title": "유지연, ‘시고르 아모르’ 출연 확정..단아한 단팥빵 가게 사장 변신 - 브레이크뉴스",
           "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ycF9SSEJoemxQdG5WTzVqU0JTTHYzbDZ4QXB0RVZKSVFSU0x6TE96cUxrTDJfYmdGeVBObEZmQnRDUQ?oc=5",
           "publishedAt": "2026-12-23T01:28:00.000Z",
           "source": "브레이크뉴스"
-        },
-        {
-          "title": "유지연, ‘시고르 아모르’ 출연 확정...단아한 매력의 단팥빵 가게 사장 변신 - 아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TRGxpMXRXckFNVDhTTE9BV2xReXNERUswUElEV1NFa2JXa2dxZElEUUoxMl9hZDNSeEFkRFFiZkJ1QmE4c2d2OUVHM3ctTl85OTVzUDJLWTZXMTEzalZCa0ZveVZNX3VjYjByQ0VKeVhmdGNs?oc=5",
-          "publishedAt": "2026-12-23T00:55:29.000Z",
-          "source": "아시아뉴스통신"
         }
       ],
       "officialVideos": [],
@@ -546,22 +546,7 @@
         }
       ],
       "officialVideos": [],
-      "competitorVideos": [
-        {
-          "videoId": "Zej8JJnlNKs",
-          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
-          "publishedAt": "2026-12-14T07:05:00.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
-        },
-        {
-          "videoId": "UEYSa2QHF30",
-          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
-          "publishedAt": "2026-11-26T09:59:37.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
-        }
-      ],
+      "competitorVideos": [],
       "score": 1
     },
     {
@@ -796,7 +781,7 @@
       "articles": [
         {
           "title": "'아이돌스 테이블', 시즌2 제작 확정… 조가영 PD \"가족같은 유대감 큰 수확\" [일문일답] - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54SlBxc3RKQ2p1NkpHc2poZWVaanZaSUNnMEd1RkhLZXExdkRGQmFrTHVEX3dILU1lVnFUZUN0b3N1d3QyNFdGckZKRGFIblpZdGV0X1B0Q3RGZlRJWEpuOTRZXzBZMFpfOE84?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VM3FXZTAwRGJ0bkszVllnQlIxQ1lpN1I4ckRUcTZjMzJtVjhxZnZoWTROLU1KLXRybE1wYXRBMDRhTEFoemk5LWstUm1OR3BZUXMwNzdaeGFQbF9aVmw4Yk9zN1NqdVFBRlZn?oc=5",
           "publishedAt": "2026-12-23T04:26:14.000Z",
           "source": "티브이데일리"
         }
