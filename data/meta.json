@@ -4088,7 +4088,7 @@
   "language": "TypeScript"
  },
  "clipy-recorder/clipy": {
-  "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+  "description": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
   "language": "Rust"
  },
  "cloudflare/agentic-inbox": {
@@ -5102,6 +5102,14 @@
  "ftyguybiuiunhiuhniuu/fase": {
   "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
   "language": "JavaScript"
+ },
+ "future-agi/future-agi": {
+  "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+  "language": "Python"
+ },
+ "future-agi/omega": {
+  "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+  "language": "TypeScript"
  },
  "fxsjy/jieba": {
   "description": "结巴中文分词",
@@ -6356,7 +6364,7 @@
   "language": "Python"
  },
  "l0ng-ai/openidea": {
-  "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+  "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
   "language": "TypeScript"
  },
  "labmlai/annotated_deep_learning_paper_implementations": {
