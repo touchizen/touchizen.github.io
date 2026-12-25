@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T00:07:36.579Z",
+  "works": [
+    {
+      "key": "가토",
+      "title": "가토",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-23T23:02:32.000Z",
+      "latestAt": "2026-12-24T19:09:14.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "디즈니·픽사 신작 '가토', 내년 3월 10일 국내 개봉…스페셜 포스터 공개 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPdGxWdmFaOEZZTkVHb2pOUDJxak9FSWxsZFZFeUJRN0hlS29IWHJNQU9hRjdpZkhGazFEZTNCMnpHUGxOVDJaOW5rc1dvTHRMb0ZHR1g3ZFM0cHRKRGpTTTNBSWJVX0VzS1JoWVVn?oc=5",
+          "publishedAt": "2026-12-24T19:09:14.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "국제시장2",
+      "title": "국제시장2",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:02:54.000Z",
+      "latestAt": "2026-12-24T18:12:44.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'국제시장2' 이성민X강하늘X문소리, 크리스마스 셀피 전격 공개… 1월 27일 개봉 확정 - 스포츠한국",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IblktZjJkQ2RiRWw4aVFYU0Rqck5Ed2c2cnFfV0FlZmxLVUp6N0NUWkg2Zld0dGdERGdYNURnRkszcndiY19hRHJra1JILWw2dWpDMUFqeGk0R3oyZXZ1Rm1VWUM3TWIzc1dtalcxZlfSAXRBVV95cUxPZDVPWkszeW5ZWndxYmotSG13enJEQ0RSQjkzRTNTUVZsdEFXSnJ3T0hESmVtdVNuQmtHLUItdVM4djc2cmp6QzFYY3lfaUhWVTBXVmpIYm5RMVJNaWlZMGN2SlhJeUJobTVpSndQU29zUFNrSw?oc=5",
+          "publishedAt": "2026-12-24T18:12:44.000Z",
+          "source": "스포츠한국"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        },
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
+      "score": 1
+    }
+  ]
+}

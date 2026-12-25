@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T16:24:03.104Z",
+  "updatedAt": "2026-12-25T00:07:36.579Z",
   "works": [
     {
       "key": "지옥에서온판사2",
@@ -182,7 +182,7 @@
       "kind": "drama",
       "firstSeenAt": "2026-12-22T23:01:34.000Z",
       "latestAt": "2026-12-24T03:09:47.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "허성태 ‘미스터 바코드’ 출연 확정…전직 암살팀 리더 - 재경일보",
@@ -368,13 +368,13 @@
       "official": false,
       "kind": "unknown",
       "firstSeenAt": "2026-12-22T04:50:28.000Z",
-      "latestAt": "2026-12-24T04:31:43.000Z",
+      "latestAt": "2026-12-24T04:43:28.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "[보도자료] '가족계획' 시즌2, 3-4화 크리스마스 당일 오전 10시 공개 확정! 크리스마스 아침부터 쫄깃한 재미와 통쾌한 카타르시스 - 쿠팡 뉴스룸",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMkVmcUsySFNMQlhQbkNwSXlzTXBHQ3pOLTZkX2VobjNaTEdxb0ltZ01GWVVhV0ZRX3k0aEhjZ2dncVptRXcwcWh0QkJPODlxZHc?oc=5",
-          "publishedAt": "2026-12-24T04:31:43.000Z",
+          "title": "[보도자료] ‘가족계획’ 시즌2, 3-4화 크리스마스 당일 오전 10시 공개 확정! 크리스마스 아침부터 쫄깃한 재미와 통쾌한 카타르시스 - 쿠팡 뉴스룸",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ybUxwWWtVY1U3M2hTRGZ6dUczM19tY1dhSFpDd2RLc0FwcUJsc3BscVZzRHJJWmlRRGJMbjJvb1NZbWRjMTdpQnlDWEMzQzk0bXI3Q2EtRVRXeGR4bGhWRUFB?oc=5",
+          "publishedAt": "2026-12-24T04:43:28.000Z",
           "source": "쿠팡 뉴스룸"
         }
       ],
@@ -701,6 +701,30 @@
       "score": 1
     },
     {
+      "key": "연예대상",
+      "title": "연예대상",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-24T05:41:51.000Z",
+      "latestAt": "2026-12-24T05:41:51.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "전현무, 3사 연예대상 모두 출격…KBS 40주년 대상 7파전→MBC·SBS 패러디 티저까지 ('연예대상') - MHN스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nSG5udS1PNEJNQTA2OVE4c21XTjBHdU5BdGkzakNvZ1g3Z3NwcmtKc014UDVHTEs2OG5nWVJYakNqWTJ2SVUwNUxXUGVET3AzVnBzMnlYX0t6MTZFd2pST0NDOA?oc=5",
+          "publishedAt": "2026-12-24T05:41:51.000Z",
+          "source": "MHN스포츠"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "옐로우레터스",
       "title": "옐로우 레터스",
       "events": [
@@ -785,7 +809,7 @@
       "kind": "film",
       "firstSeenAt": "2026-12-22T17:02:09.000Z",
       "latestAt": "2026-12-24T12:32:53.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "전설의 게임 원작 40년을 기다린 블록버스터 '젤다의 전설' 2027년 4월 개봉 확정 & 예고편 공개! - 연예투데이뉴스",

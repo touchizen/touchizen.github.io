@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-24T16:24:03.104Z",
+  "updatedAt": "2026-12-25T00:07:36.579Z",
   "works": [
     {
       "key": "미스터바코드",
@@ -413,6 +413,36 @@
       "score": 3
     },
     {
+      "key": "러브액츄얼리",
+      "title": "러브 액츄얼리",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-23T02:23:47.000Z",
+      "latestAt": "2026-12-23T08:17:28.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "크리스마스 명작 '러브 액츄얼리' 오늘 재개봉…새 포스터 공개 - 맥스무비",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KR3ZXQ1VzYl9aY3NKcVEtbFNrVlBaR0dnNmVsUGxEN0JGYzVCeDMyWHFtRXpZbEhDcHFlTk1RWGFTaldJVF8ydjczMWZEX2tGT1BxZF9mTk9CcXpSSlItN2w1Q21ENXl5U2hr?oc=5",
+          "publishedAt": "2026-12-23T08:17:28.000Z",
+          "source": "맥스무비"
+        },
+        {
+          "title": "‘러브 액츄얼리’, 개봉 기념 크리스마스 씰 포스터 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tOW4yNXd4WEM5MkZMUFBfZEpkbkJrNWhnR2tqSmxNYTdISnp4dXhSb1puTGtsSzNnM0FySFlOY2RlT3U2dzF2UWtveGNrR1pTOExsNTNsZVdsYUU4Vlg2Y3NOR1g1TW5EQ2xN0gFvQVVfeXFMTkZKWEJKRjcybmFId0dOR2JTNzhNWEJ2Q2ZNOGdVWGMtN3F3NExQRG04czU1Mlc2OWdDQkNOU0dEV3JRWlZiY3hXRkliZmtqdVhLOXJROWdMVHJTV2lXX1Y2ZEUyQjkycldzck15bzJB?oc=5",
+          "publishedAt": "2026-12-23T02:23:47.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "은혜로운",
       "title": "은혜로운",
       "events": [
@@ -674,30 +704,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44N1JKUW9JcEZmaWpqX05VVG1MMTNjeFBMSklvOWJFek5UTnE0bm96Q01SeV93X2ZITHZOM096Q0I0emhXSDhwT0V0NjM0enhNZUl2SjZKRVlJajlQdVpZdEFHSks?oc=5",
           "publishedAt": "2026-12-23T00:26:47.000Z",
           "source": "bnt뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "러브액츄얼리",
-      "title": "러브 액츄얼리",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-23T08:17:28.000Z",
-      "latestAt": "2026-12-23T08:17:28.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "크리스마스 명작 '러브 액츄얼리' 오늘 재개봉…새 포스터 공개 - 맥스무비",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KR3ZXQ1VzYl9aY3NKcVEtbFNrVlBaR0dnNmVsUGxEN0JGYzVCeDMyWHFtRXpZbEhDcHFlTk1RWGFTaldJVF8ydjczMWZEX2tGT1BxZF9mTk9CcXpSSlItN2w1Q21ENXl5U2hr?oc=5",
-          "publishedAt": "2026-12-23T08:17:28.000Z",
-          "source": "맥스무비"
         }
       ],
       "officialVideos": [],
