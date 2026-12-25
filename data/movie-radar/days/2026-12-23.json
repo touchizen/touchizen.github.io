@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-25T05:48:48.429Z",
+  "updatedAt": "2026-12-25T09:07:41.962Z",
   "works": [
     {
       "key": "미스터바코드",
@@ -619,7 +619,22 @@
         }
       ],
       "officialVideos": [],
-      "competitorVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        },
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
       "score": 1
     },
     {
@@ -713,6 +728,30 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83aGl0NVpvRS15RmdDQnVEM19nNkdGc0ZmS2trWXMyNDJ1bzJVQmR1aURFdVh3UHpIcWpMR2RiOW10TnZ0UVM4ZnlHckM4ZFFfTDBGWjJfUzJZbW9reF8tY1J1Q2h0ZUhWSlo4TkdrWlc?oc=5",
           "publishedAt": "2026-12-22T22:00:00.000Z",
           "source": "비즈엔터"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "문무",
+      "title": "문무",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T13:07:00.000Z",
+      "latestAt": "2026-12-23T13:07:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘문무’ 이현욱, 피 묻은 얼굴에 왕좌 실루엣까지…결방 달랠 스페셜 포스터 공개 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdHI4SFpNS2FUYU8yV3J2RFdlTXFLV0E2RlcwMW1WX0ZxVWVpdHg0REs2aUszZWZtZnNxbEZ4WDhMMlEzOUV6aWdVV0R3UDE3cG1feEhR?oc=5",
+          "publishedAt": "2026-12-23T13:07:00.000Z",
+          "source": "위키트리"
         }
       ],
       "officialVideos": [],

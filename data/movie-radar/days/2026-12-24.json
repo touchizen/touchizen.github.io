@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-25T05:48:48.429Z",
+  "updatedAt": "2026-12-25T09:07:41.962Z",
   "works": [
     {
       "key": "지옥에서온판사2",
@@ -148,6 +148,110 @@
       "score": 6
     },
     {
+      "key": "현혹",
+      "title": "현혹",
+      "events": [
+        "casting",
+        "still",
+        "trailer"
+      ],
+      "sourceCount": 4,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-06T23:06:00.000Z",
+      "latestAt": "2026-12-24T08:35:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "수지·김선호 비주얼 합 뭐야…‘현혹’, 매혹적인 멜로 스틸 공개 - 일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzdElRX3p0Z25pNG5fb2txS0NOX01obzBaLWdkaFZ4d1RvNExNcUg5bE53NzAxM2l5aXB2V3JqLWlmVHJ3WV8wOWJsWWRsaVcwQTlZMXFlbTdMV0k?oc=5",
+          "publishedAt": "2026-12-24T08:35:00.000Z",
+          "source": "일간스포츠"
+        },
+        {
+          "title": "[단독] 김소현, \\'현혹\\' 출연 확정…수지·김선호 만난다 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtZVQ3bUI0SVVoN211Yk5wZFl6dFVHeFF0U3JaRHY1djdHd2ZMajViYWViR0tjWndJdW94cmFlSUItOTcxdGwwUkhYREdwN3hYTVk0NHRXY1Q4VHd5YVBNSkltclFuWTA5cm00?oc=5",
+          "publishedAt": "2026-12-24T00:04:00.000Z",
+          "source": "티브이데일리"
+        },
+        {
+          "title": "수지 X 김선호, 이 케미에 현혹되었는가? 멜로 스틸 공개 '현혹' - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wNmw5MnJmMjFpNFgzNWctVVJkMjZnVnpMZm9fQkVyV21udVg5OEhxcVdQTmpIX3lQSU9mbFAyaHkyWURaZGdQSkJaUmx3S0VfUnhmZWJuSXgxLVVCY1hhR055T0pKQ3J1X2JreTdYQTJqazBj?oc=5",
+          "publishedAt": "2026-12-23T23:19:35.000Z",
+          "source": "스타데일리뉴스"
+        },
+        {
+          "title": "수지 뱀파이어 변신 통했다…‘현혹’ 예고편 48시간만 1,317만 뷰 돌파 - 뉴스엔",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mdDFVSlVWWDRDVExVcWd1QktFWFpvcXZVa1RjNTh4N3FnTE1PaTlWZUstZlJOMENnMkR5Z3hvY0lONlhGenlDOWt2VWJmaUd2SVNydXpTY1BianJJZk5teS1VMTdkT2Fz?oc=5",
+          "publishedAt": "2026-12-23T22:51:44.000Z",
+          "source": "뉴스엔"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "31SMcLqAGOE",
+          "title": "와.. 《현혹》 반전 정체 지렸다..🔥 흡혈귀 사냥꾼 진린 '김선호' X 뱀파이어 '수지'의 시대를 뛰어넘는 사랑 이야기ㄷㄷ (+ 1,2월 한국영화 라인업)",
+          "publishedAt": "2026-12-17T10:30:05.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=31SMcLqAGOE"
+        },
+        {
+          "videoId": "uBBrjNHDkag",
+          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
+          "publishedAt": "2026-12-03T09:11:04.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
+        }
+      ],
+      "score": 4
+    },
+    {
+      "key": "효녀구복이",
+      "title": "효녀 구복이",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T00:16:52.000Z",
+      "latestAt": "2026-12-24T05:18:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "김시은 ‘효녀 구복이’, 남편 죽음에 의문..1차 티저 속 가족 전쟁 서막 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBJZjREcHV6OXU2Z1RjMFNBN2VRbkVaVlFyYzBIVmlJRjV6aUViWHNGS0FpamZEaHFKeXYydlBMb1pvQQ?oc=5",
+          "publishedAt": "2026-12-24T05:18:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "‘효녀 구복이’ 사랑과 상처, 가족의 욕망과 갈등까지! 천덕꾸러기 막내딸 김시은의 파란만장 인생 압축한 1차 티저 영상 전격 공개 - 아시아뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kT19HNWpwMjZSSXl3T29xUFcxLUl1YXdUTjM2eElBdVpVMkxLdjFPMWs1bzdwamM2RExWRVlvbk1HaVZMX0FsdDZJZndVdEdMaDY4X21TZ1d5d3VXOU1FUTBnVWpsVzk4bGZ3eG1yaWQ2SXdH?oc=5",
+          "publishedAt": "2026-12-24T00:31:38.000Z",
+          "source": "아시아뉴스통신"
+        },
+        {
+          "title": "'효녀 구복이' 티저 포스터 공개 - 내외뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fWnJ4ZFJSUlZ0TU5nRl9XRW1zcUN2NXBrSV9wUGFScG1OaDhFQ2Zud192M1pod2xCbFltRXJzS0J0Njh1aFkwTUV3TENOVnM1TWpJM1BFdDh4N2ZrWEF6MW1yWXFITUdCbk03M9IBcEFVX3lxTE9hNDhnRHdCcmxDUmRVZWRQZ0J1QjBpR1U4VG5tTEUxYlZzSElqWm9RRExfQzFmWG01RTIxWTN1SUtUQW1Ob0kxdENVUEJUNGdqb090OGxvZUlWNml1YW5zY2RzRTlpbF9QYlAxV3hodC0?oc=5",
+          "publishedAt": "2026-12-23T20:50:00.000Z",
+          "source": "내외뉴스통신"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "8GW7eqc8U-M",
+          "title": "[효녀 구복이 1차 티저] 사고뭉치 막내딸 김시은의 반란이 시작된다 , MBC 270118 방송",
+          "publishedAt": "2026-12-24T00:00:30.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=8GW7eqc8U-M"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 4
+    },
+    {
       "key": "결혼할결심",
       "title": "결혼할 결심",
       "events": [
@@ -179,7 +283,7 @@
       ],
       "sourceCount": 3,
       "official": false,
-      "kind": "drama",
+      "kind": "unknown",
       "firstSeenAt": "2026-12-22T23:01:34.000Z",
       "latestAt": "2026-12-24T03:09:47.000Z",
       "fresh": false,
@@ -280,45 +384,6 @@
         }
       ],
       "officialVideos": [],
-      "competitorVideos": [],
-      "score": 3
-    },
-    {
-      "key": "효녀구복이",
-      "title": "효녀 구복이",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-23T00:16:52.000Z",
-      "latestAt": "2026-12-24T00:31:38.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "‘효녀 구복이’ 사랑과 상처, 가족의 욕망과 갈등까지! 천덕꾸러기 막내딸 김시은의 파란만장 인생 압축한 1차 티저 영상 전격 공개 - 아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kT19HNWpwMjZSSXl3T29xUFcxLUl1YXdUTjM2eElBdVpVMkxLdjFPMWs1bzdwamM2RExWRVlvbk1HaVZMX0FsdDZJZndVdEdMaDY4X21TZ1d5d3VXOU1FUTBnVWpsVzk4bGZ3eG1yaWQ2SXdH?oc=5",
-          "publishedAt": "2026-12-24T00:31:38.000Z",
-          "source": "아시아뉴스통신"
-        },
-        {
-          "title": "'효녀 구복이' 티저 포스터 공개 - 내외뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fWnJ4ZFJSUlZ0TU5nRl9XRW1zcUN2NXBrSV9wUGFScG1OaDhFQ2Zud192M1pod2xCbFltRXJzS0J0Njh1aFkwTUV3TENOVnM1TWpJM1BFdDh4N2ZrWEF6MW1yWXFITUdCbk03M9IBcEFVX3lxTE9hNDhnRHdCcmxDUmRVZWRQZ0J1QjBpR1U4VG5tTEUxYlZzSElqWm9RRExfQzFmWG01RTIxWTN1SUtUQW1Ob0kxdENVUEJUNGdqb090OGxvZUlWNml1YW5zY2RzRTlpbF9QYlAxV3hodC0?oc=5",
-          "publishedAt": "2026-12-23T20:50:00.000Z",
-          "source": "내외뉴스통신"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "8GW7eqc8U-M",
-          "title": "[효녀 구복이 1차 티저] 사고뭉치 막내딸 김시은의 반란이 시작된다 , MBC 270118 방송",
-          "publishedAt": "2026-12-24T00:00:30.000Z",
-          "channel": "MBCdrama",
-          "url": "https://www.youtube.com/watch?v=8GW7eqc8U-M"
-        }
-      ],
       "competitorVideos": [],
       "score": 3
     },
@@ -609,7 +674,22 @@
         }
       ],
       "officialVideos": [],
-      "competitorVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        },
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
       "score": 1
     },
     {
@@ -825,6 +905,30 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xRVp4Y1J6M193Vkx0dE93OVVlNFB2N19XQnQzdmd0LWFnQ1dpcUdldkdacVNQbkJpcEJCU1ZnbEZucXRtelViNzJwZDZna2xaRmEwZk1wOGdZNzM0LXJLTQ?oc=5",
           "publishedAt": "2026-12-24T01:09:44.000Z",
           "source": "게임포커스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "카드한장에우정이",
+      "title": "카드 한 장에 우정이…",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-24T06:17:13.000Z",
+      "latestAt": "2026-12-24T06:17:13.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "디즈니+, ‘카드 한 장에 우정이…’ 2화 스틸 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SMTFrV0xsZlNITzdwREI0SDJsMDVPTkdHUW43RmJ1aEdiLVFpcUxPUzNma2JxeVh3WmVtbVVTRXJJbnVKSUV5UkF4NVhGeVRtMnEyUEJaZlpDU3Eza0Q3b1dtUm4takViclV30gFvQVVfeXFMT0hFOFhLeG5CZ2czM3VCVmY5a2lPVDB0S05BT0tQMkUza2tpM2hLTjk2dFBRT0l1THpXalJXbkhEVG5tLVQtUHd1SmJOOEZDdHRnNGVWVWh6bjlEdURaN3FBTVhaSWVzOXprQkRoOHRV?oc=5",
+          "publishedAt": "2026-12-24T06:17:13.000Z",
+          "source": "한스경제"
         }
       ],
       "officialVideos": [],

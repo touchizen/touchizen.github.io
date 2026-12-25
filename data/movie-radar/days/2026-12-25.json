@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T05:48:48.429Z",
+  "updatedAt": "2026-12-25T09:07:41.962Z",
   "works": [
     {
       "key": "가토",
@@ -47,7 +47,22 @@
         }
       ],
       "officialVideos": [],
-      "competitorVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        },
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
       "score": 1
     },
     {
@@ -68,6 +83,30 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10OFJiOFJtQ3RBWF9welU2SUdxNVZqWUk0QUpUa0ZRcDA4UlhVWmdXQkM5dHdfZUdrd1R3VjB4RmlSSUJMM1Y5cV95N0swM19MUEJ6UGNiY25vWHgt0gFiQVVfeXFMTWtJYkthMnNqdV9taUJId0NvWkR0NEJaZFRmRXhDNDAwTVppa01OX2FGSUVybjBncW9LRlBFLXJiT1ZiemxQLUd3STZJY0w1blg4RzU3eXJYVTI4TGktRVF4aXc?oc=5",
           "publishedAt": "2026-12-24T20:48:07.000Z",
           "source": "필더무비"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "iconicboxunboxing",
+      "title": "ICONIC BOX : UNBOXING",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-25T05:43:37.000Z",
+      "latestAt": "2026-12-25T05:43:37.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "god 공연 다큐 ‘ICONIC BOX : UNBOXING’, 1월 20일 CGV 단독 개봉 확정 - 지피코리아",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPdlJwWjRKUm9QOXBRejgtLUJ6a2FXWF90RTdueVRQZXE0Qkd2c2xiYmJPYXN4S1lySERzcjVZOXoyZHJ0blNrdVhBT3gyczZCQ0thMExJeXZ5dkR4TXhVOXZGWW5UVFptYmfSAW5BVV95cUxNX3FWamgwbC1IYUQ5U092QktrNGFTREs0UTVTNzlJS0Rvdmp0SVRjWG1UQm1yWFYwNUROSWstMVNuVFN4OFRONlh2M0huaGZnZC1lTEc4dGNrc3VKMC00T2JvUUpTT2RBcmdla0lTdw?oc=5",
+          "publishedAt": "2026-12-25T05:43:37.000Z",
+          "source": "지피코리아"
         }
       ],
       "officialVideos": [],
