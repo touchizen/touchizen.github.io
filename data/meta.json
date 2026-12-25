@@ -4,7 +4,7 @@
   "language": "Python"
  },
  "0x0funky/agent-sprite-forge": {
-  "description": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
   "language": "Python"
  },
  "0xAX/linux-insides": {
@@ -149,7 +149,7 @@
  },
  "AdguardTeam/AdGuardHome": {
   "description": "Network-wide ads & trackers blocking DNS server",
-  "language": "TypeScript"
+  "language": "Go"
  },
  "Adkid-Zephyr/anti-defensive-writing-Skill": {
   "description": "极致轻量｜阻止论文的防御性写作 | Anti-defensive writing for academic papers — 学术写作原则 Skill + prompt pack (CN/EN)",
@@ -464,7 +464,7 @@
   "language": "Python"
  },
  "BuilderIO/agent-native": {
-  "description": "A framework for building agentic apps",
+  "description": "Apps that adapt to every person",
   "language": "TypeScript"
  },
  "BuilderIO/skills": {
@@ -1148,7 +1148,7 @@
   "language": "Python"
  },
  "HKUDS/DeepTutor": {
-  "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
+  "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
   "language": "Python"
  },
  "HKUDS/Game-Anything": {
@@ -1344,7 +1344,7 @@
   "language": "TypeScript"
  },
  "Jakubantalik/transitions.dev": {
-  "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+  "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
   "language": "HTML"
  },
  "Jeffallan/claude-skills": {
@@ -2196,7 +2196,7 @@
   "language": "Python"
  },
  "Raphire/Win11Debloat": {
-  "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
+  "description": "A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable telemetry, get rid of ads and suggestions, and much more.",
   "language": "PowerShell"
  },
  "Ray-lea/Argus": {
@@ -2442,6 +2442,10 @@
  "TauricResearch/TradingAgents": {
   "description": "TradingAgents: Towards Agentic Finance Research",
   "language": "TypeScript"
+ },
+ "TeamBitChord/BitChord": {
+  "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+  "language": "Kotlin"
  },
  "TeamNewPipe/NewPipe": {
   "description": "A libre lightweight streaming front-end for Android.",
@@ -3594,6 +3598,10 @@
  "babysor/MockingBird": {
   "description": "🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time",
   "language": "Python"
+ },
+ "babysor/UniversalThroat": {
+  "description": "🚀 Mock a throat to speak, in real-time",
+  "language": "Rust"
  },
  "backnotprop/plannotator": {
   "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. ",
@@ -5423,6 +5431,10 @@
   "description": "A tool for writing better scripts",
   "language": "JavaScript"
  },
+ "googlecolab/google-colab-cli": {
+  "description": "A CLI for interacting with Google Colab runtimes",
+  "language": "Python"
+ },
  "googleworkspace/cli": {
   "description": " Community CLI for Google Workspace APIs.",
   "language": "Rust"
@@ -6508,7 +6520,7 @@
   "language": "TypeScript"
  },
  "lingfengQAQ/webnovel-writer": {
-  "description": "基于 Claude Code 的长篇网文辅助创作系统，解决 AI 写作中的「遗忘」和「幻觉」问题，支持 200 万字量级 连载创作。",
+  "description": "长篇网文 AI 辅助创作工作台，本地管理设定、大纲与书稿，防遗忘防幻觉、断更无损恢复，支持百万字级连载。",
   "language": "Python"
  },
  "linguo2625469/workbuddy2api-panel": {
@@ -6804,7 +6816,7 @@
   "language": null
  },
  "mcncarl/yichen-skills": {
-  "description": "9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, archiving, transcription and publishing. For Claude Code, Codex and compatible agents. Personal non-commercial use.",
+  "description": "公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, archiving, transcription and publishing. For Claude Code and Codex. Personal non-commercial use.",
   "language": "Python"
  },
  "mdiri-ai/SoduWork": {
@@ -7112,7 +7124,7 @@
   "language": "Python"
  },
  "mjmirza/app-store-compliance": {
-  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 122 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
   "language": "Shell"
  },
  "mksglu/context-mode": {
@@ -7652,7 +7664,7 @@
   "language": "HTML"
  },
  "open-free-llm-api/awesome-freellm-apis": {
-  "description": "134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex.",
+  "description": "296+ free LLM APIs & free API keys from 21 providers — synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM, Groq, OpenRouter. One-click setup for Claude Code, Cursor, Codex & OpenCode.",
   "language": null
  },
  "open-gsd/gsd-core": {
@@ -8696,7 +8708,7 @@
   "language": "Shell"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "language": "Python"
  },
  "siddharthvaddem/openscreen": {
@@ -9880,7 +9892,7 @@
   "language": "Rust"
  },
  "wshobson/agents": {
-  "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+  "description": "Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
   "language": "Python"
  },
  "wuyoscar/GPT-Image2-Skill": {
@@ -10218,6 +10230,10 @@
  "zhayujie/CowAgent": {
   "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
   "language": "Python"
+ },
+ "zheznanohana/nekodrop": {
+  "description": "One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。",
+  "language": "Rust"
  },
  "zhishile/codex-auth-helper": {
   "description": "Codex登陆助手：安全地在本地导出您的已登录 ChatGPT 会话配置，生成符合 Codex 规范的 auth.json 本地备份文件。",
