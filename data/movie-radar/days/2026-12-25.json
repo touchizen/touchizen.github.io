@@ -1,7 +1,102 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T09:07:41.962Z",
+  "updatedAt": "2026-12-25T16:29:31.265Z",
   "works": [
+    {
+      "key": "아이돌스",
+      "title": "아이돌스",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": true,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-24T21:29:00.000Z",
+      "latestAt": "2026-12-24T21:29:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[공식] 입봉작부터 터졌다…스키즈 필릭스에 공개 ♥러브콜→시즌2 제작 확정한 엠넷 '아이돌스' - 텐아시아",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55Wlp1RWd1cmI4N3lISzg4eU96TjlPWGxhUWd3a3dzd1ZGSmVyUndVX3VtZE15cVk1b2xwWnhFdkt5YmRzeC1VcmNfUHFEcExfMmpFUzJjNERNSEU?oc=5",
+          "publishedAt": "2026-12-24T21:29:00.000Z",
+          "source": "텐아시아"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "국제시장2",
+      "title": "국제시장2",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:02:54.000Z",
+      "latestAt": "2026-12-24T18:12:44.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'국제시장2' 이성민X강하늘X문소리, 크리스마스 셀피 전격 공개… 1월 27일 개봉 확정 - 스포츠한국",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IblktZjJkQ2RiRWw4aVFYU0Rqck5Ed2c2cnFfV0FlZmxLVUp6N0NUWkg2Zld0dGdERGdYNURnRkszcndiY19hRHJra1JILWw2dWpDMUFqeGk0R3oyZXZ1Rm1VWUM3TWIzc1dtalcxZlfSAXRBVV95cUxPZDVPWkszeW5ZWndxYmotSG13enJEQ0RSQjkzRTNTUVZsdEFXSnJ3T0hESmVtdVNuQmtHLUItdVM4djc2cmp6QzFYY3lfaUhWVTBXVmpIYm5RMVJNaWlZMGN2SlhJeUJobTVpSndQU29zUFNrSw?oc=5",
+          "publishedAt": "2026-12-24T18:12:44.000Z",
+          "source": "스포츠한국"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "fcQWldvZhKQ",
+          "title": "[국제시장2] 진만네 트리🎄",
+          "publishedAt": "2026-12-25T09:00:24.000Z",
+          "channel": "CJ ENM Movie",
+          "url": "https://www.youtube.com/watch?v=fcQWldvZhKQ"
+        }
+      ],
+      "competitorVideos": [
+        {
+          "videoId": "Zej8JJnlNKs",
+          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+          "publishedAt": "2026-12-14T07:05:00.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
+        },
+        {
+          "videoId": "UEYSa2QHF30",
+          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
+          "publishedAt": "2026-11-26T09:59:37.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "key": "2026sbs연예대상",
+      "title": "2026 SBS 연예대상",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-21T08:00:00.000Z",
+      "latestAt": "2026-12-25T12:13:36.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'2026 SBS 연예대상' 2차 티저 공개…차태현·전현무·주우재 '김부장' 패러디 - 국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yUWFKZ0RtTWVsTzRyWTNDVEVnTEF1X3E4VC13QVBJbklpN3RCcUVMRGcwUUFDOTQwMDdtcFh5eGU2N0MxZGx6MkkxWDd4UDJ2SnBHMkFJY3pVcl9RbmtvazhrVmhRZmc1WWZFbU9n?oc=5",
+          "publishedAt": "2026-12-25T12:13:36.000Z",
+          "source": "국제뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
     {
       "key": "가토",
       "title": "가토",
@@ -27,42 +122,51 @@
       "score": 1
     },
     {
-      "key": "국제시장2",
-      "title": "국제시장2",
+      "key": "발레리나",
+      "title": "발레리나",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T00:30:18.000Z",
+      "latestAt": "2026-12-25T08:29:17.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "전종서·김지훈·박유림, 넷플릭스 ‘발레리나’ 캐스팅 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XVUxTU2gxS1dsaE52YmdpTzBTZVpIT1BDN2otamQwcFhxMER1T1paTlhEQzlsX3VYcHRfZ1RycWZ6SUdtN2RDdmRPb1ZGNWlpbHl2Zg?oc=5",
+          "publishedAt": "2026-12-25T08:29:17.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "사랑하라거짓된천사들이여",
+      "title": "사랑하라, 거짓된 천사들이여",
       "events": [
         "release"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-09T23:02:54.000Z",
-      "latestAt": "2026-12-24T18:12:44.000Z",
-      "fresh": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-24T14:26:00.000Z",
+      "latestAt": "2026-12-25T09:48:00.000Z",
+      "fresh": true,
       "articles": [
         {
-          "title": "'국제시장2' 이성민X강하늘X문소리, 크리스마스 셀피 전격 공개… 1월 27일 개봉 확정 - 스포츠한국",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IblktZjJkQ2RiRWw4aVFYU0Rqck5Ed2c2cnFfV0FlZmxLVUp6N0NUWkg2Zld0dGdERGdYNURnRkszcndiY19hRHJra1JILWw2dWpDMUFqeGk0R3oyZXZ1Rm1VWUM3TWIzc1dtalcxZlfSAXRBVV95cUxPZDVPWkszeW5ZWndxYmotSG13enJEQ0RSQjkzRTNTUVZsdEFXSnJ3T0hESmVtdVNuQmtHLUItdVM4djc2cmp6QzFYY3lfaUhWVTBXVmpIYm5RMVJNaWlZMGN2SlhJeUJobTVpSndQU29zUFNrSw?oc=5",
-          "publishedAt": "2026-12-24T18:12:44.000Z",
-          "source": "스포츠한국"
+          "title": "넷플릭스 애니 '사랑하라, 거짓된 천사들이여' 2027년 4월 공개 확정 - Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sT0JVNEUyblQ5RUptdmVfZHlaS0t0Y3pkaUYwZHJybmgwSkpyeGlVZjNsVXZab3dRX2RyWkZtTUtkZFdRSHprOGMxYUt4TnQ3eWRVaVQ5VEYySXJsc0ltbGVqUXRrMWZFMWc?oc=5",
+          "publishedAt": "2026-12-25T09:48:00.000Z",
+          "source": "Dosya Haber"
         }
       ],
       "officialVideos": [],
-      "competitorVideos": [
-        {
-          "videoId": "Zej8JJnlNKs",
-          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
-          "publishedAt": "2026-12-14T07:05:00.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
-        },
-        {
-          "videoId": "UEYSa2QHF30",
-          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
-          "publishedAt": "2026-11-26T09:59:37.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
-        }
-      ],
+      "competitorVideos": [],
       "score": 1
     },
     {
@@ -83,6 +187,54 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10OFJiOFJtQ3RBWF9welU2SUdxNVZqWUk0QUpUa0ZRcDA4UlhVWmdXQkM5dHdfZUdrd1R3VjB4RmlSSUJMM1Y5cV95N0swM19MUEJ6UGNiY25vWHgt0gFiQVVfeXFMTWtJYkthMnNqdV9taUJId0NvWkR0NEJaZFRmRXhDNDAwTVppa01OX2FGSUVybjBncW9LRlBFLXJiT1ZiemxQLUd3STZJY0w1blg4RzU3eXJYVTI4TGktRVF4aXc?oc=5",
           "publishedAt": "2026-12-24T20:48:07.000Z",
           "source": "필더무비"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "야당의원합성",
+      "title": "야당 의원 합성",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-25T07:54:57.000Z",
+      "latestAt": "2026-12-25T07:54:57.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘야당 의원 합성’ 범죄영화 포스터 전파한 前경호본부장…“해임 적법” - 국민일보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lWEJraUgzVlVkbl9mQmxhWHkzc1E4MUlTOXE3Sk5YOWVBMnZ3QlZSOTNCbXJYTFhKQlladTRGeTVvei1VWmhjZmh5MXRNWktqQng4ajdPdS0?oc=5",
+          "publishedAt": "2026-12-25T07:54:57.000Z",
+          "source": "국민일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "지금우리학교는",
+      "title": "지금 우리 학교는",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-25T14:38:32.000Z",
+      "latestAt": "2026-12-25T14:38:32.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "넷플릭스, ‘지금 우리 학교는’ 시즌2 제작 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KbzlRTmpZX3EyUnMtSmIwSjR1UGN2eXd1UFl1ZHJ4Qkc5bFFFbEZ4VFduSENUUHFlWnY5VTZuaGRINFY1RUkxTHcwcVFPUmRjMUhldw?oc=5",
+          "publishedAt": "2026-12-25T14:38:32.000Z",
+          "source": "JTBC"
         }
       ],
       "officialVideos": [],
