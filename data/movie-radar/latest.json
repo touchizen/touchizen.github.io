@@ -1,70 +1,7 @@
 {
-  "generatedAt": "2026-12-26T09:07:40.762Z",
+  "generatedAt": "2026-12-26T15:39:20.617Z",
   "windowHours": 48,
   "works": [
-    {
-      "key": "사랑하라거짓된천사들이여",
-      "title": "사랑하라, 거짓된 천사들이여",
-      "events": [
-        "trailer",
-        "release"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-24T14:26:00.000Z",
-      "latestAt": "2026-12-25T09:48:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "넷플릭스 애니 '사랑하라, 거짓된 천사들이여' 2027년 4월 공개 확정 - Dosya Haber",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sT0JVNEUyblQ5RUptdmVfZHlaS0t0Y3pkaUYwZHJybmgwSkpyeGlVZjNsVXZab3dRX2RyWkZtTUtkZFdRSHprOGMxYUt4TnQ3eWRVaVQ5VEYySXJsc0ltbGVqUXRrMWZFMWc?oc=5",
-          "publishedAt": "2026-12-25T09:48:00.000Z",
-          "source": "Dosya Haber"
-        },
-        {
-          "title": "넷플릭스 ‘사랑하라, 거짓된 천사들이여’ 티저 공개... 2027년 4월 확정 - 인사이트",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HNm1hdTAzVVNaZW9RLTl3cjNxOVRSWTRYeUFNSXZVeXREQXVtN2lPWVlZZ2ZuNFZ1UnlCT1JQVEJNd1VKRF9XQ0p1cjR5dw?oc=5",
-          "publishedAt": "2026-12-24T14:26:00.000Z",
-          "source": "인사이트"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "PLWlOyFlZAQ",
-          "title": "사랑하라, 거짓된 천사들이여 | 공식 티저 예고편 | 넷플릭스",
-          "publishedAt": "2026-12-24T06:00:00.000Z",
-          "channel": "Netflix Korea",
-          "url": "https://www.youtube.com/watch?v=PLWlOyFlZAQ"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 3
-    },
-    {
-      "key": "아이돌스",
-      "title": "아이돌스",
-      "events": [
-        "production"
-      ],
-      "sourceCount": 1,
-      "official": true,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-24T21:29:00.000Z",
-      "latestAt": "2026-12-24T21:29:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "[공식] 입봉작부터 터졌다…스키즈 필릭스에 공개 ♥러브콜→시즌2 제작 확정한 엠넷 '아이돌스' - 텐아시아",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55Wlp1RWd1cmI4N3lISzg4eU96TjlPWGxhUWd3a3dzd1ZGSmVyUndVX3VtZE15cVk1b2xwWnhFdkt5YmRzeC1VcmNfUHFEcExfMmpFUzJjNERNSEU?oc=5",
-          "publishedAt": "2026-12-24T21:29:00.000Z",
-          "source": "텐아시아"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 3
-    },
     {
       "key": "현혹",
       "title": "현혹",
@@ -148,16 +85,33 @@
           "publishedAt": "2026-12-14T07:05:00.000Z",
           "channel": "매드무비",
           "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
-        },
-        {
-          "videoId": "UEYSa2QHF30",
-          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
-          "publishedAt": "2026-11-26T09:59:37.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
         }
       ],
       "score": 2
+    },
+    {
+      "key": "흑백요리사3",
+      "title": "흑백요리사 3",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-09T08:09:32.000Z",
+      "latestAt": "2026-12-26T06:10:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "넷플릭스, '흑백요리사 3' 공식 예고편 공개... “엉망진창으로 한번 해봅시다” - 금강일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAySGJWUkdOcjJ5SFZrcVk2TkFONHlNNm1ZamZVT0xVQW4zclZLNW40Y2tVRGk0MjBwV05vWE5wenVnUi1FbWFqWmQ3VVlyYkw4OUM0ZjVZd2Q4QUJvalJGNjZreXNoVzBad0E?oc=5",
+          "publishedAt": "2026-12-26T06:10:00.000Z",
+          "source": "금강일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "감옥의맛",
@@ -232,23 +186,23 @@
       "score": 1
     },
     {
-      "key": "발레리나",
-      "title": "발레리나",
+      "key": "사랑하라거짓된천사들이여",
+      "title": "사랑하라, 거짓된 천사들이여",
       "events": [
-        "casting"
+        "release"
       ],
       "sourceCount": 1,
       "official": false,
       "kind": "unknown",
-      "firstSeenAt": "2026-12-23T00:30:18.000Z",
-      "latestAt": "2026-12-25T08:29:17.000Z",
+      "firstSeenAt": "2026-12-24T14:26:00.000Z",
+      "latestAt": "2026-12-25T09:48:00.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "전종서·김지훈·박유림, 넷플릭스 ‘발레리나’ 캐스팅 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XVUxTU2gxS1dsaE52YmdpTzBTZVpIT1BDN2otamQwcFhxMER1T1paTlhEQzlsX3VYcHRfZ1RycWZ6SUdtN2RDdmRPb1ZGNWlpbHl2Zg?oc=5",
-          "publishedAt": "2026-12-25T08:29:17.000Z",
-          "source": "JTBC"
+          "title": "넷플릭스 애니 '사랑하라, 거짓된 천사들이여' 2027년 4월 공개 확정 - Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sT0JVNEUyblQ5RUptdmVfZHlaS0t0Y3pkaUYwZHJybmgwSkpyeGlVZjNsVXZab3dRX2RyWkZtTUtkZFdRSHprOGMxYUt4TnQ3eWRVaVQ5VEYySXJsc0ltbGVqUXRrMWZFMWc?oc=5",
+          "publishedAt": "2026-12-25T09:48:00.000Z",
+          "source": "Dosya Haber"
         }
       ],
       "officialVideos": [],
@@ -314,7 +268,7 @@
       "kind": "unknown",
       "firstSeenAt": "2026-12-24T13:47:45.000Z",
       "latestAt": "2026-12-24T20:48:07.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "넷플릭스 ‘삼체’ 시즌2 예고편 공개…더욱 거대해진 SF 스펙터클 - 필더무비",
@@ -345,31 +299,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPdGxWdmFaOEZZTkVHb2pOUDJxak9FSWxsZFZFeUJRN0hlS29IWHJNQU9hRjdpZkhGazFEZTNCMnpHUGxOVDJaOW5rc1dvTHRMb0ZHR1g3ZFM0cHRKRGpTTTNBSWJVX0VzS1JoWVVn?oc=5",
           "publishedAt": "2026-12-24T19:09:14.000Z",
           "source": "https://www.frame-less.co.kr/"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "젤다의전설",
-      "title": "젤다의 전설",
-      "events": [
-        "trailer",
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-22T17:02:09.000Z",
-      "latestAt": "2026-12-24T12:32:53.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "전설의 게임 원작 40년을 기다린 블록버스터 '젤다의 전설' 2027년 4월 개봉 확정 & 예고편 공개! - 연예투데이뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vNTJHTkRJZ19uZHJCci00aF9vcGFtdklZaFNqamo2NklYc2VwS3lMbUMzOGd5VmtlNkxDcDhCeGNRMzJxdml6WEplRGlhcjNfa1hTN0ZiTmNvM3FLVWhTcmNWVV9JZUnSAWtBVV95cUxQRk1Nbi1EMGpqMnBMYTk0QTdzYm1QZlR2NFZXNC1GYmJUTGsxVW0wdVV4bmZtQVdrSldVS1NYTEtPMXdBbUFwandzc1A0Sk5OT1BhcC0xbWdzY2xKS2p4ckdpQVdmMXVJSTVDUQ?oc=5",
-          "publishedAt": "2026-12-24T12:32:53.000Z",
-          "source": "연예투데이뉴스"
         }
       ],
       "officialVideos": [],
@@ -642,7 +571,7 @@
     "금지된여자": "2026-12-25T16:29:31.265Z",
     "너의그라운드": "2026-12-24T00:07:36.606Z",
     "신병더무비": "2026-12-25T00:07:36.579Z",
-    "현혹": "2026-12-26T09:07:40.762Z",
+    "현혹": "2026-12-26T15:39:20.617Z",
     "꽃은미끼야": "2026-12-19T00:07:36.942Z",
     "사짜변호사": "2026-12-08T10:49:52.214Z",
     "궁에는개꽃이산다": "2026-12-09T11:07:08.699Z",
@@ -690,13 +619,13 @@
     "한강": "2026-12-11T00:07:28.335Z",
     "나인투식스": "2026-12-11T00:07:28.335Z",
     "폭설": "2026-12-11T00:07:28.335Z",
-    "흑백요리사3": "2026-12-11T00:07:28.335Z",
+    "흑백요리사3": "2026-12-26T15:39:20.617Z",
     "청어": "2026-12-11T00:07:28.335Z",
     "옐로우레터스발신인미상": "2026-12-11T00:07:28.335Z",
     "로즈오브워": "2026-12-11T09:07:32.915Z",
     "약제사일기": "2026-12-11T14:55:50.054Z",
     "수퍼소닉4": "2026-12-12T00:07:31.607Z",
-    "국제시장2": "2026-12-26T09:07:40.762Z",
+    "국제시장2": "2026-12-26T15:39:20.617Z",
     "낫얼론": "2026-12-12T09:07:31.085Z",
     "두근두근크루즈": "2026-12-12T00:07:31.607Z",
     "국민부자": "2026-12-23T16:30:01.822Z",
@@ -734,7 +663,7 @@
     "블러드액스": "2026-12-15T00:07:34.933Z",
     "범죄도시5": "2026-12-19T09:07:40.422Z",
     "약한영웅": "2026-12-15T19:28:02.404Z",
-    "감옥의맛": "2026-12-26T09:07:40.762Z",
+    "감옥의맛": "2026-12-26T15:39:20.617Z",
     "웨어울프": "2026-12-16T00:07:30.084Z",
     "2026mbc가요대제전": "2026-12-14T00:08:02.337Z",
     "전현무계획": "2026-12-15T19:28:02.404Z",
@@ -826,7 +755,7 @@
     "구미호뎐연의시작": "2026-12-22T00:07:36.904Z",
     "더서드페어런트": "2026-12-23T00:07:37.465Z",
     "쇼맨쉽시즌2더무비": "2026-12-23T16:30:01.822Z",
-    "2026sbs연예대상": "2026-12-26T09:07:40.762Z",
+    "2026sbs연예대상": "2026-12-26T15:39:20.617Z",
     "109876543210": "2026-12-22T09:07:36.482Z",
     "검은악마": "2026-12-22T09:07:36.482Z",
     "엑소시스트마터스": "2026-12-23T16:30:01.822Z",
@@ -868,7 +797,7 @@
     "애니씽벗고스트": "2026-12-26T05:42:22.285Z",
     "한일무당전": "2026-12-25T16:29:31.265Z",
     "지옥에서온판사2": "2026-12-26T00:07:48.284Z",
-    "가토": "2026-12-26T09:07:40.762Z",
+    "가토": "2026-12-26T15:39:20.617Z",
     "최종악장울려라유포니엄": "2026-12-24T16:24:03.104Z",
     "히든싱어9": "2026-12-26T05:42:22.285Z",
     "히든싱어": "2026-12-26T05:42:22.285Z",
@@ -876,11 +805,11 @@
     "연예대상": "2026-12-26T00:07:48.284Z",
     "카드한장에우정이": "2026-12-26T05:42:22.285Z",
     "옐로우레터스": "2026-12-26T05:42:22.285Z",
-    "삼체": "2026-12-26T09:07:40.762Z",
-    "사랑하라거짓된천사들이여": "2026-12-26T09:07:40.762Z",
+    "삼체": "2026-12-26T15:39:20.617Z",
+    "사랑하라거짓된천사들이여": "2026-12-26T15:39:20.617Z",
     "아이돌스": "2026-12-26T09:07:40.762Z",
-    "iconicboxunboxing": "2026-12-26T09:07:40.762Z",
-    "야당의원합성": "2026-12-26T09:07:40.762Z",
-    "지금우리학교는": "2026-12-26T09:07:40.762Z"
+    "iconicboxunboxing": "2026-12-26T15:39:20.617Z",
+    "야당의원합성": "2026-12-26T15:39:20.617Z",
+    "지금우리학교는": "2026-12-26T15:39:20.617Z"
   }
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T09:07:40.762Z",
+  "updatedAt": "2026-12-26T15:39:20.617Z",
   "works": [
     {
       "key": "감옥의맛",
@@ -63,6 +63,30 @@
           "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
         }
       ],
+      "score": 1
+    },
+    {
+      "key": "흑백요리사3",
+      "title": "흑백요리사 3",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-09T08:09:32.000Z",
+      "latestAt": "2026-12-26T06:10:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "넷플릭스, '흑백요리사 3' 공식 예고편 공개... “엉망진창으로 한번 해봅시다” - 금강일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAySGJWUkdOcjJ5SFZrcVk2TkFONHlNNm1ZamZVT0xVQW4zclZLNW40Y2tVRGk0MjBwV05vWE5wenVnUi1FbWFqWmQ3VVlyYkw4OUM0ZjVZd2Q4QUJvalJGNjZreXNoVzBad0E?oc=5",
+          "publishedAt": "2026-12-26T06:10:00.000Z",
+          "source": "금강일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
       "score": 1
     }
   ]

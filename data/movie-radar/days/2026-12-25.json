@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-26T09:07:40.762Z",
+  "updatedAt": "2026-12-26T15:39:20.617Z",
   "works": [
     {
       "key": "아이돌스",
@@ -62,13 +62,6 @@
           "publishedAt": "2026-12-14T07:05:00.000Z",
           "channel": "매드무비",
           "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
-        },
-        {
-          "videoId": "UEYSa2QHF30",
-          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
-          "publishedAt": "2026-11-26T09:59:37.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
         }
       ],
       "score": 2
@@ -156,7 +149,7 @@
       "kind": "unknown",
       "firstSeenAt": "2026-12-24T14:26:00.000Z",
       "latestAt": "2026-12-25T09:48:00.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "넷플릭스 애니 '사랑하라, 거짓된 천사들이여' 2027년 4월 공개 확정 - Dosya Haber",
@@ -180,7 +173,7 @@
       "kind": "unknown",
       "firstSeenAt": "2026-12-24T13:47:45.000Z",
       "latestAt": "2026-12-24T20:48:07.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "넷플릭스 ‘삼체’ 시즌2 예고편 공개…더욱 거대해진 SF 스펙터클 - 필더무비",
