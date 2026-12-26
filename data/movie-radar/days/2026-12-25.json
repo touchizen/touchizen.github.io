@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T16:29:31.265Z",
+  "updatedAt": "2026-12-26T00:07:48.284Z",
   "works": [
     {
       "key": "아이돌스",
@@ -108,7 +108,7 @@
       "kind": "film",
       "firstSeenAt": "2026-12-23T23:02:32.000Z",
       "latestAt": "2026-12-24T19:09:14.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "디즈니·픽사 신작 '가토', 내년 3월 10일 국내 개봉…스페셜 포스터 공개 - https://www.frame-less.co.kr/",
