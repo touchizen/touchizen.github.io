@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-26T09:07:40.762Z",
+  "works": [
+    {
+      "key": "감옥의맛",
+      "title": "감옥의 맛",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-13T22:35:00.000Z",
+      "latestAt": "2026-12-26T04:07:28.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "파인다이닝과 콩밥의 충돌…이선빈·박지환 ‘감옥의 맛’ 설 개봉 확정 - https://cinejin.co.kr/ko-kr",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HX2pVVFFsbzN5V3o2bWdDYkZrM2Z5X3l0ei1hZi1wLTJkTktZVWp1NGhJX2kxUEpBNXN3amNWejN0SHl3TlY5MHY4c21hYXpIc2ZNMQ?oc=5",
+          "publishedAt": "2026-12-26T04:07:28.000Z",
+          "source": "https://cinejin.co.kr/ko-kr"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "현혹",
+      "title": "현혹",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-06T23:06:00.000Z",
+      "latestAt": "2026-12-26T02:01:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "수지·김선호, 6년 만에 뱀파이어물로 재회…‘현혹’ 예고편 1,317만 뷰 - https://www.diarypoint.com/",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBESEFIS0luaUt3WjUwRV9pTXI2OEtlMkNiRzVOT2VBWWZBQkI2emxzaGtZV2JJVTZza29hU0pSMWxYeXJFWUhQclZYWmQ1aTNCUHJieFRpTkc3NXBIenJHOTRzMTZmUTVRZ0VJ?oc=5",
+          "publishedAt": "2026-12-26T02:01:00.000Z",
+          "source": "https://www.diarypoint.com/"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "31SMcLqAGOE",
+          "title": "와.. 《현혹》 반전 정체 지렸다..🔥 흡혈귀 사냥꾼 진린 '김선호' X 뱀파이어 '수지'의 시대를 뛰어넘는 사랑 이야기ㄷㄷ (+ 1,2월 한국영화 라인업)",
+          "publishedAt": "2026-12-17T10:30:05.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=31SMcLqAGOE"
+        },
+        {
+          "videoId": "uBBrjNHDkag",
+          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
+          "publishedAt": "2026-12-03T09:11:04.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
+        }
+      ],
+      "score": 1
+    }
+  ]
+}
