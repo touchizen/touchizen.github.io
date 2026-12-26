@@ -1,104 +1,7 @@
 {
-  "generatedAt": "2026-12-26T00:07:48.284Z",
+  "generatedAt": "2026-12-26T05:42:22.285Z",
   "windowHours": 48,
   "works": [
-    {
-      "key": "히든싱어9",
-      "title": "히든싱어9",
-      "events": [
-        "production"
-      ],
-      "sourceCount": 6,
-      "official": true,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-24T02:24:00.000Z",
-      "latestAt": "2026-12-24T08:31:08.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "'히든싱어9' 제작 확정…전설의 목소리 찾는다 - https://www.ppss.kr/",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hZW9rM1VFSExidkFpbmdpNDIzbTdGVzRBRFgyREZlNzg5N2VxY1dEalM0WWtsaUIyVl9tUzBuRGtka3pQeHVUWW42Ny02c2NmdG96czIxUzQ1bUZMVmZBRWt1dkY?oc=5",
-          "publishedAt": "2026-12-24T08:31:08.000Z",
-          "source": "https://www.ppss.kr/"
-        },
-        {
-          "title": "'히든싱어9' 제작 확정…임영웅·로제·지드래곤 등 역대급 라인업 예고 - Queen 이코노미퀸",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56UkNEb19hZUxFWU0zVlpRYVJYZl90N2wtalpiaUV2S0JLQ044U3VjRVpsYzFPLXBLMS02NUxVQ2RVaGZ5X0w3S3l6aVgyWnRKZTFWblM4SXlYektvamV2MUJNeEx6YWlI?oc=5",
-          "publishedAt": "2026-12-24T05:45:16.000Z",
-          "source": "Queen 이코노미퀸"
-        },
-        {
-          "title": "[공식] 임영웅·GD·제니 모창능력자 찾는다…‘히든싱어9’ 제작 확정 - 스포츠동아",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95RUpHWjA3SjY0eWM0UFNnTllVMGU3WDAtcjE5WEdNSjlraVpCQXgtYW1kTy1OSDUwNFZFOGQ3MUtaVEVhcVhKSkhrZGNleldTQm5OcThReWROR3oxTDNqTG9aZ3pESnZfVURobktR?oc=5",
-          "publishedAt": "2026-12-24T04:48:18.000Z",
-          "source": "스포츠동아"
-        },
-        {
-          "title": "[공식] GD·제니·임영웅까지…'히든싱어9' 제작 확정 - www.xportsnews.com",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jSzRoY3JTUFoybkNwYlI1OWp0RlhNUF9JWVo1MTcwNjN3T2U3RktpSFhneVdRZUhwVTBJM2gwVU9XNXN3M1NlcHM1MVAtTV91QzNNcQ?oc=5",
-          "publishedAt": "2026-12-24T04:45:19.000Z",
-          "source": "www.xportsnews.com"
-        },
-        {
-          "title": "지드래곤, 임영웅 모창 가능?... ‘히든싱어9’ 제작 확정 - 일간스포츠",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rSUQ2VUlQOFNEUzZ3d1VFbmlTbl8xZVF1ZHJvOFFZSXlrV3VxbmNBR2JyV292Y1NxampsS09GQ0NsaDdoMHFEMVBEOGVkVWw3eFJRR0xCR3paV0U?oc=5",
-          "publishedAt": "2026-12-24T04:15:00.000Z",
-          "source": "일간스포츠"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 8
-    },
-    {
-      "key": "가토",
-      "title": "가토",
-      "events": [
-        "poster",
-        "release"
-      ],
-      "sourceCount": 5,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-23T23:02:32.000Z",
-      "latestAt": "2026-12-24T19:09:14.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "디즈니·픽사 신작 '가토', 내년 3월 10일 국내 개봉…스페셜 포스터 공개 - https://www.frame-less.co.kr/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPdGxWdmFaOEZZTkVHb2pOUDJxak9FSWxsZFZFeUJRN0hlS29IWHJNQU9hRjdpZkhGazFEZTNCMnpHUGxOVDJaOW5rc1dvTHRMb0ZHR1g3ZFM0cHRKRGpTTTNBSWJVX0VzS1JoWVVn?oc=5",
-          "publishedAt": "2026-12-24T19:09:14.000Z",
-          "source": "https://www.frame-less.co.kr/"
-        },
-        {
-          "title": "월트디즈니 컴퍼니 코리아, ‘가토’ 3월 10일 개봉 확정 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWRlFTOHVtOG1zT1lnMkNMQ2k3VnYtOUhHQXRYWmp6cWpsdXRTMmFHNV9NMFFuUU9UVGQ5QXJNWnp4dzlodzRhMFFTYngxTVA0eHVTbi1wOWZMVENnLS1sR0MyVzl4c3cwTVJXR9IBb0FVX3lxTE13cEF4elpFVHc4LVltaEZYbGUyWE1FVUVEaUlnRWFFOUVpQzVZX19XbFVFdFdPQ1NSNDhZOWVHWncxb3d0dW1UZWlLbVVUcWwwMFViRUVnT2NKMDdUVlRmYXNGeXpSbWQxZkFlQmllQQ?oc=5",
-          "publishedAt": "2026-12-24T06:29:20.000Z",
-          "source": "한스경제"
-        },
-        {
-          "title": "픽사 신작 애니메이션 '가토', 내년 3월 10일 국내 개봉…특별 포스터 공개 - 와이드경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wODR5V2NQOUdJME1DcGcwazlnaVpCLVRKYm9WQjVQUUlzblNIdm93SXB3ZU5KWUlTY1N4SW43YVoyWl9IRFdYcjdOVE4xcENVM09JdDNrQVROb2ZFcVhNWVRCMGlRNjNiTU5aTg?oc=5",
-          "publishedAt": "2026-12-24T04:44:02.000Z",
-          "source": "와이드경제"
-        },
-        {
-          "title": "디즈니·픽사 신작 '가토', 2027년 3월 10일 개봉 확정 - 더팩트",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tZW8xV3FTNTdfd1FjXzZEcGlQdVRCNkJEYjgzNVFtMVlpMUNxekpUVEhLaWREc3VTb2ZwRlFVZ2VhTUxjWF9HV2NDV29zWkVPMGstZDRmMFpNRlRX0gFXQVVfeXFMT0dBWl95ejlzN0JselZDei0yaHBjbWozb2ZwSXBNby1NeUwyZzBRWnVIM2lnY3JuYk81dU1OYXZUeEVQZGRzcjhCT3JKbEI3by1mb2pLelFr?oc=5",
-          "publishedAt": "2026-12-24T02:59:36.000Z",
-          "source": "더팩트"
-        },
-        {
-          "title": "디즈니·픽사 '가토' 2027년 3월 10일 국내 개봉 확정 - 맥스무비",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ib29WY25mOTRwenlpbmoteHV5RXBCR1pEY0hhdGIyTDVyUVloeVdkSDJvYXNEeWVRa2RWTU9uSFBDYUhKN2lSZTJYZVpoeUlRUGYyS0U0cUlZa0lzQTFNaE84MDNMOXlYaDJF?oc=5",
-          "publishedAt": "2026-12-24T01:10:45.000Z",
-          "source": "맥스무비"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 5
-    },
     {
       "key": "사랑하라거짓된천사들이여",
       "title": "사랑하라, 거짓된 천사들이여",
@@ -163,130 +66,38 @@
       "score": 3
     },
     {
-      "key": "국제시장2",
-      "title": "국제시장2",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-09T23:02:54.000Z",
-      "latestAt": "2026-12-24T18:12:44.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "'국제시장2' 이성민X강하늘X문소리, 크리스마스 셀피 전격 공개… 1월 27일 개봉 확정 - 스포츠한국",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IblktZjJkQ2RiRWw4aVFYU0Rqck5Ed2c2cnFfV0FlZmxLVUp6N0NUWkg2Zld0dGdERGdYNURnRkszcndiY19hRHJra1JILWw2dWpDMUFqeGk0R3oyZXZ1Rm1VWUM3TWIzc1dtalcxZlfSAXRBVV95cUxPZDVPWkszeW5ZWndxYmotSG13enJEQ0RSQjkzRTNTUVZsdEFXSnJ3T0hESmVtdVNuQmtHLUItdVM4djc2cmp6QzFYY3lfaUhWVTBXVmpIYm5RMVJNaWlZMGN2SlhJeUJobTVpSndQU29zUFNrSw?oc=5",
-          "publishedAt": "2026-12-24T18:12:44.000Z",
-          "source": "스포츠한국"
-        },
-        {
-          "title": "이성민·강하늘 ‘국제시장2’, 내년 1월 27일 개봉 확정 - 스포츠월드",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iZDFVMF83MGVVRkdaazN3SWFEbEVsUGoxbU5TNXE5ajE5bGFIaGJ6ZEZzSEVFZVkyQzMzTDJuZEZtVm5NZnR1ckNRWnBOdEs4Z05sM25na0lxdW16V3JkXy1R?oc=5",
-          "publishedAt": "2026-12-24T04:18:18.000Z",
-          "source": "스포츠월드"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "fcQWldvZhKQ",
-          "title": "[국제시장2] 진만네 트리🎄",
-          "publishedAt": "2026-12-25T09:00:24.000Z",
-          "channel": "CJ ENM Movie",
-          "url": "https://www.youtube.com/watch?v=fcQWldvZhKQ"
-        }
-      ],
-      "competitorVideos": [
-        {
-          "videoId": "Zej8JJnlNKs",
-          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
-          "publishedAt": "2026-12-14T07:05:00.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
-        },
-        {
-          "videoId": "UEYSa2QHF30",
-          "title": "와.. 《국제시장 2》 첫 예고편 떴다..🔥 \"LA 폭동\"에 휘말려 버린 [강하늘X이성민] 이야기부터, 윤경호가 고딩으로 나온다는 미친 코미디 액션 영화까지..ㄷㄷ",
-          "publishedAt": "2026-11-26T09:59:37.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=UEYSa2QHF30"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "key": "히든싱어",
-      "title": "히든싱어",
+      "key": "히든싱어9",
+      "title": "히든싱어9",
       "events": [
         "production"
       ],
       "sourceCount": 3,
       "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-24T02:59:49.000Z",
-      "latestAt": "2026-12-24T08:33:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "아이유ㆍ임재범 거쳐 간 '히든싱어', 시즌9 제작 확정 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kQW1oVGIwQ0JqMzR3QWlfRGxxUFRqMXg1WjlxZDR6RjFuQjRQenhYb19WTllUekF5SHFJT3JhVTRoVFJIYjlUcHBtVTdsNmsxaEwwNw?oc=5",
-          "publishedAt": "2026-12-24T08:33:00.000Z",
-          "source": "이투데이"
-        },
-        {
-          "title": "‘히든싱어’, 시즌9 제작 확정..김건모·임영웅·제니 등 모창 능력자 모집 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1fVVdhQWtBaDM2RE0wM0hNM0pkQXpsaEFYTklRY3BGLWpfTElWNF83WkpEZ0Jhd0RHY2xybnhlQ3NOdw?oc=5",
-          "publishedAt": "2026-12-24T06:08:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "'히든싱어', 시즌9 제작 확정…싱크로율 99.9% 도전 - 더팩트",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HWVFCTXlncnRQQndNb0NoS3EyODJlVDRDNlVYY1VfajkxUnpnUEg2Ty0zUFV0b0M5b3V2MncyQVFyZDhqRXNXTHBYaGo2TU9kQW01QWhWVURsZjhN0gFXQVVfeXFMT3pnWW1hQnN4ZFMyR3BpN1VzdGhJUTBmWlBkSVNKeGF5c1M0MDRmVVc2T1ZaLUQtT3FHZWlVbG9tR3VyaDJYOE5XVDhERW1sTEhUV2czdXFB?oc=5",
-          "publishedAt": "2026-12-24T02:59:49.000Z",
-          "source": "더팩트"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 3
-    },
-    {
-      "key": "가족계획",
-      "title": "가족계획",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-22T04:50:28.000Z",
-      "latestAt": "2026-12-24T04:43:28.000Z",
+      "kind": "drama",
+      "firstSeenAt": "2026-12-24T02:24:00.000Z",
+      "latestAt": "2026-12-24T08:31:08.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "[보도자료] ‘가족계획’ 시즌2, 3-4화 크리스마스 당일 오전 10시 공개 확정! 크리스마스 아침부터 쫄깃한 재미와 통쾌한 카타르시스 - 쿠팡 뉴스룸",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ybUxwWWtVY1U3M2hTRGZ6dUczM19tY1dhSFpDd2RLc0FwcUJsc3BscVZzRHJJWmlRRGJMbjJvb1NZbWRjMTdpQnlDWEMzQzk0bXI3Q2EtRVRXeGR4bGhWRUFB?oc=5",
-          "publishedAt": "2026-12-24T04:43:28.000Z",
-          "source": "쿠팡 뉴스룸"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "AIrBnDMNmL8",
-          "title": "형수님. 브레인 해킹, 시작해보시죠 🫡 [가족계획 시즌2] 선공개 영상",
-          "publishedAt": "2026-12-24T11:00:16.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=AIrBnDMNmL8"
+          "title": "'히든싱어9' 제작 확정…전설의 목소리 찾는다 - https://www.ppss.kr/",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hZW9rM1VFSExidkFpbmdpNDIzbTdGVzRBRFgyREZlNzg5N2VxY1dEalM0WWtsaUIyVl9tUzBuRGtka3pQeHVUWW42Ny02c2NmdG96czIxUzQ1bUZMVmZBRWt1dkY?oc=5",
+          "publishedAt": "2026-12-24T08:31:08.000Z",
+          "source": "https://www.ppss.kr/"
         },
         {
-          "videoId": "CHhVriSioTA",
-          "title": "평범한 트리도 영수네 손을 거치면 삐리해진다 🎄[가족계획 시즌2]",
-          "publishedAt": "2026-12-23T03:00:07.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=CHhVriSioTA"
+          "title": "나훈아·조용필부터 제니·로제까지…JTBC ‘히든싱어9’ 제작 확정 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QU1M5WmJRNEs0Q3BtbUJlUG5NVkVQZjZCRE5nYUQxcjBJQ05sWmRiOC1QSy0wcTUwdGtGOWRfbHF2ZXFvVDBSdThGQkdNYTRzZ0gyYW12aw?oc=5",
+          "publishedAt": "2026-12-24T08:21:31.000Z",
+          "source": "매일경제"
+        },
+        {
+          "title": "'히든싱어9' 제작 확정…임영웅·로제·지드래곤 등 역대급 라인업 예고 - Queen 이코노미퀸",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56UkNEb19hZUxFWU0zVlpRYVJYZl90N2wtalpiaUV2S0JLQ044U3VjRVpsYzFPLXBLMS02NUxVQ2RVaGZ5X0w3S3l6aVgyWnRKZTFWblM4SXlYektvamV2MUJNeEx6YWlI?oc=5",
+          "publishedAt": "2026-12-24T05:45:16.000Z",
+          "source": "Queen 이코노미퀸"
         }
       ],
+      "officialVideos": [],
       "competitorVideos": [],
       "score": 3
     },
@@ -323,81 +134,63 @@
       "score": 2
     },
     {
-      "key": "현혹",
-      "title": "현혹",
+      "key": "가토",
+      "title": "가토",
       "events": [
-        "still"
+        "poster",
+        "release"
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-06T23:06:00.000Z",
-      "latestAt": "2026-12-24T08:35:00.000Z",
+      "kind": "film",
+      "firstSeenAt": "2026-12-23T23:02:32.000Z",
+      "latestAt": "2026-12-24T19:09:14.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "수지·김선호 비주얼 합 뭐야…‘현혹’, 매혹적인 멜로 스틸 공개 - 일간스포츠",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzdElRX3p0Z25pNG5fb2txS0NOX01obzBaLWdkaFZ4d1RvNExNcUg5bE53NzAxM2l5aXB2V3JqLWlmVHJ3WV8wOWJsWWRsaVcwQTlZMXFlbTdMV0k?oc=5",
-          "publishedAt": "2026-12-24T08:35:00.000Z",
-          "source": "일간스포츠"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "Zyy2DWe3OYs",
-          "title": "선물이 도착했어요🎄 | [현혹] 크리스마스 인사 | 디즈니+",
-          "publishedAt": "2026-12-25T01:00:19.000Z",
-          "channel": "Disney Plus Korea",
-          "url": "https://www.youtube.com/watch?v=Zyy2DWe3OYs"
-        }
-      ],
-      "competitorVideos": [
-        {
-          "videoId": "31SMcLqAGOE",
-          "title": "와.. 《현혹》 반전 정체 지렸다..🔥 흡혈귀 사냥꾼 진린 '김선호' X 뱀파이어 '수지'의 시대를 뛰어넘는 사랑 이야기ㄷㄷ (+ 1,2월 한국영화 라인업)",
-          "publishedAt": "2026-12-17T10:30:05.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=31SMcLqAGOE"
+          "title": "디즈니·픽사 신작 '가토', 내년 3월 10일 국내 개봉…스페셜 포스터 공개 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPdGxWdmFaOEZZTkVHb2pOUDJxak9FSWxsZFZFeUJRN0hlS29IWHJNQU9hRjdpZkhGazFEZTNCMnpHUGxOVDJaOW5rc1dvTHRMb0ZHR1g3ZFM0cHRKRGpTTTNBSWJVX0VzS1JoWVVn?oc=5",
+          "publishedAt": "2026-12-24T19:09:14.000Z",
+          "source": "https://www.frame-less.co.kr/"
         },
         {
-          "videoId": "uBBrjNHDkag",
-          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
-          "publishedAt": "2026-12-03T09:11:04.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "key": "카드한장에우정이",
-      "title": "카드 한 장에 우정이…",
-      "events": [
-        "still"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-24T06:17:13.000Z",
-      "latestAt": "2026-12-24T06:17:13.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "디즈니+, ‘카드 한 장에 우정이…’ 2화 스틸 공개 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SMTFrV0xsZlNITzdwREI0SDJsMDVPTkdHUW43RmJ1aEdiLVFpcUxPUzNma2JxeVh3WmVtbVVTRXJJbnVKSUV5UkF4NVhGeVRtMnEyUEJaZlpDU3Eza0Q3b1dtUm4takViclV30gFvQVVfeXFMT0hFOFhLeG5CZ2czM3VCVmY5a2lPVDB0S05BT0tQMkUza2tpM2hLTjk2dFBRT0l1THpXalJXbkhEVG5tLVQtUHd1SmJOOEZDdHRnNGVWVWh6bjlEdURaN3FBTVhaSWVzOXprQkRoOHRV?oc=5",
-          "publishedAt": "2026-12-24T06:17:13.000Z",
+          "title": "월트디즈니 컴퍼니 코리아, ‘가토’ 3월 10일 개봉 확정 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWRlFTOHVtOG1zT1lnMkNMQ2k3VnYtOUhHQXRYWmp6cWpsdXRTMmFHNV9NMFFuUU9UVGQ5QXJNWnp4dzlodzRhMFFTYngxTVA0eHVTbi1wOWZMVENnLS1sR0MyVzl4c3cwTVJXR9IBb0FVX3lxTE13cEF4elpFVHc4LVltaEZYbGUyWE1FVUVEaUlnRWFFOUVpQzVZX19XbFVFdFdPQ1NSNDhZOWVHWncxb3d0dW1UZWlLbVVUcWwwMFViRUVnT2NKMDdUVlRmYXNGeXpSbWQxZkFlQmllQQ?oc=5",
+          "publishedAt": "2026-12-24T06:29:20.000Z",
           "source": "한스경제"
         }
       ],
-      "officialVideos": [
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "히든싱어",
+      "title": "히든싱어",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-24T02:59:49.000Z",
+      "latestAt": "2026-12-24T08:33:00.000Z",
+      "fresh": false,
+      "articles": [
         {
-          "videoId": "dZbkCTOEcpU",
-          "title": "이게 무슨 상황?!🤷 | [카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?] 2회 예고편 | 디즈니+",
-          "publishedAt": "2026-12-25T00:00:30.000Z",
-          "channel": "Disney Plus Korea",
-          "url": "https://www.youtube.com/watch?v=dZbkCTOEcpU"
+          "title": "아이유ㆍ임재범 거쳐 간 '히든싱어', 시즌9 제작 확정 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kQW1oVGIwQ0JqMzR3QWlfRGxxUFRqMXg1WjlxZDR6RjFuQjRQenhYb19WTllUekF5SHFJT3JhVTRoVFJIYjlUcHBtVTdsNmsxaEwwNw?oc=5",
+          "publishedAt": "2026-12-24T08:33:00.000Z",
+          "source": "이투데이"
+        },
+        {
+          "title": "‘히든싱어’, 시즌9 제작 확정..김건모·임영웅·제니 등 모창 능력자 모집 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1fVVdhQWtBaDM2RE0wM0hNM0pkQXpsaEFYTklRY3BGLWpfTElWNF83WkpEZ0Jhd0RHY2xybnhlQ3NOdw?oc=5",
+          "publishedAt": "2026-12-24T06:08:00.000Z",
+          "source": "브레이크뉴스"
         }
       ],
+      "officialVideos": [],
       "competitorVideos": [],
       "score": 2
     },
@@ -522,6 +315,30 @@
       "score": 1
     },
     {
+      "key": "국제시장2",
+      "title": "국제시장2",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-09T23:02:54.000Z",
+      "latestAt": "2026-12-24T20:17:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'국제시장2' 이성민X강하늘X문소리, 크리스마스 셀피 전격 공개… 1월 27일 개봉 확정 - 한국아이닷컴",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BRXU5S2JmRmdlMVZJSW5fanZ5UWpydEZNV21uek5SZjlRRzRUTGhDNVFuT3ZQSl9xMEZIcVk4WVdOQjh1YTkzeVJ3WjVfS2g4dGlOUGxkWmpSVWllREV2Sm1xV2lNLTV3UkpWd3l2a9IBb0FVX3lxTE9BRXU5S2JmRmdlMVZJSW5fanZ5UWpydEZNV21uek5SZjlRRzRUTGhDNVFuT3ZQSl9xMEZIcVk4WVdOQjh1YTkzeVJ3WjVfS2g4dGlOUGxkWmpSVWllREV2Sm1xV2lNLTV3UkpWd3l2aw?oc=5",
+          "publishedAt": "2026-12-24T20:17:00.000Z",
+          "source": "한국아이닷컴"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "젤다의전설",
       "title": "젤다의 전설",
       "events": [
@@ -562,7 +379,7 @@
       "articles": [
         {
           "title": "영화사 진진, ‘옐로우 레터스’ 개봉 확정… 예고편 공개 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpVFlBMzVMbkloaUhUaEdEbWJKeGRYNktRWFRVa01mYjRXczI5dVhxT1RtUkp2UURSNVVCRUdjckxsaGhoSGczTjB0S2t3a25kMktQTzZVWDNEZTdTdWFvbmp1OUlaa04zQ2x5ZdIBb0FVX3lxTFBEX0xVQ3FKX3hwYUVvZnQ2XzBBVjJMZnA5THFYZXMybzcyS2dMYksyUXk3QXZKWVh0TFlSY3NQMlFqdk94RXZqWmFuR0pHRkhJdmdXTW9SQk9PekVnemVaX0RHOHJwcHN0SnMyTFM5NA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WZ0FuQWxwY09RNlB6N2sxVmx3ODFlZVZlQmotTjJhMHp5YmZvUEx2bG9Wak8wSEpfUVA2SWJIUjVoblh1a3FWZy1pVVlaMTdwY3hvZG85Q1E2djlfOUdqYy1HQ0ExSENXVTBZ0gFvQVVfeXFMUERfTFVDcUpfeHBhRW9mdDZfMEFWMkxmcDlMcVhlczJvNzJLZ0xiSzJReTdBdkpZWHRMWVJjc1AyUWp2T3hFdmpaYW5HSkdGSEl2Z1dNb1JCT096RWd6ZVpfREc4cnBwc3RKczJMUzk0?oc=5",
           "publishedAt": "2026-12-24T08:18:04.000Z",
           "source": "한스경제"
         }
@@ -596,167 +413,23 @@
       "score": 1
     },
     {
-      "key": "연예대상",
-      "title": "연예대상",
+      "key": "카드한장에우정이",
+      "title": "카드 한 장에 우정이…",
       "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-24T05:41:51.000Z",
-      "latestAt": "2026-12-24T05:41:51.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "전현무, 3사 연예대상 모두 출격…KBS 40주년 대상 7파전→MBC·SBS 패러디 티저까지 ('연예대상') - MHN스포츠",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nSG5udS1PNEJNQTA2OVE4c21XTjBHdU5BdGkzakNvZ1g3Z3NwcmtKc014UDVHTEs2OG5nWVJYakNqWTJ2SVUwNUxXUGVET3AzVnBzMnlYX0t6MTZFd2pST0NDOA?oc=5",
-          "publishedAt": "2026-12-24T05:41:51.000Z",
-          "source": "MHN스포츠"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "트로피",
-      "title": "트로피",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-24T04:47:00.000Z",
-      "latestAt": "2026-12-24T04:47:00.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "고레에다 제작사 기획 ‘트로피’, 내년 1월 20일 개봉..메인 포스터 공개 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KcUdpSmNDY0V0Tmx1eExNa2paMzJQb3ZDSUc3NWhNS2tfM0FwbkhQS1ZuOGxPeFJ2bERzNXlTTzRzY2JKbmJ3?oc=5",
-          "publishedAt": "2026-12-24T04:47:00.000Z",
-          "source": "브레이크뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "이상가족",
-      "title": "이상 가족",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-17T05:36:26.000Z",
-      "latestAt": "2026-12-24T04:11:37.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "영화 '이상 가족' 메인 예고편 공개 - 톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBMmRtbUFKcjExaXJMMFhZN193WFllTlR5Rk1VWjdBTVlvbkkwQWprQ3FDOFFjLUd2MGxYdTJOUmpJbEhtVk9xWXBxaXhyOThjUFNVWTFwRU1zSm02TVhVREU0dUpSeEg4MGJvNUhBb213dw?oc=5",
-          "publishedAt": "2026-12-24T04:11:37.000Z",
-          "source": "톱스타뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "각성",
-      "title": "각성",
-      "events": [
-        "casting"
+        "still"
       ],
       "sourceCount": 1,
       "official": false,
       "kind": "unknown",
-      "firstSeenAt": "2026-12-09T00:04:45.000Z",
-      "latestAt": "2026-12-24T02:09:35.000Z",
-      "fresh": false,
+      "firstSeenAt": "2026-12-24T06:17:13.000Z",
+      "latestAt": "2026-12-24T06:17:13.000Z",
+      "fresh": true,
       "articles": [
         {
-          "title": "우미화, 이번엔 엑소시즘 도전…'각성' 출연 확정 - www.xportsnews.com",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IUXlSYUFpTU9CcVg5bTd1bmt3VnFwdXhlS05kR3Y0Q21MaDVxT3hlZ0V5Ym9FWXBFZnBwZUVlTUc4dEJNY2FNQVBxbzg1VTJhWWZoRg?oc=5",
-          "publishedAt": "2026-12-24T02:09:35.000Z",
-          "source": "www.xportsnews.com"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "옵세션",
-      "title": "옵세션",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-23T17:48:06.000Z",
-      "latestAt": "2026-12-24T00:42:35.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘옵세션’ 감독의 신작 공포 영화…’애니씽 벗 고스트’ 예고편 공개 - 필더무비",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02SUNhNGF3Vi1FTmRYVUVxQ3Y0aWx0d1BmZnNrOUhyT1ZHUG5kdDVzb0NobmhBRHhnNkxQUnF4VXluQlROX3FJQzM2V3Rmd181MllERmo0eGFxVk3SAWBBVV95cUxOUmZ0ZDNSZ0x5bFFibFRWUUdEV1dpdHl6VU1rZEE5cEZ2T1Y1VmxRQzAtNFVMWFoxVGZIVDIwQlJCUm5qUHpNZVY4SXExUTdVQUNMelpXZ3JyeVJlLWhUeUI?oc=5",
-          "publishedAt": "2026-12-24T00:42:35.000Z",
-          "source": "필더무비"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "지옥에서온판사2",
-      "title": "지옥에서 온 판사2",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-23T23:01:41.000Z",
-      "latestAt": "2026-12-24T00:38:21.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "'지옥에서 온 판사2' 박신혜-김건우 출연 확정, 2027년 첫 방송 - 스타데일리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YNWtKTTBfRnVqR3Z1bzhMQVJRNmVhX3lValBXYjdGbEdpeGFGbHM5Snl5UVBHalBKdThWOWpFOTN0Wkxvejc3YzJBMW1nVG01WFFHYU02czgxQ3hGX1lVelQyTERNTmpuNDhfS29VeEN0TVdX?oc=5",
-          "publishedAt": "2026-12-24T00:38:21.000Z",
-          "source": "스타데일리뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "뽀로로극장판하늘도시대모험",
-      "title": "뽀로로 극장판 하늘도시 대모험",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-07T08:32:38.000Z",
-      "latestAt": "2026-12-24T00:30:35.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "산타 썰매 올라탄 크롱·루피·에디…'뽀로로 극장판 하늘도시 대모험' 새 포스터 - SBS연예뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoX3hsWndpY2VPRk1sM0Nyb2lDYm42djMtVzJHdG9SbjRnYnkwTWd1UllaXzR1Wkh2U1JiYXBkZldUZG1salU1emMtSXkyN0JqVFE3eHdVZEtldjc5SlZZcGRyNVdCaTBRYjV1bdIBbEFVX3lxTFBoX3hsWndpY2VPRk1sM0Nyb2lDYm42djMtVzJHdG9SbjRnYnkwTWd1UllaXzR1Wkh2U1JiYXBkZldUZG1salU1emMtSXkyN0JqVFE3eHdVZEtldjc5SlZZcGRyNVdCaTBRYjV1bQ?oc=5",
-          "publishedAt": "2026-12-24T00:30:35.000Z",
-          "source": "SBS연예뉴스"
+          "title": "디즈니+, ‘카드 한 장에 우정이…’ 2화 스틸 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SMTFrV0xsZlNITzdwREI0SDJsMDVPTkdHUW43RmJ1aEdiLVFpcUxPUzNma2JxeVh3WmVtbVVTRXJJbnVKSUV5UkF4NVhGeVRtMnEyUEJaZlpDU3Eza0Q3b1dtUm4takViclV30gFvQVVfeXFMT0hFOFhLeG5CZ2czM3VCVmY5a2lPVDB0S05BT0tQMkUza2tpM2hLTjk2dFBRT0l1THpXalJXbkhEVG5tLVQtUHd1SmJOOEZDdHRnNGVWVWh6bjlEdURaN3FBTVhaSWVzOXprQkRoOHRV?oc=5",
+          "publishedAt": "2026-12-24T06:17:13.000Z",
+          "source": "한스경제"
         }
       ],
       "officialVideos": [],
@@ -764,7 +437,25 @@
       "score": 1
     }
   ],
-  "errors": [],
+  "errors": [
+    "CJ ENM Movie: HTTP 503",
+    "롯데엔터테인먼트: HTTP 503",
+    "쇼박스: HTTP 503",
+    "플러스엠: HTTP 503",
+    "바이포엠스튜디오: HTTP 503",
+    "Disney Plus Korea: HTTP 503",
+    "TVING: HTTP 503",
+    "쿠팡플레이: HTTP 503",
+    "wavve: HTTP 503",
+    "KBS Drama: HTTP 503",
+    "SBS Drama: HTTP 503",
+    "MBCdrama: HTTP 503",
+    "JTBC Drama: HTTP 503",
+    "ENA DRAMA: HTTP 503",
+    "ENA: HTTP 503",
+    "스튜디오지니: HTTP 503",
+    "매드무비: HTTP 503"
+  ],
   "seen": {
     "2027": "2026-12-08T04:06:11.000Z",
     "리갈하이": "2026-12-05T04:50:10.000Z",
@@ -1083,7 +774,7 @@
     "로즈오브워": "2026-12-11T09:07:32.915Z",
     "약제사일기": "2026-12-11T14:55:50.054Z",
     "수퍼소닉4": "2026-12-12T00:07:31.607Z",
-    "국제시장2": "2026-12-26T00:07:48.284Z",
+    "국제시장2": "2026-12-26T05:42:22.285Z",
     "낫얼론": "2026-12-12T09:07:31.085Z",
     "두근두근크루즈": "2026-12-12T00:07:31.607Z",
     "국민부자": "2026-12-23T16:30:01.822Z",
@@ -1213,7 +904,7 @@
     "구미호뎐연의시작": "2026-12-22T00:07:36.904Z",
     "더서드페어런트": "2026-12-23T00:07:37.465Z",
     "쇼맨쉽시즌2더무비": "2026-12-23T16:30:01.822Z",
-    "2026sbs연예대상": "2026-12-26T00:07:48.284Z",
+    "2026sbs연예대상": "2026-12-26T05:42:22.285Z",
     "109876543210": "2026-12-22T09:07:36.482Z",
     "검은악마": "2026-12-22T09:07:36.482Z",
     "엑소시스트마터스": "2026-12-23T16:30:01.822Z",
@@ -1225,7 +916,7 @@
     "슈퍼펫원더독vs데빌캣": "2026-12-23T09:07:40.516Z",
     "내가죄인이오": "2026-12-24T00:07:36.606Z",
     "가족계획2": "2026-12-22T09:07:36.482Z",
-    "젤다의전설": "2026-12-26T00:07:48.284Z",
+    "젤다의전설": "2026-12-26T05:42:22.285Z",
     "마침내성리": "2026-12-24T16:24:03.104Z",
     "극장판브레드이발소브레드와윌크의타임머신": "2026-12-24T16:24:03.104Z",
     "미스터바코드": "2026-12-25T16:29:31.265Z",
@@ -1233,7 +924,7 @@
     "구기동프렌즈2": "2026-12-24T16:24:03.104Z",
     "효녀구복이": "2026-12-25T09:07:41.962Z",
     "드립걸즈2027": "2026-12-23T05:50:57.526Z",
-    "발레리나": "2026-12-26T00:07:48.284Z",
+    "발레리나": "2026-12-26T05:42:22.285Z",
     "티저는분위기본예고편은이야기": "2026-12-25T00:07:36.579Z",
     "시고르아모르": "2026-12-25T05:48:48.429Z",
     "러브액츄얼리": "2026-12-25T05:48:48.429Z",
@@ -1252,22 +943,22 @@
     "옵세션": "2026-12-26T00:07:48.284Z",
     "김부장": "2026-12-25T16:29:31.265Z",
     "결혼할결심": "2026-12-25T16:29:31.265Z",
-    "애니씽벗고스트": "2026-12-26T00:07:48.284Z",
+    "애니씽벗고스트": "2026-12-26T05:42:22.285Z",
     "한일무당전": "2026-12-25T16:29:31.265Z",
     "지옥에서온판사2": "2026-12-26T00:07:48.284Z",
-    "가토": "2026-12-26T00:07:48.284Z",
+    "가토": "2026-12-26T05:42:22.285Z",
     "최종악장울려라유포니엄": "2026-12-24T16:24:03.104Z",
-    "히든싱어9": "2026-12-26T00:07:48.284Z",
-    "히든싱어": "2026-12-26T00:07:48.284Z",
+    "히든싱어9": "2026-12-26T05:42:22.285Z",
+    "히든싱어": "2026-12-26T05:42:22.285Z",
     "트로피": "2026-12-26T00:07:48.284Z",
     "연예대상": "2026-12-26T00:07:48.284Z",
-    "카드한장에우정이": "2026-12-26T00:07:48.284Z",
-    "옐로우레터스": "2026-12-26T00:07:48.284Z",
-    "삼체": "2026-12-26T00:07:48.284Z",
-    "사랑하라거짓된천사들이여": "2026-12-26T00:07:48.284Z",
-    "아이돌스": "2026-12-26T00:07:48.284Z",
-    "iconicboxunboxing": "2026-12-26T00:07:48.284Z",
-    "야당의원합성": "2026-12-26T00:07:48.284Z",
-    "지금우리학교는": "2026-12-26T00:07:48.284Z"
+    "카드한장에우정이": "2026-12-26T05:42:22.285Z",
+    "옐로우레터스": "2026-12-26T05:42:22.285Z",
+    "삼체": "2026-12-26T05:42:22.285Z",
+    "사랑하라거짓된천사들이여": "2026-12-26T05:42:22.285Z",
+    "아이돌스": "2026-12-26T05:42:22.285Z",
+    "iconicboxunboxing": "2026-12-26T05:42:22.285Z",
+    "야당의원합성": "2026-12-26T05:42:22.285Z",
+    "지금우리학교는": "2026-12-26T05:42:22.285Z"
   }
 }
