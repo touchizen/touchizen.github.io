@@ -2832,7 +2832,7 @@
   "language": "Python"
  },
  "ZiChuanLan/freebie-radar": {
-  "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+  "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手",
   "language": "TypeScript"
  },
  "Zie619/n8n-workflows": {
@@ -3449,7 +3449,7 @@
  },
  "asgeirtj/system_prompts_leaks": {
   "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-  "language": "Python"
+  "language": "JavaScript"
  },
  "ashemag/human-atlas": {
   "description": "Open-source 3D anatomy explorer: 2,234 selectable BodyParts3D meshes, system layers, search, and exploded views.",
@@ -3457,7 +3457,7 @@
  },
  "ashishpatel26/500-AI-Agents-Projects": {
   "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
-  "language": "Python"
+  "language": "JavaScript"
  },
  "ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code": {
   "description": "500 AI Machine learning Deep learning Computer vision NLP Projects with code",
@@ -9006,6 +9006,10 @@
  "sudheerj/reactjs-interview-questions": {
   "description": "List of top 500 ReactJS Interview Questions & Answers....Coding exercise questions are coming soon!!",
   "language": "JavaScript"
+ },
+ "sudiptacmd/homedroid": {
+  "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
+  "language": "Kotlin"
  },
  "suno-ai/bark": {
   "description": "🔊 Text-Prompted Generative Audio Model",
