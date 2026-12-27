@@ -51,6 +51,10 @@
   "description": "",
   "language": "Python"
  },
+ "21ar/open-ui": {
+  "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+  "language": "Python"
+ },
  "21st-dev/1code": {
   "description": "Orchestration layer for coding agents (Claude Code, Codex)",
   "language": "TypeScript"
@@ -113,7 +117,7 @@
  },
  "ACE-Music/ACE-Music-V1-Flash": {
   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-  "language": "Python"
+  "language": "JavaScript"
  },
  "AFK-surf/xnulinux": {
   "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
@@ -1344,7 +1348,7 @@
   "language": "TypeScript"
  },
  "Jakubantalik/transitions.dev": {
-  "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+  "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
   "language": "HTML"
  },
  "Jeffallan/claude-skills": {
@@ -5874,6 +5878,10 @@
  "imputnet/cobalt": {
   "description": "best way to save what you love",
   "language": "Svelte"
+ },
+ "incoai/splash": {
+  "description": "A local inference engine for Apple silicon, built around the model.",
+  "language": "C++"
  },
  "infiniflow/ragflow": {
   "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
