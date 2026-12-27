@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-27T00:07:48.159Z",
+  "updatedAt": "2026-12-27T05:31:42.786Z",
   "works": [
     {
       "key": "아이돌스",
@@ -228,6 +228,30 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KbzlRTmpZX3EyUnMtSmIwSjR1UGN2eXd1UFl1ZHJ4Qkc5bFFFbEZ4VFduSENUUHFlWnY5VTZuaGRINFY1RUkxTHcwcVFPUmRjMUhldw?oc=5",
           "publishedAt": "2026-12-25T14:38:32.000Z",
           "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "해임적법",
+      "title": "해임 적법",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-25T06:13:15.000Z",
+      "latestAt": "2026-12-25T06:13:15.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "범죄영화 포스터로 야당 정치인 비방한 前경호본부장…\"해임 적법\" - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aeHpuNElweDR0bTdueE4wTk9aVXEwYkc0TkRjR01jd0RTeEtHUVlFeGJjVld0SkIyT3QwN1RaRERlbjdhandFa0NTazEwQ0JldUhtVk91bFBGQQ?oc=5",
+          "publishedAt": "2026-12-25T06:13:15.000Z",
+          "source": "파이낸셜뉴스"
         }
       ],
       "officialVideos": [],

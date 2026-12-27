@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-27T00:07:48.159Z",
+  "updatedAt": "2026-12-27T05:31:42.786Z",
   "works": [
     {
       "key": "감옥의맛",
@@ -47,22 +47,7 @@
         }
       ],
       "officialVideos": [],
-      "competitorVideos": [
-        {
-          "videoId": "31SMcLqAGOE",
-          "title": "와.. 《현혹》 반전 정체 지렸다..🔥 흡혈귀 사냥꾼 진린 '김선호' X 뱀파이어 '수지'의 시대를 뛰어넘는 사랑 이야기ㄷㄷ (+ 1,2월 한국영화 라인업)",
-          "publishedAt": "2026-12-17T10:30:05.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=31SMcLqAGOE"
-        },
-        {
-          "videoId": "uBBrjNHDkag",
-          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
-          "publishedAt": "2026-12-03T09:11:04.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
-        }
-      ],
+      "competitorVideos": [],
       "score": 1
     },
     {
