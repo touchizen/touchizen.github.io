@@ -1,7 +1,31 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T09:21:03.897Z",
+  "updatedAt": "2026-12-27T16:02:30.977Z",
   "works": [
+    {
+      "key": "왜네가안해",
+      "title": "왜 네가 안 해?",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-26T22:38:18.000Z",
+      "latestAt": "2026-12-26T22:38:18.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "제이미 도난, 로버트 패틴슨에게 '왜 네가 안 해?'라고 물었다… 개봉 전 5주 만에 캐스팅된 사연 - VOCO News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sdC1YYkJCMnAtNGs4WVZWZmY3d05ZVDF6SlgxNER6UlVfMnlwNGZZc3RkdXpIQ0NNRzFhc1JCTVgyZ29rTzVENzBHYmpCeF9yMk1yTF8zWjN0S3BMNmlwQjU0dUJpSGluNVBpSGlMdVplekJGSUMwWVNmcw?oc=5",
+          "publishedAt": "2026-12-26T22:38:18.000Z",
+          "source": "VOCO News"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
     {
       "key": "톱배우",
       "title": "톱배우",

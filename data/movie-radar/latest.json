@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:21:03.897Z",
+  "generatedAt": "2026-12-27T16:02:30.977Z",
   "windowHours": 48,
   "works": [
     {
@@ -48,6 +48,30 @@
         }
       ],
       "score": 2
+    },
+    {
+      "key": "왜네가안해",
+      "title": "왜 네가 안 해?",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-26T22:38:18.000Z",
+      "latestAt": "2026-12-26T22:38:18.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "제이미 도난, 로버트 패틴슨에게 '왜 네가 안 해?'라고 물었다… 개봉 전 5주 만에 캐스팅된 사연 - VOCO News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sdC1YYkJCMnAtNGs4WVZWZmY3d05ZVDF6SlgxNER6UlVfMnlwNGZZc3RkdXpIQ0NNRzFhc1JCTVgyZ29rTzVENzBHYmpCeF9yMk1yTF8zWjN0S3BMNmlwQjU0dUJpSGluNVBpSGlMdVplekJGSUMwWVNmcw?oc=5",
+          "publishedAt": "2026-12-26T22:38:18.000Z",
+          "source": "VOCO News"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "톱배우",
@@ -120,59 +144,9 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 1
-    },
-    {
-      "key": "지금우리학교는",
-      "title": "지금 우리 학교는",
-      "events": [
-        "production"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-25T14:38:32.000Z",
-      "latestAt": "2026-12-25T14:38:32.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "넷플릭스, ‘지금 우리 학교는’ 시즌2 제작 확정 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KbzlRTmpZX3EyUnMtSmIwSjR1UGN2eXd1UFl1ZHJ4Qkc5bFFFbEZ4VFduSENUUHFlWnY5VTZuaGRINFY1RUkxTHcwcVFPUmRjMUhldw?oc=5",
-          "publishedAt": "2026-12-25T14:38:32.000Z",
-          "source": "JTBC"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "사랑하라거짓된천사들이여",
-      "title": "사랑하라, 거짓된 천사들이여",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-24T14:26:00.000Z",
-      "latestAt": "2026-12-25T09:48:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "넷플릭스 애니 '사랑하라, 거짓된 천사들이여' 2027년 4월 공개 확정 - Dosya Haber",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sT0JVNEUyblQ5RUptdmVfZHlaS0t0Y3pkaUYwZHJybmgwSkpyeGlVZjNsVXZab3dRX2RyWkZtTUtkZFdRSHprOGMxYUt4TnQ3eWRVaVQ5VEYySXJsc0ltbGVqUXRrMWZFMWc?oc=5",
-          "publishedAt": "2026-12-25T09:48:00.000Z",
-          "source": "Dosya Haber"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
     }
   ],
-  "errors": [
-    "news 티저 공개 드라마: HTTP 429"
-  ],
+  "errors": [],
   "seen": {
     "2027": "2026-12-08T04:06:11.000Z",
     "리갈하이": "2026-12-05T04:50:10.000Z",
@@ -430,7 +404,8 @@
     "해임적법": "2026-12-25T06:13:15.000Z",
     "야당의원합성": "2026-12-25T07:54:57.000Z",
     "지금우리학교는": "2026-12-25T14:38:32.000Z",
-    "톱배우": "2026-12-26T21:30:00.000Z"
+    "톱배우": "2026-12-26T21:30:00.000Z",
+    "왜네가안해": "2026-12-26T22:38:18.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
@@ -439,7 +414,7 @@
     "금지된여자": "2026-12-25T16:29:31.265Z",
     "너의그라운드": "2026-12-24T00:07:36.606Z",
     "신병더무비": "2026-12-25T00:07:36.579Z",
-    "현혹": "2026-12-27T09:21:03.897Z",
+    "현혹": "2026-12-27T16:02:30.977Z",
     "꽃은미끼야": "2026-12-19T00:07:36.942Z",
     "사짜변호사": "2026-12-08T10:49:52.214Z",
     "궁에는개꽃이산다": "2026-12-09T11:07:08.699Z",
@@ -487,7 +462,7 @@
     "한강": "2026-12-11T00:07:28.335Z",
     "나인투식스": "2026-12-11T00:07:28.335Z",
     "폭설": "2026-12-11T00:07:28.335Z",
-    "흑백요리사3": "2026-12-27T09:21:03.897Z",
+    "흑백요리사3": "2026-12-27T16:02:30.977Z",
     "청어": "2026-12-11T00:07:28.335Z",
     "옐로우레터스발신인미상": "2026-12-11T00:07:28.335Z",
     "로즈오브워": "2026-12-11T09:07:32.915Z",
@@ -531,7 +506,7 @@
     "블러드액스": "2026-12-15T00:07:34.933Z",
     "범죄도시5": "2026-12-19T09:07:40.422Z",
     "약한영웅": "2026-12-15T19:28:02.404Z",
-    "감옥의맛": "2026-12-27T09:21:03.897Z",
+    "감옥의맛": "2026-12-27T16:02:30.977Z",
     "웨어울프": "2026-12-16T00:07:30.084Z",
     "2026mbc가요대제전": "2026-12-14T00:08:02.337Z",
     "전현무계획": "2026-12-15T19:28:02.404Z",
@@ -680,6 +655,7 @@
     "해임적법": "2026-12-27T05:31:42.786Z",
     "야당의원합성": "2026-12-27T05:31:42.786Z",
     "지금우리학교는": "2026-12-27T09:21:03.897Z",
-    "톱배우": "2026-12-27T09:21:03.897Z"
+    "톱배우": "2026-12-27T16:02:30.977Z",
+    "왜네가안해": "2026-12-27T16:02:30.977Z"
   }
 }
