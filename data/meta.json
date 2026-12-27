@@ -1611,6 +1611,10 @@
   "description": "Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash and debts on your own computer.",
   "language": "Python"
  },
+ "LottieFiles/motion-design-skill": {
+  "description": "Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI",
+  "language": null
+ },
  "Louis-CFM/coucou": {
   "description": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen. Remembers your Claude sessions, and Mochis, small agents, work on your repos.",
   "language": "Swift"
@@ -2001,7 +2005,7 @@
  },
  "OthmanAdi/planning-with-files": {
   "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
-  "language": "Shell"
+  "language": "Python"
  },
  "PC2005-cloud/dsh-pet": {
   "description": "DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物",
@@ -4816,7 +4820,7 @@
   "language": "Go"
  },
  "eugeniughelbur/obsidian-second-brain": {
-  "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
+  "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 53 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
   "language": "Python"
  },
  "eugenp/tutorials": {
@@ -5102,6 +5106,10 @@
  "ftyguybiuiunhiuhniuu/fase": {
   "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
   "language": "JavaScript"
+ },
+ "fursonek/smooth": {
+  "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+  "language": "Rust"
  },
  "future-agi/future-agi": {
   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
@@ -5466,6 +5474,10 @@
  "grafana/grafana": {
   "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
   "language": "Go"
+ },
+ "grapedjuice/aeri": {
+  "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+  "language": "Rust"
  },
  "grapedjuice/ytm-rs": {
   "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
@@ -6492,7 +6504,7 @@
   "language": "TeX"
  },
  "libracoder/kiri": {
-  "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers",
+  "description": "Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.",
   "language": "Rust"
  },
  "libukai/awesome-agent-skills": {
@@ -8716,7 +8728,7 @@
   "language": "Shell"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "language": "Python"
  },
  "siddharthvaddem/openscreen": {
