@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:31:42.786Z",
+  "generatedAt": "2026-12-27T09:21:03.897Z",
   "windowHours": 48,
   "works": [
     {
@@ -31,7 +31,22 @@
           "url": "https://www.youtube.com/watch?v=Zyy2DWe3OYs"
         }
       ],
-      "competitorVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "31SMcLqAGOE",
+          "title": "와.. 《현혹》 반전 정체 지렸다..🔥 흡혈귀 사냥꾼 진린 '김선호' X 뱀파이어 '수지'의 시대를 뛰어넘는 사랑 이야기ㄷㄷ (+ 1,2월 한국영화 라인업)",
+          "publishedAt": "2026-12-17T10:30:05.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=31SMcLqAGOE"
+        },
+        {
+          "videoId": "uBBrjNHDkag",
+          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
+          "publishedAt": "2026-12-03T09:11:04.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
+        }
+      ],
       "score": 2
     },
     {
@@ -131,30 +146,6 @@
       "score": 1
     },
     {
-      "key": "2026sbs연예대상",
-      "title": "2026 SBS 연예대상",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-21T08:00:00.000Z",
-      "latestAt": "2026-12-25T12:13:36.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "'2026 SBS 연예대상' 2차 티저 공개…차태현·전현무·주우재 '김부장' 패러디 - 국제뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yUWFKZ0RtTWVsTzRyWTNDVEVnTEF1X3E4VC13QVBJbklpN3RCcUVMRGcwUUFDOTQwMDdtcFh5eGU2N0MxZGx6MkkxWDd4UDJ2SnBHMkFJY3pVcl9RbmtvazhrVmhRZmc1WWZFbU9n?oc=5",
-          "publishedAt": "2026-12-25T12:13:36.000Z",
-          "source": "국제뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "사랑하라거짓된천사들이여",
       "title": "사랑하라, 거짓된 천사들이여",
       "events": [
@@ -177,100 +168,10 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 1
-    },
-    {
-      "key": "야당의원합성",
-      "title": "야당 의원 합성",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-25T07:54:57.000Z",
-      "latestAt": "2026-12-25T07:54:57.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "‘야당 의원 합성’ 범죄영화 포스터 전파한 前경호본부장…“해임 적법” - 국민일보",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lWEJraUgzVlVkbl9mQmxhWHkzc1E4MUlTOXE3Sk5YOWVBMnZ3QlZSOTNCbXJYTFhKQlladTRGeTVvei1VWmhjZmh5MXRNWktqQng4ajdPdS0?oc=5",
-          "publishedAt": "2026-12-25T07:54:57.000Z",
-          "source": "국민일보"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "해임적법",
-      "title": "해임 적법",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-25T06:13:15.000Z",
-      "latestAt": "2026-12-25T06:13:15.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "범죄영화 포스터로 야당 정치인 비방한 前경호본부장…\"해임 적법\" - 파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aeHpuNElweDR0bTdueE4wTk9aVXEwYkc0TkRjR01jd0RTeEtHUVlFeGJjVld0SkIyT3QwN1RaRERlbjdhandFa0NTazEwQ0JldUhtVk91bFBGQQ?oc=5",
-          "publishedAt": "2026-12-25T06:13:15.000Z",
-          "source": "파이낸셜뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "iconicboxunboxing",
-      "title": "ICONIC BOX : UNBOXING",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-25T05:43:37.000Z",
-      "latestAt": "2026-12-25T05:43:37.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "god 공연 다큐 ‘ICONIC BOX : UNBOXING’, 1월 20일 CGV 단독 개봉 확정 - 지피코리아",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPdlJwWjRKUm9QOXBRejgtLUJ6a2FXWF90RTdueVRQZXE0Qkd2c2xiYmJPYXN4S1lySERzcjVZOXoyZHJ0blNrdVhBT3gyczZCQ0thMExJeXZ5dkR4TXhVOXZGWW5UVFptYmfSAW5BVV95cUxNX3FWamgwbC1IYUQ5U092QktrNGFTREs0UTVTNzlJS0Rvdmp0SVRjWG1UQm1yWFYwNUROSWstMVNuVFN4OFRONlh2M0huaGZnZC1lTEc4dGNrc3VKMC00T2JvUUpTT2RBcmdla0lTdw?oc=5",
-          "publishedAt": "2026-12-25T05:43:37.000Z",
-          "source": "지피코리아"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
     }
   ],
   "errors": [
-    "news 포스터 공개 드라마: HTTP 429",
-    "CJ ENM Movie: HTTP 503",
-    "롯데엔터테인먼트: HTTP 503",
-    "쇼박스: HTTP 503",
-    "플러스엠: HTTP 503",
-    "바이포엠스튜디오: HTTP 503",
-    "Netflix Korea: HTTP 503",
-    "TVING: HTTP 503",
-    "쿠팡플레이: HTTP 503",
-    "wavve: HTTP 503",
-    "tvN DRAMA: HTTP 503",
-    "KBS Drama: HTTP 503",
-    "SBS Drama: HTTP 503",
-    "MBCdrama: HTTP 503",
-    "JTBC Drama: HTTP 503",
-    "ENA DRAMA: HTTP 503",
-    "ENA: HTTP 503",
-    "스튜디오지니: HTTP 503",
-    "매드무비: HTTP 503"
+    "news 티저 공개 드라마: HTTP 429"
   ],
   "seen": {
     "2027": "2026-12-08T04:06:11.000Z",
@@ -526,10 +427,10 @@
     "사랑하라거짓된천사들이여": "2026-12-24T14:26:00.000Z",
     "아이돌스": "2026-12-24T21:29:00.000Z",
     "iconicboxunboxing": "2026-12-25T05:43:37.000Z",
+    "해임적법": "2026-12-25T06:13:15.000Z",
     "야당의원합성": "2026-12-25T07:54:57.000Z",
     "지금우리학교는": "2026-12-25T14:38:32.000Z",
-    "톱배우": "2026-12-26T21:30:00.000Z",
-    "해임적법": "2026-12-25T06:13:15.000Z"
+    "톱배우": "2026-12-26T21:30:00.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
@@ -538,7 +439,7 @@
     "금지된여자": "2026-12-25T16:29:31.265Z",
     "너의그라운드": "2026-12-24T00:07:36.606Z",
     "신병더무비": "2026-12-25T00:07:36.579Z",
-    "현혹": "2026-12-27T05:31:42.786Z",
+    "현혹": "2026-12-27T09:21:03.897Z",
     "꽃은미끼야": "2026-12-19T00:07:36.942Z",
     "사짜변호사": "2026-12-08T10:49:52.214Z",
     "궁에는개꽃이산다": "2026-12-09T11:07:08.699Z",
@@ -586,7 +487,7 @@
     "한강": "2026-12-11T00:07:28.335Z",
     "나인투식스": "2026-12-11T00:07:28.335Z",
     "폭설": "2026-12-11T00:07:28.335Z",
-    "흑백요리사3": "2026-12-27T05:31:42.786Z",
+    "흑백요리사3": "2026-12-27T09:21:03.897Z",
     "청어": "2026-12-11T00:07:28.335Z",
     "옐로우레터스발신인미상": "2026-12-11T00:07:28.335Z",
     "로즈오브워": "2026-12-11T09:07:32.915Z",
@@ -630,7 +531,7 @@
     "블러드액스": "2026-12-15T00:07:34.933Z",
     "범죄도시5": "2026-12-19T09:07:40.422Z",
     "약한영웅": "2026-12-15T19:28:02.404Z",
-    "감옥의맛": "2026-12-27T05:31:42.786Z",
+    "감옥의맛": "2026-12-27T09:21:03.897Z",
     "웨어울프": "2026-12-16T00:07:30.084Z",
     "2026mbc가요대제전": "2026-12-14T00:08:02.337Z",
     "전현무계획": "2026-12-15T19:28:02.404Z",
@@ -773,12 +674,12 @@
     "카드한장에우정이": "2026-12-26T05:42:22.285Z",
     "옐로우레터스": "2026-12-26T05:42:22.285Z",
     "삼체": "2026-12-26T15:39:20.617Z",
-    "사랑하라거짓된천사들이여": "2026-12-27T05:31:42.786Z",
+    "사랑하라거짓된천사들이여": "2026-12-27T09:21:03.897Z",
     "아이돌스": "2026-12-26T09:07:40.762Z",
     "iconicboxunboxing": "2026-12-27T05:31:42.786Z",
+    "해임적법": "2026-12-27T05:31:42.786Z",
     "야당의원합성": "2026-12-27T05:31:42.786Z",
-    "지금우리학교는": "2026-12-27T05:31:42.786Z",
-    "톱배우": "2026-12-27T05:31:42.786Z",
-    "해임적법": "2026-12-27T05:31:42.786Z"
+    "지금우리학교는": "2026-12-27T09:21:03.897Z",
+    "톱배우": "2026-12-27T09:21:03.897Z"
   }
 }
