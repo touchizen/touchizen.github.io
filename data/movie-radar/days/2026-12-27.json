@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T00:07:48.159Z",
+  "works": [
+    {
+      "key": "톱배우",
+      "title": "톱배우",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-26T21:30:00.000Z",
+      "latestAt": "2026-12-26T21:30:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "넷플릭스 1위 ‘톱배우’ 출격… 2027년 방영되는 초호화 캐스팅 한국 드라마 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pcXdTUjl1WVpPU09WbzBNNDhmc2tHT09fdVJHN1NyWlFIYjNYN0d4NzVoYTExbGN4bDZLMG9xN3N1clJYLVRnNnd2VjQ5aF9iMExVX3Zn?oc=5",
+          "publishedAt": "2026-12-26T21:30:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}

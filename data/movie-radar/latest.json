@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:39:20.617Z",
+  "generatedAt": "2026-12-27T00:07:48.159Z",
   "windowHours": 48,
   "works": [
     {
@@ -50,44 +50,28 @@
       "score": 2
     },
     {
-      "key": "국제시장2",
-      "title": "국제시장2",
+      "key": "톱배우",
+      "title": "톱배우",
       "events": [
-        "release"
+        "casting"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-09T23:02:54.000Z",
-      "latestAt": "2026-12-24T20:17:00.000Z",
-      "fresh": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-26T21:30:00.000Z",
+      "latestAt": "2026-12-26T21:30:00.000Z",
+      "fresh": true,
       "articles": [
         {
-          "title": "'국제시장2' 이성민X강하늘X문소리, 크리스마스 셀피 전격 공개… 1월 27일 개봉 확정 - 한국아이닷컴",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BRXU5S2JmRmdlMVZJSW5fanZ5UWpydEZNV21uek5SZjlRRzRUTGhDNVFuT3ZQSl9xMEZIcVk4WVdOQjh1YTkzeVJ3WjVfS2g4dGlOUGxkWmpSVWllREV2Sm1xV2lNLTV3UkpWd3l2a9IBb0FVX3lxTE9BRXU5S2JmRmdlMVZJSW5fanZ5UWpydEZNV21uek5SZjlRRzRUTGhDNVFuT3ZQSl9xMEZIcVk4WVdOQjh1YTkzeVJ3WjVfS2g4dGlOUGxkWmpSVWllREV2Sm1xV2lNLTV3UkpWd3l2aw?oc=5",
-          "publishedAt": "2026-12-24T20:17:00.000Z",
-          "source": "한국아이닷컴"
+          "title": "넷플릭스 1위 ‘톱배우’ 출격… 2027년 방영되는 초호화 캐스팅 한국 드라마 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pcXdTUjl1WVpPU09WbzBNNDhmc2tHT09fdVJHN1NyWlFIYjNYN0d4NzVoYTExbGN4bDZLMG9xN3N1clJYLVRnNnd2VjQ5aF9iMExVX3Zn?oc=5",
+          "publishedAt": "2026-12-26T21:30:00.000Z",
+          "source": "위키트리"
         }
       ],
-      "officialVideos": [
-        {
-          "videoId": "fcQWldvZhKQ",
-          "title": "[국제시장2] 진만네 트리🎄",
-          "publishedAt": "2026-12-25T09:00:24.000Z",
-          "channel": "CJ ENM Movie",
-          "url": "https://www.youtube.com/watch?v=fcQWldvZhKQ"
-        }
-      ],
-      "competitorVideos": [
-        {
-          "videoId": "Zej8JJnlNKs",
-          "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
-          "publishedAt": "2026-12-14T07:05:00.000Z",
-          "channel": "매드무비",
-          "url": "https://www.youtube.com/watch?v=Zej8JJnlNKs"
-        }
-      ],
-      "score": 2
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "흑백요리사3",
@@ -251,54 +235,6 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPdlJwWjRKUm9QOXBRejgtLUJ6a2FXWF90RTdueVRQZXE0Qkd2c2xiYmJPYXN4S1lySERzcjVZOXoyZHJ0blNrdVhBT3gyczZCQ0thMExJeXZ5dkR4TXhVOXZGWW5UVFptYmfSAW5BVV95cUxNX3FWamgwbC1IYUQ5U092QktrNGFTREs0UTVTNzlJS0Rvdmp0SVRjWG1UQm1yWFYwNUROSWstMVNuVFN4OFRONlh2M0huaGZnZC1lTEc4dGNrc3VKMC00T2JvUUpTT2RBcmdla0lTdw?oc=5",
           "publishedAt": "2026-12-25T05:43:37.000Z",
           "source": "지피코리아"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "삼체",
-      "title": "삼체",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-24T13:47:45.000Z",
-      "latestAt": "2026-12-24T20:48:07.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "넷플릭스 ‘삼체’ 시즌2 예고편 공개…더욱 거대해진 SF 스펙터클 - 필더무비",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10OFJiOFJtQ3RBWF9welU2SUdxNVZqWUk0QUpUa0ZRcDA4UlhVWmdXQkM5dHdfZUdrd1R3VjB4RmlSSUJMM1Y5cV95N0swM19MUEJ6UGNiY25vWHgt0gFiQVVfeXFMTWtJYkthMnNqdV9taUJId0NvWkR0NEJaZFRmRXhDNDAwTVppa01OX2FGSUVybjBncW9LRlBFLXJiT1ZiemxQLUd3STZJY0w1blg4RzU3eXJYVTI4TGktRVF4aXc?oc=5",
-          "publishedAt": "2026-12-24T20:48:07.000Z",
-          "source": "필더무비"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "가토",
-      "title": "가토",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-23T23:02:32.000Z",
-      "latestAt": "2026-12-24T19:09:14.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "디즈니·픽사 신작 '가토', 내년 3월 10일 국내 개봉…스페셜 포스터 공개 - https://www.frame-less.co.kr/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPdGxWdmFaOEZZTkVHb2pOUDJxak9FSWxsZFZFeUJRN0hlS29IWHJNQU9hRjdpZkhGazFEZTNCMnpHUGxOVDJaOW5rc1dvTHRMb0ZHR1g3ZFM0cHRKRGpTTTNBSWJVX0VzS1JoWVVn?oc=5",
-          "publishedAt": "2026-12-24T19:09:14.000Z",
-          "source": "https://www.frame-less.co.kr/"
         }
       ],
       "officialVideos": [],
@@ -562,7 +498,8 @@
     "아이돌스": "2026-12-24T21:29:00.000Z",
     "iconicboxunboxing": "2026-12-25T05:43:37.000Z",
     "야당의원합성": "2026-12-25T07:54:57.000Z",
-    "지금우리학교는": "2026-12-25T14:38:32.000Z"
+    "지금우리학교는": "2026-12-25T14:38:32.000Z",
+    "톱배우": "2026-12-26T21:30:00.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
@@ -571,7 +508,7 @@
     "금지된여자": "2026-12-25T16:29:31.265Z",
     "너의그라운드": "2026-12-24T00:07:36.606Z",
     "신병더무비": "2026-12-25T00:07:36.579Z",
-    "현혹": "2026-12-26T15:39:20.617Z",
+    "현혹": "2026-12-27T00:07:48.159Z",
     "꽃은미끼야": "2026-12-19T00:07:36.942Z",
     "사짜변호사": "2026-12-08T10:49:52.214Z",
     "궁에는개꽃이산다": "2026-12-09T11:07:08.699Z",
@@ -619,7 +556,7 @@
     "한강": "2026-12-11T00:07:28.335Z",
     "나인투식스": "2026-12-11T00:07:28.335Z",
     "폭설": "2026-12-11T00:07:28.335Z",
-    "흑백요리사3": "2026-12-26T15:39:20.617Z",
+    "흑백요리사3": "2026-12-27T00:07:48.159Z",
     "청어": "2026-12-11T00:07:28.335Z",
     "옐로우레터스발신인미상": "2026-12-11T00:07:28.335Z",
     "로즈오브워": "2026-12-11T09:07:32.915Z",
@@ -663,7 +600,7 @@
     "블러드액스": "2026-12-15T00:07:34.933Z",
     "범죄도시5": "2026-12-19T09:07:40.422Z",
     "약한영웅": "2026-12-15T19:28:02.404Z",
-    "감옥의맛": "2026-12-26T15:39:20.617Z",
+    "감옥의맛": "2026-12-27T00:07:48.159Z",
     "웨어울프": "2026-12-16T00:07:30.084Z",
     "2026mbc가요대제전": "2026-12-14T00:08:02.337Z",
     "전현무계획": "2026-12-15T19:28:02.404Z",
@@ -755,7 +692,7 @@
     "구미호뎐연의시작": "2026-12-22T00:07:36.904Z",
     "더서드페어런트": "2026-12-23T00:07:37.465Z",
     "쇼맨쉽시즌2더무비": "2026-12-23T16:30:01.822Z",
-    "2026sbs연예대상": "2026-12-26T15:39:20.617Z",
+    "2026sbs연예대상": "2026-12-27T00:07:48.159Z",
     "109876543210": "2026-12-22T09:07:36.482Z",
     "검은악마": "2026-12-22T09:07:36.482Z",
     "엑소시스트마터스": "2026-12-23T16:30:01.822Z",
@@ -806,10 +743,11 @@
     "카드한장에우정이": "2026-12-26T05:42:22.285Z",
     "옐로우레터스": "2026-12-26T05:42:22.285Z",
     "삼체": "2026-12-26T15:39:20.617Z",
-    "사랑하라거짓된천사들이여": "2026-12-26T15:39:20.617Z",
+    "사랑하라거짓된천사들이여": "2026-12-27T00:07:48.159Z",
     "아이돌스": "2026-12-26T09:07:40.762Z",
-    "iconicboxunboxing": "2026-12-26T15:39:20.617Z",
-    "야당의원합성": "2026-12-26T15:39:20.617Z",
-    "지금우리학교는": "2026-12-26T15:39:20.617Z"
+    "iconicboxunboxing": "2026-12-27T00:07:48.159Z",
+    "야당의원합성": "2026-12-27T00:07:48.159Z",
+    "지금우리학교는": "2026-12-27T00:07:48.159Z",
+    "톱배우": "2026-12-27T00:07:48.159Z"
   }
 }
