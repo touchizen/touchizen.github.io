@@ -1,7 +1,31 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T16:02:30.977Z",
+  "updatedAt": "2026-12-28T06:05:13.154Z",
   "works": [
+    {
+      "key": "모래먼지속에서",
+      "title": "모래먼지 속에서",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-27T12:09:00.000Z",
+      "latestAt": "2026-12-27T12:09:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "자체 제작 애니메이션 영화 '모래먼지 속에서' 극장 개봉 확정, 미완성 졸업 작품을 감독이 거의 혼자 다시 제작 - nexduck.com",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb3E2YlpiWGJXcnZTb0xJb0FYMElhVENib2dTM0I4eXZFYThvcHFtZjYwa04ydW50WWlDQTl6VG9JdjFMaDVYcTlkY2tvcGNHQy1RXzNwOVVsbnhWZmlqSzJrZFpUekZ2eTJKelJYV3dvVlAyWU9IV2d1d0UybkZPR3Zn?oc=5",
+          "publishedAt": "2026-12-27T12:09:00.000Z",
+          "source": "nexduck.com"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
     {
       "key": "왜네가안해",
       "title": "왜 네가 안 해?",

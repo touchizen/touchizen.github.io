@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-27T16:02:30.977Z",
+  "updatedAt": "2026-12-28T06:05:13.154Z",
   "works": [
     {
       "key": "감옥의맛",
@@ -20,6 +20,30 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HX2pVVFFsbzN5V3o2bWdDYkZrM2Z5X3l0ei1hZi1wLTJkTktZVWp1NGhJX2kxUEpBNXN3amNWejN0SHl3TlY5MHY4c21hYXpIc2ZNMQ?oc=5",
           "publishedAt": "2026-12-26T04:07:28.000Z",
           "source": "https://cinejin.co.kr/ko-kr"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "브리저튼",
+      "title": "브리저튼",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-26T12:01:26.000Z",
+      "latestAt": "2026-12-26T12:01:26.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "넷플릭스 '브리저튼' 5기 2027년 5월 공개! 크리스마스 티저에서 첫 레즈비언 로맨스 선공개 - VOCO News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94WVBhN2xHY3pRUkk5VlNROWIySXAtcDFoUGJZVlFHUDIwMWJOUWllMmRCdG9YdTlFQ3dtUG9FQ3A4c0RlWnRwX3JidVd2R1A2Q0JRb1dLYzc3c0pXSFF6UmF5ci1qeVFpRWg4RG94azY1aEpHckFZQ0NTMA?oc=5",
+          "publishedAt": "2026-12-26T12:01:26.000Z",
+          "source": "VOCO News"
         }
       ],
       "officialVideos": [],
