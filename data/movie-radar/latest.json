@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:05:13.154Z",
+  "generatedAt": "2026-12-28T09:07:39.517Z",
   "windowHours": 48,
   "works": [
     {
@@ -10,13 +10,19 @@
         "filming",
         "still"
       ],
-      "sourceCount": 17,
-      "official": false,
+      "sourceCount": 19,
+      "official": true,
       "kind": "film",
       "firstSeenAt": "2026-12-27T23:04:30.000Z",
-      "latestAt": "2026-12-28T05:15:11.000Z",
+      "latestAt": "2026-12-28T07:53:00.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "염정아·문가영 '투피스', 본격 촬영 돌입…두 여성의 심리 스릴러 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ca09LM25uaUNVa05NaUc2WXg4ZlIwaFI0TWQ0TkJReTJtY3pTazE3UnFNWDNGOTZzSWNLZTVsUF9pT2hhZ0V2RUt2eTJRQ0FYMlpHUVBnbk5jTno2?oc=5",
+          "publishedAt": "2026-12-28T07:53:00.000Z",
+          "source": "뉴스핌"
+        },
         {
           "title": "염정아·문가영 스릴러로 만난다…영화 '투피스' 본격 촬영 돌입 - 전남일보|진일보",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPYzBsbmxpSTFXR1hqMWEyRURyaWZWc2V6ZWJuVWk5WFA5Q2szTjNrbzJmZ2xPOXZULUpTRG9kUXNiNTNSZ3R6NXNGWmNzc1hDOVh2a2RQa2dadTlUMi1OS3BBOXQyZkRmTUNsWV9Nbw?oc=5",
@@ -40,17 +46,11 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VM2tUeFlOclMzdEZ5bzZUWGNLSUZaQVIwQVJ2V0NvQmRqLVpfM0FURVlhTVNPaFdrR0FJMHJSMFRibEozODdSRmxPUHV5QUdKbXQ5X3VLbXpEWm8?oc=5",
           "publishedAt": "2026-12-28T02:59:00.000Z",
           "source": "일간스포츠"
-        },
-        {
-          "title": "가사도우미 염정아X42층 아파트 재력가 문가영 ‘투피스’ 본격 촬영 시작 - 뉴스엔",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBncjZmU2NsaDk4LU82Z2tWM0N0OUNPRHVlMnJLbjNnLUNtd0RGWW1ObXViQmEwc2p3aE9qc3ljQmxCWnBRT0kwaEp4WG1qSTYzYjdKcHFtUnhBZjFvTDRKTnlVeWhBVFJj?oc=5",
-          "publishedAt": "2026-12-28T02:39:35.000Z",
-          "source": "뉴스엔"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 17
+      "score": 21
     },
     {
       "key": "빛을따라가면",
@@ -59,13 +59,19 @@
         "casting",
         "production"
       ],
-      "sourceCount": 11,
+      "sourceCount": 13,
       "official": true,
       "kind": "film",
       "firstSeenAt": "2026-12-28T00:03:01.000Z",
-      "latestAt": "2026-12-28T05:00:00.000Z",
+      "latestAt": "2026-12-28T07:00:54.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "“K팝 아이돌로 오해받아 납치?”... 넷플 신작 ‘빛을 따라가면’에 홍경·최현욱·백승환 출연 확정 - 인사이트",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qa29TQ1A3SnV0Ui1TQ1MzOUtIZFp4WWZSaXhJM3ByQ0RlOXJPR2lMUWFTVEg4cGRuZDRqREF4XzkzWFlWU3pLMnc2MUZQUQ?oc=5",
+          "publishedAt": "2026-12-28T07:00:54.000Z",
+          "source": "인사이트"
+        },
         {
           "title": "홍경X최현욱X백승환, 넷플릭스 영화 '빛을 따라가면' 캐스팅 확정…'잠' 유재선 감독 신작 - 씨네플레이",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SdVg4Z3FYaUhMMDhZYmFpRk9DRXJiQWRhd0R1UFNTOVhyQ3MwVVJoRnVESkswN0NFUUNJYV9MMWhxcUctbDJPYW1BRVFCUXM0Z1BiZEtqQU05eWs?oc=5",
@@ -89,17 +95,11 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LblQyQTVjVTJIeWt3NWZLRkJnMGJpNDZua25KUmRqUm1EUkp4eEFuSDctUHBCYk9JYm9xZ1NwSWlKMjMzdGw0cXlVTXI3VDR0UkQ2aEY4a2ZWeHdUY01uTlRaMnFtSDhiU2JF0gFvQVVfeXFMUERzaER2MDh1MjAzRUlvQ0djNl9femRYV0xVQ2dNTXdBakp5SzhVNjZkbG9seklHcTNSSzdJZ2NTTE1mLTRRaURXVWhhNnBGU0FnaE9wUU1OaWJKcFNkZWJ1SEhkZEd1UnEwQnpRZlEw?oc=5",
           "publishedAt": "2026-12-28T02:28:56.000Z",
           "source": "한스경제"
-        },
-        {
-          "title": "미국 여행 갔다가 K팝 아이돌로 오해받아 납치? 넷플릭스 '빛을 따라가면' 제작 확정 - https://cinejin.co.kr/ko-kr",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12V3RmdEF4T1p5TGZBNG8wQlNqX09TamJpSTFuLTE0OFNDOVJwVzlHdTRVRTJPRzlYZzI2dGMyUHBOQndva2tCT3JncEhIV0U2azFqaA?oc=5",
-          "publishedAt": "2026-12-28T01:38:29.000Z",
-          "source": "https://cinejin.co.kr/ko-kr"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 13
+      "score": 15
     },
     {
       "key": "화폐개혁",
@@ -140,7 +140,7 @@
         },
         {
           "title": "잘나가는 허남준 ‘모범택시’ 작가와 손잡았다 ‘화폐개혁’ 캐스팅 - 뉴스엔",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FQUg2eTNjTlVoalFKOFdZUGFHME1ZbExxeFdvR3JadVl4M0JLcVNMUTJseHBqcEd6aGJQSTNHdU5pa3N3OFhySS1hNnhqcm5mZmEwVDVVV1BKVXREV0R1VDVZanVuQmkzWXJZ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FYXBvZzVnejZOMktZSXUxamsxajRmR2NyZDdzZVZBNjhJWTl4clBVTGs1bVJuRFpmaTlTUUVVUjQzRkp6bGhNZnVfejdSNEFDZUhlMmFBVkkwamNtMElKSTU3ZHlwcnd1?oc=5",
           "publishedAt": "2026-12-27T23:09:57.000Z",
           "source": "뉴스엔"
         }
@@ -148,6 +148,257 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 8
+    },
+    {
+      "key": "의원님이보우하사",
+      "title": "의원님이 보우하사",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 6,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-16T07:47:31.000Z",
+      "latestAt": "2026-12-28T01:26:20.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "tvN ‘의원님이 보우하사’ 김선호 뒤에 귀신 김윤석…포스터 공개 - 뉴스인스타",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SMGlZVHM0b3ZhWW5HRmJXVGhzMmxXdlVBTjgxYWhxSERuVmw0dnJpdWtncXNjdjlSRnI5VHZnbi00Q2VEb3dNYnRLb2hLN0JPUXlQaWsySXJTYkhPQ3k4MHF2OA?oc=5",
+          "publishedAt": "2026-12-28T01:26:20.000Z",
+          "source": "뉴스인스타"
+        },
+        {
+          "title": "'의원님이 보우하사', 김윤석·김선호 러닝메이트 포스터 공개 - 더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwRVlGWUZlWkJmc3NVV2xsUHFtd1JBSGtvSEx5WEY2MkdWU1hPOTR4TFlsME9IOE5aYnBYd3Y4dEJveWY2WGUzVC1OdVlkZlZIc2dMcThKZERUU3Fm0gFXQVVfeXFMTnNRR3gxSkhqSkZlWW1VLVhPa0pNSWdLTEpPYVN6SGI0THE0RVpBY01WLWduVW15TlRTOXdPeUNLZVJjUS1qQmt1b3JCT1R5N2tZeWdxTnB3?oc=5",
+          "publishedAt": "2026-12-28T00:37:59.000Z",
+          "source": "더팩트"
+        },
+        {
+          "title": "인간 김선호 vs 귀신 김윤석, '의원님이 보우하사' 러닝메이트 포스터 공개 - m.ctnews.kr",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92dS01T1JfSHVYeDRnVEtRM0RXVldLR3NOUF8zMUQ3V2k4MnJISFJvYm56SjNObFF4N2tHTVZ1ZXFNTDdmQ1ZtM0pLaDFFLVk?oc=5",
+          "publishedAt": "2026-12-27T23:40:38.000Z",
+          "source": "m.ctnews.kr"
+        },
+        {
+          "title": "김윤석X김선호, 인간과 귀신의 정치 동맹…‘의원님이 보우하사’ 러닝메이트 포스터 공개 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zN3ctMy10OHgyTUdJcVJEUWhET2gwQzgtRno4NjRXaXNYVFA2TEFsRUJnSGtZVTNHNXRKZXgzNWZjTFQ2MXlZOU1Bc20zMnF3WWlheXJKa0xkVExiNVB2RVN4TEpWZEdTa1pjaGNR?oc=5",
+          "publishedAt": "2026-12-27T23:40:22.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        },
+        {
+          "title": "‘의원님이 보우하사’ 김윤석·김선호, 러닝메이트 포스터 공개 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jVENRNGZCVjBpMkhSYjJIM1Y3alZyUXZoR1VEYmFlRnB1Rkh2LU00N254SDhqZmZURzlWRUJMMFYyMWF1czI0bjI1T2M5UVFzNE10VmZnbXRQdjdSbGk0NDdHS2o2Zw?oc=5",
+          "publishedAt": "2026-12-27T23:06:49.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "rkRjHzkLVKk",
+          "title": "2026 스마일 챌린지 (차재림 ver.) #의원님이보우하사",
+          "publishedAt": "2026-12-28T08:00:31.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=rkRjHzkLVKk"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 7
+    },
+    {
+      "key": "현혹",
+      "title": "현혹",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 4,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-06T23:06:00.000Z",
+      "latestAt": "2026-12-28T04:24:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'현혹' 절대적인 존재로 변신한 김영광! 압도적 피지컬과 신비로운 아우라로 모두를 현혹시킨다! 김영광 캐릭터 스틸 공개! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VcFRYWU8wVVEwTjR5OXE3WmI3M19Sems2REY4bkVvSktPWktYelVxRUJUTUQyZzRhY05xREFBZ1BvTDQ1Q2xiMlhaY1k0dk83UkhBeFI0TXRienBNcXlqN2tB?oc=5",
+          "publishedAt": "2026-12-28T04:24:00.000Z",
+          "source": "RNX뉴스"
+        },
+        {
+          "title": "'현혹' 김영광, 순혈 뱀파이어 케이 파격 변신…강렬한 아우라 스틸컷 공개 - 씨네플레이",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pME5Od0hyUEVEYmVZZG92VEJFbTQwVlVrUE5obzNyaXFPNHpkQkdxdU9NdnhGWEpUZUNTT0RTNHpuZEk4WU1odm1Vc0c3UnNwNmJycjcyVGlsek0?oc=5",
+          "publishedAt": "2026-12-28T02:40:00.000Z",
+          "source": "씨네플레이"
+        },
+        {
+          "title": "장발의 순혈 뱀파이어…김영광, 디즈니+ ‘현혹’ 스틸 공개 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ncmxwZ1RUazNPOVFMZkpaQmdUTVlhaDA0RW1wdmota0dGb0xQVUFvUndnTHgyMTlHSG9uOXYwSk1vNDhFM0FTZlVsajVBZmhIeVdfcm5weDV5emtlWnlSbG9TV2NIWF95NkNWbTV3?oc=5",
+          "publishedAt": "2026-12-28T00:37:31.000Z",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "김영광 맞아? '현혹' 순혈 뱀파이어 케이 역…캐릭터 스틸 공개 - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JcGJ6VVlMTzE0ZDRlRHhzWXE3UEhQWV9YQ2RuUEI0Q2xhRjBxOFI1SnJ3S3h2Q1JkWWZjMko2UDktY1pFTndXalJTYldLV1NWRGxOMEJ6NFBYS3dwWnpSS25WZkZpZUR6c1ZFZzBKNzlNdE5w?oc=5",
+          "publishedAt": "2026-12-27T23:41:28.000Z",
+          "source": "스타데일리뉴스"
+        },
+        {
+          "title": "김영광, 순혈 뱀파이어로 파격 변신…‘현혹’ 캐릭터 스틸 공개 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0NHR2QzVwX2JnNERGMTRZQVJaLS1SbUMwNFVVWTdRdjdyLXI4QVpGUDVVNWEzY3IzeUVrNENUYkJEa0pleG5XT2QzLWJaXzB1VVg1WEwtZUNucGRQRmppeEl3QUh3UEpNZVFXVGZB?oc=5",
+          "publishedAt": "2026-12-27T23:23:02.000Z",
+          "source": "스포츠동아"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "Zyy2DWe3OYs",
+          "title": "선물이 도착했어요🎄 | [현혹] 크리스마스 인사 | 디즈니+",
+          "publishedAt": "2026-12-25T01:00:19.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=Zyy2DWe3OYs"
+        }
+      ],
+      "competitorVideos": [
+        {
+          "videoId": "31SMcLqAGOE",
+          "title": "와.. 《현혹》 반전 정체 지렸다..🔥 흡혈귀 사냥꾼 진린 '김선호' X 뱀파이어 '수지'의 시대를 뛰어넘는 사랑 이야기ㄷㄷ (+ 1,2월 한국영화 라인업)",
+          "publishedAt": "2026-12-17T10:30:05.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=31SMcLqAGOE"
+        },
+        {
+          "videoId": "uBBrjNHDkag",
+          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
+          "publishedAt": "2026-12-03T09:11:04.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "key": "시고르아모르",
+      "title": "시고르 아모르",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T00:55:29.000Z",
+      "latestAt": "2026-12-28T02:52:38.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[디즈니+] '시고르 아모르', 메인 포스터 2종 및 티저 예고편 공개…유쾌·따뜻 시장통 로맨스 펼쳐진다 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tRTJCaDVTYUthbEprSTVoS3BhV3pGXzc1QVVLM3pvLWU0b3FNYmRRUWc5aTFnTGVHdUlDVVRoWXIzYTBYeUxZVENJNXp1Rk5hR1k0?oc=5",
+          "publishedAt": "2026-12-28T02:52:38.000Z",
+          "source": "entersia.net"
+        },
+        {
+          "title": "김지훈X박주현 '시고르 아모르', 메인 포스터 2종 공개 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iNllLZC1wQXA3TmotOTNjY0QtYUhPSm5Qc3BvZUxDTEZjOHU5cWlYenVBRkFrSHplLW1lTEJQZUxwbURRV3VwdGVFS09tUmNnbXdraXE1Y29ndExmbWZFOUNxUEs?oc=5",
+          "publishedAt": "2026-12-28T00:10:04.000Z",
+          "source": "bnt뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "mGB_1JdhZjY",
+          "title": "시고르 아모르 | 자자, 여러분 D-7입니다! | 디즈니+",
+          "publishedAt": "2026-12-28T07:00:01.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=mGB_1JdhZjY"
+        },
+        {
+          "videoId": "ngb4lgUcXAk",
+          "title": "시고르 아모르 | 티저 예고편 | 디즈니+",
+          "publishedAt": "2026-12-28T00:00:21.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=ngb4lgUcXAk"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 4
+    },
+    {
+      "key": "럭키금순",
+      "title": "럭키, 금순",
+      "events": [
+        "casting",
+        "filming"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-28T00:16:00.000Z",
+      "latestAt": "2026-12-28T06:03:56.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'럭키, 금순', 길해연·김영민·김도윤·류현경 캐스팅…전격 크랭크인 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XdWZqYlgwamk4bGNtejZBcTZPbkZDVXNoUnpJTFhyQnJOWThUM0RzRlMwVURlQTlPTFpsd0FZUVJ2WUhwUnJXdHVnNkRXSm8xbUc4?oc=5",
+          "publishedAt": "2026-12-28T06:03:56.000Z",
+          "source": "entersia.net"
+        },
+        {
+          "title": "‘럭키, 금순’ 길해연 X 김영민 X 김도윤 X 류현경 캐스팅 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5idkdMeWg0OE4tUmp1bnNacjhVRHJaR0Q4bW44QVczYUN4MGFHWEtBMS1GOUFtTkRJdEs2Qk1pcUNNUWtoLTFIWmFlWElkWjhid1ltamRQb3VFcjkxRjZOYi1kZE5mZWtJUmdB0gFvQVVfeXFMT3ZfQmVpTXpPWUtkdE1rZmdCcW5rVjVFZGNrSDFRTVJBNExxU0swN0syRWpCOWhlSTZiUVd2MVdMNlRVRGh2U2kwTC1ZY2xvNXJWSU02eE1OLW9rTHJwc1lKY2FTQlhfOHZZb1RJeGVr?oc=5",
+          "publishedAt": "2026-12-28T02:44:05.000Z",
+          "source": "한스경제"
+        },
+        {
+          "title": "길해연·김영민·김도윤·류현경 '럭키, 금순' 캐스팅…촬영 돌입 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbEVHdHQtMjJhbmNxeGJQbjUyVjl4NHhRc2RqcFhZVDBXLXgwMS1od0hOVDFvZEFtNTQ0bEREQzJPZ2lQZnM4M2lsNkRzYlFneVNuVkpQeTY5MXZm?oc=5",
+          "publishedAt": "2026-12-28T00:16:00.000Z",
+          "source": "뉴스핌"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "시고르",
+      "title": "시고르",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-28T01:13:57.000Z",
+      "latestAt": "2026-12-28T01:13:57.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "상극 케미→찰떡 공조→어쩌면 설레는 ‘시고르’ 로맨스? 메인 포스터 2종 & 티저 예고편 공개! - 파이낸셜리더스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qeDM1U1J3T2xCb0RvU2NSZXg1SDJFQUE1TTVqSkJod3NNODVVdUQzd3Fnb0NzZFpWOEpPdkozYlpQaTQ5ZW5NOHZxYldBTm12cVhob0lxa2Nub1NGUWpkVkdXRmdsc3ctbFE?oc=5",
+          "publishedAt": "2026-12-28T01:13:57.000Z",
+          "source": "파이낸셜리더스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "mGB_1JdhZjY",
+          "title": "시고르 아모르 | 자자, 여러분 D-7입니다! | 디즈니+",
+          "publishedAt": "2026-12-28T07:00:01.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=mGB_1JdhZjY"
+        },
+        {
+          "videoId": "ngb4lgUcXAk",
+          "title": "시고르 아모르 | 티저 예고편 | 디즈니+",
+          "publishedAt": "2026-12-28T00:00:21.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=ngb4lgUcXAk"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
     },
     {
       "key": "학교다녀왔습니다",
@@ -164,7 +415,7 @@
       "articles": [
         {
           "title": "오의식, '학교 다녀왔습니다' 출연 확정…형수 바라기 변신 - iMBC 연예",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5INWNTWG5wM1RrUjBrSmJ2a1hudGFTT2RXeFN2VlNGMk51cWl6X3owQVE4Z0FOYkNNM3R4cTN3Z0JWZzhlcTJBWnMwMDdJNlUyRGJGbWNyRW9mM3lYNmpjZQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VX1JkU1hHQVczVTM1QzJKd3VxVm13Z1dfR3RLWVE2NWRLaXlwSGoxenl4OXp6SDFKcFA0bnA2OWdhOXJqbUhmMzl0WDJCQVljZzZ5VQ?oc=5",
           "publishedAt": "2026-12-28T04:42:00.000Z",
           "source": "iMBC 연예"
         },
@@ -173,37 +424,6 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUZjdab2NkT2xBUTYwcFdDRWJnUXQ0VjhSc1I1cVFVbVplUkxXQkRlVmpsVUFuV2NZZXotT0xPOUNCb29RbHU2cVJHWUx3UWUyVjVyOFhvYmtmMUU?oc=5",
           "publishedAt": "2026-12-28T02:30:00.000Z",
           "source": "일간스포츠"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 2
-    },
-    {
-      "key": "럭키금순",
-      "title": "럭키, 금순",
-      "events": [
-        "casting",
-        "filming"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-28T00:16:00.000Z",
-      "latestAt": "2026-12-28T02:44:05.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "‘럭키, 금순’ 길해연 X 김영민 X 김도윤 X 류현경 캐스팅 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5idkdMeWg0OE4tUmp1bnNacjhVRHJaR0Q4bW44QVczYUN4MGFHWEtBMS1GOUFtTkRJdEs2Qk1pcUNNUWtoLTFIWmFlWElkWjhid1ltamRQb3VFcjkxRjZOYi1kZE5mZWtJUmdB0gFvQVVfeXFMT3ZfQmVpTXpPWUtkdE1rZmdCcW5rVjVFZGNrSDFRTVJBNExxU0swN0syRWpCOWhlSTZiUVd2MVdMNlRVRGh2U2kwTC1ZY2xvNXJWSU02eE1OLW9rTHJwc1lKY2FTQlhfOHZZb1RJeGVr?oc=5",
-          "publishedAt": "2026-12-28T02:44:05.000Z",
-          "source": "한스경제"
-        },
-        {
-          "title": "길해연·김영민·김도윤·류현경 '럭키, 금순' 캐스팅…촬영 돌입 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbEVHdHQtMjJhbmNxeGJQbjUyVjl4NHhRc2RqcFhZVDBXLXgwMS1od0hOVDFvZEFtNTQ0bEREQzJPZ2lQZnM4M2lsNkRzYlFneVNuVkpQeTY5MXZm?oc=5",
-          "publishedAt": "2026-12-28T00:16:00.000Z",
-          "source": "뉴스핌"
         }
       ],
       "officialVideos": [],
@@ -228,31 +448,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PcUxWQ3dGY0c0NXFCVUIwX21TWFl4VmtxWDhuRlRMRFI4SHV3cWNqQkM0SUJnM0ZvUllCOXFCdHhjWHgyWGR0enNxRk14NERXQnUtQzRsR0NtcUFid0ZfT1JuU2U0UQ?oc=5",
           "publishedAt": "2026-12-28T03:12:33.000Z",
           "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "시고르아모르",
-      "title": "시고르 아모르",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-23T00:55:29.000Z",
-      "latestAt": "2026-12-28T02:52:38.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "[디즈니+] '시고르 아모르', 메인 포스터 2종 및 티저 예고편 공개…유쾌·따뜻 시장통 로맨스 펼쳐진다 - entersia.net",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tRTJCaDVTYUthbEprSTVoS3BhV3pGXzc1QVVLM3pvLWU0b3FNYmRRUWc5aTFnTGVHdUlDVVRoWXIzYTBYeUxZVENJNXp1Rk5hR1k0?oc=5",
-          "publishedAt": "2026-12-28T02:52:38.000Z",
-          "source": "entersia.net"
         }
       ],
       "officialVideos": [],
@@ -333,30 +528,6 @@
       "score": 1
     },
     {
-      "key": "의원님이보우하사",
-      "title": "의원님이 보우하사",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-16T07:47:31.000Z",
-      "latestAt": "2026-12-28T01:26:20.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "tvN ‘의원님이 보우하사’ 김선호 뒤에 귀신 김윤석…포스터 공개 - 뉴스인스타",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SMGlZVHM0b3ZhWW5HRmJXVGhzMmxXdlVBTjgxYWhxSERuVmw0dnJpdWtncXNjdjlSRnI5VHZnbi00Q2VEb3dNYnRLb2hLN0JPUXlQaWsySXJTYkhPQ3k4MHF2OA?oc=5",
-          "publishedAt": "2026-12-28T01:26:20.000Z",
-          "source": "뉴스인스타"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "범죄도시2",
       "title": "범죄도시2",
       "events": [
@@ -374,30 +545,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rRHhfcGtmZkQ2ekk0cmo3bmRLVFM4eWpuRnFEMGNaN2VxYUJBa3p2Sl9HT21XTm9oWjluNFI5YmRtSFZIRERvbXVmRzh2c2NRSWpGMw?oc=5",
           "publishedAt": "2026-12-28T00:51:44.000Z",
           "source": "JTBC"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "문무",
-      "title": "문무",
-      "events": [
-        "still"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-23T13:07:00.000Z",
-      "latestAt": "2026-12-27T23:54:08.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "대하드라마 ‘문무’, 촬영 현장 비하인드 스틸 공개 - 스타데일리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nT0J0cV9lV0wzV3hlRWJlQ0VqY3F3dENmYmhHSUVtWHBKOE80eEh5RFpMS0w1cmlKVlNjSU9lX05lNXVnLWU4OG45cnFpdzRodENmbFRTYnZIdUhEWHBpVXloaGNOb0lhajJwakN6bFhEY1JO?oc=5",
-          "publishedAt": "2026-12-27T23:54:08.000Z",
-          "source": "스타데일리뉴스"
         }
       ],
       "officialVideos": [],
@@ -523,52 +670,9 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 1
-    },
-    {
-      "key": "흑백요리사3",
-      "title": "흑백요리사 3",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-09T08:09:32.000Z",
-      "latestAt": "2026-12-26T06:10:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "넷플릭스, '흑백요리사 3' 공식 예고편 공개... “엉망진창으로 한번 해봅시다” - 금강일보",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAySGJWUkdOcjJ5SFZrcVk2TkFONHlNNm1ZamZVT0xVQW4zclZLNW40Y2tVRGk0MjBwV05vWE5wenVnUi1FbWFqWmQ3VVlyYkw4OUM0ZjVZd2Q4QUJvalJGNjZreXNoVzBad0E?oc=5",
-          "publishedAt": "2026-12-26T06:10:00.000Z",
-          "source": "금강일보"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
     }
   ],
-  "errors": [
-    "CJ ENM Movie: HTTP 503",
-    "롯데엔터테인먼트: HTTP 503",
-    "쇼박스: HTTP 503",
-    "플러스엠: HTTP 503",
-    "바이포엠스튜디오: HTTP 503",
-    "Netflix Korea: HTTP 503",
-    "Disney Plus Korea: HTTP 503",
-    "TVING: HTTP 503",
-    "쿠팡플레이: HTTP 503",
-    "wavve: HTTP 503",
-    "tvN DRAMA: HTTP 503",
-    "KBS Drama: HTTP 503",
-    "SBS Drama: HTTP 503",
-    "JTBC Drama: HTTP 503",
-    "ENA DRAMA: HTTP 503",
-    "ENA: HTTP 503",
-    "스튜디오지니: HTTP 503",
-    "매드무비: HTTP 503"
-  ],
+  "errors": [],
   "seen": {
     "2027": "2026-12-08T04:06:11.000Z",
     "리갈하이": "2026-12-05T04:50:10.000Z",
@@ -826,21 +930,22 @@
     "해임적법": "2026-12-25T06:13:15.000Z",
     "야당의원합성": "2026-12-25T07:54:57.000Z",
     "지금우리학교는": "2026-12-25T14:38:32.000Z",
+    "브리저튼": "2026-12-26T12:01:26.000Z",
     "톱배우": "2026-12-26T21:30:00.000Z",
     "왜네가안해": "2026-12-26T22:38:18.000Z",
-    "투피스": "2026-12-27T23:04:30.000Z",
-    "빛을따라가면": "2026-12-28T00:03:01.000Z",
-    "화폐개혁": "2026-12-27T23:04:57.000Z",
-    "학교다녀왔습니다": "2026-12-28T02:30:00.000Z",
-    "럭키금순": "2026-12-28T00:16:00.000Z",
-    "최종악장울려라유포니엄전편": "2026-12-28T03:12:33.000Z",
-    "피오르": "2026-12-28T02:43:42.000Z",
-    "진격의거인각성의포효": "2026-12-28T01:53:38.000Z",
-    "범죄도시2": "2026-12-28T00:51:44.000Z",
-    "더스팟": "2026-12-27T23:19:42.000Z",
-    "6시내고향": "2026-12-27T23:02:19.000Z",
     "모래먼지속에서": "2026-12-27T12:09:00.000Z",
-    "브리저튼": "2026-12-26T12:01:26.000Z"
+    "6시내고향": "2026-12-27T23:02:19.000Z",
+    "투피스": "2026-12-27T23:04:30.000Z",
+    "화폐개혁": "2026-12-27T23:04:57.000Z",
+    "더스팟": "2026-12-27T23:19:42.000Z",
+    "빛을따라가면": "2026-12-28T00:03:01.000Z",
+    "럭키금순": "2026-12-28T00:16:00.000Z",
+    "범죄도시2": "2026-12-28T00:51:44.000Z",
+    "진격의거인각성의포효": "2026-12-28T01:53:38.000Z",
+    "학교다녀왔습니다": "2026-12-28T02:30:00.000Z",
+    "피오르": "2026-12-28T02:43:42.000Z",
+    "최종악장울려라유포니엄전편": "2026-12-28T03:12:33.000Z",
+    "시고르": "2026-12-28T01:13:57.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
@@ -849,7 +954,7 @@
     "금지된여자": "2026-12-25T16:29:31.265Z",
     "너의그라운드": "2026-12-24T00:07:36.606Z",
     "신병더무비": "2026-12-25T00:07:36.579Z",
-    "현혹": "2026-12-27T16:02:30.977Z",
+    "현혹": "2026-12-28T09:07:39.517Z",
     "꽃은미끼야": "2026-12-19T00:07:36.942Z",
     "사짜변호사": "2026-12-08T10:49:52.214Z",
     "궁에는개꽃이산다": "2026-12-09T11:07:08.699Z",
@@ -981,7 +1086,7 @@
     "연애의재발견": "2026-12-17T05:40:35.052Z",
     "더플레이놀이전쟁": "2026-12-16T11:41:26.673Z",
     "증유일개인애아여생명": "2026-12-18T05:07:36.489Z",
-    "의원님이보우하사": "2026-12-28T06:05:13.154Z",
+    "의원님이보우하사": "2026-12-28T09:07:39.517Z",
     "피화": "2026-12-17T05:40:35.052Z",
     "바바라": "2026-12-18T15:42:58.003Z",
     "2026sbs연기대상": "2026-12-18T00:07:56.388Z",
@@ -996,7 +1101,7 @@
     "크리스탈레이크": "2026-12-19T00:07:36.942Z",
     "대통령김대중": "2026-12-19T04:58:09.351Z",
     "겨울날들": "2026-12-23T00:07:37.465Z",
-    "이상가족": "2026-12-28T06:05:13.154Z",
+    "이상가족": "2026-12-28T09:07:39.517Z",
     "피지컬아시아": "2026-12-19T04:58:09.351Z",
     "오리샤의후예": "2026-12-23T00:07:37.465Z",
     "기대해달라": "2026-12-19T04:58:09.351Z",
@@ -1055,7 +1160,7 @@
     "드립걸즈2027": "2026-12-23T05:50:57.526Z",
     "발레리나": "2026-12-26T09:07:40.762Z",
     "티저는분위기본예고편은이야기": "2026-12-25T00:07:36.579Z",
-    "시고르아모르": "2026-12-28T06:05:13.154Z",
+    "시고르아모르": "2026-12-28T09:07:39.517Z",
     "러브액츄얼리": "2026-12-25T05:48:48.429Z",
     "신랑수업결혼할결심": "2026-12-25T00:07:36.579Z",
     "은혜로운": "2026-12-25T05:48:48.429Z",
@@ -1090,20 +1195,21 @@
     "해임적법": "2026-12-27T05:31:42.786Z",
     "야당의원합성": "2026-12-27T05:31:42.786Z",
     "지금우리학교는": "2026-12-27T09:21:03.897Z",
-    "톱배우": "2026-12-28T06:05:13.154Z",
+    "브리저튼": "2026-12-28T09:07:39.517Z",
+    "톱배우": "2026-12-28T09:07:39.517Z",
     "왜네가안해": "2026-12-27T16:02:30.977Z",
-    "투피스": "2026-12-28T06:05:13.154Z",
-    "빛을따라가면": "2026-12-28T06:05:13.154Z",
-    "화폐개혁": "2026-12-28T06:05:13.154Z",
-    "학교다녀왔습니다": "2026-12-28T06:05:13.154Z",
-    "럭키금순": "2026-12-28T06:05:13.154Z",
-    "최종악장울려라유포니엄전편": "2026-12-28T06:05:13.154Z",
-    "피오르": "2026-12-28T06:05:13.154Z",
-    "진격의거인각성의포효": "2026-12-28T06:05:13.154Z",
-    "범죄도시2": "2026-12-28T06:05:13.154Z",
-    "더스팟": "2026-12-28T06:05:13.154Z",
-    "6시내고향": "2026-12-28T06:05:13.154Z",
-    "모래먼지속에서": "2026-12-28T06:05:13.154Z",
-    "브리저튼": "2026-12-28T06:05:13.154Z"
+    "모래먼지속에서": "2026-12-28T09:07:39.517Z",
+    "6시내고향": "2026-12-28T09:07:39.517Z",
+    "투피스": "2026-12-28T09:07:39.517Z",
+    "화폐개혁": "2026-12-28T09:07:39.517Z",
+    "더스팟": "2026-12-28T09:07:39.517Z",
+    "빛을따라가면": "2026-12-28T09:07:39.517Z",
+    "럭키금순": "2026-12-28T09:07:39.517Z",
+    "범죄도시2": "2026-12-28T09:07:39.517Z",
+    "진격의거인각성의포효": "2026-12-28T09:07:39.517Z",
+    "학교다녀왔습니다": "2026-12-28T09:07:39.517Z",
+    "피오르": "2026-12-28T09:07:39.517Z",
+    "최종악장울려라유포니엄전편": "2026-12-28T09:07:39.517Z",
+    "시고르": "2026-12-28T09:07:39.517Z"
   }
 }
