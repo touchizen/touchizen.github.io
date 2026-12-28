@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T09:07:39.517Z",
+  "updatedAt": "2026-12-28T19:58:20.384Z",
   "works": [
     {
       "key": "투피스",
@@ -63,9 +63,21 @@
       "official": true,
       "kind": "film",
       "firstSeenAt": "2026-12-28T00:03:01.000Z",
-      "latestAt": "2026-12-28T07:00:54.000Z",
+      "latestAt": "2026-12-28T11:42:17.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "홍경 X 최현욱 X 백승환, 젊은 배우들의 앙상블→넷플릭스 영화 '빛을 따라가면' 캐스팅 확정 - 연예투데이뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5raWpqM3duSWVsSGRDV0J1LUVqamZQalpuNFFJbThwU0lqanJ2d0ZXVm1BbGZlRlhsQ1ZSNGtVQnBzT3dtaVMyYXJxZ2R3cFNrWDBQOV9QNERVQ3NCcnN0X1NvbG94ZDDSAWtBVV95cUxOZlA5alhxZHBxQjVDX1pDamdSLWRGcU1JV1diSnhkb0FjaWk5MWNqRUtIWVM0MnNvRGlXMTBLbG9rTDQ2Q2xvWW9UVTBQQXpZVENUMVk3dmZ1Y3llT0NmR3NzWXgtb0tVU29Ecw?oc=5",
+          "publishedAt": "2026-12-28T11:42:17.000Z",
+          "source": "연예투데이뉴스"
+        },
+        {
+          "title": "홍경·최현욱·백승환, 넷플릭스 영화 '빛을 따라가면' 출연 확정 - 베타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1WW1seUtWMzhrTjdUUlFxZ2Z1cFh2WGNjY25ERFRiR0dyanlCZTZVQTVwMUpkWjMwTFlyRGI0a2JwcVNyVUl4ejNPRVpnS2FtWUVUQWljT0xpbUJ5WUhGdnhpV1Q?oc=5",
+          "publishedAt": "2026-12-28T11:09:40.000Z",
+          "source": "베타뉴스"
+        },
         {
           "title": "“K팝 아이돌로 오해받아 납치?”... 넷플 신작 ‘빛을 따라가면’에 홍경·최현욱·백승환 출연 확정 - 인사이트",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qa29TQ1A3SnV0Ui1TQ1MzOUtIZFp4WWZSaXhJM3ByQ0RlOXJPR2lMUWFTVEg4cGRuZDRqREF4XzkzWFlWU3pLMnc2MUZQUQ?oc=5",
@@ -83,18 +95,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zS3FMRUN4NEJJZnlFbkFaTFFLWWl0ZEUyNXpYa0JNUG40ZS1vRkFrUjhZaU5aSWFPQi1iNE1pbWZMVnZyY09QYkYyV0lRLThwNGVmbw?oc=5",
           "publishedAt": "2026-12-28T04:48:00.000Z",
           "source": "이투데이"
-        },
-        {
-          "title": "유재선 감독의 신작 '빛을 따라가면' 홍경 X 최현욱 X 백승환 캐스팅 확정! 미국 여행 중 아이돌로 오해받아 납치된 세 친구들의 이야기 - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sSERzc0tyS3FodEZEUTNvU1BDVWJ1QkZuYlp2Qy1xQ3pKMlg1azhPaUdfNHRHaXcwZEExY0dSS3V3VTNnRmlOSGNMd3gzYU40dldJSHRqdXhGTGxGMkt0dnJB?oc=5",
-          "publishedAt": "2026-12-28T03:17:56.000Z",
-          "source": "RNX뉴스"
-        },
-        {
-          "title": "넷플릭스, 유재선 감독 신작 ‘빛을 따라가면’ 제작 확정 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LblQyQTVjVTJIeWt3NWZLRkJnMGJpNDZua25KUmRqUm1EUkp4eEFuSDctUHBCYk9JYm9xZ1NwSWlKMjMzdGw0cXlVTXI3VDR0UkQ2aEY4a2ZWeHdUY01uTlRaMnFtSDhiU2JF0gFvQVVfeXFMUERzaER2MDh1MjAzRUlvQ0djNl9femRYV0xVQ2dNTXdBakp5SzhVNjZkbG9seklHcTNSSzdJZ2NTTE1mLTRRaURXVWhhNnBGU0FnaE9wUU1OaWJKcFNkZWJ1SEhkZEd1UnEwQnpRZlEw?oc=5",
-          "publishedAt": "2026-12-28T02:28:56.000Z",
-          "source": "한스경제"
         }
       ],
       "officialVideos": [],
@@ -107,13 +107,19 @@
       "events": [
         "casting"
       ],
-      "sourceCount": 6,
+      "sourceCount": 7,
       "official": true,
       "kind": "drama",
       "firstSeenAt": "2026-12-27T23:04:57.000Z",
-      "latestAt": "2026-12-28T02:08:00.000Z",
+      "latestAt": "2026-12-28T11:43:20.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "[공식] 허남준 27년 바쁘다, ‘고래별’ 이어 ‘화폐개혁’ 출연확정 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BV3R2VlA2ci1EX2YzVjNrdDZfeTBpR0d2OWd5bFN3SWtrTHpMN3loU2h4MTJUUmJnYzFnZUtKU3BGZXJ4WVZqbWc0VEZSalJfR3dSc3g5Z1l1VWJJTlJYdTdiOERydTZ6SXF5RVZB?oc=5",
+          "publishedAt": "2026-12-28T11:43:20.000Z",
+          "source": "스포츠동아"
+        },
         {
           "title": "허남준·장근석·박희순, SBS ‘화폐개혁’ 출연 확정…재벌가 상속 전쟁 예고 - 한국연예스포츠신문",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FOHJCZkVjOXh4SEdfRXR1RWtwNjByZEZNUE93cG1tRENteFRNSnBTTzlReG03RHhRQllJbzZPWldtMW5RTVVaM0Zzam5ncVR3akZscTVoMUpMODdBREFWeFZZczF6V29NbGc?oc=5",
@@ -137,17 +143,11 @@
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52b3NZWkZTdUhsdTM3aW5LcGZGcmZxcmd0MldGeGpvbW01bDJLWk9uRGxRZXU4UlhFR2NpbXdLVTdWUjI4dFJscEVuMld6UjA?oc=5",
           "publishedAt": "2026-12-27T23:32:00.000Z",
           "source": "조이뉴스24"
-        },
-        {
-          "title": "잘나가는 허남준 ‘모범택시’ 작가와 손잡았다 ‘화폐개혁’ 캐스팅 - 뉴스엔",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FYXBvZzVnejZOMktZSXUxamsxajRmR2NyZDdzZVZBNjhJWTl4clBVTGs1bVJuRFpmaTlTUUVVUjQzRkp6bGhNZnVfejdSNEFDZUhlMmFBVkkwamNtMElKSTU3ZHlwcnd1?oc=5",
-          "publishedAt": "2026-12-27T23:09:57.000Z",
-          "source": "뉴스엔"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 8
+      "score": 9
     },
     {
       "key": "의원님이보우하사",
@@ -205,6 +205,52 @@
       ],
       "competitorVideos": [],
       "score": 7
+    },
+    {
+      "key": "시고르",
+      "title": "시고르",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-28T00:32:01.000Z",
+      "latestAt": "2026-12-28T01:13:57.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "상극 케미→찰떡 공조→어쩌면 설레는 ‘시고르’ 로맨스? 메인 포스터 2종 & 티저 예고편 공개! - 파이낸셜리더스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qeDM1U1J3T2xCb0RvU2NSZXg1SDJFQUE1TTVqSkJod3NNODVVdUQzd3Fnb0NzZFpWOEpPdkozYlpQaTQ5ZW5NOHZxYldBTm12cVhob0lxa2Nub1NGUWpkVkdXRmdsc3ctbFE?oc=5",
+          "publishedAt": "2026-12-28T01:13:57.000Z",
+          "source": "파이낸셜리더스"
+        },
+        {
+          "title": "'시고르 아모르' 2027년 새해, 시장통 웃음·공감으로 연다! 김지훈X박주현 ‘시고르’ 케미 폭발! 메인 포스터 2종 및 티저 예고편 공개! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiUjkwS0o3VVdobTZIMGVlbzlVOWE3eVEwTm5vQ0MwNExvYUtadEROX0NWZl9DXzlxbXRVOXRzVmF6eHBuczZEcUxIYWpqVHdmelUtb0owQUtadklXQVBZSUtnVQ?oc=5",
+          "publishedAt": "2026-12-28T00:32:01.000Z",
+          "source": "RNX뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "mGB_1JdhZjY",
+          "title": "시고르 아모르 | 자자, 여러분 D-7입니다! | 디즈니+",
+          "publishedAt": "2026-12-28T07:00:01.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=mGB_1JdhZjY"
+        },
+        {
+          "videoId": "ngb4lgUcXAk",
+          "title": "시고르 아모르 | 티저 예고편 | 디즈니+",
+          "publishedAt": "2026-12-28T00:00:21.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=ngb4lgUcXAk"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 4
     },
     {
       "key": "시고르아모르",
@@ -349,46 +395,6 @@
         }
       ],
       "officialVideos": [],
-      "competitorVideos": [],
-      "score": 3
-    },
-    {
-      "key": "시고르",
-      "title": "시고르",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-28T01:13:57.000Z",
-      "latestAt": "2026-12-28T01:13:57.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "상극 케미→찰떡 공조→어쩌면 설레는 ‘시고르’ 로맨스? 메인 포스터 2종 & 티저 예고편 공개! - 파이낸셜리더스",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qeDM1U1J3T2xCb0RvU2NSZXg1SDJFQUE1TTVqSkJod3NNODVVdUQzd3Fnb0NzZFpWOEpPdkozYlpQaTQ5ZW5NOHZxYldBTm12cVhob0lxa2Nub1NGUWpkVkdXRmdsc3ctbFE?oc=5",
-          "publishedAt": "2026-12-28T01:13:57.000Z",
-          "source": "파이낸셜리더스"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "mGB_1JdhZjY",
-          "title": "시고르 아모르 | 자자, 여러분 D-7입니다! | 디즈니+",
-          "publishedAt": "2026-12-28T07:00:01.000Z",
-          "channel": "Disney Plus Korea",
-          "url": "https://www.youtube.com/watch?v=mGB_1JdhZjY"
-        },
-        {
-          "videoId": "ngb4lgUcXAk",
-          "title": "시고르 아모르 | 티저 예고편 | 디즈니+",
-          "publishedAt": "2026-12-28T00:00:21.000Z",
-          "channel": "Disney Plus Korea",
-          "url": "https://www.youtube.com/watch?v=ngb4lgUcXAk"
-        }
-      ],
       "competitorVideos": [],
       "score": 3
     },
