@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T00:07:47.498Z",
+  "updatedAt": "2026-12-29T06:57:29.910Z",
   "works": [
     {
       "key": "남벌",
@@ -9,41 +9,47 @@
         "casting",
         "filming"
       ],
-      "sourceCount": 4,
+      "sourceCount": 24,
       "official": false,
-      "kind": "unknown",
+      "kind": "film",
       "firstSeenAt": "2026-12-14T19:53:23.000Z",
-      "latestAt": "2026-12-28T23:40:41.000Z",
+      "latestAt": "2026-12-29T06:46:54.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "이병헌·이동욱·고윤정·이도현·박해준·이광수·우즈...초특급 캐스팅 '남벌', 크랭크인 - 뉴스컬처",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkX2hKQ0xwbHI3TG9DYlZxTXdlY0hZTVZwbW5jbWdIajVuRnc0dWdHM0p5WU03ZzJ1d3VyTDdBWWN3emdLOVdHVHljSTFPc1JLTjZyUkpyRUpzSnMtVEt1SGwyTnNsdw?oc=5",
-          "publishedAt": "2026-12-28T23:40:41.000Z",
-          "source": "뉴스컬처"
+          "title": "영화 ‘남벌’, 이병헌→우즈 초호화 캐스팅 공개 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43MmZMdVRYMmJ0ZGJuM2oyeTZfV0VGSkJOYndiakZDUXZPbXR4ZFNvVnJSUkkyaEY0SlBCYUptSW1fX3E3QWsydV92UGhJWkNkV2tHUmp0U0FqTGxVNTF3cERTOE9zRjZCdDVzUUJCeUZiZw?oc=5",
+          "publishedAt": "2026-12-29T06:46:54.000Z",
+          "source": "톱스타뉴스"
         },
         {
-          "title": "이병헌·이동욱·고윤정 '남벌', 12인 캐스팅 공개…본격 촬영 돌입 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mMVc0OUI5a0R1ekVPSUR3WWFhMGpYNmhHV0ZBYnRwS2RJNmV3YWNGbEZPWl82RmlJTjZmQ0hRQmlGZGFvSnQ4ZUNIZVk0RVVHTV8tREkxcUh3QnJm?oc=5",
-          "publishedAt": "2026-12-28T23:31:00.000Z",
-          "source": "뉴스핌"
+          "title": "이병헌·이동욱·고윤정·이도현·우즈…'남벌', 캐스팅 발표&첫 촬영 돌입 - 비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16eTN4eTI2Tjc1WFI4MUNMS2dYWlpEMmtNYVJwN2xDa1pHWGVrVjhKT0lfR1lIUDNybm5SMnppSVdaLW11MTZrS0hWSDZrNUtDSHh1YVdR?oc=5",
+          "publishedAt": "2026-12-29T06:01:19.000Z",
+          "source": "비즈엔터"
         },
         {
-          "title": "이병헌·이동욱·고윤정·이도현·이광수·이상이·우즈 뭉쳤다…‘남벌’ 크랭크인 - 스포츠동아",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84eG5SdzhVMHVKSzZnU1ZVblJxdHZ0aFdYNjdYci1ySHYwM0VPX0FXVVBJWl9iQ2VZVjRzMnYwanZsZmVUd3NwU2wxMWp1THMydm1RSGptN21aV3lYSkFYdVNXUG9aVFBSYUVDMGJn?oc=5",
-          "publishedAt": "2026-12-28T23:19:27.000Z",
-          "source": "스포츠동아"
+          "title": "고우진, 스크린 데뷔…영화 ‘남벌’ 캐스팅 - 비욘드포스트",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41QjhJN3pENGx1dWtGallqVUdhS3Z2N3A4UTRVb2dkQ3hBTVcxQVlMSzNPa0s3dUUyYjFSZ0NSLTFELTk2bkpDY3hhQTJVbW5xSVNxcDltcG1uR0x0VXBpdnNTSTV2Z3VSLTN6ZU1ja3N0ckc3dUs0dmg2Nng?oc=5",
+          "publishedAt": "2026-12-29T05:18:11.000Z",
+          "source": "비욘드포스트"
         },
         {
-          "title": "이병헌·이동욱·고윤정·이도현, ‘남벌’ 대본리딩 현장 공개...23일 크랭크인 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwNnZ5WnM0a2ZOd1JaQ2k2RjRCQUlJd0NSRVgtTWN2SVVOLXFVRGNxT2RNYTJBV0FqQXVzX0V3X21hZEk5MGxiVkJJWk9NRTluZk9GMGFycEQxb2JJTWRNQ0ZXV3RKUQ?oc=5",
-          "publishedAt": "2026-12-28T23:07:13.000Z",
-          "source": "싱글리스트"
+          "title": "이병헌·이동욱·고윤정·이도현 뭉쳤다…‘남벌’ 촬영 돌입 - 스포츠월드",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xd0lRTHFxWV84NU9XZ090aEhwTHcwRmM3UHczVFlkVGVDVGduaE5CalBNcTRkdTZ3ZzRQdllLVkxOSVoxa0xkUUdvTXFOZ0RXQmEwV1c1bTRWTVVVSm9ZTDZn?oc=5",
+          "publishedAt": "2026-12-29T05:11:01.000Z",
+          "source": "스포츠월드"
+        },
+        {
+          "title": "이모개 촬영감독 첫 연출작 '남벌' 첫 촬영 돌입…이병헌부터 조승연(우즈)·이광수·이상이까지 12인 완전체 공개 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03Vzk3WlptYjVKZ0ZOSGs5a2JUVUJlM2VYWVZwaVZLaGRRLXY0SXdfMXc4SFN0anpDRHVtUEp5WWdsclJ1SWpjaHJEdDdjQzNDSTFWSQ?oc=5",
+          "publishedAt": "2026-12-29T04:24:00.000Z",
+          "source": "iMBC 연예"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 4
+      "score": 24
     },
     {
       "key": "빛을따라가면",
@@ -68,6 +74,99 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 3
+    },
+    {
+      "key": "바이바이크리스마스",
+      "title": "바이바이 크리스마스",
+      "events": [
+        "casting",
+        "filming"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-28T22:09:41.000Z",
+      "latestAt": "2026-12-29T01:17:05.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "전여빈·김지훈, 장진 감독 신작 ‘바이바이 크리스마스’로 만난다…1월 크랭크인 - MHN스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zNV9zVmpaUDFQNk0zYlliVldVWVlZeVhOUnZpcmh5WWZMTThPamlCMW5EeGR0RHp6a01ERWNETGZYUGNjQUFBOUZfT3FzZTd5TVhmTXM5THNBcnR1UDJQbEVlcw?oc=5",
+          "publishedAt": "2026-12-29T01:17:05.000Z",
+          "source": "MHN스포츠"
+        },
+        {
+          "title": "[단독] 전여빈·김지훈, 장진 감독 만난다…신작 ‘바이바이 크리스마스’ 캐스팅 - TV리포트",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uSlhJRjBVZWVYZFhOWmxFWmxob0toRjdFQi0tUXJ2bFRtMWIxQ3FhakRjOFhkQmFmN2tnVWhYUURUMU43YmZaWS1pUV9iVE8tMmk0RHJOckrSAV5BVV95cUxQM1p3R2JOVkdpYW5EVEVIN041OFlLd1lpTGVkNDRVYmFhcTd6RU1meHV2cmp3MU1lamZZSVNHVTlDc2pXSlIwazVsNFZjVU9qaUh4dEVZWnY1U3U0eXJR?oc=5",
+          "publishedAt": "2026-12-28T22:09:41.000Z",
+          "source": "TV리포트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "투피스",
+      "title": "투피스",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-27T23:04:30.000Z",
+      "latestAt": "2026-12-29T00:36:46.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[크랭크인] 염정아·문가영 '투피스', 한강뷰 아파트 속 2인의 균열…촬영 돌입 - 씨네플레이",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UUHAzYTN5TjNZNTZhTk1yUkU3cGo2ZVhPT3EzZXlkMzdlMjlnaWN2MjlwYmlJYnFrb0RhWkJiejdPazlqb01oRkw4TWNTVkNWakw5eEhwRUZldUU?oc=5",
+          "publishedAt": "2026-12-29T00:36:46.000Z",
+          "source": "씨네플레이"
+        },
+        {
+          "title": "염정아·문가영 스릴러 영화 '투피스' 촬영 돌입 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZZDRheG91d2NhUHFVNDR6TGVHRE1qZ0haZVpKcko4LVBCTUFROFZPNUVYRTNjVnhPNXNkNnNJbXJZcGxaaEpSTHR3Yw?oc=5",
+          "publishedAt": "2026-12-29T00:30:19.000Z",
+          "source": "재경일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "피오르",
+      "title": "피오르",
+      "events": [
+        "poster",
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-28T02:43:42.000Z",
+      "latestAt": "2026-12-29T05:09:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "칸 황금종려상 수상작 ‘피오르’, 내년 2월 국내 개봉 확정 - 한국연예스포츠신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwZDB3bGpfN1Q3Y0xPUkVtN1Fqa3lJUG9XR0IxTXVPOEZaYkdqYXdUOUNpRlY2ejZiMU1sUlgwcUl3S2NFZ2hxU1Y4Z1M1UGlBbGRDU050am1QSHB2QkUxOGNoY1FFaXAzN3c?oc=5",
+          "publishedAt": "2026-12-29T05:09:00.000Z",
+          "source": "한국연예스포츠신문"
+        },
+        {
+          "title": "칸 황금종려상 ‘피오르’, 2027년 2월 국내 개봉 확정… 메인 포스터·예고편 공개 - 씨네플레이",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MOVhrUTZlN0pnY0tCOFZQUXBsb3J2VnlieGFCaVNxcWlmeGdiUzZwOUZqSGVWV2oxVXNCVHRzd2lMZEdFSXFpM2IzNS1wTEQ2Vm5tRjhUSlFxdDA?oc=5",
+          "publishedAt": "2026-12-29T04:39:00.000Z",
+          "source": "씨네플레이"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
     },
     {
       "key": "현혹",
@@ -115,23 +214,146 @@
       "score": 2
     },
     {
-      "key": "바이바이크리스마스",
-      "title": "바이바이 크리스마스",
+      "key": "가족계획",
+      "title": "가족계획",
+      "events": [
+        "still",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T04:50:28.000Z",
+      "latestAt": "2026-12-29T05:42:23.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "쿠팡플레이, ‘가족계획’ 시즌2 5화 예고편·스틸 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWSk5FOGpoTmFjbFRQNDdMcl9XUEVHbzRpYldrNzN6S0lsWVZvLWgtb0kyUmZWVGdqajdKWVpYRXBQT2FycjFUVE9mbnEzQ0I4NkFTVzE0Q25YdmZjSFlKdjVXcG1nRENRd0Z5UtIBb0FVX3lxTE1XbW9BV1p6ZHBLdGdqZDJfakdncTdfZE1TRGdrZENCaEs5RW1QZVhnekpMbUxnbVZkVUxaSmZ5dm1PNEFKWkIzaWxkMXpOMm03XzRCMGN6ZXo5dU51c0hidHlhOS1CbDhMNDI2WU1OYw?oc=5",
+          "publishedAt": "2026-12-29T05:42:23.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "가족계획2",
+      "title": "가족계획2",
+      "events": [
+        "still",
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T06:59:38.000Z",
+      "latestAt": "2026-12-29T02:35:32.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[쿠팡플레이] '가족계획2', 새해 첫 날 오전 10시 공개 확정…5화 예고편 및 예고 스틸 공개 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ec2JLYWxKLXItRXRWVm9VOEhsRzBaYUxBSl9WTHE1ejVzWmk4R1FXd0g2a2NLTzNtaHlqVmFiQTExQ3BsMlVRWUFZc3pGN2lSOW1n?oc=5",
+          "publishedAt": "2026-12-29T02:35:32.000Z",
+          "source": "entersia.net"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "구미호뎐1938",
+      "title": "구미호뎐1938",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T01:20:49.000Z",
+      "latestAt": "2026-12-29T01:11:03.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "이동욱·김범, tvN ‘구미호뎐1938’ 출연 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tSkJRdXVjd0ZlamtkOHZ6a3VtaktKMzYyakxiRXRzX2doOFhpLWlNYVptcjg3eGR2Z0V1UGRTRzFTOTRNbnFfdTlmVmxzUzVMbWNycA?oc=5",
+          "publishedAt": "2026-12-29T01:11:03.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "열혈바지사장",
+      "title": "열혈바지사장",
       "events": [
         "casting"
       ],
       "sourceCount": 1,
       "official": false,
       "kind": "unknown",
-      "firstSeenAt": "2026-12-28T22:09:41.000Z",
-      "latestAt": "2026-12-28T22:09:41.000Z",
+      "firstSeenAt": "2026-12-29T05:56:51.000Z",
+      "latestAt": "2026-12-29T05:56:51.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "[단독] 전여빈·김지훈, 장진 감독 만난다…신작 ‘바이바이 크리스마스’ 캐스팅 - TV리포트",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uSlhJRjBVZWVYZFhOWmxFWmxob0toRjdFQi0tUXJ2bFRtMWIxQ3FhakRjOFhkQmFmN2tnVWhYUURUMU43YmZaWS1pUV9iVE8tMmk0RHJOckrSAV5BVV95cUxQM1p3R2JOVkdpYW5EVEVIN041OFlLd1lpTGVkNDRVYmFhcTd6RU1meHV2cmp3MU1lamZZSVNHVTlDc2pXSlIwazVsNFZjVU9qaUh4dEVZWnY1U3U0eXJR?oc=5",
-          "publishedAt": "2026-12-28T22:09:41.000Z",
-          "source": "TV리포트"
+          "title": "주종혁X전소미, 부모 가게로 출근..'열혈바지사장' 캐스팅 확정 - 스포츠조선",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFNmWURyN2xWYmhMdWJHMkRMb3dScVFiNHU1eURsUmZicGIwQmpkY3FRNXV2bHNNYVExMWM0TWw0NGE3clZRTE13RFQ0VU8wOHlJOElXLU84VC1SQkU3LUltSmJ1LUoyd3h6SU1Yd2swd09EU3RidDFFRzFVZFNCcllQRDk?oc=5",
+          "publishedAt": "2026-12-29T05:56:51.000Z",
+          "source": "스포츠조선"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "옥탑방의문제아들",
+      "title": "옥탑방의 문제아들",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-29T01:24:00.000Z",
+      "latestAt": "2026-12-29T01:24:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "김영희, 대상 수상 후 겹경사…'옥탑방의 문제아들' 단독 출연 확정 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOcmVTY1VJekkzd0VVVEhyZEhScmMzdnZFZTVWMjZwalZZeDJVUUIzYkx5QzIzclhUMG8wZW1hSnloV3VLOWFLdkRoS0todjN2S3V4bw?oc=5",
+          "publishedAt": "2026-12-29T01:24:00.000Z",
+          "source": "iMBC 연예"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "지금우리학교는",
+      "title": "지금 우리 학교는",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-25T14:38:32.000Z",
+      "latestAt": "2026-12-28T21:59:14.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "넷플릭스, ‘지금 우리 학교는’ 시즌2 제작 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KbzlRTmpZX3EyUnMtSmIwSjR1UGN2eXd1UFl1ZHJ4Qkc5bFFFbEZ4VFduSENUUHFlWnY5VTZuaGRINFY1RUkxTHcwcVFPUmRjMUhldw?oc=5",
+          "publishedAt": "2026-12-28T21:59:14.000Z",
+          "source": "JTBC"
         }
       ],
       "officialVideos": [],
