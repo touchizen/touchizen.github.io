@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T00:07:47.498Z",
+  "works": [
+    {
+      "key": "남벌",
+      "title": "남벌",
+      "events": [
+        "casting",
+        "filming"
+      ],
+      "sourceCount": 4,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-14T19:53:23.000Z",
+      "latestAt": "2026-12-28T23:40:41.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "이병헌·이동욱·고윤정·이도현·박해준·이광수·우즈...초특급 캐스팅 '남벌', 크랭크인 - 뉴스컬처",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkX2hKQ0xwbHI3TG9DYlZxTXdlY0hZTVZwbW5jbWdIajVuRnc0dWdHM0p5WU03ZzJ1d3VyTDdBWWN3emdLOVdHVHljSTFPc1JLTjZyUkpyRUpzSnMtVEt1SGwyTnNsdw?oc=5",
+          "publishedAt": "2026-12-28T23:40:41.000Z",
+          "source": "뉴스컬처"
+        },
+        {
+          "title": "이병헌·이동욱·고윤정 '남벌', 12인 캐스팅 공개…본격 촬영 돌입 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mMVc0OUI5a0R1ekVPSUR3WWFhMGpYNmhHV0ZBYnRwS2RJNmV3YWNGbEZPWl82RmlJTjZmQ0hRQmlGZGFvSnQ4ZUNIZVk0RVVHTV8tREkxcUh3QnJm?oc=5",
+          "publishedAt": "2026-12-28T23:31:00.000Z",
+          "source": "뉴스핌"
+        },
+        {
+          "title": "이병헌·이동욱·고윤정·이도현·이광수·이상이·우즈 뭉쳤다…‘남벌’ 크랭크인 - 스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84eG5SdzhVMHVKSzZnU1ZVblJxdHZ0aFdYNjdYci1ySHYwM0VPX0FXVVBJWl9iQ2VZVjRzMnYwanZsZmVUd3NwU2wxMWp1THMydm1RSGptN21aV3lYSkFYdVNXUG9aVFBSYUVDMGJn?oc=5",
+          "publishedAt": "2026-12-28T23:19:27.000Z",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "이병헌·이동욱·고윤정·이도현, ‘남벌’ 대본리딩 현장 공개...23일 크랭크인 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwNnZ5WnM0a2ZOd1JaQ2k2RjRCQUlJd0NSRVgtTWN2SVVOLXFVRGNxT2RNYTJBV0FqQXVzX0V3X21hZEk5MGxiVkJJWk9NRTluZk9GMGFycEQxb2JJTWRNQ0ZXV3RKUQ?oc=5",
+          "publishedAt": "2026-12-28T23:07:13.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 4
+    },
+    {
+      "key": "빛을따라가면",
+      "title": "빛을 따라가면",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": true,
+      "kind": "film",
+      "firstSeenAt": "2026-12-28T00:03:01.000Z",
+      "latestAt": "2026-12-28T18:21:58.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "홍경·최현욱, K팝 아이돌로 오해받아 납치된다…'빛을 따라가면' 주연 캐스팅 [공식] - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FM2d0cGFSWVJ5ZE9aREdtSWkwTVNJQUYzcEZPREFvUDlHMlZvdS05dmViT3F4RG9LdVF4QWVsX3Z4T01pbjdGamE0eUlNT0dlS3k1Vmp1U29IMGYyU2N4SGozX1FZeEVVM1YzMFd3ZG1lckXSAXhBVV95cUxOdjcwVUpBMHBMWmxaY0xmeFlRQ2xzVDN2bThVaHJPOVBxU3JtUEtKSXdXMmpka0hBeHpWS0RXYjB5TWVCYnpaRS1FUzV3UXo3Y3RaM1B5TjVWLW0xM2JZWmlUVDBGZGFGS1U3UFlfS0UzSDRvblJlUno?oc=5",
+          "publishedAt": "2026-12-28T18:21:58.000Z",
+          "source": "머니투데이"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "현혹",
+      "title": "현혹",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-06T23:06:00.000Z",
+      "latestAt": "2026-12-28T23:19:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "수지X김선호, 50년 전 인연까지 베일 벗었다… '현혹' 예고편 48시간 만에 1317만 뷰 - 뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsMG01ZWh0MjlFeXZncHRTUlEzcUc4dmFqdGNNTnAxdnhtVndvVnNtWk8zQVYyMjhSVkhQZk5saFJzZG15R3VXVzJlMFhhV3R2Wl9PS21Vc3VHT2tlVkZ4aWJOXzZ4T2dyRERHdw?oc=5",
+          "publishedAt": "2026-12-28T23:19:00.000Z",
+          "source": "뉴스버즈"
+        },
+        {
+          "title": "‘현혹’ 예고편 48시간 만에 1317만 회…김영광 순혈 뱀파이어, 왜 특별출연? - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40YUc4NGt5TU90b3ZTc1ZEQWxCQVlRbnpUTElPUHQ3b3NjU0Vud0l6aU5LREZVeGZlUkE3V1lUd2V6ZU5waVpQVXQ5dElBa2NRak1BRjJR?oc=5",
+          "publishedAt": "2026-12-28T22:23:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "31SMcLqAGOE",
+          "title": "와.. 《현혹》 반전 정체 지렸다..🔥 흡혈귀 사냥꾼 진린 '김선호' X 뱀파이어 '수지'의 시대를 뛰어넘는 사랑 이야기ㄷㄷ (+ 1,2월 한국영화 라인업)",
+          "publishedAt": "2026-12-17T10:30:05.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=31SMcLqAGOE"
+        },
+        {
+          "videoId": "uBBrjNHDkag",
+          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
+          "publishedAt": "2026-12-03T09:11:04.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "key": "바이바이크리스마스",
+      "title": "바이바이 크리스마스",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-28T22:09:41.000Z",
+      "latestAt": "2026-12-28T22:09:41.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[단독] 전여빈·김지훈, 장진 감독 만난다…신작 ‘바이바이 크리스마스’ 캐스팅 - TV리포트",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uSlhJRjBVZWVYZFhOWmxFWmxob0toRjdFQi0tUXJ2bFRtMWIxQ3FhakRjOFhkQmFmN2tnVWhYUURUMU43YmZaWS1pUV9iVE8tMmk0RHJOckrSAV5BVV95cUxQM1p3R2JOVkdpYW5EVEVIN041OFlLd1lpTGVkNDRVYmFhcTd6RU1meHV2cmp3MU1lamZZSVNHVTlDc2pXSlIwazVsNFZjVU9qaUh4dEVZWnY1U3U0eXJR?oc=5",
+          "publishedAt": "2026-12-28T22:09:41.000Z",
+          "source": "TV리포트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "터치미낫",
+      "title": "터치 미 낫",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T00:05:20.000Z",
+      "latestAt": "2026-12-28T20:43:36.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "안재현·서하정 주연 ‘터치 미 낫’... 1월 7일 글로벌 동시 공개 확정 - 글로벌뉴스통신GNA",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwMnpaMjg0b1RJZ2Nkb3BqMHVCZUdBWjdDNk9rMmVPSGVDSjZOeDM5dHRhRUVUTEZVNlpLRFF2Mk9pVlUwbnVteUFOaGM4aUFVME8zNm5WVmYySWFVS2ROS0xocHItWUc2WGVCNEt3MndabDNh?oc=5",
+          "publishedAt": "2026-12-28T20:43:36.000Z",
+          "source": "글로벌뉴스통신GNA"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}
