@@ -1955,6 +1955,10 @@
   "description": "The open-source CapCut alternative",
   "language": "TypeScript"
  },
+ "OpenCut-app/editor": {
+  "description": "The open-source CapCut alternative",
+  "language": "TypeScript"
+ },
  "OpenHands/OpenHands": {
   "description": "🙌 OpenHands: AI-Driven Development",
   "language": "TypeScript"
@@ -4348,6 +4352,10 @@
   "language": "Python"
  },
  "datawhalechina/Agent-Learning-Hub": {
+  "description": "AI Agent 学习路线与资料库收集",
+  "language": "HTML"
+ },
+ "datawhalechina/agent-learning-hub": {
   "description": "AI Agent 学习路线与资料库收集",
   "language": "HTML"
  },
@@ -7156,7 +7164,7 @@
   "language": "Python"
  },
  "miuuyy/codex-chatgpt-web": {
-  "description": "Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.",
+  "description": "Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images.",
   "language": "TypeScript"
  },
  "mixedbread-ai/mgrep": {
