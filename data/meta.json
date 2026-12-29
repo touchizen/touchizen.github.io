@@ -1351,6 +1351,10 @@
   "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
   "language": "HTML"
  },
+ "Javis603/token-monitor": {
+  "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
+  "language": "JavaScript"
+ },
  "Jeffallan/claude-skills": {
   "description": "67 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
   "language": "Python"
@@ -3612,7 +3616,7 @@
   "language": "Python"
  },
  "babysor/UniversalThroat": {
-  "description": "🚀 Mock a throat to speak, in real-time",
+  "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
   "language": "Rust"
  },
  "backnotprop/plannotator": {
@@ -3745,7 +3749,7 @@
  },
  "blader/humanizer": {
   "description": "Agent skill that removes signs of AI-generated writing from text",
-  "language": "Python"
+  "language": null
  },
  "blakeblackshear/frigate": {
   "description": "Network video recorder (NVR) with realtime local object detection for IP cameras",
@@ -3848,7 +3852,7 @@
   "language": "Lua"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
-  "description": "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
+  "description": "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 79 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：79 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By Stanford REAP × StatsPAI.",
   "language": "Stata"
  },
  "builderz-labs/mission-control": {
@@ -6524,7 +6528,7 @@
   "language": "TeX"
  },
  "libracoder/kiri": {
-  "description": "Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.",
+  "description": "A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
   "language": "Rust"
  },
  "libukai/awesome-agent-skills": {
@@ -7338,6 +7342,10 @@
  "nageoffer/ragent": {
   "description": "企业级 Agentic RAG 智能体 - 全链路覆盖文档解析、多路检索、意图识别、问题重写、会话记忆、MCP 工具调用与深度思考。面向真实业务场景，从 0 到 1 完整工程实现。",
   "language": "Java"
+ },
+ "nano-muse/nanoMuse": {
+  "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
+  "language": "Kotlin"
  },
  "nanocoai/nanoclaw": {
   "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
@@ -8748,7 +8756,7 @@
   "language": "Shell"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "language": "Python"
  },
  "siddharthvaddem/openscreen": {
