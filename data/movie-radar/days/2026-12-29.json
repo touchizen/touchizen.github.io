@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-30T00:07:46.516Z",
+  "updatedAt": "2026-12-30T06:03:45.554Z",
   "works": [
     {
       "key": "남벌",
@@ -9,8 +9,8 @@
         "casting",
         "filming"
       ],
-      "sourceCount": 28,
-      "official": false,
+      "sourceCount": 27,
+      "official": true,
       "kind": "film",
       "firstSeenAt": "2026-12-14T19:53:23.000Z",
       "latestAt": "2026-12-29T07:59:47.000Z",
@@ -49,7 +49,7 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 28
+      "score": 29
     },
     {
       "key": "각성",
@@ -269,6 +269,42 @@
       "score": 3
     },
     {
+      "key": "투피스",
+      "title": "투피스",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-27T23:04:30.000Z",
+      "latestAt": "2026-12-29T00:36:46.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[크랭크인] 염정아·문가영 '투피스', 한강뷰 아파트 속 2인의 균열…촬영 돌입 - 씨네플레이",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UUHAzYTN5TjNZNTZhTk1yUkU3cGo2ZVhPT3EzZXlkMzdlMjlnaWN2MjlwYmlJYnFrb0RhWkJiejdPazlqb01oRkw4TWNTVkNWakw5eEhwRUZldUU?oc=5",
+          "publishedAt": "2026-12-29T00:36:46.000Z",
+          "source": "씨네플레이"
+        },
+        {
+          "title": "염정아·문가영 스릴러 영화 '투피스' 촬영 돌입 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZZDRheG91d2NhUHFVNDR6TGVHRE1qZ0haZVpKcko4LVBCTUFROFZPNUVYRTNjVnhPNXNkNnNJbXJZcGxaaEpSTHR3Yw?oc=5",
+          "publishedAt": "2026-12-29T00:30:19.000Z",
+          "source": "재경일보"
+        },
+        {
+          "title": "가사도우미 염정아·집주인 문가영…영화 \"투피스\" 크랭크인 - 라디오코리아",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PbGNabi1DejJHZ1FiZXk5dExKdFhhbWxRSUpfWnA1QlZxcl9qQm5jRUFlS3ZKRmNCcTNyOE5qaG14UHh6ejFCZWNMQVZYNF91VmZ0dzBHVmFROWtRd0JQbGk4S1o?oc=5",
+          "publishedAt": "2026-12-28T17:04:14.000Z",
+          "source": "라디오코리아"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
       "key": "화폐개혁",
       "title": "화폐개혁",
       "events": [
@@ -455,36 +491,6 @@
       "score": 2
     },
     {
-      "key": "투피스",
-      "title": "투피스",
-      "events": [
-        "filming"
-      ],
-      "sourceCount": 2,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-27T23:04:30.000Z",
-      "latestAt": "2026-12-29T00:36:46.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "[크랭크인] 염정아·문가영 '투피스', 한강뷰 아파트 속 2인의 균열…촬영 돌입 - 씨네플레이",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UUHAzYTN5TjNZNTZhTk1yUkU3cGo2ZVhPT3EzZXlkMzdlMjlnaWN2MjlwYmlJYnFrb0RhWkJiejdPazlqb01oRkw4TWNTVkNWakw5eEhwRUZldUU?oc=5",
-          "publishedAt": "2026-12-29T00:36:46.000Z",
-          "source": "씨네플레이"
-        },
-        {
-          "title": "염정아·문가영 스릴러 영화 '투피스' 촬영 돌입 - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZZDRheG91d2NhUHFVNDR6TGVHRE1qZ0haZVpKcko4LVBCTUFROFZPNUVYRTNjVnhPNXNkNnNJbXJZcGxaaEpSTHR3Yw?oc=5",
-          "publishedAt": "2026-12-29T00:30:19.000Z",
-          "source": "재경일보"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 2
-    },
-    {
       "key": "피오르",
       "title": "피오르",
       "events": [
@@ -497,7 +503,7 @@
       "kind": "film",
       "firstSeenAt": "2026-12-28T02:43:42.000Z",
       "latestAt": "2026-12-29T05:09:00.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "칸 황금종려상 수상작 ‘피오르’, 내년 2월 국내 개봉 확정 - 한국연예스포츠신문",
@@ -608,6 +614,30 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3WHV1dmF2WmxyRDRmWUpuU0U1SFROa0tKUm43dVFHRGYzbERueVdQemY0WFJ3bWY0TVViNUZ6ZS1Uclk3bTR2TkpSWU1DTjRXYmxka0t3SVVKSGYzVFNQUUhyRDZlcURSenc?oc=5",
           "publishedAt": "2026-12-29T11:55:43.000Z",
           "source": "금강일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "설계자들",
+      "title": "설계자들",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-29T09:03:59.000Z",
+      "latestAt": "2026-12-29T09:03:59.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "골프 타짜들의 한일 대결 그린다… 코믹 액션 영화 '설계자들' 제작 확정 - 유스연합",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mMUQxR09uaDFrakxRRGpkcXpwS3ZuUUtoeWtoMHhFV1pRX1NoeTliZklxZmE3ejJXRjhSdDRQVWV4TmF5cEZ6UWJrazY2bF9jdjc4?oc=5",
+          "publishedAt": "2026-12-29T09:03:59.000Z",
+          "source": "유스연합"
         }
       ],
       "officialVideos": [],

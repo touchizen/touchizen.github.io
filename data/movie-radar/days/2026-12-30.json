@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T00:07:46.516Z",
+  "updatedAt": "2026-12-30T06:03:45.554Z",
   "works": [
     {
       "key": "혹하는로맨스",
@@ -56,6 +56,132 @@
       "score": 5
     },
     {
+      "key": "허깨비",
+      "title": "허깨비",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-08T23:17:58.000Z",
+      "latestAt": "2026-12-30T04:53:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "신시아, 영화 ‘허깨비’ 출연 확정…송강호·이민호와 호흡 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJTkc3MjlxdEpEc0M3VmlPOVd1d1U5Nm5ZMXRqZUtHLVlncFlmM0FSRWZIY0Jqc3FuNTdLWkZqU2tVdll1UGN0dDc4aTZMbERFUjhLcQ?oc=5",
+          "publishedAt": "2026-12-30T04:53:00.000Z",
+          "source": "이투데이"
+        },
+        {
+          "title": "신시아, 영화 '허깨비' 캐스팅 확정…송강호·이민호·박지환·김종수와 호흡 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rVDhnMEJzMTFsQzZOVUdGd2EwcTBWUzJWQUVYdElPUDVEbHBTaFlyakxKQlluUG5JUmVRSFdIM2VQcG5ienBsSTRnLXhmZlRSdTBmTQ?oc=5",
+          "publishedAt": "2026-12-30T00:05:00.000Z",
+          "source": "iMBC 연예"
+        },
+        {
+          "title": "신시아, 송강호X이민호X박지환X김종수 출연 영화 ‘허깨비’ 캐스팅…당차고 엉뚱한 매력의 산골 여인 달래로 변신 - 비욘드포스트",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pUDNfSmpYUDVVMk1jcHFZM05MQ0RkM0V2bXNUeGxiVERYS1Z5cXpSaXlEdjdydkNuVXNhS1BfektkTFBIWVRNUkpHejFJbU11VFFlNjNKSkZrSDhRbWVpT1gwekh4em1vbFd2WWh6c2NJQWhTempuU1loZHA?oc=5",
+          "publishedAt": "2026-12-29T23:30:00.000Z",
+          "source": "비욘드포스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "각성",
+      "title": "각성",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T00:04:45.000Z",
+      "latestAt": "2026-12-30T00:29:14.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "이준혁, 이번엔 악령 잡는다…SBS 새 히어로물 '각성' 메인 포스터 공개 - 스포츠조선",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDdwMVZIekxTQlN6T3VwZ3RyQzhvc2UzZFNBMXRqb2JxUlZiT3ViX3BYQ2dFUmFLcWRpX3JNTHEweXhvWTdKenVnNjRSTllUUmIxYXFKUXBlZ2VUd2hBMzQ1WUs3Wm4tQVdIeldpeklyNTF0TVVfdnlWNnlXSG93MlJ4MkQ?oc=5",
+          "publishedAt": "2026-12-30T00:29:14.000Z",
+          "source": "스포츠조선"
+        },
+        {
+          "title": "이준혁, SBS 히어로물 계보 잇는다⋯'각성' 메인 포스터 공개 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJQm04UUd0b3c3MEo3ckdmMmEzT0NSMjVNZHJjcXJWaXN5Q1NMVjM2V2EwU092cWdWalFrZkhMZmpIUjBXOVlOVDB1RGNBOUdZNEJDdA?oc=5",
+          "publishedAt": "2026-12-30T00:05:00.000Z",
+          "source": "이투데이"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "적구종심에서",
+      "title": "적구종심에서",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-30T03:13:10.000Z",
+      "latestAt": "2026-12-30T04:26:58.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "[포토] 북한 신작 액션영화 '적구종심에서' 예고편 공개 - 파이낸스투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95QUt5RVJlck50NnRuY1U2UlR6SVBXUnpxTE8zX3Q3YXNuT0d1YUE4Y1Eyckd3NlZXTkJfX2plZmR2RkNjUUw4VVR4dXdMN25CQU43SDIzQWRnYUJQZ2FWM0swWTVCNGVXWUNiZg?oc=5",
+          "publishedAt": "2026-12-30T04:26:58.000Z",
+          "source": "파이낸스투데이"
+        },
+        {
+          "title": "북한, 신작 액션영화 '적구종심에서' 예고편 공개 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NTldaQTRKVkdFMnJHdFNZZV9QSGlTQnNXQlNiRm5hZ3hXSllITWk0aDlnTHBvdFhfRU1JTDRzUGZzNzFnTmhFMUNGQjBkWXVZYndPTmJjUXpDaTI1X2MyadIBYEFVX3lxTE9NTldaQTRKVkdFMnJHdFNZZV9QSGlTQnNXQlNiRm5hZ3hXSllITWk0aDlnTHBvdFhfRU1JTDRzUGZzNzFnTmhFMUNGQjBkWXVZYndPTmJjUXpDaTI1X2MyaQ?oc=5",
+          "publishedAt": "2026-12-30T03:13:10.000Z",
+          "source": "연합뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "터치미낫",
+      "title": "터치 미 낫",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-22T00:05:20.000Z",
+      "latestAt": "2026-12-30T02:55:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "드라마 ‘터치 미 낫’, 1월 7일 글로벌 동시 공개 확정 - 중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pQTk0bEpldGw5ajl5cFdubllQN1NIcENDZURSZDh0ZUU2dU54bnN2UkI1bUowQVNKV2haS3JSa0VlYnlnZ0FqVGFVM0tzXzdTYlFhSFV3?oc=5",
+          "publishedAt": "2026-12-30T02:55:00.000Z",
+          "source": "중앙일보"
+        },
+        {
+          "title": "드라마 ‘터치 미 낫’, 1월 7일 글로벌 동시 공개 확정 - 미주중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XVjFfQnpYcTNWcXVBRF9iN3FXVEkwLXFXNmVJR1ZFcW02ek9UM1JOUkZjSy01Yk81V2RMd1d4bi1tcTJ6WjBpV3BtQVdMeFg2U3dDY3RiTVdFazVsRmFnQVln?oc=5",
+          "publishedAt": "2026-12-30T02:55:00.000Z",
+          "source": "미주중앙일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "효녀구복이",
       "title": "효녀 구복이",
       "events": [
@@ -88,22 +214,94 @@
       "score": 2
     },
     {
-      "key": "각성",
-      "title": "각성",
+      "key": "겨울날들",
+      "title": "겨울날들",
       "events": [
-        "poster"
+        "trailer"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-09T00:04:45.000Z",
-      "latestAt": "2026-12-30T00:02:52.000Z",
+      "kind": "film",
+      "firstSeenAt": "2026-12-17T05:35:43.000Z",
+      "latestAt": "2026-12-30T02:16:18.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "'각성' 이준혁·오예주, 사제 히어로 메인 포스터 공개 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15ZTJKQjRERTNXeC1hSm03dXdmcHl4N2twZ0JqbEFUNVBUR0t5TGpqZnF2OUxYdzhkRlhUYUZ4YmdZRDVMMkR2ak5QdDEtMjF2SlBScEVqUlotbWpINk54Q2t0N09Jdw?oc=5",
-          "publishedAt": "2026-12-30T00:02:52.000Z",
+          "title": "영화 ‘겨울날들’, 30일 개봉… 서울 출퇴근 예고편 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82ODR3elBTVmdoelYzQzA1SnM2bjZTN3cwLTk2V0ZSTGFDeFlWbTFWZUJad25ET1IwU2hIYVU4ZnRHOWs3cVF4UnBlUGJPWC1oQzNDeXVkZDdjMFl4dmtYZmpKWHAxM1VDOU8w0gFvQVVfeXFMT3RWbjJINUhmamU5SmZJR01idjFGWjUxSVhnckNTZlllNnRrQjdrTmFxY1dFVF93QUNrX0pZZWdLcm1rakY0SjZyODYwWS1icnBIWEV3d0xuUjY0TXpyN3kyc2NzRS1kdHdnc2RMT1VJ?oc=5",
+          "publishedAt": "2026-12-30T02:16:18.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "남벌",
+      "title": "남벌",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-14T19:53:23.000Z",
+      "latestAt": "2026-12-30T01:07:09.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "고윤정 ‘남벌’ 크랭크인…납치된 동생 구하는 애령 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhaDNoSl8tX2h3bnhlTi1qdVY5VXRCSUJLT0t2bmo5RmItMHlpVjhIbVJIQk5KalFRazh1LS1xbWd6YVE1em43NUlwRQ?oc=5",
+          "publishedAt": "2026-12-30T01:07:09.000Z",
+          "source": "재경일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "더스팟",
+      "title": "더 스팟",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-27T23:19:42.000Z",
+      "latestAt": "2026-12-30T04:07:55.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "디즈니+ 심리 스릴러 ‘더 스팟’, 어린이 교통사고 두고 흔들리는 부부…1차 보도스틸 공개 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04U0NRMmZib3ZvOVZJWGl5WldRR3BrUGpuTjMtcHRqZVhNYVVJOVNKYnM0TnJXYTlFcWJtX05DSlBxZGIyZDFMZzl6RjNBcWZpc1R6X0FjNkJlckFWM1ZELUh3dmprRTVtZ3BlOUpWYWhZQQ?oc=5",
+          "publishedAt": "2026-12-30T04:07:55.000Z",
+          "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "마침내성리",
+      "title": "마침내 성리",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-22T22:00:00.000Z",
+      "latestAt": "2026-12-30T03:15:10.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "성리 다큐 ‘마침내 성리’, 1월 13일 개봉 확정...\"무명에서 전설로\" - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55UnAwemp4M3hiRXI2MW1qcmNlQVdlejFNZGhMbndESzl6bDJTZzN0b1dzQjNWRGY2MmY4MW9qNEtPMkVLY3lUUU10dTVib09pZVBXU19vTk13b3RZa0ZNQ3VxZGtoQQ?oc=5",
+          "publishedAt": "2026-12-30T03:15:10.000Z",
           "source": "싱글리스트"
         }
       ],
@@ -160,23 +358,71 @@
       "score": 1
     },
     {
-      "key": "허깨비",
-      "title": "허깨비",
+      "key": "야일도쇼선비밤의황제가되다",
+      "title": "야일도쇼: 선비, 밤의 황제가 되다",
       "events": [
         "casting"
       ],
       "sourceCount": 1,
       "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-30T02:53:52.000Z",
+      "latestAt": "2026-12-30T02:53:52.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "새 미드폼 드라마 '야일도쇼: 선비, 밤의 황제가 되다', 시대·장르·포맷의 경계를 뛰어넘은 새로운 K-콘텐츠 탄생 예고! 이윤제-박혜선-김진우-서하진 주연 캐스팅 확정! - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SWVlsQTdBQWVWWkFGVFVpc2pOYUJWZkdMaUtHM3BTNkxnMWprSFNhTkhEMU93TTUybTlfYjBhb1FxN05IaDYtcjVUdTNuem5LWWlQRVBOUUxpTENodzVEeHgxaw?oc=5",
+          "publishedAt": "2026-12-30T02:53:52.000Z",
+          "source": "RNX뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "잭팟더파이널샷",
+      "title": "잭팟: 더 파이널 샷",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
       "kind": "film",
-      "firstSeenAt": "2026-12-08T23:17:58.000Z",
-      "latestAt": "2026-12-29T23:30:00.000Z",
+      "firstSeenAt": "2026-12-30T02:30:45.000Z",
+      "latestAt": "2026-12-30T02:30:45.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "키노라이츠, ‘잭팟: 더 파이널 샷’ 1월 7일 개봉 확정 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mSHFGMTBoeEE1a3djNkhMd2FtU2p0SEdBRVE4YTNzb011X3NCT2hWM3VfeTZ2dnZPY1pNcmh3QmRORTU4SzY4VHRIa1hwd3N3bDlhZ2ljcWRKUGhlQS1sLXl5OFRCVWlaVU0w0gFvQVVfeXFMT3dpTWhUSk9jcnljeHZBRVR1TktwOHVWYW1ldEQtWEp2TWRWZDBJTkt2UU5STEFtM1VkVGkxd0MzbjgxaEI5M1lreGh4OFl4czBKNWJWQWZQUFpfeWhQZmxqa21FZVpUXzBSM0I5dnFn?oc=5",
+          "publishedAt": "2026-12-30T02:30:45.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "트로피",
+      "title": "트로피",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-24T04:47:00.000Z",
+      "latestAt": "2026-12-30T02:21:01.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "신시아, 송강호X이민호X박지환X김종수 출연 영화 ‘허깨비’ 캐스팅…당차고 엉뚱한 매력의 산골 여인 달래로 변신 - 비욘드포스트",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pUDNfSmpYUDVVMk1jcHFZM05MQ0RkM0V2bXNUeGxiVERYS1Z5cXpSaXlEdjdydkNuVXNhS1BfektkTFBIWVRNUkpHejFJbU11VFFlNjNKSkZrSDhRbWVpT1gwekh4em1vbFd2WWh6c2NJQWhTempuU1loZHA?oc=5",
-          "publishedAt": "2026-12-29T23:30:00.000Z",
-          "source": "비욘드포스트"
+          "title": "엣나인필름, ‘트로피’ 메인 예고편 공개… 1월 20일 개봉 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4TFFwc0ZlSWxXaUtnVjhyWHoxV2tCT2FzTi1haHctV0RvZmpybU56X1lKclNSazZJMVpzR2ZsZG9oV21CTlh2bER3QmJBTG5DaWlRSm5LWEdWdkpBWFhzSDF0R3haOGMxVFhZ0gFvQVVfeXFMTmk0cmhGaWJKdnc5NTNpd2VaTFZkamRDWUtEUGFuenpNZUJ2am1lTWlBUW1ieUpmakVQSHVSQXNuR1dpTVZydWVjeC1QUl9HNUVjY1p6Tm1Id0xCQ0kzYVF0N2hNUDZaWWFCS0ZUbkdr?oc=5",
+          "publishedAt": "2026-12-30T02:21:01.000Z",
+          "source": "한스경제"
         }
       ],
       "officialVideos": [],
