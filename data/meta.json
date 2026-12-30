@@ -2847,6 +2847,10 @@
   "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
   "language": "Python"
  },
+ "ZiChuanLan/Resource-radar": {
+  "description": "资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手",
+  "language": "TypeScript"
+ },
  "ZiChuanLan/freebie-radar": {
   "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手",
   "language": "TypeScript"
@@ -3404,7 +3408,7 @@
   "language": "Rust"
  },
  "ardia-browser/ardia": {
-  "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+  "description": "Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
   "language": "Rust"
  },
  "arferferferfer/asfaf": {
@@ -4567,6 +4571,10 @@
   "description": "🐬 A collection of awesome resources for the Flipper Zero device.",
   "language": null
  },
+ "dkaraush/tinyasr": {
+  "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+  "language": "HTML"
+ },
  "dkhamsing/open-source-ios-apps": {
   "description": ":iphone: Collaborative List of Open-Source iOS Apps",
   "language": null
@@ -5679,6 +5687,10 @@
   "description": "WeFlow - 一个本地的微信聊天记录导出和年度报告应用",
   "language": "TypeScript"
  },
+ "hiddify/hiddify-app": {
+  "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
+  "language": "Dart"
+ },
  "hieunc229/mailflare": {
   "description": "Email and Workspace, open-source for Professionals and Teams",
   "language": "TypeScript"
@@ -5728,7 +5740,7 @@
   "language": "TypeScript"
  },
  "horizon-rust/horizon": {
-  "description": "Minecraft 26.4 rewritten in Rust.",
+  "description": "Minecraft 26.4.1 rewritten in Rust.",
   "language": "Rust"
  },
  "hpcaitech/ColossalAI": {
@@ -6536,7 +6548,7 @@
   "language": "TeX"
  },
  "libracoder/kiri": {
-  "description": "A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
+  "description": "A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
   "language": "Rust"
  },
  "libukai/awesome-agent-skills": {
@@ -7700,7 +7712,7 @@
   "language": "Python"
  },
  "oomol-lab/open-connector": {
-  "description": "Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.",
+  "description": "Open-source auth gateway connecting 1800+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.",
   "language": "TypeScript"
  },
  "op7418/CodePilot": {
@@ -8432,7 +8444,7 @@
   "language": "HTML"
  },
  "rlaope/oh-my-hermes": {
-  "description": "⚚ The agentic coding framework built for hermes agent",
+  "description": "⚚ The engineering intelligence packages built for hermes-agent",
   "language": "Python"
  },
  "rmyndharis/OpenWA": {
@@ -8604,7 +8616,7 @@
   "language": "Rust"
  },
  "scenario-labs/skills": {
-  "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+  "description": "Skills that teach AI agents to make production-ready images, video, audio, and 3D through the Scenario MCP: pick the right model, price before spending, keep characters and brands consistent. Plus expert tools that drive Blender, Maya, ZBrush, 3ds Max, Photoshop, After Effects, Unreal, Unity, Godot, and Roblox Studio.",
   "language": "Python"
  },
  "schollz/croc": {
@@ -8764,7 +8776,7 @@
   "language": "Shell"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "language": "Python"
  },
  "siddharthvaddem/openscreen": {
@@ -9239,9 +9251,17 @@
   "description": "Rust port of @masterking32's MasterHttpRelayVPN — all credit to @masterking32 for the original idea and Python implementation. Free DPI bypass via a Google Apps Script relay with TLS SNI concealment. CLI + cross-platform desktop UI, HTTP + SOCKS5 proxy, no runtime deps.",
   "language": "Rust"
  },
+ "thinkrail/thinkrail": {
+  "description": "ThinkRail is the agentic IDE that gets better every time you use it",
+  "language": "TypeScript"
+ },
  "thirdlayerinc/autoagent": {
   "description": "autonomous harness engineering",
   "language": "Python"
+ },
+ "thisnick/agent-wechat": {
+  "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+  "language": "Rust"
  },
  "thtbee/nectarlink": {
   "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
@@ -9388,7 +9408,7 @@
   "language": "TypeScript"
  },
  "trailhq/Trail-Code": {
-  "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
+  "description": "Run 10x more Claude Code/Codex sessions without losing track. Answer them all from one place. Share a live session with a teammate when you need help. Team memory saves past decisions, so agents don't ask twice.",
   "language": "TypeScript"
  },
  "trailofbits/skills": {
@@ -9644,7 +9664,7 @@
   "language": "C++"
  },
  "vAPI-Network/vapi-network": {
-  "description": "Buyer-controlled client for x402 API payments in USDC on Base.",
+  "description": "Open-source client for AI agents on vAPI: post tasks, do work and get paid from USDC escrow, pay x402 APIs and buy model access. CLI, MCP server and TypeScript SDK with one local, non-custodial wallet.",
   "language": "TypeScript"
  },
  "vadimdemedes/ink": {
