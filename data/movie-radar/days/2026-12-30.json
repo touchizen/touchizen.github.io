@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T09:07:38.997Z",
+  "updatedAt": "2026-12-30T16:57:23.601Z",
   "works": [
     {
       "key": "각성",
@@ -221,6 +221,36 @@
       "score": 2
     },
     {
+      "key": "마침내성리",
+      "title": "마침내 성리",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-22T22:00:00.000Z",
+      "latestAt": "2026-12-30T05:02:42.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "박지현보다 일주일 먼저...'마침내 성리' 내년 1월 13일 개봉 확정 - 라온신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdFVqaXNyMW9xZHNWdHJQUi1yRWw2dkEyQ0txYjZjNkl3NnlDNnczRkNVMlVwTjl2RnBiR2RqUzA2N01ZYkJFRm1Oalk1bXJjWXZYQ1BmOVR5N0ZzNVRBdQ?oc=5",
+          "publishedAt": "2026-12-30T05:02:42.000Z",
+          "source": "라온신문"
+        },
+        {
+          "title": "성리 다큐 ‘마침내 성리’, 1월 13일 개봉 확정...\"무명에서 전설로\" - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55UnAwemp4M3hiRXI2MW1qcmNlQVdlejFNZGhMbndESzl6bDJTZzN0b1dzQjNWRGY2MmY4MW9qNEtPMkVLY3lUUU10dTVib09pZVBXU19vTk13b3RZa0ZNQ3VxZGtoQQ?oc=5",
+          "publishedAt": "2026-12-30T03:15:10.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "적구종심에서",
       "title": "적구종심에서",
       "events": [
@@ -229,7 +259,7 @@
       "sourceCount": 2,
       "official": false,
       "kind": "film",
-      "firstSeenAt": "2026-12-30T03:13:10.000Z",
+      "firstSeenAt": "2026-12-30T03:13:02.000Z",
       "latestAt": "2026-12-30T04:26:58.000Z",
       "fresh": true,
       "articles": [
@@ -241,8 +271,8 @@
         },
         {
           "title": "북한, 신작 액션영화 '적구종심에서' 예고편 공개 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NTldaQTRKVkdFMnJHdFNZZV9QSGlTQnNXQlNiRm5hZ3hXSllITWk0aDlnTHBvdFhfRU1JTDRzUGZzNzFnTmhFMUNGQjBkWXVZYndPTmJjUXpDaTI1X2MyadIBYEFVX3lxTE9NTldaQTRKVkdFMnJHdFNZZV9QSGlTQnNXQlNiRm5hZ3hXSllITWk0aDlnTHBvdFhfRU1JTDRzUGZzNzFnTmhFMUNGQjBkWXVZYndPTmJjUXpDaTI1X2MyaQ?oc=5",
-          "publishedAt": "2026-12-30T03:13:10.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PS1o0Qlh3RmxUNkNaWkVucHZVdUJkT196TmJZb2FRcV85Sk14NVk0eVl6aEl2OFlNd3ZMbERIRmpBX3ROcVhwY3BZdVQxbFhuSjIzQlg4VUlZNDTSAWBBVV95cUxQamJyTmk2a2xGLTZJNzN0ZGdIUVBxYzJ3Q29ORm9IWVF0QzNwSjd6N1lyTklfZGNVdi1ubXBkX0l0eTZIOFV6b3hIZVpwQndWc2s4Y0dRcndrRnlrV0d5cnA?oc=5",
+          "publishedAt": "2026-12-30T03:13:02.000Z",
           "source": "연합뉴스"
         }
       ],
@@ -391,23 +421,23 @@
       "score": 1
     },
     {
-      "key": "마침내성리",
-      "title": "마침내 성리",
+      "key": "설계자들",
+      "title": "설계자들",
       "events": [
-        "release"
+        "production"
       ],
       "sourceCount": 1,
       "official": false,
       "kind": "film",
-      "firstSeenAt": "2026-12-22T22:00:00.000Z",
-      "latestAt": "2026-12-30T03:15:10.000Z",
-      "fresh": false,
+      "firstSeenAt": "2026-12-29T09:03:59.000Z",
+      "latestAt": "2026-12-30T01:45:07.000Z",
+      "fresh": true,
       "articles": [
         {
-          "title": "성리 다큐 ‘마침내 성리’, 1월 13일 개봉 확정...\"무명에서 전설로\" - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55UnAwemp4M3hiRXI2MW1qcmNlQVdlejFNZGhMbndESzl6bDJTZzN0b1dzQjNWRGY2MmY4MW9qNEtPMkVLY3lUUU10dTVib09pZVBXU19vTk13b3RZa0ZNQ3VxZGtoQQ?oc=5",
-          "publishedAt": "2026-12-30T03:15:10.000Z",
-          "source": "싱글리스트"
+          "title": "골프 타짜들의 한일 대결 그린다… 코믹 액션 영화 '설계자들' 제작 확정 - 뉴스N연합",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5KZENJaE8tM2Z4YnBYb2wwaUpWNmZpMEFiRmxuSEFoUkpCc1NLY3JtaUhHQ3dzRkRQMG5ZTVRzYng4VWd4S2d4b0lB?oc=5",
+          "publishedAt": "2026-12-30T01:45:07.000Z",
+          "source": "뉴스N연합"
         }
       ],
       "officialVideos": [],

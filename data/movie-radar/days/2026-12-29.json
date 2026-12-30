@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-30T09:07:38.997Z",
+  "updatedAt": "2026-12-30T16:57:23.601Z",
   "works": [
     {
       "key": "남벌",
@@ -454,9 +454,15 @@
       "official": false,
       "kind": "unknown",
       "firstSeenAt": "2026-12-28T22:09:41.000Z",
-      "latestAt": "2026-12-29T01:17:05.000Z",
+      "latestAt": "2026-12-29T03:53:24.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "[단독] 전여빈·김지훈, 장진 감독 만난다…신작 '바이바이 크리스마스' 캐스팅 - TV리포트",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96UDlPUldFMTdSek9vcVp6SUJaY0ZpQ0ljVHBLYVI2bTlRd0VqbTAzUGtLNWxWNk9mOVI4bllfTkRUUlRKWmRlUWV3R3hUQlJUX0ExMXNB?oc=5",
+          "publishedAt": "2026-12-29T03:53:24.000Z",
+          "source": "TV리포트"
+        },
         {
           "title": "전여빈·김지훈, 장진 감독 신작 ‘바이바이 크리스마스’로 만난다…1월 크랭크인 - MHN스포츠",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zNV9zVmpaUDFQNk0zYlliVldVWVlZeVhOUnZpcmh5WWZMTThPamlCMW5EeGR0RHp6a01ERWNETGZYUGNjQUFBOUZfT3FzZTd5TVhmTXM5THNBcnR1UDJQbEVlcw?oc=5",
