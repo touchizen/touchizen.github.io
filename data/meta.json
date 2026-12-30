@@ -2380,7 +2380,7 @@
   "language": "Python"
  },
  "Snailclimb/JavaGuide": {
-  "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。",
+  "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。",
   "language": "JavaScript"
  },
  "Snapchat/Valdi": {
@@ -4205,6 +4205,10 @@
  },
  "conorbronsdon/avoid-ai-writing": {
   "description": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
+  "language": "JavaScript"
+ },
+ "context-dot-dev/blood-browser": {
+  "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
   "language": "JavaScript"
  },
  "continuedev/continue": {
@@ -6912,7 +6916,7 @@
   "language": "Python"
  },
  "memovai/mimiclaw": {
-  "description": "MimiClaw: Personal Agent on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS. Hardware agents OS. On device Muse.",
+  "description": "MimiClaw: Personal Agent on a $5 chip. We support heuristic learning now! No OS(Linux). No Node.js. No Mac mini. No Pi. No VPS. Hardware agents OS. On device Muse.",
   "language": "C"
  },
  "mergisi/awesome-openclaw-agents": {
@@ -8752,7 +8756,7 @@
   "language": "Kotlin"
  },
  "shinyobjectz/raea": {
-  "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+  "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
   "language": "TypeScript"
  },
  "shitagaki-lab/see-through": {
@@ -9260,7 +9264,7 @@
   "language": "Python"
  },
  "thisnick/agent-wechat": {
-  "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+  "description": "Paused. Updates: thisnick.me/updates",
   "language": "Rust"
  },
  "thtbee/nectarlink": {
