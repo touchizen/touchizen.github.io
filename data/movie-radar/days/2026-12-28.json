@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-29T17:10:02.360Z",
+  "updatedAt": "2026-12-30T00:07:46.516Z",
   "works": [
     {
       "key": "투피스",
@@ -615,6 +615,30 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04Q09WdDM5UnBKQnFtelEwclR6dTdEaFdjODJYSWtLY25QVVFkTXduQ3FENWNEcWVvLVd1OXpORUM3ejN0OUZzMG14SWYyQ1loSzZVdEdoNWVrUjVZU21UcmpRbzdPUHJSbTZ30gFvQVVfeXFMTU04ZThyMHpUOTFuSzJqQ1I4aXIzSG5pbE1qVC05Mk8ycHpjaVhwZnhjVGt3eWtLNWRMaWFCa18zQmR3SGZ4UWV0VVNiV0txSmZSZDFHMFdGMnRnTlQxSU5GcDdVMXRKeFpvUGhmQWpZ?oc=5",
           "publishedAt": "2026-12-28T02:43:42.000Z",
           "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "효녀구복이",
+      "title": "효녀 구복이",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T00:16:52.000Z",
+      "latestAt": "2026-12-28T14:03:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘효녀 구복이’ 서준영, 까칠한 뉴욕 셰프 변신…옥상과 정창모 집 앞 스틸 보니 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CRlhRSURkZnpkakVha3NTclNmU3RfR1o1SjBpWm02S2lnZjNmTmNHWDdXaFNONGtjY1FtdUVGRVFoSExZR2J1eC1CQ0djTlBYMUpTZUZ3?oc=5",
+          "publishedAt": "2026-12-28T14:03:00.000Z",
+          "source": "위키트리"
         }
       ],
       "officialVideos": [],

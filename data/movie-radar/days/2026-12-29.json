@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T17:10:02.360Z",
+  "updatedAt": "2026-12-30T00:07:46.516Z",
   "works": [
     {
       "key": "남벌",
@@ -221,7 +221,7 @@
       "articles": [
         {
           "title": "쿠팡플레이, ‘가족계획’ 시즌2 5화 예고편·스틸 공개 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWSk5FOGpoTmFjbFRQNDdMcl9XUEVHbzRpYldrNzN6S0lsWVZvLWgtb0kyUmZWVGdqajdKWVpYRXBQT2FycjFUVE9mbnEzQ0I4NkFTVzE0Q25YdmZjSFlKdjVXcG1nRENRd0Z5UtIBb0FVX3lxTE1XbW9BV1p6ZHBLdGdqZDJfakdncTdfZE1TRGdrZENCaEs5RW1QZVhnekpMbUxnbVZkVUxaSmZ5dm1PNEFKWkIzaWxkMXpOMm03XzRCMGN6ZXo5dU51c0hidHlhOS1CbDhMNDI2WU1OYw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LYm1aNVA5TGJ5SElXMXgxaklGV3plQ0hSWmZKeW9ObjlNbE11VFhpbERHdzJCOUt5NmN4clRpVGdkQ09uMEFLdDl3cnFTZXd5VG5BWlNzR0pzdWpyZjUyTnFySE9iOG1CVldR0gFvQVVfeXFMTVdtb0FXWnpkcEt0Z2pkMl9qR2dxN19kTVNEZ2tkQ0JoSzlFbVBlWGd6SkxtTGdtVmRVTFpKZnl2bU80QUpaQjNpbGQxek4ybTdfNEIwY3plejl1TnVzSGJ0eWE5LUJsOEw0MjZZTU5j?oc=5",
           "publishedAt": "2026-12-29T05:42:23.000Z",
           "source": "한스경제"
         },
@@ -279,13 +279,50 @@
       "kind": "drama",
       "firstSeenAt": "2026-12-27T23:04:57.000Z",
       "latestAt": "2026-12-28T21:59:00.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "[공식] '멋진 신세계'로 터진 허남준, 1년 만에 SBS 컴백…'고래별' 이어 '화폐개혁' 캐스팅 확정 - 텐아시아",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HY2tCMThEMFczNW5wamNhM2NHSTVkQkhydzBlMnRISlB4OS1BRFl2VU9fdzBjOEU0Ukh3REJjMVdnck44a1MtdkRSV3VZQmZsMk9MMGxpNlR0c1k?oc=5",
           "publishedAt": "2026-12-28T21:59:00.000Z",
           "source": "텐아시아"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "효녀구복이",
+      "title": "효녀 구복이",
+      "events": [
+        "still",
+        "poster"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T00:16:52.000Z",
+      "latestAt": "2026-12-29T08:36:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "박세영 바톤 받는다…‘효녀 구복이’ 김시은·서준영·심혜진 산뜻한 포스터 공개 - 일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yVm8tYzdZYk41S2twMVVubnFpaWMwRmtTbXZlRGRrdnpWR0tUQm51RGtfT1BDR3pncjM2c2NHQ0w3UVpMVTZTWUFzazA0OXZxd2ZCeGRQaGlKZHc?oc=5",
+          "publishedAt": "2026-12-29T08:36:00.000Z",
+          "source": "일간스포츠"
+        },
+        {
+          "title": "'효녀 구복이' 스페셜 포스터 3종 공개 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Fel9sajl4WktvVnFyaVVfUFhtX1AzTEktT2duY0NqaG9mQlY3SThjT19kYU1nNFZhU3JNQXJ0azBOdVUxdUM5eVEyTmgwWjFtaTl3NHFvMHg0OHNVRXJDckZ5aVM?oc=5",
+          "publishedAt": "2026-12-29T05:38:59.000Z",
+          "source": "bnt뉴스"
+        },
+        {
+          "title": "'효녀 구복이' 서준영, 스틸 공개 - 내외뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XSHVndkNWTFNaZTdHU1g5SXYtckhRNFRQc2poeTVhYnhTTHFHbDBVclVmbFNaYlBTbGl4WWl1NV9jZmItQmtKTF9hSFhkelhoNGRORUl4cFVwcVNENUk1NERPMWZMdnNpSjAwNnR30gFwQVVfeXFMTUs5TlcxTTJ4YnFvZ1ZmakRaSEpaMzlUbXE0WDJ1QmxxMjN5NnViTEZqN1d2MFY3NGlMcGVOaTFtT3gybm1wZkZ3bDhwUl9Wc0JsczdSUnVUQmwzRjVvRk54d2tvbjdJZFBDb1V6Qk1jUw?oc=5",
+          "publishedAt": "2026-12-28T20:23:07.000Z",
+          "source": "내외뉴스통신"
         }
       ],
       "officialVideos": [],
@@ -388,6 +425,36 @@
       "score": 2
     },
     {
+      "key": "터치미낫",
+      "title": "터치 미 낫",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-22T00:05:20.000Z",
+      "latestAt": "2026-12-29T11:05:40.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "배우 안재현·서하정 주연 드라마 \"터치 미 낫\", 내년 1월 7일 국내외 동시 공개 확정 - 한국뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fZTZKaVNHZUJ4SVJPZVNCVGNhTlVwcU5OY3hQUzJvclBMSmhSTlZRaUFveHhvMnRfdXJucjhOZUhfQ25IY0wweUEwRmt5R0lDYjJUbHJseEZocnQwOTQwYVBYZlZodWs?oc=5",
+          "publishedAt": "2026-12-29T11:05:40.000Z",
+          "source": "한국뉴스통신"
+        },
+        {
+          "title": "안재현·서하정 주연 ‘터치 미 낫’... 1월 7일 글로벌 동시 공개 확정 - 글로벌뉴스통신GNA",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwMnpaMjg0b1RJZ2Nkb3BqMHVCZUdBWjdDNk9rMmVPSGVDSjZOeDM5dHRhRUVUTEZVNlpLRFF2Mk9pVlUwbnVteUFOaGM4aUFVME8zNm5WVmYySWFVS2ROS0xocHItWUc2WGVCNEt3MndabDNh?oc=5",
+          "publishedAt": "2026-12-28T20:43:36.000Z",
+          "source": "글로벌뉴스통신GNA"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "투피스",
       "title": "투피스",
       "events": [
@@ -398,7 +465,7 @@
       "kind": "film",
       "firstSeenAt": "2026-12-27T23:04:30.000Z",
       "latestAt": "2026-12-29T00:36:46.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "[크랭크인] 염정아·문가영 '투피스', 한강뷰 아파트 속 2인의 균열…촬영 돌입 - 씨네플레이",
@@ -492,6 +559,30 @@
           "title": "이동욱·김범, tvN ‘구미호뎐1938’ 출연 확정 - JTBC",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tSkJRdXVjd0ZlamtkOHZ6a3VtaktKMzYyakxiRXRzX2doOFhpLWlNYVptcjg3eGR2Z0V1UGRTRzFTOTRNbnFfdTlmVmxzUzVMbWNycA?oc=5",
           "publishedAt": "2026-12-29T01:11:03.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "동상이몽2",
+      "title": "동상이몽2",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-10T23:08:07.000Z",
+      "latestAt": "2026-12-28T21:52:33.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[단독] ‘12일 결혼’ 신화 앤디·이은주, SBS ‘동상이몽2’ 출연 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FSU01UUxnemhQUUVBak0wbFhwVjFfMFBVSmdQTEhtakt2WWdmb3ZUZTg0OTBPNXNBUE9xQmEzTTJxaFhvYTVRdFNaTEtWTDN1eFR6Rw?oc=5",
+          "publishedAt": "2026-12-28T21:52:33.000Z",
           "source": "JTBC"
         }
       ],
@@ -639,30 +730,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KbzlRTmpZX3EyUnMtSmIwSjR1UGN2eXd1UFl1ZHJ4Qkc5bFFFbEZ4VFduSENUUHFlWnY5VTZuaGRINFY1RUkxTHcwcVFPUmRjMUhldw?oc=5",
           "publishedAt": "2026-12-28T21:59:14.000Z",
           "source": "JTBC"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "터치미낫",
-      "title": "터치 미 낫",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-22T00:05:20.000Z",
-      "latestAt": "2026-12-29T11:05:40.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "배우 안재현·서하정 주연 드라마 \"터치 미 낫\", 내년 1월 7일 국내외 동시 공개 확정 - 한국뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fZTZKaVNHZUJ4SVJPZVNCVGNhTlVwcU5OY3hQUzJvclBMSmhSTlZRaUFveHhvMnRfdXJucjhOZUhfQ25IY0wweUEwRmt5R0lDYjJUbHJseEZocnQwOTQwYVBYZlZodWs?oc=5",
-          "publishedAt": "2026-12-29T11:05:40.000Z",
-          "source": "한국뉴스통신"
         }
       ],
       "officialVideos": [],
