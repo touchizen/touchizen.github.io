@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-30T06:03:45.554Z",
+  "updatedAt": "2026-12-30T09:07:38.997Z",
   "works": [
     {
       "key": "남벌",
@@ -65,10 +65,10 @@
       "fresh": false,
       "articles": [
         {
-          "title": "이준혁, ‘입시 지옥’ 뛰어든 구마 사제...SBS ‘각성’ 1차 티저 공개 - www.ppss.kr",
+          "title": "이준혁, ‘입시 지옥’ 뛰어든 구마 사제...SBS ‘각성’ 1차 티저 공개 - https://www.ppss.kr/",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zdVR2SEZjR29XazM1MjBGRmRaZEs0X1dvdzF2QXU2cFFvUGZDVWVQSDVla0lKYnBLVVpiaFYwSlg0QlotLUNXNW5wVEVZV3RKellyYnBFWG9GZWdXNjRhTVowU2k?oc=5",
           "publishedAt": "2026-12-29T13:49:51.000Z",
-          "source": "www.ppss.kr"
+          "source": "https://www.ppss.kr/"
         },
         {
           "title": "‘각성’ 2차 티저, 핑크색 알약 삼킨 공하랑…“우리는 모두 서로를 죽일 거야” - 위키트리",
@@ -100,6 +100,52 @@
       ],
       "competitorVideos": [],
       "score": 5
+    },
+    {
+      "key": "기프트",
+      "title": "기프트",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-29T00:12:04.000Z",
+      "latestAt": "2026-12-29T00:12:04.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'기프트' 한태하, 온 앤 오프 비하인드 스틸 공개 - bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzRzlNeHVTMTU4NzNWczlVVVlfRWFJVVlJb0lCSmQyMmJ2M25ELW14NDd2ZjNtYmFucE0yWnlfN2hTaHBJVTFxWnFST3Mxb3FGcmJQVm42LWwxbEVnTWNmUHVsVGc?oc=5",
+          "publishedAt": "2026-12-29T00:12:04.000Z",
+          "source": "bnt뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "C8VZ0_sRf5I",
+          "title": "모두가 기다린 득점✨ | TVING | #기프트 #GIFT",
+          "publishedAt": "2026-12-29T12:20:36.000Z",
+          "channel": "TVING",
+          "url": "https://www.youtube.com/watch?v=C8VZ0_sRf5I"
+        },
+        {
+          "videoId": "oW8diSplhZo",
+          "title": "새로운 초능력의 법칙 발견! | TVING | #기프트 #GIFT",
+          "publishedAt": "2026-12-29T12:10:04.000Z",
+          "channel": "TVING",
+          "url": "https://www.youtube.com/watch?v=oW8diSplhZo"
+        },
+        {
+          "videoId": "-ju_7qkIGS0",
+          "title": "근데 이렇게 행복할 때 꼭 일 터지더라😬 | TVING | #기프트 #GIFT",
+          "publishedAt": "2026-12-29T12:00:26.000Z",
+          "channel": "TVING",
+          "url": "https://www.youtube.com/watch?v=-ju_7qkIGS0"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 4
     },
     {
       "key": "의원님이보우하사",
@@ -295,7 +341,7 @@
         },
         {
           "title": "가사도우미 염정아·집주인 문가영…영화 \"투피스\" 크랭크인 - 라디오코리아",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PbGNabi1DejJHZ1FiZXk5dExKdFhhbWxRSUpfWnA1QlZxcl9qQm5jRUFlS3ZKRmNCcTNyOE5qaG14UHh6ejFCZWNMQVZYNF91VmZ0dzBHVmFROWtRd0JQbGk4S1o?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NQThkM2NnRlFHbXZxeDh4UlphNWVXZUMzUXpaYzhSOVFDY3VOSGl5aU14UW5WUzJ2a3ltSnhLclU4SE9pMUFIMFI4RjVHWWM5c0xZN3pMYUc0VWVwSWk4?oc=5",
           "publishedAt": "2026-12-28T17:04:14.000Z",
           "source": "라디오코리아"
         }

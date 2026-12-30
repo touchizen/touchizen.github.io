@@ -1,20 +1,87 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T06:03:45.554Z",
+  "updatedAt": "2026-12-30T09:07:38.997Z",
   "works": [
+    {
+      "key": "각성",
+      "title": "각성",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 10,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T00:04:45.000Z",
+      "latestAt": "2026-12-30T03:20:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘각성’ 이준혁·오예주, 메인 포스터 공개..홀린 듯한 전학생 쫓는 구마사제 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vZzlFTUhiTTdEekw1SVhocERUMVdEV3A4dnQ5dlF1bW1Wb21TV0E3N1J1ZFNTQTFkSG5DNWI3VnlEeVBRaDJ3?oc=5",
+          "publishedAt": "2026-12-30T03:20:00.000Z",
+          "source": "브레이크뉴스"
+        },
+        {
+          "title": "사제복 입은 이준혁, 악령 쫓는 사제 히어로 된다…'각성' 메인 포스터 공개 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBacmhhN0VkSmVJcnBIbDNmcEk4a2ZQX3JQdzFNenF5UXM3YVpzREdibzQ0TkpKSmtzT3RENmZENDlUU1ZIZXk2aUhIeWh6Y0l2VV9lUG5HNG1vZkdZTXh1Mg?oc=5",
+          "publishedAt": "2026-12-30T02:14:00.000Z",
+          "source": "iMBC 연예"
+        },
+        {
+          "title": "사제복 입은 이준혁이라니…'각성' 메인 포스터 공개 - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wZHZWa0p5NzlTdkZrWDlfM0hJM0Zxb28wcE1NdXBobXhpR0xRS2plU1pDQ2pLYUhCZ2M0dDQ5M0NNbmpYN0NWNTZxZG1oSFM0ZE4zSDBpeGlUZ0dZdjVybw?oc=5",
+          "publishedAt": "2026-12-30T01:08:25.000Z",
+          "source": "뉴스1"
+        },
+        {
+          "title": "이준혁, 악령에 사로잡힌 오예주 구할까…'각성' 포스터 공개 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OZTE1QXdpczZLRDlEalNRNzVPRlljMnRXV0QxUDJCRGxFeFpBWjhBcm4yanVBWkhQSGpjVWhWcTV4SjZnUlY1dHQ4d2hhbzMwZk9SRnNTU3lGd3Vq?oc=5",
+          "publishedAt": "2026-12-30T01:05:00.000Z",
+          "source": "뉴스핌"
+        },
+        {
+          "title": "이준혁, 이번엔 악령 잡는다…SBS 새 히어로물 '각성' 메인 포스터 공개 - 스포츠조선",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDdwMVZIekxTQlN6T3VwZ3RyQzhvc2UzZFNBMXRqb2JxUlZiT3ViX3BYQ2dFUmFLcWRpX3JNTHEweXhvWTdKenVnNjRSTllUUmIxYXFKUXBlZ2VUd2hBMzQ1WUs3Wm4tQVdIeldpeklyNTF0TVVfdnlWNnlXSG93MlJ4MkQ?oc=5",
+          "publishedAt": "2026-12-30T00:29:14.000Z",
+          "source": "스포츠조선"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 10
+    },
     {
       "key": "혹하는로맨스",
       "title": "혹하는 로맨스",
       "events": [
+        "poster",
         "trailer"
       ],
-      "sourceCount": 1,
+      "sourceCount": 4,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-29T23:26:00.000Z",
-      "latestAt": "2026-12-29T23:26:00.000Z",
+      "latestAt": "2026-12-30T04:47:00.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "‘혹하는 로맨스’ 정경호X전여빈, 2027년 볼빨간 어른들의 화끈한 리얼 연애담이 온다! 1차 티저 영상·티저 포스터 공개 - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jZUdwZFVqUEg2V2xwNkxqT0hYa1VCSFphRERSUkY4ZHlPUVJ4Y2wyZk5sazdibW1lVWhZRy15VkU2OEp6WEhvTWtCT2NxYlJnc0tIVUV6TmdZa1Z0RVhmUll3?oc=5",
+          "publishedAt": "2026-12-30T04:47:00.000Z",
+          "source": "RNX뉴스"
+        },
+        {
+          "title": "‘혹하는 로맨스’ 정경호, 눈물에 식은땀에 머리 위 김까지…포스터 속 증상 4종 정체 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10YW83Qnk2ek9rUkdSY0o5VFM2SEFNV0o4RWdka3N1ZUdKMUczZzhoUUdPMlNvUEdlOXNoMzJfVk9qSlppMl9BbXZaS0tRRGRNeF9CU1l3?oc=5",
+          "publishedAt": "2026-12-30T03:35:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "정경호, 조기 갱년기 걸렸다?…'혹하는 로맨스', 1차 티저 공개 - YTN star",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TNTlMZ19xbGVtSGlrNzVuYkNFSGJWaTlVSG9qNXBRMURRcWFuRW5ycHB0WXVvMGlXZC02Y1hpTWpTMW1XNmdoS2x6T2hXYk5QYnJUMXZWa1Fxd3pWZnBF?oc=5",
+          "publishedAt": "2026-12-30T00:37:00.000Z",
+          "source": "YTN star"
+        },
         {
           "title": "정경호·전여빈, 티격태격하다 핑크빛 로맨스…'혹하는 로맨스' 티저 공개 - 뉴스핌",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WUVFSa3NqMEFfYzVQRHNCNkRwbHh0bjVkNnJydzl3N1huNmt0ZXI1YTg5bjR3X2ZtMDNQMzRpLWpZTWduOFp5UDJKOG5EVzlySE1uVmJ4azVPN1lD?oc=5",
@@ -53,7 +120,7 @@
         }
       ],
       "competitorVideos": [],
-      "score": 5
+      "score": 8
     },
     {
       "key": "허깨비",
@@ -92,32 +159,64 @@
       "score": 3
     },
     {
-      "key": "각성",
-      "title": "각성",
+      "key": "남벌",
+      "title": "남벌",
       "events": [
-        "poster"
+        "filming"
       ],
       "sourceCount": 2,
       "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-09T00:04:45.000Z",
-      "latestAt": "2026-12-30T00:29:14.000Z",
+      "kind": "film",
+      "firstSeenAt": "2026-12-14T19:53:23.000Z",
+      "latestAt": "2026-12-30T01:07:09.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "이준혁, 이번엔 악령 잡는다…SBS 새 히어로물 '각성' 메인 포스터 공개 - 스포츠조선",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDdwMVZIekxTQlN6T3VwZ3RyQzhvc2UzZFNBMXRqb2JxUlZiT3ViX3BYQ2dFUmFLcWRpX3JNTHEweXhvWTdKenVnNjRSTllUUmIxYXFKUXBlZ2VUd2hBMzQ1WUs3Wm4tQVdIeldpeklyNTF0TVVfdnlWNnlXSG93MlJ4MkQ?oc=5",
-          "publishedAt": "2026-12-30T00:29:14.000Z",
-          "source": "스포츠조선"
+          "title": "고윤정 ‘남벌’ 크랭크인…납치된 동생 구하는 애령 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhaDNoSl8tX2h3bnhlTi1qdVY5VXRCSUJLT0t2bmo5RmItMHlpVjhIbVJIQk5KalFRazh1LS1xbWd6YVE1em43NUlwRQ?oc=5",
+          "publishedAt": "2026-12-30T01:07:09.000Z",
+          "source": "재경일보"
         },
         {
-          "title": "이준혁, SBS 히어로물 계보 잇는다⋯'각성' 메인 포스터 공개 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJQm04UUd0b3c3MEo3ckdmMmEzT0NSMjVNZHJjcXJWaXN5Q1NMVjM2V2EwU092cWdWalFrZkhMZmpIUjBXOVlOVDB1RGNBOUdZNEJDdA?oc=5",
-          "publishedAt": "2026-12-30T00:05:00.000Z",
-          "source": "이투데이"
+          "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인 - Radio Seoul",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZcXVlZVRDM0w4N2tRNTBzTThWQnlrM3NLdnpndk5iSS16cE5oX3haV0FzYmFJRkVJeTllRWJDWjBmdHRfRk11LTJJdnF6WGtJYUZSYVNRbXBjdw?oc=5",
+          "publishedAt": "2026-12-30T00:32:14.000Z",
+          "source": "Radio Seoul"
         }
       ],
       "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "두번째시그널",
+      "title": "두 번째 시그널",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-07T02:26:00.000Z",
+      "latestAt": "2026-12-30T02:38:50.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "안재홍, '두 번째 시그널' 배금주 서사 집약…미공개 스틸 공개 - 케이트렌디뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HbzhteU1IYXlGNlRRcVpoMGFaalpHS0RXM1RkekN6M18yellHSmZ6S0FIOVI4Uk1GbUpGdnhNWUJZMEMySFV0T1lGbm1PTm8xVnUwOXdNb0RRTlNULXpEcjNIR0twRHBSQ2lHbTZJNkY?oc=5",
+          "publishedAt": "2026-12-30T02:38:50.000Z",
+          "source": "케이트렌디뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "5lwBOP8Kz4s",
+          "title": "네가 진짜 나라면, 내 말 잘 들어 | TVING | #두번째시그널",
+          "publishedAt": "2026-12-30T05:00:10.000Z",
+          "channel": "TVING",
+          "url": "https://www.youtube.com/watch?v=5lwBOP8Kz4s"
+        }
+      ],
       "competitorVideos": [],
       "score": 2
     },
@@ -182,6 +281,36 @@
       "score": 2
     },
     {
+      "key": "트로피",
+      "title": "트로피",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-24T04:47:00.000Z",
+      "latestAt": "2026-12-30T07:15:16.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[춤으로 찾는 나]재일코리안 소녀의 특별한 성장기…영화 ‘트로피’ 메인 예고편 공개 - 전국뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yeTJyN1lMYWI5QjlqdWZWM09vVmhGQjNTMHdIT2pWakhNa0Z3d0ZGNldZX2FWRnlqMjd6dmlLTmxYc29WSUNudWxSem1KeUVqNUxMdWtqQUwwWTh2WXF2OG5iaUVGUG9lcV9HcllxZDM?oc=5",
+          "publishedAt": "2026-12-30T07:15:16.000Z",
+          "source": "전국뉴스"
+        },
+        {
+          "title": "엣나인필름, ‘트로피’ 메인 예고편 공개… 1월 20일 개봉 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4TFFwc0ZlSWxXaUtnVjhyWHoxV2tCT2FzTi1haHctV0RvZmpybU56X1lKclNSazZJMVpzR2ZsZG9oV21CTlh2bER3QmJBTG5DaWlRSm5LWEdWdkpBWFhzSDF0R3haOGMxVFhZ0gFvQVVfeXFMTmk0cmhGaWJKdnc5NTNpd2VaTFZkamRDWUtEUGFuenpNZUJ2am1lTWlBUW1ieUpmakVQSHVSQXNuR1dpTVZydWVjeC1QUl9HNUVjY1p6Tm1Id0xCQ0kzYVF0N2hNUDZaWWFCS0ZUbkdr?oc=5",
+          "publishedAt": "2026-12-30T02:21:01.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "효녀구복이",
       "title": "효녀 구복이",
       "events": [
@@ -231,30 +360,6 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82ODR3elBTVmdoelYzQzA1SnM2bjZTN3cwLTk2V0ZSTGFDeFlWbTFWZUJad25ET1IwU2hIYVU4ZnRHOWs3cVF4UnBlUGJPWC1oQzNDeXVkZDdjMFl4dmtYZmpKWHAxM1VDOU8w0gFvQVVfeXFMT3RWbjJINUhmamU5SmZJR01idjFGWjUxSVhnckNTZlllNnRrQjdrTmFxY1dFVF93QUNrX0pZZWdLcm1rakY0SjZyODYwWS1icnBIWEV3d0xuUjY0TXpyN3kyc2NzRS1kdHdnc2RMT1VJ?oc=5",
           "publishedAt": "2026-12-30T02:16:18.000Z",
           "source": "한스경제"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "남벌",
-      "title": "남벌",
-      "events": [
-        "filming"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-14T19:53:23.000Z",
-      "latestAt": "2026-12-30T01:07:09.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "고윤정 ‘남벌’ 크랭크인…납치된 동생 구하는 애령 - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhaDNoSl8tX2h3bnhlTi1qdVY5VXRCSUJLT0t2bmo5RmItMHlpVjhIbVJIQk5KalFRazh1LS1xbWd6YVE1em43NUlwRQ?oc=5",
-          "publishedAt": "2026-12-30T01:07:09.000Z",
-          "source": "재경일보"
         }
       ],
       "officialVideos": [],
@@ -334,6 +439,31 @@
       "score": 1
     },
     {
+      "key": "스마일클리닉",
+      "title": "스마일 클리닉",
+      "events": [
+        "still",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-09T00:23:59.000Z",
+      "latestAt": "2026-12-30T00:19:35.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[보도자료] ‘스마일 클리닉’ 5화 예고편 영상 및 스틸 공개! 권력에 눈뜬 지예은의 흑화! 김규원과 전쟁 시작! - 쿠팡 뉴스룸",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZYmkwQkxGZC1Uazd3em5YUEVxcWRpY0dBWmVOWHpacnFQbHNndEtlSDJRejBUaXJMeV9hSk9OUnA1OExoQUZwYTBDbmliWjlFUmc?oc=5",
+          "publishedAt": "2026-12-30T00:19:35.000Z",
+          "source": "쿠팡 뉴스룸"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "야일도쇼",
       "title": "야일도쇼",
       "events": [
@@ -398,30 +528,6 @@
           "title": "키노라이츠, ‘잭팟: 더 파이널 샷’ 1월 7일 개봉 확정 - 한스경제",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mSHFGMTBoeEE1a3djNkhMd2FtU2p0SEdBRVE4YTNzb011X3NCT2hWM3VfeTZ2dnZPY1pNcmh3QmRORTU4SzY4VHRIa1hwd3N3bDlhZ2ljcWRKUGhlQS1sLXl5OFRCVWlaVU0w0gFvQVVfeXFMT3dpTWhUSk9jcnljeHZBRVR1TktwOHVWYW1ldEQtWEp2TWRWZDBJTkt2UU5STEFtM1VkVGkxd0MzbjgxaEI5M1lreGh4OFl4czBKNWJWQWZQUFpfeWhQZmxqa21FZVpUXzBSM0I5dnFn?oc=5",
           "publishedAt": "2026-12-30T02:30:45.000Z",
-          "source": "한스경제"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "트로피",
-      "title": "트로피",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-24T04:47:00.000Z",
-      "latestAt": "2026-12-30T02:21:01.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "엣나인필름, ‘트로피’ 메인 예고편 공개… 1월 20일 개봉 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4TFFwc0ZlSWxXaUtnVjhyWHoxV2tCT2FzTi1haHctV0RvZmpybU56X1lKclNSazZJMVpzR2ZsZG9oV21CTlh2bER3QmJBTG5DaWlRSm5LWEdWdkpBWFhzSDF0R3haOGMxVFhZ0gFvQVVfeXFMTmk0cmhGaWJKdnc5NTNpd2VaTFZkamRDWUtEUGFuenpNZUJ2am1lTWlBUW1ieUpmakVQSHVSQXNuR1dpTVZydWVjeC1QUl9HNUVjY1p6Tm1Id0xCQ0kzYVF0N2hNUDZaWWFCS0ZUbkdr?oc=5",
-          "publishedAt": "2026-12-30T02:21:01.000Z",
           "source": "한스경제"
         }
       ],
