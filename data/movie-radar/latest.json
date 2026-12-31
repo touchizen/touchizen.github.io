@@ -1,137 +1,87 @@
 {
-  "generatedAt": "2026-12-31T09:07:37.538Z",
+  "generatedAt": "2026-12-31T17:07:24.544Z",
   "windowHours": 48,
   "works": [
     {
-      "key": "각성",
-      "title": "각성",
-      "events": [
-        "poster",
-        "trailer"
-      ],
-      "sourceCount": 12,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-09T00:04:45.000Z",
-      "latestAt": "2026-12-30T03:20:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "‘각성’ 이준혁·오예주, 메인 포스터 공개..홀린 듯한 전학생 쫓는 구마사제 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0zbGV5Qmt2X3YtSzYzMXA0X0o2UVpTN0Q2NEJYRTliSDJWeVI5RlJfQ01LVDB4VWxUR1N4QTZqb0dEUQ?oc=5",
-          "publishedAt": "2026-12-30T03:20:00.000Z",
-          "source": "브레이크뉴스"
-        },
-        {
-          "title": "사제복 입은 이준혁, 악령 쫓는 사제 히어로 된다…'각성' 메인 포스터 공개 - iMBC 연예",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBacmhhN0VkSmVJcnBIbDNmcEk4a2ZQX3JQdzFNenF5UXM3YVpzREdibzQ0TkpKSmtzT3RENmZENDlUU1ZIZXk2aUhIeWh6Y0l2VV9lUG5HNG1vZkdZTXh1Mg?oc=5",
-          "publishedAt": "2026-12-30T02:14:00.000Z",
-          "source": "iMBC 연예"
-        },
-        {
-          "title": "사제복 입은 이준혁이라니…'각성' 메인 포스터 공개 - 파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQMmU1VnpVaHVsUl9JRGtpWGRvc2N2R1NLYjQzWmZnMnpUNGp1ZjJkYVFGTE40NVpYT0lPdWh4aHJUT3JMMUl3eTRBUEduX0NFSFVCX1hCYS1ZZw?oc=5",
-          "publishedAt": "2026-12-30T01:09:48.000Z",
-          "source": "파이낸셜뉴스"
-        },
-        {
-          "title": "사제복 입은 이준혁이라니…'각성' 메인 포스터 공개 - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wZHZWa0p5NzlTdkZrWDlfM0hJM0Zxb28wcE1NdXBobXhpR0xRS2plU1pDQ2pLYUhCZ2M0dDQ5M0NNbmpYN0NWNTZxZG1oSFM0ZE4zSDBpeGlUZ0dZdjVybw?oc=5",
-          "publishedAt": "2026-12-30T01:08:25.000Z",
-          "source": "뉴스1"
-        },
-        {
-          "title": "이준혁, 악령에 사로잡힌 오예주 구할까…'각성' 포스터 공개 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OZTE1QXdpczZLRDlEalNRNzVPRlljMnRXV0QxUDJCRGxFeFpBWjhBcm4yanVBWkhQSGpjVWhWcTV4SjZnUlY1dHQ4d2hhbzMwZk9SRnNTU3lGd3Vq?oc=5",
-          "publishedAt": "2026-12-30T01:05:00.000Z",
-          "source": "뉴스핌"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "o81gIy2C99U",
-          "title": "[2차 티저] “악령은 그 틈을 타서 들어옵니다” 이준혁, 입시 지옥 속 아이들 구하기 위해 시작된 처절한 기도🩸ㅣ‘각성’ 1/15[금] 오후 9시 50분 SBS 첫 방송",
-          "publishedAt": "2026-12-29T00:00:15.000Z",
-          "channel": "SBS Drama",
-          "url": "https://www.youtube.com/watch?v=o81gIy2C99U"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 13
-    },
-    {
-      "key": "신병더무비",
-      "title": "신병 더 무비",
+      "key": "두번째시그널",
+      "title": "두 번째 시그널",
       "events": [
         "still"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-06T22:34:58.000Z",
-      "latestAt": "2026-12-31T05:53:20.000Z",
+      "kind": "drama",
+      "firstSeenAt": "2026-12-07T02:26:00.000Z",
+      "latestAt": "2026-12-30T02:38:50.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "'신병 더 무비', 유쾌한 에너지 고스란히…비하인드 스틸 공개 - entersia.net",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xU29LeGRFaVU4MENLQ0lpLW1FaV80dmxHbjhYREprOGxHREUwdFVmTXZLc3JIQnZoZzBURUpmd2c2Vk1xbXlQR2xmM25sMWZxZzVr?oc=5",
-          "publishedAt": "2026-12-31T05:53:20.000Z",
-          "source": "entersia.net"
+          "title": "안재홍, '두 번째 시그널' 배금주 서사 집약…미공개 스틸 공개 - 케이트렌디뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HbzhteU1IYXlGNlRRcVpoMGFaalpHS0RXM1RkekN6M18yellHSmZ6S0FIOVI4Uk1GbUpGdnhNWUJZMEMySFV0T1lGbm1PTm8xVnUwOXdNb0RRTlNULXpEcjNIR0twRHBSQ2lHbTZJNkY?oc=5",
+          "publishedAt": "2026-12-30T02:38:50.000Z",
+          "source": "케이트렌디뉴스"
         }
       ],
       "officialVideos": [
         {
-          "videoId": "PFy0nEW1ZFo",
-          "title": "인간 루왁 신병즈 | 신병 더 무비: 군병원에 귀신이 산다",
-          "publishedAt": "2026-12-31T07:00:17.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=PFy0nEW1ZFo"
+          "videoId": "Jkgf3EdB9ko",
+          "title": "무전 음성 없이 연기했다고?! 이제훈 X 안재홍 몰입력ㄷㄷ #두번째시그널",
+          "publishedAt": "2026-12-31T11:01:12.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=Jkgf3EdB9ko"
         },
         {
-          "videoId": "UdQHoWB5B-o",
-          "title": "관우, 장비, 그리고 다혜 Let's go | 신병 더 무비: 군병원에 귀신이 산다",
-          "publishedAt": "2026-12-30T07:00:08.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=UdQHoWB5B-o"
+          "videoId": "lzEDIKbxUGs",
+          "title": "[배금주.zip] 이 무전이 금주랑 연결돼서 참 다행이야💫 #두번째시그널",
+          "publishedAt": "2026-12-31T11:00:14.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=lzEDIKbxUGs"
         },
         {
-          "videoId": "58f2SOZT1nc",
-          "title": "이 마을 이장님은 박민석임 | 신병 더 무비: 군병원에 귀신이 산다",
-          "publishedAt": "2026-12-30T02:00:18.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=58f2SOZT1nc"
+          "videoId": "JUAAvYr5pWs",
+          "title": "처음 알게 된 배금주 나이에 충격받은 이제훈 #두번째시그널",
+          "publishedAt": "2026-12-31T10:34:11.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=JUAAvYr5pWs"
         },
         {
-          "videoId": "J8aGJ8qfP-g",
-          "title": "류경수의 웃음 버튼 | 신병 더 무비: 군병원에 귀신이 산다",
-          "publishedAt": "2026-12-29T10:06:20.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=J8aGJ8qfP-g"
+          "videoId": "ZI06hbgw4EI",
+          "title": "판서 장인 박해영이 알려주는 시그널 시청 꿀팁 #두번째시그널",
+          "publishedAt": "2026-12-31T10:33:00.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=ZI06hbgw4EI"
         },
         {
-          "videoId": "CnzhOvPU4Vw",
-          "title": "신병즈가 유정연을 대하는 법 | 신병 더 무비: 군병원에 귀신이 산다",
-          "publishedAt": "2026-12-29T10:04:13.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=CnzhOvPU4Vw"
+          "videoId": "tECFJfTKbIc",
+          "title": "김혜수, 이제훈, 안재홍이 전하는 마지막 한마디 #두번째시그널",
+          "publishedAt": "2026-12-31T10:32:29.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=tECFJfTKbIc"
         },
         {
-          "videoId": "WlFmmUOSAgI",
-          "title": "신병은 장르다 | 신병 더 무비: 군병원에 귀신이 산다",
-          "publishedAt": "2026-12-29T10:02:27.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=WlFmmUOSAgI"
+          "videoId": "rvyfLTuoXr4",
+          "title": "하나하나 전부 신경 썼던 시그널 속 디테일들 #두번째시그널",
+          "publishedAt": "2026-12-31T10:31:15.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=rvyfLTuoXr4"
         },
         {
-          "videoId": "inCUj81WhIo",
-          "title": "사실 신병즈는 히어로 | 신병 더 무비: 군병원에 귀신이 산다",
-          "publishedAt": "2026-12-29T10:00:23.000Z",
-          "channel": "스튜디오지니",
-          "url": "https://www.youtube.com/watch?v=inCUj81WhIo"
+          "videoId": "-bLuEjsMchQ",
+          "title": "시그널 마지막 촬영 현장💥 눈물 바다 된 수현-해영 #두번째시그널",
+          "publishedAt": "2026-12-31T10:30:26.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=-bLuEjsMchQ"
+        },
+        {
+          "videoId": "oxZSAgTh7Ec",
+          "title": "그리웠던 강력계 듀오 계철-헌기 특출 비하인드 #두번째시그널",
+          "publishedAt": "2026-12-31T09:36:33.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=oxZSAgTh7Ec"
         }
       ],
       "competitorVideos": [],
-      "score": 8
+      "score": 9
     },
     {
       "key": "혹하는로맨스",
@@ -140,7 +90,7 @@
         "poster",
         "trailer"
       ],
-      "sourceCount": 3,
+      "sourceCount": 4,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-29T23:26:00.000Z",
@@ -152,6 +102,12 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10YW83Qnk2ek9rUkdSY0o5VFM2SEFNV0o4RWdka3N1ZUdKMUczZzhoUUdPMlNvUEdlOXNoMzJfVk9qSlppMl9BbXZaS0tRRGRNeF9CU1l3?oc=5",
           "publishedAt": "2026-12-30T03:35:00.000Z",
           "source": "위키트리"
+        },
+        {
+          "title": "정경호, 조기 갱년기 걸렸다?…'혹하는 로맨스', 1차 티저 공개 - YTN star",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rWEV2MFFFakJISHhBcmFMUlVwMFBIZW5xX0FHVU83NGota2JyUlZjaE5LSWxfRE41YW5IQjRKUnE5Sm1tdzNkZUVzcGdxb3ZkdmpUSWwwaVJxaktfWGR5TDJyNEVySVVrN2FTOHBWXzdpSDlGdUFtdTAtUQ?oc=5",
+          "publishedAt": "2026-12-30T00:37:00.000Z",
+          "source": "YTN star"
         },
         {
           "title": "정경호, 조기 갱년기 걸렸다?…'혹하는 로맨스', 1차 티저 공개 - YTN",
@@ -197,116 +153,55 @@
         }
       ],
       "competitorVideos": [],
-      "score": 7
+      "score": 8
     },
     {
-      "key": "스마일클리닉",
-      "title": "스마일 클리닉",
-      "events": [
-        "still",
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-09T00:23:59.000Z",
-      "latestAt": "2026-12-30T00:19:35.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "[보도자료] ‘스마일 클리닉’ 5화 예고편 영상 및 스틸 공개! 권력에 눈뜬 지예은의 흑화! 김규원과 전쟁 시작! - 쿠팡 뉴스룸",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZYmkwQkxGZC1Uazd3em5YUEVxcWRpY0dBWmVOWHpacnFQbHNndEtlSDJRejBUaXJMeV9hSk9OUnA1OExoQUZwYTBDbmliWjlFUmc?oc=5",
-          "publishedAt": "2026-12-30T00:19:35.000Z",
-          "source": "쿠팡 뉴스룸"
-        }
-      ],
-      "officialVideos": [
-        {
-          "videoId": "A6JuyvkDuvo",
-          "title": "원칙대로 풀버전은 쿠팡플레이에서 ‘스마일 클리닉’",
-          "publishedAt": "2026-12-31T09:00:10.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=A6JuyvkDuvo"
-        },
-        {
-          "videoId": "2rbVpqWZvPo",
-          "title": "드디어 터진 규원과 예은의 실장 전쟁 💥 ‘스마일 클리닉’ 5화 예고편",
-          "publishedAt": "2026-12-29T11:10:04.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=2rbVpqWZvPo"
-        },
-        {
-          "videoId": "_IOvFLN2Ocg",
-          "title": "웃음참기 실패한 스마일 클리닉 촬영 현장 🤣 ‘스마일 클리닉’ 4화 NG, 미방분",
-          "publishedAt": "2026-12-28T13:00:14.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=_IOvFLN2Ocg"
-        },
-        {
-          "videoId": "S_irJn3VJH8",
-          "title": "수지 실장님 미국 셀럽미 있으시다 '스마일 클리닉'",
-          "publishedAt": "2026-12-28T09:00:01.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=S_irJn3VJH8"
-        },
-        {
-          "videoId": "HJ6XjT3Drsc",
-          "title": "원훈 원장님이 가장 아끼는 직원의 정체 '스마일 클리닉'",
-          "publishedAt": "2026-12-28T08:18:18.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=HJ6XjT3Drsc"
-        }
-      ],
-      "competitorVideos": [],
-      "score": 6
-    },
-    {
-      "key": "의원님이보우하사",
-      "title": "의원님이 보우하사",
+      "key": "마인드닥터",
+      "title": "마인드 닥터",
       "events": [
         "trailer"
       ],
       "sourceCount": 2,
       "official": false,
       "kind": "drama",
-      "firstSeenAt": "2026-12-16T07:47:31.000Z",
-      "latestAt": "2026-12-31T03:03:00.000Z",
-      "fresh": false,
+      "firstSeenAt": "2026-12-31T00:27:00.000Z",
+      "latestAt": "2026-12-31T07:32:00.000Z",
+      "fresh": true,
       "articles": [
         {
-          "title": "넷플릭스 예고편 공개…‘의원님이 보우하사’ 귀신 의원의 복수 계획 베일 벗다 - 위키트리",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0eG9SX1RHWkRZT3J4TjZGU1RhTmFVd2hCdHg4WElrNGEwRTBmYXVXNXZ1NmVuODlSUmFvUUxLMUVITERIVnlXZ2lQTE5fNXlpZXA3REhR?oc=5",
-          "publishedAt": "2026-12-31T03:03:00.000Z",
-          "source": "위키트리"
+          "title": "강하늘, 천재 외과의에서 정신과 전공의로…'마인드 닥터' 티저 공개 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HZGQ1b0JFeld6clNyQmYwS1BJNmNXZWNJckE3dC1GamdjbHZjWjZBcV9EcjJBUngwSm9zbl83VGJSTVBmYjBJWl8zbWZQci01OEhPNTJYSEx0S0JC?oc=5",
+          "publishedAt": "2026-12-31T07:32:00.000Z",
+          "source": "뉴스핌"
         },
         {
-          "title": "김윤석은 귀신, 김선호는 아바타…‘의원님이 보우하사’ 티저 공개 - 매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wNUEyMXJHVEdTempHUU16eUU0NThyMEI1b0FHZlBQdTN6MjVsSkNac3pYR0ZZTUJpMV9zNnJkbnEtOERJUlh3WFlPVEU4NGVGVk5HX0czdFRtS2w5WWhrUzV5ZzRmUQ?oc=5",
-          "publishedAt": "2026-12-30T03:48:43.000Z",
-          "source": "매일경제"
+          "title": "강하늘, 이번엔 정신과 의사…'마인드 닥터' 스페셜 티저 공개 - 더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLc2Z6cnNMb18yR1o4QTMzUWVSZHVRQXRQaFdSX29rNktZc0YxelcxQXlXc3dzdzRhQnh2dXBxYi1iajVUTzBGZVVKZUFic1ZXUjZCNVFUd9IBV0FVX3lxTFBLc2Z6cnNMb18yR1o4QTMzUWVSZHVRQXRQaFdSX29rNktZc0YxelcxQXlXc3dzdzRhQnh2dXBxYi1iajVUTzBGZVVKZUFic1ZXUjZCNVFUdw?oc=5",
+          "publishedAt": "2026-12-31T00:27:00.000Z",
+          "source": "더팩트"
         }
       ],
       "officialVideos": [
         {
-          "videoId": "5PYeEg50O3I",
-          "title": "김선호 조금 닮고 김선호... 많이 닮고👀🙏 #의원님이보우하사",
-          "publishedAt": "2026-12-31T07:00:36.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=5PYeEg50O3I"
+          "videoId": "bW3OaO1Br18",
+          "title": "[2026 MBC 연기대상] ＜마인드닥터＞ 강하늘&김혜준의 시상, MBC 261230 방송",
+          "publishedAt": "2026-12-30T16:12:42.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=bW3OaO1Br18"
         },
         {
-          "videoId": "oZCN-eio3mQ",
-          "title": "[#의원님이보우하사] 공무원의 조건 김선호 ver. ❤️",
-          "publishedAt": "2026-12-31T07:00:34.000Z",
-          "channel": "tvN DRAMA",
-          "url": "https://www.youtube.com/watch?v=oZCN-eio3mQ"
+          "videoId": "oRQsA8YGZDI",
+          "title": "[마인드닥터] 강하늘X김혜준, 마음의 골든 타임을 지킬 의사들이 온다!, MBC 202705 방송",
+          "publishedAt": "2026-12-30T15:30:58.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=oRQsA8YGZDI"
         },
         {
-          "videoId": "kvr7DpQFnsI",
-          "title": "의원님이 보우하사 | 공식 예고편 | 넷플릭스",
-          "publishedAt": "2026-12-30T02:00:00.000Z",
-          "channel": "Netflix Korea",
-          "url": "https://www.youtube.com/watch?v=kvr7DpQFnsI"
+          "videoId": "LJjwG11MY1c",
+          "title": "[마인드닥터 스페셜 티저] 천재 외과의, 정신과 1년 차로 리셋?! 강하늘X김혜준, 진정한 마인드 닥터가 되는 이야기＜마인드 닥터＞ 2027년 5월 첫 방송, MBC 202705",
+          "publishedAt": "2026-12-30T15:30:50.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=LJjwG11MY1c"
         }
       ],
       "competitorVideos": [],
@@ -392,6 +287,13 @@
       ],
       "officialVideos": [
         {
+          "videoId": "03BvHlEWmDc",
+          "title": "할아버지의 가족계획이 시작된다 ‘가족계획’ 시즌2 선공개 영상",
+          "publishedAt": "2026-12-31T11:00:39.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=03BvHlEWmDc"
+        },
+        {
           "videoId": "3i_zf-ii8L0",
           "title": "‘가족계획’ 시즌2 관객과의 대화",
           "publishedAt": "2026-12-30T09:30:09.000Z",
@@ -404,17 +306,104 @@
           "publishedAt": "2026-12-28T23:00:26.000Z",
           "channel": "쿠팡플레이",
           "url": "https://www.youtube.com/watch?v=T49rRpqdBy0"
-        },
-        {
-          "videoId": "_SA1rOiC7XI",
-          "title": "더욱 똘똘 뭉친 영수네 가족 '가족계획 시즌2' 3, 4화 비하인드",
-          "publishedAt": "2026-12-28T03:00:25.000Z",
-          "channel": "쿠팡플레이",
-          "url": "https://www.youtube.com/watch?v=_SA1rOiC7XI"
         }
       ],
       "competitorVideos": [],
       "score": 5
+    },
+    {
+      "key": "스마일클리닉",
+      "title": "스마일 클리닉",
+      "events": [
+        "still",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-09T00:23:59.000Z",
+      "latestAt": "2026-12-30T00:19:35.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[보도자료] ‘스마일 클리닉’ 5화 예고편 영상 및 스틸 공개! 권력에 눈뜬 지예은의 흑화! 김규원과 전쟁 시작! - 쿠팡 뉴스룸",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZYmkwQkxGZC1Uazd3em5YUEVxcWRpY0dBWmVOWHpacnFQbHNndEtlSDJRejBUaXJMeV9hSk9OUnA1OExoQUZwYTBDbmliWjlFUmc?oc=5",
+          "publishedAt": "2026-12-30T00:19:35.000Z",
+          "source": "쿠팡 뉴스룸"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "A6JuyvkDuvo",
+          "title": "원칙대로 풀버전은 쿠팡플레이에서 ‘스마일 클리닉’",
+          "publishedAt": "2026-12-31T09:00:10.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=A6JuyvkDuvo"
+        },
+        {
+          "videoId": "2rbVpqWZvPo",
+          "title": "드디어 터진 규원과 예은의 실장 전쟁 💥 ‘스마일 클리닉’ 5화 예고편",
+          "publishedAt": "2026-12-29T11:10:04.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=2rbVpqWZvPo"
+        },
+        {
+          "videoId": "_IOvFLN2Ocg",
+          "title": "웃음참기 실패한 스마일 클리닉 촬영 현장 🤣 ‘스마일 클리닉’ 4화 NG, 미방분",
+          "publishedAt": "2026-12-28T13:00:14.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=_IOvFLN2Ocg"
+        },
+        {
+          "videoId": "S_irJn3VJH8",
+          "title": "수지 실장님 미국 셀럽미 있으시다 '스마일 클리닉'",
+          "publishedAt": "2026-12-28T09:00:01.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=S_irJn3VJH8"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 5
+    },
+    {
+      "key": "시고르아모르",
+      "title": "시고르 아모르",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T00:55:29.000Z",
+      "latestAt": "2026-12-31T12:10:36.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "김지훈 X 박주현 두 남녀의 시장통 로맨스 '시고르 아모르' 메인 포스터 & 티저 예고편 공개! - 연예투데이뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jSnJmVDZMbkpReHVudFk0bktWLTdySlQ4SXBvNlJISUNIRWJWeUt0aTR2WE9SNXpmUER2ZmJyTmI4eDUzLVJaMWVSR0NKbTg1Y0dLNzdXVktsb0ZINVhnU29xYUwtX0XSAWtBVV95cUxOV0JzUDJ0YXZEazNlR0ZmYVROdmtOVFBFc0V0U3Jvc0N3WXRUYjZlcjF1SmEzRmNpRU45QWl6SWsyNlRGMXg1THRPamQ4U1NIbmlqSG4yYndVVXYyajg0dWZlYVZrbHVydlZyVQ?oc=5",
+          "publishedAt": "2026-12-31T12:10:36.000Z",
+          "source": "연예투데이뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "mGB_1JdhZjY",
+          "title": "시고르 아모르 | 자자, 여러분 D-7입니다! | 디즈니+",
+          "publishedAt": "2026-12-28T07:00:01.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=mGB_1JdhZjY"
+        },
+        {
+          "videoId": "ngb4lgUcXAk",
+          "title": "시고르 아모르 | 티저 예고편 | 디즈니+",
+          "publishedAt": "2026-12-28T00:00:21.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=ngb4lgUcXAk"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
     },
     {
       "key": "현혹",
@@ -422,7 +411,7 @@
       "events": [
         "still"
       ],
-      "sourceCount": 3,
+      "sourceCount": 2,
       "official": false,
       "kind": "unknown",
       "firstSeenAt": "2026-12-06T23:06:00.000Z",
@@ -434,12 +423,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEQjEybmIxOHo1ZlR3bVRBc1c1R3ZaUm9tenUyVFQwNFZDTm1rdDRQQUNEem9mZGk0R0R5Vk1KT1R3MGxsMVkxN0Q3dzNCVjZNY1NXbWN3?oc=5",
           "publishedAt": "2026-12-31T07:33:00.000Z",
           "source": "위키트리"
-        },
-        {
-          "title": "최현욱, 수지 둘러싼 비밀 파헤친다…'현혹' 운학 캐릭터 스틸 공개 - Queen 이코노미퀸",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhN3NjNDNCU1JYdGtrNXZhZG1nUXN4NW9janNwSVlHOEx5dThvbHBQMVhRVm1NWHVjbWR2aWdodjU4WWcyWXFXRC0wWWtnMllldWJfZWZHVGFUeUFDMHZxNk1KbUdSelJjZEE?oc=5",
-          "publishedAt": "2026-12-31T03:06:11.000Z",
-          "source": "Queen 이코노미퀸"
         },
         {
           "title": "디즈니+, ‘현혹’ 최현욱 사냥꾼 운학 캐릭터 스틸 공개 - 한스경제",
@@ -473,88 +456,43 @@
           "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
         }
       ],
-      "score": 4
+      "score": 3
     },
     {
-      "key": "마인드닥터",
-      "title": "마인드 닥터",
+      "key": "의원님이보우하사",
+      "title": "의원님이 보우하사",
       "events": [
         "trailer"
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-31T00:27:00.000Z",
-      "latestAt": "2026-12-31T00:27:00.000Z",
-      "fresh": true,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-16T07:47:31.000Z",
+      "latestAt": "2026-12-31T03:03:00.000Z",
+      "fresh": false,
       "articles": [
         {
-          "title": "강하늘, 이번엔 정신과 의사…'마인드 닥터' 스페셜 티저 공개 - 더팩트",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLc2Z6cnNMb18yR1o4QTMzUWVSZHVRQXRQaFdSX29rNktZc0YxelcxQXlXc3dzdzRhQnh2dXBxYi1iajVUTzBGZVVKZUFic1ZXUjZCNVFUd9IBV0FVX3lxTFBLc2Z6cnNMb18yR1o4QTMzUWVSZHVRQXRQaFdSX29rNktZc0YxelcxQXlXc3dzdzRhQnh2dXBxYi1iajVUTzBGZVVKZUFic1ZXUjZCNVFUdw?oc=5",
-          "publishedAt": "2026-12-31T00:27:00.000Z",
-          "source": "더팩트"
+          "title": "넷플릭스 예고편 공개…‘의원님이 보우하사’ 귀신 의원의 복수 계획 베일 벗다 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0eG9SX1RHWkRZT3J4TjZGU1RhTmFVd2hCdHg4WElrNGEwRTBmYXVXNXZ1NmVuODlSUmFvUUxLMUVITERIVnlXZ2lQTE5fNXlpZXA3REhR?oc=5",
+          "publishedAt": "2026-12-31T03:03:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "김윤석은 귀신, 김선호는 아바타…‘의원님이 보우하사’ 티저 공개 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wNUEyMXJHVEdTempHUU16eUU0NThyMEI1b0FHZlBQdTN6MjVsSkNac3pYR0ZZTUJpMV9zNnJkbnEtOERJUlh3WFlPVEU4NGVGVk5HX0czdFRtS2w5WWhrUzV5ZzRmUQ?oc=5",
+          "publishedAt": "2026-12-30T03:48:43.000Z",
+          "source": "매일경제"
         }
       ],
       "officialVideos": [
         {
-          "videoId": "bW3OaO1Br18",
-          "title": "[2026 MBC 연기대상] ＜마인드닥터＞ 강하늘&김혜준의 시상, MBC 261230 방송",
-          "publishedAt": "2026-12-30T16:12:42.000Z",
-          "channel": "MBCdrama",
-          "url": "https://www.youtube.com/watch?v=bW3OaO1Br18"
-        },
-        {
-          "videoId": "oRQsA8YGZDI",
-          "title": "[마인드닥터] 강하늘X김혜준, 마음의 골든 타임을 지킬 의사들이 온다!, MBC 202705 방송",
-          "publishedAt": "2026-12-30T15:30:58.000Z",
-          "channel": "MBCdrama",
-          "url": "https://www.youtube.com/watch?v=oRQsA8YGZDI"
-        },
-        {
-          "videoId": "LJjwG11MY1c",
-          "title": "[마인드닥터 스페셜 티저] 천재 외과의, 정신과 1년 차로 리셋?! 강하늘X김혜준, 진정한 마인드 닥터가 되는 이야기＜마인드 닥터＞ 2027년 5월 첫 방송, MBC 202705",
-          "publishedAt": "2026-12-30T15:30:50.000Z",
-          "channel": "MBCdrama",
-          "url": "https://www.youtube.com/watch?v=LJjwG11MY1c"
+          "videoId": "kvr7DpQFnsI",
+          "title": "의원님이 보우하사 | 공식 예고편 | 넷플릭스",
+          "publishedAt": "2026-12-30T02:00:00.000Z",
+          "channel": "Netflix Korea",
+          "url": "https://www.youtube.com/watch?v=kvr7DpQFnsI"
         }
       ],
-      "competitorVideos": [],
-      "score": 4
-    },
-    {
-      "key": "마침내성리",
-      "title": "마침내 성리",
-      "events": [
-        "trailer",
-        "release"
-      ],
-      "sourceCount": 3,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-22T22:00:00.000Z",
-      "latestAt": "2026-12-30T17:00:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "'마침내 성리' 1월 극장가 출격…메인 예고편 공개 - 비즈엔터",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2SXpwQVRtV2VTa2M4eXAxb2JnTG9FQWY0SjR4NUlyV0ZNVE9uRkxNOGFXTmFOQTJsbElhTGtOT2xidEJheUduY3FuV1k5Znhockl5c0dB?oc=5",
-          "publishedAt": "2026-12-30T17:00:00.000Z",
-          "source": "비즈엔터"
-        },
-        {
-          "title": "박지현보다 일주일 먼저...'마침내 성리' 내년 1월 13일 개봉 확정 - 라온신문",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdFVqaXNyMW9xZHNWdHJQUi1yRWw2dkEyQ0txYjZjNkl3NnlDNnczRkNVMlVwTjl2RnBiR2RqUzA2N01ZYkJFRm1Oalk1bXJjWXZYQ1BmOVR5N0ZzNVRBdQ?oc=5",
-          "publishedAt": "2026-12-30T05:02:42.000Z",
-          "source": "라온신문"
-        },
-        {
-          "title": "성리 다큐 ‘마침내 성리’, 1월 13일 개봉 확정...\"무명에서 전설로\" - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55UnAwemp4M3hiRXI2MW1qcmNlQVdlejFNZGhMbndESzl6bDJTZzN0b1dzQjNWRGY2MmY4MW9qNEtPMkVLY3lUUU10dTVib09pZVBXU19vTk13b3RZa0ZNQ3VxZGtoQQ?oc=5",
-          "publishedAt": "2026-12-30T03:15:10.000Z",
-          "source": "싱글리스트"
-        }
-      ],
-      "officialVideos": [],
       "competitorVideos": [],
       "score": 3
     },
@@ -595,40 +533,34 @@
       "score": 3
     },
     {
-      "key": "남벌",
-      "title": "남벌",
+      "key": "대시",
+      "title": "대시",
       "events": [
-        "filming"
+        "casting"
       ],
-      "sourceCount": 3,
+      "sourceCount": 2,
       "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-14T19:53:23.000Z",
-      "latestAt": "2026-12-30T01:07:09.000Z",
-      "fresh": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-31T02:06:16.000Z",
+      "latestAt": "2026-12-31T05:19:19.000Z",
+      "fresh": true,
       "articles": [
         {
-          "title": "고윤정 ‘남벌’ 크랭크인…납치된 동생 구하는 애령 - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhaDNoSl8tX2h3bnhlTi1qdVY5VXRCSUJLT0t2bmo5RmItMHlpVjhIbVJIQk5KalFRazh1LS1xbWd6YVE1em43NUlwRQ?oc=5",
-          "publishedAt": "2026-12-30T01:07:09.000Z",
-          "source": "재경일보"
+          "title": "배우 유희제, SBS 새 수목드라마 '대시' 캐스팅! - 인천타임스",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VX2xmYjRiYTU5T0RoNFhHaFliNDhMVkpMZmdyZzFWT1h1cVZqbnBNUjM4cmg0TUdscGVWODA5UC1qOFFhdFl5NFVCQTl0cVg1RHRXdXp3?oc=5",
+          "publishedAt": "2026-12-31T05:19:19.000Z",
+          "source": "인천타임스"
         },
         {
-          "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인 - Radio Seoul",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZcXVlZVRDM0w4N2tRNTBzTThWQnlrM3NLdnpndk5iSS16cE5oX3haV0FzYmFJRkVJeTllRWJDWjBmdHRfRk11LTJJdnF6WGtJYUZSYVNRbXBjdw?oc=5",
-          "publishedAt": "2026-12-30T00:32:14.000Z",
-          "source": "Radio Seoul"
-        },
-        {
-          "title": "영화 '남벌' 첫 촬영 돌입...이병헌·이동욱·고윤정·우즈 등 총 출동 - 인터뷰365",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pY0lDYmhJTXk2TGJnS3AxLW4yUE5pXzViWmRTQkkyNUFTZjRMMV9DSThBVkNtR1BISW9qYnJCVHBoalEtSWZlRmdRQmI4WkQ5Vk5lTVVxelJTT2h4MDctUE1JYVhqWDY5eFE4WkdaWTTSAXNBVV95cUxQRXFtWU1pUDJoTmxuXzd0SUM4LWlyWmRqdEdfVzhUOS1HQUNHUjVNcC1QX1ZMcTBUOTBXR3JWeHRkYUtUbWZ3UFpkb3djbVl3R2NIM01fVGY4c2ZvNWFabEhtX09IWV83cHg1Z3NsOG9taDVV?oc=5",
-          "publishedAt": "2026-12-29T11:32:24.000Z",
-          "source": "인터뷰365"
+          "title": "유희제, SBS ‘대시’ 캐스팅…신혜선과 빈틈없는 수사 호흡 예고 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0ZHB5eFRGdHFzZGxXbVZYU0psMVh1dmtKQXBPVXVIU3pwVHp2aEZoeGpvS0d6MlFOZE9BSmFZVTNtQkdoZHd1Y2x1cTN5VFhIWVdWWEExNndxdXlqTGJac3RmSXljT051b1M0?oc=5",
+          "publishedAt": "2026-12-31T02:06:16.000Z",
+          "source": "티브이데일리"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 3
+      "score": 2
     },
     {
       "key": "효녀구복이",
@@ -685,6 +617,69 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04U0NRMmZib3ZvOVZJWGl5WldRR3BrUGpuTjMtcHRqZVhNYVVJOVNKYnM0TnJXYTlFcWJtX05DSlBxZGIyZDFMZzl6RjNBcWZpc1R6X0FjNkJlckFWM1ZELUh3dmprRTVtZ3BlOUpWYWhZQQ?oc=5",
           "publishedAt": "2026-12-30T04:07:55.000Z",
           "source": "톱스타뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "미스터바코드",
+      "title": "미스터 바코드",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-22T23:01:34.000Z",
+      "latestAt": "2026-12-30T19:32:53.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "김무열·이선빈·허성태·장률, SBS 새 금토드라마 '미스터 바코드' 캐스팅 확정 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EalpaTG15SzZGVnFwcHI4LUV3dDJpWHZfNlo4ODBYQVpBMEMtQUFvbzhyV3YwZVlwUkZRSWM5OXRaRXpoUXY3eUk1U2N2SHRSYWZ1MlBuenNuYmFVZkZaNXFPVTNhQ3J0WmN2a0l3?oc=5",
+          "publishedAt": "2026-12-30T19:32:53.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "ysLFZhPTYBQ",
+          "title": "[스페셜 티저] 낮엔 편의점 아저씨, 밤엔 빌런 청소부! ‘힘순찐’ 히어로 김무열의 반전 이중생활_‘미스터 바코드’ 2027년 SBS 첫방송",
+          "publishedAt": "2026-12-31T15:35:34.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=ysLFZhPTYBQ"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "마침내성리",
+      "title": "마침내 성리",
+      "events": [
+        "trailer",
+        "release"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-22T22:00:00.000Z",
+      "latestAt": "2026-12-30T17:00:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'마침내 성리' 1월 극장가 출격…메인 예고편 공개 - 비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2SXpwQVRtV2VTa2M4eXAxb2JnTG9FQWY0SjR4NUlyV0ZNVE9uRkxNOGFXTmFOQTJsbElhTGtOT2xidEJheUduY3FuV1k5Znhockl5c0dB?oc=5",
+          "publishedAt": "2026-12-30T17:00:00.000Z",
+          "source": "비즈엔터"
+        },
+        {
+          "title": "성리 다큐 ‘마침내 성리’, 1월 13일 개봉 확정...\"무명에서 전설로\" - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55UnAwemp4M3hiRXI2MW1qcmNlQVdlejFNZGhMbndESzl6bDJTZzN0b1dzQjNWRGY2MmY4MW9qNEtPMkVLY3lUUU10dTVib09pZVBXU19vTk13b3RZa0ZNQ3VxZGtoQQ?oc=5",
+          "publishedAt": "2026-12-30T03:15:10.000Z",
+          "source": "싱글리스트"
         }
       ],
       "officialVideos": [],
@@ -774,8 +769,8 @@
         },
         {
           "title": "북한, 신작 액션영화 '적구종심에서' 예고편 공개 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PS1o0Qlh3RmxUNkNaWkVucHZVdUJkT196TmJZb2FRcV85Sk14NVk0eVl6aEl2OFlNd3ZMbERIRmpBX3ROcVhwY3BZdVQxbFhuSjIzQlg4VUlZNDTSAWBBVV95cUxQamJyTmk2a2xGLTZJNzN0ZGdIUVBxYzJ3Q29ORm9IWVF0QzNwSjd6N1lyTklfZGNVdi1ubXBkX0l0eTZIOFV6b3hIZVpwQndWc2s4Y0dRcndrRnlrV0d5cnA?oc=5",
-          "publishedAt": "2026-12-30T03:13:02.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NTldaQTRKVkdFMnJHdFNZZV9QSGlTQnNXQlNiRm5hZ3hXSllITWk0aDlnTHBvdFhfRU1JTDRzUGZzNzFnTmhFMUNGQjBkWXVZYndPTmJjUXpDaTI1X2MyadIBYEFVX3lxTE9NTldaQTRKVkdFMnJHdFNZZV9QSGlTQnNXQlNiRm5hZ3hXSllITWk0aDlnTHBvdFhfRU1JTDRzUGZzNzFnTmhFMUNGQjBkWXVZYndPTmJjUXpDaTI1X2MyaQ?oc=5",
+          "publishedAt": "2026-12-30T03:13:10.000Z",
           "source": "연합뉴스"
         }
       ],
@@ -814,34 +809,62 @@
       "score": 2
     },
     {
-      "key": "두번째시그널",
-      "title": "두 번째 시그널",
+      "key": "남벌",
+      "title": "남벌",
       "events": [
-        "still"
+        "filming"
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-07T02:26:00.000Z",
-      "latestAt": "2026-12-30T02:38:50.000Z",
+      "kind": "film",
+      "firstSeenAt": "2026-12-14T19:53:23.000Z",
+      "latestAt": "2026-12-30T01:07:09.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "안재홍, '두 번째 시그널' 배금주 서사 집약…미공개 스틸 공개 - 케이트렌디뉴스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HbzhteU1IYXlGNlRRcVpoMGFaalpHS0RXM1RkekN6M18yellHSmZ6S0FIOVI4Uk1GbUpGdnhNWUJZMEMySFV0T1lGbm1PTm8xVnUwOXdNb0RRTlNULXpEcjNIR0twRHBSQ2lHbTZJNkY?oc=5",
-          "publishedAt": "2026-12-30T02:38:50.000Z",
-          "source": "케이트렌디뉴스"
-        }
-      ],
-      "officialVideos": [
+          "title": "고윤정 ‘남벌’ 크랭크인…납치된 동생 구하는 애령 - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhaDNoSl8tX2h3bnhlTi1qdVY5VXRCSUJLT0t2bmo5RmItMHlpVjhIbVJIQk5KalFRazh1LS1xbWd6YVE1em43NUlwRQ?oc=5",
+          "publishedAt": "2026-12-30T01:07:09.000Z",
+          "source": "재경일보"
+        },
         {
-          "videoId": "RS-e44AaLdg",
-          "title": "너무 오래 걸렸어요😭 | TVING | #두번째시그널",
-          "publishedAt": "2026-12-31T05:00:27.000Z",
-          "channel": "TVING",
-          "url": "https://www.youtube.com/watch?v=RS-e44AaLdg"
+          "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인 - Radio Seoul",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZcXVlZVRDM0w4N2tRNTBzTThWQnlrM3NLdnpndk5iSS16cE5oX3haV0FzYmFJRkVJeTllRWJDWjBmdHRfRk11LTJJdnF6WGtJYUZSYVNRbXBjdw?oc=5",
+          "publishedAt": "2026-12-30T00:32:14.000Z",
+          "source": "Radio Seoul"
         }
       ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "각성",
+      "title": "각성",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-09T00:04:45.000Z",
+      "latestAt": "2026-12-30T00:29:14.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "이준혁, 이번엔 악령 잡는다…SBS 새 히어로물 '각성' 메인 포스터 공개 - 스포츠조선",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDdwMVZIekxTQlN6T3VwZ3RyQzhvc2UzZFNBMXRqb2JxUlZiT3ViX3BYQ2dFUmFLcWRpX3JNTHEweXhvWTdKenVnNjRSTllUUmIxYXFKUXBlZ2VUd2hBMzQ1WUs3Wm4tQVdIeldpeklyNTF0TVVfdnlWNnlXSG93MlJ4MkQ?oc=5",
+          "publishedAt": "2026-12-30T00:29:14.000Z",
+          "source": "스포츠조선"
+        },
+        {
+          "title": "이준혁, SBS 히어로물 계보 잇는다⋯'각성' 메인 포스터 공개 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJQm04UUd0b3c3MEo3ckdmMmEzT0NSMjVNZHJjcXJWaXN5Q1NMVjM2V2EwU092cWdWalFrZkhMZmpIUjBXOVlOVDB1RGNBOUdZNEJDdA?oc=5",
+          "publishedAt": "2026-12-30T00:05:00.000Z",
+          "source": "이투데이"
+        }
+      ],
+      "officialVideos": [],
       "competitorVideos": [],
       "score": 2
     },
@@ -924,23 +947,47 @@
       "score": 1
     },
     {
-      "key": "대시",
-      "title": "대시",
+      "key": "프레쉬맨",
+      "title": "프레쉬맨",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-31T02:57:22.000Z",
+      "latestAt": "2026-12-31T02:57:22.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "WNBS, 장편 독립영화 ‘프레쉬맨’ 대본 리딩… 본격 크랭크인 돌입 - 잡포스트",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pQS1CUERxS1JHTW5LUER4M1BMQmtJd25rQzhUaklXSUtxbnl2S1BEQVl5eElpUVg0NTNnRWNtRjUtNElwYWY4alRnLTB1UWdRTW0xSlR3ZmE1YWlDSjZEQ0N3RU9YaW1jUUtqaWVn0gFyQVVfeXFMT25KUkpSMV9IMEpmR3d5ZmhXXzBoeUhGSVNWM2psaHEzWEU3dVQ0N3NsZHVZUFFueDlGYTZJdW1aUkYzY0xUTldoN3JZOXktZ3lUWmxhMXN1Z3BDYmR0VUI4R3RRUW43Zl82WUFPOG4xdXRB?oc=5",
+          "publishedAt": "2026-12-31T02:57:22.000Z",
+          "source": "잡포스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "2027nba올스타뮤직페스티벌",
+      "title": "2027 NBA 올스타 뮤직 페스티벌",
       "events": [
         "casting"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-31T02:06:16.000Z",
-      "latestAt": "2026-12-31T02:06:16.000Z",
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-31T02:36:35.000Z",
+      "latestAt": "2026-12-31T02:36:35.000Z",
       "fresh": true,
       "articles": [
         {
-          "title": "유희제, SBS ‘대시’ 캐스팅…신혜선과 빈틈없는 수사 호흡 예고 - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0ZHB5eFRGdHFzZGxXbVZYU0psMVh1dmtKQXBPVXVIU3pwVHp2aEZoeGpvS0d6MlFOZE9BSmFZVTNtQkdoZHd1Y2x1cTN5VFhIWVdWWEExNndxdXlqTGJac3RmSXljT051b1M0?oc=5",
-          "publishedAt": "2026-12-31T02:06:16.000Z",
-          "source": "티브이데일리"
+          "title": "마크리(Mark Lee), 내년 2월 美 피닉스 달군다...‘2027 NBA 올스타 뮤직 페스티벌’ 출연 확정! 북미 주류 무대 진출 - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9neGNpbEhrTzBLVl9OdFdRakYxeUJhTUduSm1HWFpmSDJBd1NCMVRVeXNCUmIya0JVMmIzTXFzMVlfWTlsTVp3bUJBWVBnc0hEN0dPcThldnJIQVdneENkUVN6VQ?oc=5",
+          "publishedAt": "2026-12-31T02:36:35.000Z",
+          "source": "RNX뉴스"
         }
       ],
       "officialVideos": [],
@@ -1020,23 +1067,47 @@
       "score": 1
     },
     {
-      "key": "미스터바코드",
-      "title": "미스터 바코드",
+      "key": "발레리나",
+      "title": "발레리나",
       "events": [
         "casting"
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-22T23:01:34.000Z",
-      "latestAt": "2026-12-30T19:32:53.000Z",
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T00:30:18.000Z",
+      "latestAt": "2026-12-30T15:19:43.000Z",
       "fresh": false,
       "articles": [
         {
-          "title": "김무열·이선빈·허성태·장률, SBS 새 금토드라마 '미스터 바코드' 캐스팅 확정 - https://www.frame-less.co.kr/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EalpaTG15SzZGVnFwcHI4LUV3dDJpWHZfNlo4ODBYQVpBMEMtQUFvbzhyV3YwZVlwUkZRSWM5OXRaRXpoUXY3eUk1U2N2SHRSYWZ1MlBuenNuYmFVZkZaNXFPVTNhQ3J0WmN2a0l3?oc=5",
-          "publishedAt": "2026-12-30T19:32:53.000Z",
-          "source": "https://www.frame-less.co.kr/"
+          "title": "전종서·김지훈·박유림, 넷플릭스 ‘발레리나’ 캐스팅 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XVUxTU2gxS1dsaE52YmdpTzBTZVpIT1BDN2otamQwcFhxMER1T1paTlhEQzlsX3VYcHRfZ1RycWZ6SUdtN2RDdmRPb1ZGNWlpbHl2Zg?oc=5",
+          "publishedAt": "2026-12-30T15:19:43.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "궁개꽃",
+      "title": "궁개꽃",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-07T06:46:10.000Z",
+      "latestAt": "2026-12-30T13:49:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "박은빈♥김재원, MBC 야심작 '궁개꽃' 티저 최초 공개…9살 차 뛰어넘은 잔혹한 궁중 로맨스 - 텐아시아",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95Vm1vRmR5em51U1hmYjBvb3UtUGRBUkpIOHQ1MFVYMVd4OHF0UnBBZ05NVmYyZEU2ODE1Y3ZWd1RaUmZxY2s4WmROSGcycGQxbVZqLW5QTUNGY2s?oc=5",
+          "publishedAt": "2026-12-30T13:49:00.000Z",
+          "source": "텐아시아"
         }
       ],
       "officialVideos": [],
@@ -1140,30 +1211,6 @@
       "score": 1
     },
     {
-      "key": "설계자들",
-      "title": "설계자들",
-      "events": [
-        "production"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-29T09:03:59.000Z",
-      "latestAt": "2026-12-30T01:45:07.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "골프 타짜들의 한일 대결 그린다… 코믹 액션 영화 '설계자들' 제작 확정 - 뉴스N연합",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5KZENJaE8tM2Z4YnBYb2wwaUpWNmZpMEFiRmxuSEFoUkpCc1NLY3JtaUhHQ3dzRkRQMG5ZTVRzYng4VWd4S2d4b0lB?oc=5",
-          "publishedAt": "2026-12-30T01:45:07.000Z",
-          "source": "뉴스N연합"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "송강호x이민호연기앙상블",
       "title": "송강호X이민호, 연기 앙상블",
       "events": [
@@ -1181,30 +1228,6 @@
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PUE1uSElvbVZqZ2ppMGp0QVExRzczVERJR1gzTkpXRFVtdnZjNXFzNG9TVlBsR2JxOVpHZlcwLWgyamNrcHZiM2Vn?oc=5",
           "publishedAt": "2026-12-30T00:02:00.000Z",
           "source": "디스패치"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "듄시리즈",
-      "title": "듄 시리즈",
-      "events": [
-        "release"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-29T11:55:43.000Z",
-      "latestAt": "2026-12-29T11:55:43.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "OCN, 연말 맞아 '듄 시리즈' 연속 편성 확정... 언제·어디서? - 금강일보",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3WHV1dmF2WmxyRDRmWUpuU0U1SFROa0tKUm43dVFHRGYzbERueVdQemY0WFJ3bWY0TVViNUZ6ZS1Uclk3bTR2TkpSWU1DTjRXYmxka0t3SVVKSGYzVFNQUUhyRDZlcURSenc?oc=5",
-          "publishedAt": "2026-12-29T11:55:43.000Z",
-          "source": "금강일보"
         }
       ],
       "officialVideos": [],
@@ -1500,32 +1523,33 @@
     "야일도쇼선비밤의황제가되다": "2026-12-30T02:53:52.000Z",
     "적구종심에서": "2026-12-30T03:13:02.000Z",
     "공효진에게많이의지": "2026-12-30T13:43:06.000Z",
-    "대시": "2026-12-31T02:06:16.000Z",
-    "2027nba올스타뮤직페스티벌": "2026-12-31T02:36:35.000Z",
+    "미스티": "2026-12-30T15:23:33.000Z",
     "라인의법칙": "2026-12-30T23:56:34.000Z",
     "마인드닥터": "2026-12-31T00:27:00.000Z",
-    "미스티": "2026-12-30T15:23:33.000Z",
+    "대시": "2026-12-31T02:06:16.000Z",
+    "2027nba올스타뮤직페스티벌": "2026-12-31T02:36:35.000Z",
+    "액션영화": "2026-12-31T07:13:56.000Z",
     "극장판짱구는못말려": "2026-12-31T08:04:21.000Z",
-    "액션영화": "2026-12-31T07:13:56.000Z"
+    "프레쉬맨": "2026-12-31T02:57:22.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
     "수리남": "2026-12-08T10:49:52.214Z",
     "은퇴요원관리팀": "2026-12-30T16:57:23.601Z",
-    "금지된여자": "2026-12-31T09:07:37.538Z",
+    "금지된여자": "2026-12-31T17:07:24.544Z",
     "너의그라운드": "2026-12-24T00:07:36.606Z",
     "신병더무비": "2026-12-31T09:07:37.538Z",
-    "현혹": "2026-12-31T09:07:37.538Z",
+    "현혹": "2026-12-31T17:07:24.544Z",
     "꽃은미끼야": "2026-12-19T00:07:36.942Z",
     "사짜변호사": "2026-12-08T10:49:52.214Z",
     "궁에는개꽃이산다": "2026-12-09T11:07:08.699Z",
     "젠플루언서": "2026-12-08T10:49:52.214Z",
     "혈육": "2026-12-09T11:07:08.699Z",
     "한산용의출현": "2026-12-30T16:57:23.601Z",
-    "두번째시그널": "2026-12-31T09:07:37.538Z",
+    "두번째시그널": "2026-12-31T17:07:24.544Z",
     "드림메이커": "2026-12-08T10:49:52.214Z",
     "상실의장면": "2026-12-08T10:49:52.214Z",
-    "궁개꽃": "2026-12-08T10:49:52.214Z",
+    "궁개꽃": "2026-12-31T17:07:24.544Z",
     "뽀로로극장판하늘도시대모험": "2026-12-26T00:07:48.284Z",
     "오세이사": "2026-12-08T10:49:52.214Z",
     "극장판약사의혼잣말망비의비보": "2026-12-24T00:07:36.606Z",
@@ -1543,14 +1567,14 @@
     "언더커버지훈쌤": "2026-12-08T10:49:52.214Z",
     "스파이더맨비욘드더스파이더버스": "2026-12-10T09:07:33.017Z",
     "해리포터": "2026-12-12T00:07:31.607Z",
-    "허깨비": "2026-12-31T09:07:37.538Z",
+    "허깨비": "2026-12-31T17:07:24.544Z",
     "송강호동생": "2026-12-10T14:19:41.893Z",
     "파괴지황": "2026-12-11T00:07:28.335Z",
     "송강호와의첫연기호흡": "2026-12-10T14:19:41.893Z",
     "고질라x콩슈퍼노바": "2026-12-12T00:07:31.607Z",
-    "각성": "2026-12-31T09:07:37.538Z",
+    "각성": "2026-12-31T17:07:24.544Z",
     "천천히강렬하게": "2026-12-23T05:50:57.526Z",
-    "스마일클리닉": "2026-12-31T09:07:37.538Z",
+    "스마일클리닉": "2026-12-31T17:07:24.544Z",
     "와일드카드": "2026-12-11T00:07:28.335Z",
     "구미호뎐1938": "2026-12-29T17:10:02.360Z",
     "고질라x콩수퍼노바": "2026-12-11T00:07:28.335Z",
@@ -1576,7 +1600,7 @@
     "소닉더헤지혹": "2026-12-11T14:55:50.054Z",
     "나의트로이카": "2026-12-13T00:07:31.768Z",
     "크로스2": "2026-12-19T14:57:16.050Z",
-    "고딩형사": "2026-12-31T09:07:37.538Z",
+    "고딩형사": "2026-12-31T17:07:24.544Z",
     "쥬만지오픈월드": "2026-12-17T00:07:28.123Z",
     "아부지는그래살아야하는줄알았다": "2026-12-12T00:07:31.607Z",
     "전지적차애시점": "2026-12-11T09:07:32.915Z",
@@ -1618,7 +1642,7 @@
     "극장판마법소녀마도카마기카": "2026-12-15T09:07:41.503Z",
     "2026kbs연예대상": "2026-12-15T09:07:41.503Z",
     "왕따모두의최애가되다": "2026-12-16T00:07:30.084Z",
-    "남벌": "2026-12-31T09:07:37.538Z",
+    "남벌": "2026-12-31T17:07:24.544Z",
     "파이프라인": "2026-12-16T11:41:26.673Z",
     "6만관객동원": "2026-12-16T11:41:26.673Z",
     "유캔씨에브리씽": "2026-12-16T11:41:26.673Z",
@@ -1632,7 +1656,7 @@
     "82년생김지영": "2026-12-17T15:45:43.952Z",
     "오열하느라머리아팠다": "2026-12-17T15:45:43.952Z",
     "라나롱비어드": "2026-12-17T15:45:43.952Z",
-    "왕을찾아서": "2026-12-31T09:07:37.538Z",
+    "왕을찾아서": "2026-12-31T17:07:24.544Z",
     "bmovie": "2026-12-17T15:45:43.952Z",
     "듄파트3": "2026-12-18T00:07:56.388Z",
     "하렘의남자들": "2026-12-24T05:55:48.429Z",
@@ -1647,7 +1671,7 @@
     "연애의재발견": "2026-12-17T05:40:35.052Z",
     "더플레이놀이전쟁": "2026-12-16T11:41:26.673Z",
     "증유일개인애아여생명": "2026-12-18T05:07:36.489Z",
-    "의원님이보우하사": "2026-12-31T09:07:37.538Z",
+    "의원님이보우하사": "2026-12-31T17:07:24.544Z",
     "피화": "2026-12-17T05:40:35.052Z",
     "바바라": "2026-12-18T15:42:58.003Z",
     "2026sbs연기대상": "2026-12-18T00:07:56.388Z",
@@ -1661,7 +1685,7 @@
     "레프로프3나폴레옹시대의불라르": "2026-12-19T00:07:36.942Z",
     "크리스탈레이크": "2026-12-19T00:07:36.942Z",
     "대통령김대중": "2026-12-19T04:58:09.351Z",
-    "겨울날들": "2026-12-31T09:07:37.538Z",
+    "겨울날들": "2026-12-31T17:07:24.544Z",
     "이상가족": "2026-12-31T06:03:52.354Z",
     "피지컬아시아": "2026-12-19T04:58:09.351Z",
     "오리샤의후예": "2026-12-23T00:07:37.465Z",
@@ -1705,23 +1729,23 @@
     "엑소시스트마터스": "2026-12-23T16:30:01.822Z",
     "피라밋": "2026-12-25T05:48:48.429Z",
     "실연당한사람들을위한일곱시조찬모임": "2026-12-23T16:30:01.822Z",
-    "터치미낫": "2026-12-31T09:07:37.538Z",
+    "터치미낫": "2026-12-31T17:07:24.544Z",
     "이거로저맞지": "2026-12-24T00:07:36.606Z",
-    "가족계획": "2026-12-31T09:07:37.538Z",
+    "가족계획": "2026-12-31T17:07:24.544Z",
     "슈퍼펫원더독vs데빌캣": "2026-12-23T09:07:40.516Z",
     "내가죄인이오": "2026-12-24T00:07:36.606Z",
     "가족계획2": "2026-12-31T00:07:38.499Z",
     "젤다의전설": "2026-12-26T09:07:40.762Z",
-    "마침내성리": "2026-12-31T09:07:37.538Z",
+    "마침내성리": "2026-12-31T17:07:24.544Z",
     "극장판브레드이발소브레드와윌크의타임머신": "2026-12-24T16:24:03.104Z",
-    "미스터바코드": "2026-12-31T09:07:37.538Z",
+    "미스터바코드": "2026-12-31T17:07:24.544Z",
     "환승연애5": "2026-12-23T09:07:40.516Z",
     "구기동프렌즈2": "2026-12-24T16:24:03.104Z",
-    "효녀구복이": "2026-12-31T09:07:37.538Z",
+    "효녀구복이": "2026-12-31T17:07:24.544Z",
     "드립걸즈2027": "2026-12-23T05:50:57.526Z",
-    "발레리나": "2026-12-26T09:07:40.762Z",
+    "발레리나": "2026-12-31T17:07:24.544Z",
     "티저는분위기본예고편은이야기": "2026-12-25T00:07:36.579Z",
-    "시고르아모르": "2026-12-30T00:07:46.516Z",
+    "시고르아모르": "2026-12-31T17:07:24.544Z",
     "러브액츄얼리": "2026-12-25T05:48:48.429Z",
     "신랑수업결혼할결심": "2026-12-25T00:07:36.579Z",
     "은혜로운": "2026-12-25T05:48:48.429Z",
@@ -1745,7 +1769,7 @@
     "최종악장울려라유포니엄": "2026-12-24T16:24:03.104Z",
     "히든싱어9": "2026-12-26T05:42:22.285Z",
     "히든싱어": "2026-12-26T05:42:22.285Z",
-    "트로피": "2026-12-31T09:07:37.538Z",
+    "트로피": "2026-12-31T17:07:24.544Z",
     "연예대상": "2026-12-26T00:07:48.284Z",
     "카드한장에우정이": "2026-12-26T05:42:22.285Z",
     "옐로우레터스": "2026-12-26T05:42:22.285Z",
@@ -1763,7 +1787,7 @@
     "6시내고향": "2026-12-29T17:10:02.360Z",
     "투피스": "2026-12-31T00:07:38.499Z",
     "화폐개혁": "2026-12-30T16:57:23.601Z",
-    "더스팟": "2026-12-31T09:07:37.538Z",
+    "더스팟": "2026-12-31T17:07:24.544Z",
     "빛을따라가면": "2026-12-30T09:07:38.997Z",
     "럭키금순": "2026-12-30T06:03:45.554Z",
     "시고르": "2026-12-30T00:07:46.516Z",
@@ -1779,19 +1803,20 @@
     "이병헌이동욱고윤정이도현박해준": "2026-12-30T00:07:46.516Z",
     "설계자들": "2026-12-31T09:07:37.538Z",
     "듄시리즈": "2026-12-31T09:07:37.538Z",
-    "혹하는로맨스": "2026-12-31T09:07:37.538Z",
-    "야일도쇼": "2026-12-31T09:07:37.538Z",
-    "송강호x이민호연기앙상블": "2026-12-31T09:07:37.538Z",
-    "잭팟더파이널샷": "2026-12-31T09:07:37.538Z",
-    "야일도쇼선비밤의황제가되다": "2026-12-31T09:07:37.538Z",
-    "적구종심에서": "2026-12-31T09:07:37.538Z",
-    "공효진에게많이의지": "2026-12-31T09:07:37.538Z",
-    "대시": "2026-12-31T09:07:37.538Z",
-    "2027nba올스타뮤직페스티벌": "2026-12-31T06:03:52.354Z",
-    "라인의법칙": "2026-12-31T09:07:37.538Z",
-    "마인드닥터": "2026-12-31T09:07:37.538Z",
-    "미스티": "2026-12-31T09:07:37.538Z",
-    "극장판짱구는못말려": "2026-12-31T09:07:37.538Z",
-    "액션영화": "2026-12-31T09:07:37.538Z"
+    "혹하는로맨스": "2026-12-31T17:07:24.544Z",
+    "야일도쇼": "2026-12-31T17:07:24.544Z",
+    "송강호x이민호연기앙상블": "2026-12-31T17:07:24.544Z",
+    "잭팟더파이널샷": "2026-12-31T17:07:24.544Z",
+    "야일도쇼선비밤의황제가되다": "2026-12-31T17:07:24.544Z",
+    "적구종심에서": "2026-12-31T17:07:24.544Z",
+    "공효진에게많이의지": "2026-12-31T17:07:24.544Z",
+    "미스티": "2026-12-31T17:07:24.544Z",
+    "라인의법칙": "2026-12-31T17:07:24.544Z",
+    "마인드닥터": "2026-12-31T17:07:24.544Z",
+    "대시": "2026-12-31T17:07:24.544Z",
+    "2027nba올스타뮤직페스티벌": "2026-12-31T17:07:24.544Z",
+    "액션영화": "2026-12-31T17:07:24.544Z",
+    "극장판짱구는못말려": "2026-12-31T17:07:24.544Z",
+    "프레쉬맨": "2026-12-31T17:07:24.544Z"
   }
 }

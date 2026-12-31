@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T09:07:37.538Z",
+  "updatedAt": "2026-12-31T17:07:24.544Z",
   "works": [
     {
       "key": "라인의법칙",
@@ -60,13 +60,19 @@
       "events": [
         "trailer"
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-31T00:27:00.000Z",
-      "latestAt": "2026-12-31T00:27:00.000Z",
+      "latestAt": "2026-12-31T07:32:00.000Z",
       "fresh": true,
       "articles": [
+        {
+          "title": "강하늘, 천재 외과의에서 정신과 전공의로…'마인드 닥터' 티저 공개 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HZGQ1b0JFeld6clNyQmYwS1BJNmNXZWNJckE3dC1GamdjbHZjWjZBcV9EcjJBUngwSm9zbl83VGJSTVBmYjBJWl8zbWZQci01OEhPNTJYSEx0S0JC?oc=5",
+          "publishedAt": "2026-12-31T07:32:00.000Z",
+          "source": "뉴스핌"
+        },
         {
           "title": "강하늘, 이번엔 정신과 의사…'마인드 닥터' 스페셜 티저 공개 - 더팩트",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLc2Z6cnNMb18yR1o4QTMzUWVSZHVRQXRQaFdSX29rNktZc0YxelcxQXlXc3dzdzRhQnh2dXBxYi1iajVUTzBGZVVKZUFic1ZXUjZCNVFUd9IBV0FVX3lxTFBLc2Z6cnNMb18yR1o4QTMzUWVSZHVRQXRQaFdSX29rNktZc0YxelcxQXlXc3dzdzRhQnh2dXBxYi1iajVUTzBGZVVKZUFic1ZXUjZCNVFUdw?oc=5",
@@ -98,7 +104,45 @@
         }
       ],
       "competitorVideos": [],
-      "score": 4
+      "score": 5
+    },
+    {
+      "key": "가족계획",
+      "title": "가족계획",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T04:50:28.000Z",
+      "latestAt": "2026-12-31T02:27:53.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "쿠팡플레이, ‘가족계획’ 시즌2 현장 스틸 공개…5화 1월 1일 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wLXZmOUlST1dkb0szZFF5MWJIU2p5WmlPTlgyVndvYVRLNUdsLTFIMkw4RnpLTVppenNldWNrSUNHVE9KMjFGZncwcGF2dDlEWUM1Tk9FSlE0VUllVXhEMWtIYVdWekl1QXVV0gFvQVVfeXFMUEFZQnlWUlBhYVowUTU5RjNKY3hoTkRoQ3hTT2I5eGR0ZmtTNjhYWXFGQ0VzTWJpRV96bFdWNWgxaEc4anFJWk15Smt6NVk4MnRnQlFPdmx3U0ZxN3NicGpZSW9DQWNOejNHbDBnNmEw?oc=5",
+          "publishedAt": "2026-12-31T02:27:53.000Z",
+          "source": "한스경제"
+        },
+        {
+          "title": "[보도자료] ‘가족계획’ 시즌2, 1/1(금) 오전 10시 공개! 과몰입 부르는 현장 스틸 1탄 대방출! - 쿠팡 뉴스룸",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MZ200R2JwdGExSzRIODVMVVJKaXBoOURPN3E1dFdpYm1qdXFXSUFlZ204anVfNkhaUkZndDhHMlphZm5yZ1NVMGdRMnA4R21NSEE?oc=5",
+          "publishedAt": "2026-12-31T00:24:41.000Z",
+          "source": "쿠팡 뉴스룸"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "03BvHlEWmDc",
+          "title": "할아버지의 가족계획이 시작된다 ‘가족계획’ 시즌2 선공개 영상",
+          "publishedAt": "2026-12-31T11:00:39.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=03BvHlEWmDc"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
     },
     {
       "key": "의원님이보우하사",
@@ -191,29 +235,29 @@
       "score": 3
     },
     {
-      "key": "가족계획",
-      "title": "가족계획",
+      "key": "대시",
+      "title": "대시",
       "events": [
-        "still"
+        "casting"
       ],
       "sourceCount": 2,
       "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-22T04:50:28.000Z",
-      "latestAt": "2026-12-31T02:27:53.000Z",
-      "fresh": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-31T02:06:16.000Z",
+      "latestAt": "2026-12-31T05:19:19.000Z",
+      "fresh": true,
       "articles": [
         {
-          "title": "쿠팡플레이, ‘가족계획’ 시즌2 현장 스틸 공개…5화 1월 1일 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wLXZmOUlST1dkb0szZFF5MWJIU2p5WmlPTlgyVndvYVRLNUdsLTFIMkw4RnpLTVppenNldWNrSUNHVE9KMjFGZncwcGF2dDlEWUM1Tk9FSlE0VUllVXhEMWtIYVdWekl1QXVV0gFvQVVfeXFMUEFZQnlWUlBhYVowUTU5RjNKY3hoTkRoQ3hTT2I5eGR0ZmtTNjhYWXFGQ0VzTWJpRV96bFdWNWgxaEc4anFJWk15Smt6NVk4MnRnQlFPdmx3U0ZxN3NicGpZSW9DQWNOejNHbDBnNmEw?oc=5",
-          "publishedAt": "2026-12-31T02:27:53.000Z",
-          "source": "한스경제"
+          "title": "배우 유희제, SBS 새 수목드라마 '대시' 캐스팅! - 인천타임스",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VX2xmYjRiYTU5T0RoNFhHaFliNDhMVkpMZmdyZzFWT1h1cVZqbnBNUjM4cmg0TUdscGVWODA5UC1qOFFhdFl5NFVCQTl0cVg1RHRXdXp3?oc=5",
+          "publishedAt": "2026-12-31T05:19:19.000Z",
+          "source": "인천타임스"
         },
         {
-          "title": "[보도자료] ‘가족계획’ 시즌2, 1/1(금) 오전 10시 공개! 과몰입 부르는 현장 스틸 1탄 대방출! - 쿠팡 뉴스룸",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MZ200R2JwdGExSzRIODVMVVJKaXBoOURPN3E1dFdpYm1qdXFXSUFlZ204anVfNkhaUkZndDhHMlphZm5yZ1NVMGdRMnA4R21NSEE?oc=5",
-          "publishedAt": "2026-12-31T00:24:41.000Z",
-          "source": "쿠팡 뉴스룸"
+          "title": "유희제, SBS ‘대시’ 캐스팅…신혜선과 빈틈없는 수사 호흡 예고 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0ZHB5eFRGdHFzZGxXbVZYU0psMVh1dmtKQXBPVXVIU3pwVHp2aEZoeGpvS0d6MlFOZE9BSmFZVTNtQkdoZHd1Y2x1cTN5VFhIWVdWWEExNndxdXlqTGJac3RmSXljT051b1M0?oc=5",
+          "publishedAt": "2026-12-31T02:06:16.000Z",
+          "source": "티브이데일리"
         }
       ],
       "officialVideos": [],
@@ -297,10 +341,10 @@
       "fresh": true,
       "articles": [
         {
-          "title": "마크리(Mark Lee), 내년 2월 美 피닉스 달군다...‘2027 NBA 올스타 뮤직 페스티벌’ 출연 확정! 북미 주류 무대 진출 - www.rnx.kr",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wcWRJUFFFbTZnS2ZBNl9FUEpiUmVLQnJnWnhlMEwxemVWZmdISXNJSU5SUFAzWEZLbTFVT1E4ZmtDVlNncm04RXdCb21wbVZlS09MSGw2X0dYMFd2bkpwUG5B?oc=5",
+          "title": "마크리(Mark Lee), 내년 2월 美 피닉스 달군다...‘2027 NBA 올스타 뮤직 페스티벌’ 출연 확정! 북미 주류 무대 진출 - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9neGNpbEhrTzBLVl9OdFdRakYxeUJhTUduSm1HWFpmSDJBd1NCMVRVeXNCUmIya0JVMmIzTXFzMVlfWTlsTVp3bUJBWVBnc0hEN0dPcThldnJIQVdneENkUVN6VQ?oc=5",
           "publishedAt": "2026-12-31T02:36:35.000Z",
-          "source": "www.rnx.kr"
+          "source": "RNX뉴스"
         }
       ],
       "officialVideos": [],
@@ -373,30 +417,6 @@
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQTzk5eDhzRkV1dXE4ZGN2NUc2bWNPMWhJb25OTTJnSW5OdDFReHJoYlhvVzBxZUg2dm00REc4MkotRlpjM0Y1UG41cGhYZ3oyWDAweTVETWZUM0dUOUp1Q0pyVXJ4a2J5RjJvU1l0bWw0UWgw?oc=5",
           "publishedAt": "2026-12-31T00:17:26.000Z",
           "source": "스타데일리뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "대시",
-      "title": "대시",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-31T02:06:16.000Z",
-      "latestAt": "2026-12-31T02:06:16.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "유희제, SBS ‘대시’ 캐스팅…신혜선과 빈틈없는 수사 호흡 예고 - 티브이데일리",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0ZHB5eFRGdHFzZGxXbVZYU0psMVh1dmtKQXBPVXVIU3pwVHp2aEZoeGpvS0d6MlFOZE9BSmFZVTNtQkdoZHd1Y2x1cTN5VFhIWVdWWEExNndxdXlqTGJac3RmSXljT051b1M0?oc=5",
-          "publishedAt": "2026-12-31T02:06:16.000Z",
-          "source": "티브이데일리"
         }
       ],
       "officialVideos": [],
@@ -500,6 +520,55 @@
       "score": 1
     },
     {
+      "key": "발레리나",
+      "title": "발레리나",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T00:30:18.000Z",
+      "latestAt": "2026-12-30T15:19:43.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "전종서·김지훈·박유림, 넷플릭스 ‘발레리나’ 캐스팅 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XVUxTU2gxS1dsaE52YmdpTzBTZVpIT1BDN2otamQwcFhxMER1T1paTlhEQzlsX3VYcHRfZ1RycWZ6SUdtN2RDdmRPb1ZGNWlpbHl2Zg?oc=5",
+          "publishedAt": "2026-12-30T15:19:43.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "시고르아모르",
+      "title": "시고르 아모르",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T00:55:29.000Z",
+      "latestAt": "2026-12-31T12:10:36.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "김지훈 X 박주현 두 남녀의 시장통 로맨스 '시고르 아모르' 메인 포스터 & 티저 예고편 공개! - 연예투데이뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jSnJmVDZMbkpReHVudFk0bktWLTdySlQ4SXBvNlJISUNIRWJWeUt0aTR2WE9SNXpmUER2ZmJyTmI4eDUzLVJaMWVSR0NKbTg1Y0dLNzdXVktsb0ZINVhnU29xYUwtX0XSAWtBVV95cUxOV0JzUDJ0YXZEazNlR0ZmYVROdmtOVFBFc0V0U3Jvc0N3WXRUYjZlcjF1SmEzRmNpRU45QWl6SWsyNlRGMXg1THRPamQ4U1NIbmlqSG4yYndVVXYyajg0dWZlYVZrbHVydlZyVQ?oc=5",
+          "publishedAt": "2026-12-31T12:10:36.000Z",
+          "source": "연예투데이뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "액션영화",
       "title": "액션영화",
       "events": [
@@ -541,6 +610,30 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFQkE2M0lNSDBSNzhsTkVlRDBiUkFLLTdFdEJqNEpsbFNOZlluMWZPa3FjcFlEQ2wtMXFQNWtkV3gxLU5sNTNlSnBNT0RqdThLY3hwVzBNbi12RG5rcXhFSnhHaVZBMlU1SzNRRmp6ZG7SAXRBVV95cUxOSG8yWURXbFNUVm1yWEstRl9aMF9mUnB6blJGVnJqZi1NS25tMWgyWjRsN2duQXN2RlZFN2JzWHllZGExZWVnMS1KRTRXSm9RR1V5OXV3Q01QNlZPMGFsLTk1UkR3SnpfdWFiQ0dVS3BnLWZscg?oc=5",
           "publishedAt": "2026-12-30T23:06:42.000Z",
           "source": "뉴스워커"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "프레쉬맨",
+      "title": "프레쉬맨",
+      "events": [
+        "filming"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-31T02:57:22.000Z",
+      "latestAt": "2026-12-31T02:57:22.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "WNBS, 장편 독립영화 ‘프레쉬맨’ 대본 리딩… 본격 크랭크인 돌입 - 잡포스트",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pQS1CUERxS1JHTW5LUER4M1BMQmtJd25rQzhUaklXSUtxbnl2S1BEQVl5eElpUVg0NTNnRWNtRjUtNElwYWY4alRnLTB1UWdRTW0xSlR3ZmE1YWlDSjZEQ0N3RU9YaW1jUUtqaWVn0gFyQVVfeXFMT25KUkpSMV9IMEpmR3d5ZmhXXzBoeUhGSVNWM2psaHEzWEU3dVQ0N3NsZHVZUFFueDlGYTZJdW1aUkYzY0xUTldoN3JZOXktZ3lUWmxhMXN1Z3BDYmR0VUI4R3RRUW43Zl82WUFPOG4xdXRB?oc=5",
+          "publishedAt": "2026-12-31T02:57:22.000Z",
+          "source": "잡포스트"
         }
       ],
       "officialVideos": [],

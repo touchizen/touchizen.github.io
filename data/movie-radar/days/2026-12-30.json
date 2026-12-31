@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-31T09:07:37.538Z",
+  "updatedAt": "2026-12-31T17:07:24.544Z",
   "works": [
     {
       "key": "각성",
@@ -61,15 +61,9 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-29T23:26:00.000Z",
-      "latestAt": "2026-12-30T04:47:00.000Z",
+      "latestAt": "2026-12-30T03:35:00.000Z",
       "fresh": true,
       "articles": [
-        {
-          "title": "‘혹하는 로맨스’ 정경호X전여빈, 2027년 볼빨간 어른들의 화끈한 리얼 연애담이 온다! 1차 티저 영상·티저 포스터 공개 - RNX뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jZUdwZFVqUEg2V2xwNkxqT0hYa1VCSFphRERSUkY4ZHlPUVJ4Y2wyZk5sazdibW1lVWhZRy15VkU2OEp6WEhvTWtCT2NxYlJnc0tIVUV6TmdZa1Z0RVhmUll3?oc=5",
-          "publishedAt": "2026-12-30T04:47:00.000Z",
-          "source": "RNX뉴스"
-        },
         {
           "title": "‘혹하는 로맨스’ 정경호, 눈물에 식은땀에 머리 위 김까지…포스터 속 증상 4종 정체 - 위키트리",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10YW83Qnk2ek9rUkdSY0o5VFM2SEFNV0o4RWdka3N1ZUdKMUczZzhoUUdPMlNvUEdlOXNoMzJfVk9qSlppMl9BbXZaS0tRRGRNeF9CU1l3?oc=5",
@@ -78,9 +72,15 @@
         },
         {
           "title": "정경호, 조기 갱년기 걸렸다?…'혹하는 로맨스', 1차 티저 공개 - YTN star",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TNTlMZ19xbGVtSGlrNzVuYkNFSGJWaTlVSG9qNXBRMURRcWFuRW5ycHB0WXVvMGlXZC02Y1hpTWpTMW1XNmdoS2x6T2hXYk5QYnJUMXZWa1Fxd3pWZnBF?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rWEV2MFFFakJISHhBcmFMUlVwMFBIZW5xX0FHVU83NGota2JyUlZjaE5LSWxfRE41YW5IQjRKUnE5Sm1tdzNkZUVzcGdxb3ZkdmpUSWwwaVJxaktfWGR5TDJyNEVySVVrN2FTOHBWXzdpSDlGdUFtdTAtUQ?oc=5",
           "publishedAt": "2026-12-30T00:37:00.000Z",
           "source": "YTN star"
+        },
+        {
+          "title": "정경호, 조기 갱년기 걸렸다?…'혹하는 로맨스', 1차 티저 공개 - YTN",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RLW1yTkVPUVZsLS1HT0tUa3JuVWd5bVpHeEJmd2JUU1JySnQ3Tlpibm83YTVwdi1LdmYzZHNJOHlLMC0xbzNpYnhSYzRiN0U4VHpVSHpLYUVTeFl1Y3c?oc=5",
+          "publishedAt": "2026-12-30T00:37:00.000Z",
+          "source": "YTN"
         },
         {
           "title": "정경호·전여빈, 티격태격하다 핑크빛 로맨스…'혹하는 로맨스' 티저 공개 - 뉴스핌",
@@ -288,7 +288,7 @@
       ],
       "sourceCount": 1,
       "official": false,
-      "kind": "drama",
+      "kind": "unknown",
       "firstSeenAt": "2026-12-16T07:47:31.000Z",
       "latestAt": "2026-12-30T03:48:43.000Z",
       "fresh": false,
@@ -333,8 +333,8 @@
         },
         {
           "title": "북한, 신작 액션영화 '적구종심에서' 예고편 공개 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PS1o0Qlh3RmxUNkNaWkVucHZVdUJkT196TmJZb2FRcV85Sk14NVk0eVl6aEl2OFlNd3ZMbERIRmpBX3ROcVhwY3BZdVQxbFhuSjIzQlg4VUlZNDTSAWBBVV95cUxQamJyTmk2a2xGLTZJNzN0ZGdIUVBxYzJ3Q29ORm9IWVF0QzNwSjd6N1lyTklfZGNVdi1ubXBkX0l0eTZIOFV6b3hIZVpwQndWc2s4Y0dRcndrRnlrV0d5cnA?oc=5",
-          "publishedAt": "2026-12-30T03:13:02.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NTldaQTRKVkdFMnJHdFNZZV9QSGlTQnNXQlNiRm5hZ3hXSllITWk0aDlnTHBvdFhfRU1JTDRzUGZzNzFnTmhFMUNGQjBkWXVZYndPTmJjUXpDaTI1X2MyadIBYEFVX3lxTE9NTldaQTRKVkdFMnJHdFNZZV9QSGlTQnNXQlNiRm5hZ3hXSllITWk0aDlnTHBvdFhfRU1JTDRzUGZzNzFnTmhFMUNGQjBkWXVZYndPTmJjUXpDaTI1X2MyaQ?oc=5",
+          "publishedAt": "2026-12-30T03:13:10.000Z",
           "source": "연합뉴스"
         }
       ],
@@ -476,6 +476,30 @@
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QZ211WklKN2F5dlpVYXh5R2VDU3pHUmp0eVRTSzhhWjN5dmprOWFTRnNYc3QxQkNKd3Fxd0xyT1gzeXpEb1lVTzczY2Y5dmIzRFF5SzY0OXhIamlfRDJ4MV9hSQ?oc=5",
           "publishedAt": "2026-12-30T13:43:06.000Z",
           "source": "MHN스포츠"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "궁개꽃",
+      "title": "궁개꽃",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-07T06:46:10.000Z",
+      "latestAt": "2026-12-30T13:49:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "박은빈♥김재원, MBC 야심작 '궁개꽃' 티저 최초 공개…9살 차 뛰어넘은 잔혹한 궁중 로맨스 - 텐아시아",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95Vm1vRmR5em51U1hmYjBvb3UtUGRBUkpIOHQ1MFVYMVd4OHF0UnBBZ05NVmYyZEU2ODE1Y3ZWd1RaUmZxY2s4WmROSGcycGQxbVZqLW5QTUNGY2s?oc=5",
+          "publishedAt": "2026-12-30T13:49:00.000Z",
+          "source": "텐아시아"
         }
       ],
       "officialVideos": [],
