@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T16:57:23.601Z",
+  "updatedAt": "2026-12-31T00:07:38.499Z",
   "works": [
     {
       "key": "각성",
@@ -8,7 +8,7 @@
       "events": [
         "poster"
       ],
-      "sourceCount": 10,
+      "sourceCount": 11,
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-09T00:04:45.000Z",
@@ -17,7 +17,7 @@
       "articles": [
         {
           "title": "‘각성’ 이준혁·오예주, 메인 포스터 공개..홀린 듯한 전학생 쫓는 구마사제 - 브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vZzlFTUhiTTdEekw1SVhocERUMVdEV3A4dnQ5dlF1bW1Wb21TV0E3N1J1ZFNTQTFkSG5DNWI3VnlEeVBRaDJ3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0zbGV5Qmt2X3YtSzYzMXA0X0o2UVpTN0Q2NEJYRTliSDJWeVI5RlJfQ01LVDB4VWxUR1N4QTZqb0dEUQ?oc=5",
           "publishedAt": "2026-12-30T03:20:00.000Z",
           "source": "브레이크뉴스"
         },
@@ -26,6 +26,12 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBacmhhN0VkSmVJcnBIbDNmcEk4a2ZQX3JQdzFNenF5UXM3YVpzREdibzQ0TkpKSmtzT3RENmZENDlUU1ZIZXk2aUhIeWh6Y0l2VV9lUG5HNG1vZkdZTXh1Mg?oc=5",
           "publishedAt": "2026-12-30T02:14:00.000Z",
           "source": "iMBC 연예"
+        },
+        {
+          "title": "사제복 입은 이준혁이라니…'각성' 메인 포스터 공개 - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQMmU1VnpVaHVsUl9JRGtpWGRvc2N2R1NLYjQzWmZnMnpUNGp1ZjJkYVFGTE40NVpYT0lPdWh4aHJUT3JMMUl3eTRBUEduX0NFSFVCX1hCYS1ZZw?oc=5",
+          "publishedAt": "2026-12-30T01:09:48.000Z",
+          "source": "파이낸셜뉴스"
         },
         {
           "title": "사제복 입은 이준혁이라니…'각성' 메인 포스터 공개 - 뉴스1",
@@ -38,17 +44,11 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OZTE1QXdpczZLRDlEalNRNzVPRlljMnRXV0QxUDJCRGxFeFpBWjhBcm4yanVBWkhQSGpjVWhWcTV4SjZnUlY1dHQ4d2hhbzMwZk9SRnNTU3lGd3Vq?oc=5",
           "publishedAt": "2026-12-30T01:05:00.000Z",
           "source": "뉴스핌"
-        },
-        {
-          "title": "이준혁, 이번엔 악령 잡는다…SBS 새 히어로물 '각성' 메인 포스터 공개 - 스포츠조선",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDdwMVZIekxTQlN6T3VwZ3RyQzhvc2UzZFNBMXRqb2JxUlZiT3ViX3BYQ2dFUmFLcWRpX3JNTHEweXhvWTdKenVnNjRSTllUUmIxYXFKUXBlZ2VUd2hBMzQ1WUs3Wm4tQVdIeldpeklyNTF0TVVfdnlWNnlXSG93MlJ4MkQ?oc=5",
-          "publishedAt": "2026-12-30T00:29:14.000Z",
-          "source": "스포츠조선"
         }
       ],
       "officialVideos": [],
       "competitorVideos": [],
-      "score": 10
+      "score": 11
     },
     {
       "key": "혹하는로맨스",
@@ -243,6 +243,36 @@
           "title": "성리 다큐 ‘마침내 성리’, 1월 13일 개봉 확정...\"무명에서 전설로\" - 싱글리스트",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55UnAwemp4M3hiRXI2MW1qcmNlQVdlejFNZGhMbndESzl6bDJTZzN0b1dzQjNWRGY2MmY4MW9qNEtPMkVLY3lUUU10dTVib09pZVBXU19vTk13b3RZa0ZNQ3VxZGtoQQ?oc=5",
           "publishedAt": "2026-12-30T03:15:10.000Z",
+          "source": "싱글리스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "야일도쇼",
+      "title": "야일도쇼",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-29T23:33:07.000Z",
+      "latestAt": "2026-12-29T23:58:29.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "이윤제·박혜선·김진우·서하진, 미드폼 드라마 '야일도쇼' 주연 캐스팅 - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0td0dpZVVBUnJmR0FETXVPVkNBRmhNcDBtNERyb0t0eUozc0xVRXJJTU1WeFBOQWgzZG93SGlLeWFEY1VtRkNIMVpvRjcyUGtRY3IwdzFfbjdBY20zSEQ2SU1lNmphNXlVdjN0VWxvYzBZc0F3?oc=5",
+          "publishedAt": "2026-12-29T23:58:29.000Z",
+          "source": "스타데일리뉴스"
+        },
+        {
+          "title": "이윤제·박혜선, '야일도쇼' 출연 확정...'와일드 와일드' 드라마로 세계관 확장 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pZThFenlzZEVvRzBIYW41Q3U5Mi1Kdk5iOXZMdGJCOUxpN0VDTTZEczU2enBnMC05SHczdEc3eWpsTnFCSkt0M2d0RHNKQTFWdTJxVHVRaUpxVVVXRHFEazZlVTlIZw?oc=5",
+          "publishedAt": "2026-12-29T23:33:07.000Z",
           "source": "싱글리스트"
         }
       ],
@@ -487,30 +517,6 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZYmkwQkxGZC1Uazd3em5YUEVxcWRpY0dBWmVOWHpacnFQbHNndEtlSDJRejBUaXJMeV9hSk9OUnA1OExoQUZwYTBDbmliWjlFUmc?oc=5",
           "publishedAt": "2026-12-30T00:19:35.000Z",
           "source": "쿠팡 뉴스룸"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "야일도쇼",
-      "title": "야일도쇼",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-29T23:33:07.000Z",
-      "latestAt": "2026-12-29T23:33:07.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "이윤제·박혜선, '야일도쇼' 출연 확정...'와일드 와일드' 드라마로 세계관 확장 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pZThFenlzZEVvRzBIYW41Q3U5Mi1Kdk5iOXZMdGJCOUxpN0VDTTZEczU2enBnMC05SHczdEc3eWpsTnFCSkt0M2d0RHNKQTFWdTJxVHVRaUpxVVVXRHFEazZlVTlIZw?oc=5",
-          "publishedAt": "2026-12-29T23:33:07.000Z",
-          "source": "싱글리스트"
         }
       ],
       "officialVideos": [],

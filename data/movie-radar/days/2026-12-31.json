@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T00:07:38.499Z",
+  "works": [
+    {
+      "key": "더스팟",
+      "title": "더 스팟",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-27T23:19:42.000Z",
+      "latestAt": "2026-12-30T19:42:22.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "디즈니+ 신작 '더 스팟', 1차 스틸 공개, 클레어 데인즈·이완 맥그리거의 의심과 추적 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ydTRzU0tLODdTQk1GdlVXdDQ2RDBJS3JqVTR6bGh6V3dGN0dVQUpfUmpDWnpKa2pLbngzdEkwckVRSW1LNzNSWDQwUU9TeWJWcEFLM3lVbTF0ZnVQY1FpMFE5LTdCYUNkYlVBQTdn?oc=5",
+          "publishedAt": "2026-12-30T19:42:22.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "마침내성리",
+      "title": "마침내 성리",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-22T22:00:00.000Z",
+      "latestAt": "2026-12-30T17:00:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'마침내 성리' 1월 극장가 출격…메인 예고편 공개 - 비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2SXpwQVRtV2VTa2M4eXAxb2JnTG9FQWY0SjR4NUlyV0ZNVE9uRkxNOGFXTmFOQTJsbElhTGtOT2xidEJheUduY3FuV1k5Znhockl5c0dB?oc=5",
+          "publishedAt": "2026-12-30T17:00:00.000Z",
+          "source": "비즈엔터"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "미스터바코드",
+      "title": "미스터 바코드",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-22T23:01:34.000Z",
+      "latestAt": "2026-12-30T19:32:53.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "김무열·이선빈·허성태·장률, SBS 새 금토드라마 '미스터 바코드' 캐스팅 확정 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EalpaTG15SzZGVnFwcHI4LUV3dDJpWHZfNlo4ODBYQVpBMEMtQUFvbzhyV3YwZVlwUkZRSWM5OXRaRXpoUXY3eUk1U2N2SHRSYWZ1MlBuenNuYmFVZkZaNXFPVTNhQ3J0WmN2a0l3?oc=5",
+          "publishedAt": "2026-12-30T19:32:53.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "왕을찾아서",
+      "title": "왕을 찾아서",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-15T23:25:00.000Z",
+      "latestAt": "2026-12-30T23:06:42.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[뉴스워커_영화] ‘왕을 찾아서’ 메인 포스터 공개…2027년 설 연휴 개봉 - 뉴스워커",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFQkE2M0lNSDBSNzhsTkVlRDBiUkFLLTdFdEJqNEpsbFNOZlluMWZPa3FjcFlEQ2wtMXFQNWtkV3gxLU5sNTNlSnBNT0RqdThLY3hwVzBNbi12RG5rcXhFSnhHaVZBMlU1SzNRRmp6ZG7SAXRBVV95cUxOSG8yWURXbFNUVm1yWEstRl9aMF9mUnB6blJGVnJqZi1NS25tMWgyWjRsN2duQXN2RlZFN2JzWHllZGExZWVnMS1KRTRXSm9RR1V5OXV3Q01QNlZPMGFsLTk1UkR3SnpfdWFiQ0dVS3BnLWZscg?oc=5",
+          "publishedAt": "2026-12-30T23:06:42.000Z",
+          "source": "뉴스워커"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}
