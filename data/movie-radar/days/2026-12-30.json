@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-31T00:07:38.499Z",
+  "updatedAt": "2026-12-31T06:03:52.354Z",
   "works": [
     {
       "key": "각성",
@@ -420,6 +420,30 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82ODR3elBTVmdoelYzQzA1SnM2bjZTN3cwLTk2V0ZSTGFDeFlWbTFWZUJad25ET1IwU2hIYVU4ZnRHOWs3cVF4UnBlUGJPWC1oQzNDeXVkZDdjMFl4dmtYZmpKWHAxM1VDOU8w0gFvQVVfeXFMT3RWbjJINUhmamU5SmZJR01idjFGWjUxSVhnckNTZlllNnRrQjdrTmFxY1dFVF93QUNrX0pZZWdLcm1rakY0SjZyODYwWS1icnBIWEV3d0xuUjY0TXpyN3kyc2NzRS1kdHdnc2RMT1VJ?oc=5",
           "publishedAt": "2026-12-30T02:16:18.000Z",
           "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "공효진에게많이의지",
+      "title": "공효진에게 많이 의지",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-30T13:43:06.000Z",
+      "latestAt": "2026-12-30T13:43:06.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "정준원, 미스 캐스팅 논란 딛고 트로피 품었다.. \"공효진에게 많이 의지\" [MBC연기대상] - MHN스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QZ211WklKN2F5dlpVYXh5R2VDU3pHUmp0eVRTSzhhWjN5dmprOWFTRnNYc3QxQkNKd3Fxd0xyT1gzeXpEb1lVTzczY2Y5dmIzRFF5SzY0OXhIamlfRDJ4MV9hSQ?oc=5",
+          "publishedAt": "2026-12-30T13:43:06.000Z",
+          "source": "MHN스포츠"
         }
       ],
       "officialVideos": [],

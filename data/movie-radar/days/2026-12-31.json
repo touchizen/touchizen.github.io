@@ -1,7 +1,158 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T00:07:38.499Z",
+  "updatedAt": "2026-12-31T06:03:52.354Z",
   "works": [
+    {
+      "key": "효녀구복이",
+      "title": "효녀 구복이",
+      "events": [
+        "casting",
+        "still"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T00:16:52.000Z",
+      "latestAt": "2026-12-31T01:29:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "서준영, MBC 일일극 '효녀 구복이' 출연 확정…뉴요커 스타 셰프 변신 - iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OU0NhVlRPS2dyVzZxNUx5MldVYWhnbmNRcm9GOGVLSEdaSzJuT2Z5SVlDTVlwbEsxVzZzWmJTcWg4WWpCUWVWamYzRG84ak5uR0c1bQ?oc=5",
+          "publishedAt": "2026-12-31T01:29:00.000Z",
+          "source": "iMBC 연예"
+        },
+        {
+          "title": "‘효녀 구복이’ 심혜진, 오랜만의 MBC 드라마 복귀! 우아한 사모님 고미희로 완벽 변신한 스틸 첫 공개 - 아시아뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rWUdwQ1pkVjludXRsNnh5Mmg1SGlyV2g4eXBBZTlCTWNpVC1hU3ZMd19URzF6UEVwLTBzRzdpTEhkYjRURmZka0Z6X1d6NEdVWi00bTVPbGVUMk1S?oc=5",
+          "publishedAt": "2026-12-31T00:50:30.000Z",
+          "source": "아시아뉴스통신"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "2027nba올스타뮤직페스티벌",
+      "title": "2027 NBA 올스타 뮤직 페스티벌",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-31T02:36:35.000Z",
+      "latestAt": "2026-12-31T02:36:35.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "마크리(Mark Lee), 내년 2월 美 피닉스 달군다...‘2027 NBA 올스타 뮤직 페스티벌’ 출연 확정! 북미 주류 무대 진출 - www.rnx.kr",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wcWRJUFFFbTZnS2ZBNl9FUEpiUmVLQnJnWnhlMEwxemVWZmdISXNJSU5SUFAzWEZLbTFVT1E4ZmtDVlNncm04RXdCb21wbVZlS09MSGw2X0dYMFd2bkpwUG5B?oc=5",
+          "publishedAt": "2026-12-31T02:36:35.000Z",
+          "source": "www.rnx.kr"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "가족계획",
+      "title": "가족계획",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T04:50:28.000Z",
+      "latestAt": "2026-12-31T02:27:53.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "쿠팡플레이, ‘가족계획’ 시즌2 현장 스틸 공개…5화 1월 1일 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wLXZmOUlST1dkb0szZFF5MWJIU2p5WmlPTlgyVndvYVRLNUdsLTFIMkw4RnpLTVppenNldWNrSUNHVE9KMjFGZncwcGF2dDlEWUM1Tk9FSlE0VUllVXhEMWtIYVdWekl1QXVV0gFvQVVfeXFMUEFZQnlWUlBhYVowUTU5RjNKY3hoTkRoQ3hTT2I5eGR0ZmtTNjhYWXFGQ0VzTWJpRV96bFdWNWgxaEc4anFJWk15Smt6NVk4MnRnQlFPdmx3U0ZxN3NicGpZSW9DQWNOejNHbDBnNmEw?oc=5",
+          "publishedAt": "2026-12-31T02:27:53.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "고딩형사",
+      "title": "고딩형사",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-10T00:14:54.000Z",
+      "latestAt": "2026-12-31T02:01:31.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "윤경호·김혜윤 역발상 캐스팅…‘고딩형사’ 통할까? - 앳스타일",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zdWlHVENwbS0zNFlyZHFncFlwTmtrSmtWQkYzd19yT2RzN19KZmd6ZnEtUFotcWZnLVJkRGdYX0RfWVBWRzIzNW0ySWRxRkNfZURsRkZkTmEtQjJEMWc4ZHZGQzZBLW5TaWfSAW5BVV95cUxPQzNIQVlaSjRiekFqU1RMVmFSSHg2NDY4S2ZEdmRkRkt6OWZzVnMtVkcwcVNyUVlzSVFMUjJDOXhuSE4tWUVPc0UtWHNxcVUyQmg5NXlVcGF1Yk9lcWF2UldhWVlZVWpBUF9DRnljdw?oc=5",
+          "publishedAt": "2026-12-31T02:01:31.000Z",
+          "source": "앳스타일"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "금지된여자",
+      "title": "금지된 여자",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-06T15:00:00.000Z",
+      "latestAt": "2026-12-31T00:17:26.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "오윤아·안솔빈, 새 일일드라마 '금지된 여자' 메인 포스터 공개...비극적 모녀로 호흡 - 스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQTzk5eDhzRkV1dXE4ZGN2NUc2bWNPMWhJb25OTTJnSW5OdDFReHJoYlhvVzBxZUg2dm00REc4MkotRlpjM0Y1UG41cGhYZ3oyWDAweTVETWZUM0dUOUp1Q0pyVXJ4a2J5RjJvU1l0bWw0UWgw?oc=5",
+          "publishedAt": "2026-12-31T00:17:26.000Z",
+          "source": "스타데일리뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "대시",
+      "title": "대시",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-31T02:06:16.000Z",
+      "latestAt": "2026-12-31T02:06:16.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "유희제, SBS ‘대시’ 캐스팅…신혜선과 빈틈없는 수사 호흡 예고 - 티브이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0ZHB5eFRGdHFzZGxXbVZYU0psMVh1dmtKQXBPVXVIU3pwVHp2aEZoeGpvS0d6MlFOZE9BSmFZVTNtQkdoZHd1Y2x1cTN5VFhIWVdWWEExNndxdXlqTGJac3RmSXljT051b1M0?oc=5",
+          "publishedAt": "2026-12-31T02:06:16.000Z",
+          "source": "티브이데일리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
     {
       "key": "더스팟",
       "title": "더 스팟",
@@ -20,6 +171,30 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ydTRzU0tLODdTQk1GdlVXdDQ2RDBJS3JqVTR6bGh6V3dGN0dVQUpfUmpDWnpKa2pLbngzdEkwckVRSW1LNzNSWDQwUU9TeWJWcEFLM3lVbTF0ZnVQY1FpMFE5LTdCYUNkYlVBQTdn?oc=5",
           "publishedAt": "2026-12-30T19:42:22.000Z",
           "source": "https://www.frame-less.co.kr/"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "라인의법칙",
+      "title": "라인의 법칙",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-31T03:00:15.000Z",
+      "latestAt": "2026-12-31T03:00:15.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "장기용 주연 ‘라인의 법칙’, 티저 공개...배경 없는 은행원의 권력 쟁취기 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzR1JRX2JYb3JoNmVaN2dYOHNGQlJzY2F0eXNqTU5WaGduR09VeTlmSHJOZUpEZGZtZlkzNnRhc3BrSGpYNzh3T1dVaWMzRDVHaGp3?oc=5",
+          "publishedAt": "2026-12-31T03:00:15.000Z",
+          "source": "entersia.net"
         }
       ],
       "officialVideos": [],
@@ -92,6 +267,54 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFQkE2M0lNSDBSNzhsTkVlRDBiUkFLLTdFdEJqNEpsbFNOZlluMWZPa3FjcFlEQ2wtMXFQNWtkV3gxLU5sNTNlSnBNT0RqdThLY3hwVzBNbi12RG5rcXhFSnhHaVZBMlU1SzNRRmp6ZG7SAXRBVV95cUxOSG8yWURXbFNUVm1yWEstRl9aMF9mUnB6blJGVnJqZi1NS25tMWgyWjRsN2duQXN2RlZFN2JzWHllZGExZWVnMS1KRTRXSm9RR1V5OXV3Q01QNlZPMGFsLTk1UkR3SnpfdWFiQ0dVS3BnLWZscg?oc=5",
           "publishedAt": "2026-12-30T23:06:42.000Z",
           "source": "뉴스워커"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "의원님이보우하사",
+      "title": "의원님이 보우하사",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-16T07:47:31.000Z",
+      "latestAt": "2026-12-31T03:03:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "넷플릭스 예고편 공개…‘의원님이 보우하사’ 귀신 의원의 복수 계획 베일 벗다 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0eG9SX1RHWkRZT3J4TjZGU1RhTmFVd2hCdHg4WElrNGEwRTBmYXVXNXZ1NmVuODlSUmFvUUxLMUVITERIVnlXZ2lQTE5fNXlpZXA3REhR?oc=5",
+          "publishedAt": "2026-12-31T03:03:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "현혹",
+      "title": "현혹",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-06T23:06:00.000Z",
+      "latestAt": "2026-12-31T02:30:03.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "디즈니+, ‘현혹’ 최현욱 사냥꾼 운학 캐릭터 스틸 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UTkVIUXBValpVQm16cHlBRUJiQ3ZoOTJhR0hueTFjMTNLckJLckZKaTNHMGdiQTJZZTBFOXItWU1NZUpFNlFZQjEwZjVaRUJpVTFSNk9aYmJPRl9Gbm5FRXV5VUtSZk1vYW930gFvQVVfeXFMTjJEWnhCRmI1TjFwY2dTcm9YRFgybEcyNWw5WmNFeXlNeG1HSHVXOHJ5Tzh1T3FzY3NyWG9tM2RhaEQtWi1PVDctMDNOMGJLSXN0aVdFVGo5UEJGbmRpSHpudWtZQVRhOGt2MEdQeU5z?oc=5",
+          "publishedAt": "2026-12-31T02:30:03.000Z",
+          "source": "한스경제"
         }
       ],
       "officialVideos": [],

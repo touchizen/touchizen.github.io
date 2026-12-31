@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-31T00:07:38.499Z",
+  "updatedAt": "2026-12-31T06:03:52.354Z",
   "works": [
     {
       "key": "남벌",
@@ -707,7 +707,7 @@
       "kind": "unknown",
       "firstSeenAt": "2026-12-29T05:56:51.000Z",
       "latestAt": "2026-12-29T07:07:00.000Z",
-      "fresh": true,
+      "fresh": false,
       "articles": [
         {
           "title": "주종혁X전소미, 부모 가게로 출근..'열혈바지사장' 캐스팅 확정 - 조선일보",
