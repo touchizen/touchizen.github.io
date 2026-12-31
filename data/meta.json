@@ -276,7 +276,7 @@
   "language": "Swift"
  },
  "Albert-Weasker/niubigeo": {
-  "description": "Open-source GEO & AI visibility CLI, TypeScript SDK, GitHub Action & B2B lead finder for ChatGPT, Perplexity, Claude, Gemini & Asian AI (niubigeo.ai).",
+  "description": "Open-source GEO monitoring tool & AI visibility platform (CLI, SDK, GitHub Action, MCP & Cloud) — audit ChatGPT, Perplexity, Claude, Gemini & DeepSeek rankings, citation gaps & B2B leads.",
   "language": "TypeScript"
  },
  "AlexAnys/awesome-openclaw-usecases-zh": {
@@ -1364,7 +1364,7 @@
   "language": "HTML"
  },
  "Javis603/token-monitor": {
-  "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
+  "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 60+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
   "language": "JavaScript"
  },
  "Jeffallan/claude-skills": {
@@ -2441,7 +2441,7 @@
  },
  "TNTcraftHIM/Piik": {
   "description": "Your own online living room — free, open-source, self-hosted screen sharing, room voice, watch-together & co-play. Friends join in a browser. 免费开源的线上客厅：P2P 屏幕共享、房间语音、同步观影与远程同乐，发链接浏览器即进，支持自托管。",
-  "language": "Rust"
+  "language": "TypeScript"
  },
  "TabbyML/tabby": {
   "description": "Self-hosted AI coding assistant",
@@ -6388,7 +6388,7 @@
   "language": "Go"
  },
  "krahets/hello-algo": {
-  "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
+  "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語、Русский、한국어，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
   "language": "Python"
  },
  "krisgfx9/Wireless-Device-Battery-Monitor": {
@@ -8464,7 +8464,7 @@
   "language": "HTML"
  },
  "rlaope/oh-my-hermes": {
-  "description": "⚚ The engineering intelligence packages built for hermes-agent",
+  "description": "⚚ The coding agent, memory and desktop built for hermes",
   "language": "Python"
  },
  "rmyndharis/OpenWA": {
@@ -8590,6 +8590,10 @@
  "s1dashu/ip-as-logo-skill": {
   "description": "A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos.",
   "language": "Python"
+ },
+ "s1dashu/quiet-md": {
+  "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+  "language": "Rust"
  },
  "saadeghi/daisyui": {
   "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
@@ -8796,7 +8800,7 @@
   "language": "Shell"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "language": "Python"
  },
  "siddharthvaddem/openscreen": {
@@ -8904,7 +8908,7 @@
   "language": null
  },
  "soxoj/maigret": {
-  "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
+  "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
   "language": "Python"
  },
  "spacedriveapp/spacedrive": {
