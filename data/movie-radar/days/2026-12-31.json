@@ -1,7 +1,257 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T06:03:52.354Z",
+  "updatedAt": "2026-12-31T09:07:37.538Z",
   "works": [
+    {
+      "key": "라인의법칙",
+      "title": "라인의 법칙",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-30T23:56:34.000Z",
+      "latestAt": "2026-12-31T03:00:15.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "장기용 주연 ‘라인의 법칙’, 티저 공개...배경 없는 은행원의 권력 쟁취기 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzR1JRX2JYb3JoNmVaN2dYOHNGQlJzY2F0eXNqTU5WaGduR09VeTlmSHJOZUpEZGZtZlkzNnRhc3BrSGpYNzh3T1dVaWMzRDVHaGp3?oc=5",
+          "publishedAt": "2026-12-31T03:00:15.000Z",
+          "source": "entersia.net"
+        },
+        {
+          "title": "'라인의 법칙' 장기용X오정세, 45초 티저로 임팩트 폭발… 2027년 2월 첫 방송 - 뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43d01JU1ZnZTdGbHNBeE82X0tzT1A3M3pNZFB0Yy0zUV9FOHI4SklJUTJzX2lIQzRabnl1a2NhVVFlN1F6OE1qOWVsZEhfRWh0dWFPenNuRE5lY19KbFR4Wmd6WkNUOGJNYnBUOQ?oc=5",
+          "publishedAt": "2026-12-30T23:56:34.000Z",
+          "source": "뉴스버즈"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "V4D3dbj_w4w",
+          "title": "[2026 MBC 연기대상] ＜라인의 법칙＞ 장기용&오정세의 시상, MBC 261230 방송",
+          "publishedAt": "2026-12-30T16:17:39.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=V4D3dbj_w4w"
+        },
+        {
+          "videoId": "FqytoAPW-fY",
+          "title": "[라인의 법칙 티저] 줄도 빽도 없다! 라인을 깨부숴라! 장기용X오정세의 실전 사내 정치학개론 ＜라인의 법칙＞ 2027년 2월 첫 방송, MBC 202702 방송",
+          "publishedAt": "2026-12-30T15:25:53.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=FqytoAPW-fY"
+        },
+        {
+          "videoId": "SXtI5elc7Zs",
+          "title": "[라인의 법칙] 장기용X오정세의 실전 사내 정치학개론, MBC 202702 방송",
+          "publishedAt": "2026-12-30T15:25:51.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=SXtI5elc7Zs"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 5
+    },
+    {
+      "key": "마인드닥터",
+      "title": "마인드 닥터",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-31T00:27:00.000Z",
+      "latestAt": "2026-12-31T00:27:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "강하늘, 이번엔 정신과 의사…'마인드 닥터' 스페셜 티저 공개 - 더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLc2Z6cnNMb18yR1o4QTMzUWVSZHVRQXRQaFdSX29rNktZc0YxelcxQXlXc3dzdzRhQnh2dXBxYi1iajVUTzBGZVVKZUFic1ZXUjZCNVFUd9IBV0FVX3lxTFBLc2Z6cnNMb18yR1o4QTMzUWVSZHVRQXRQaFdSX29rNktZc0YxelcxQXlXc3dzdzRhQnh2dXBxYi1iajVUTzBGZVVKZUFic1ZXUjZCNVFUdw?oc=5",
+          "publishedAt": "2026-12-31T00:27:00.000Z",
+          "source": "더팩트"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "bW3OaO1Br18",
+          "title": "[2026 MBC 연기대상] ＜마인드닥터＞ 강하늘&김혜준의 시상, MBC 261230 방송",
+          "publishedAt": "2026-12-30T16:12:42.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=bW3OaO1Br18"
+        },
+        {
+          "videoId": "oRQsA8YGZDI",
+          "title": "[마인드닥터] 강하늘X김혜준, 마음의 골든 타임을 지킬 의사들이 온다!, MBC 202705 방송",
+          "publishedAt": "2026-12-30T15:30:58.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=oRQsA8YGZDI"
+        },
+        {
+          "videoId": "LJjwG11MY1c",
+          "title": "[마인드닥터 스페셜 티저] 천재 외과의, 정신과 1년 차로 리셋?! 강하늘X김혜준, 진정한 마인드 닥터가 되는 이야기＜마인드 닥터＞ 2027년 5월 첫 방송, MBC 202705",
+          "publishedAt": "2026-12-30T15:30:50.000Z",
+          "channel": "MBCdrama",
+          "url": "https://www.youtube.com/watch?v=LJjwG11MY1c"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 4
+    },
+    {
+      "key": "의원님이보우하사",
+      "title": "의원님이 보우하사",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-16T07:47:31.000Z",
+      "latestAt": "2026-12-31T03:03:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "넷플릭스 예고편 공개…‘의원님이 보우하사’ 귀신 의원의 복수 계획 베일 벗다 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0eG9SX1RHWkRZT3J4TjZGU1RhTmFVd2hCdHg4WElrNGEwRTBmYXVXNXZ1NmVuODlSUmFvUUxLMUVITERIVnlXZ2lQTE5fNXlpZXA3REhR?oc=5",
+          "publishedAt": "2026-12-31T03:03:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "5PYeEg50O3I",
+          "title": "김선호 조금 닮고 김선호... 많이 닮고👀🙏 #의원님이보우하사",
+          "publishedAt": "2026-12-31T07:00:36.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=5PYeEg50O3I"
+        },
+        {
+          "videoId": "oZCN-eio3mQ",
+          "title": "[#의원님이보우하사] 공무원의 조건 김선호 ver. ❤️",
+          "publishedAt": "2026-12-31T07:00:34.000Z",
+          "channel": "tvN DRAMA",
+          "url": "https://www.youtube.com/watch?v=oZCN-eio3mQ"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "현혹",
+      "title": "현혹",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 3,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-06T23:06:00.000Z",
+      "latestAt": "2026-12-31T07:33:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘현혹’ 수지 쫓는 뱀파이어 사냥꾼 정체는…최현욱 가죽 재킷에 오토바이 스틸 공개 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEQjEybmIxOHo1ZlR3bVRBc1c1R3ZaUm9tenUyVFQwNFZDTm1rdDRQQUNEem9mZGk0R0R5Vk1KT1R3MGxsMVkxN0Q3dzNCVjZNY1NXbWN3?oc=5",
+          "publishedAt": "2026-12-31T07:33:00.000Z",
+          "source": "위키트리"
+        },
+        {
+          "title": "최현욱, 수지 둘러싼 비밀 파헤친다…'현혹' 운학 캐릭터 스틸 공개 - Queen 이코노미퀸",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhN3NjNDNCU1JYdGtrNXZhZG1nUXN4NW9janNwSVlHOEx5dThvbHBQMVhRVm1NWHVjbWR2aWdodjU4WWcyWXFXRC0wWWtnMllldWJfZWZHVGFUeUFDMHZxNk1KbUdSelJjZEE?oc=5",
+          "publishedAt": "2026-12-31T03:06:11.000Z",
+          "source": "Queen 이코노미퀸"
+        },
+        {
+          "title": "디즈니+, ‘현혹’ 최현욱 사냥꾼 운학 캐릭터 스틸 공개 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UTkVIUXBValpVQm16cHlBRUJiQ3ZoOTJhR0hueTFjMTNLckJLckZKaTNHMGdiQTJZZTBFOXItWU1NZUpFNlFZQjEwZjVaRUJpVTFSNk9aYmJPRl9Gbm5FRXV5VUtSZk1vYW930gFvQVVfeXFMTjJEWnhCRmI1TjFwY2dTcm9YRFgybEcyNWw5WmNFeXlNeG1HSHVXOHJ5Tzh1T3FzY3NyWG9tM2RhaEQtWi1PVDctMDNOMGJLSXN0aVdFVGo5UEJGbmRpSHpudWtZQVRhOGt2MEdQeU5z?oc=5",
+          "publishedAt": "2026-12-31T02:30:03.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "31SMcLqAGOE",
+          "title": "와.. 《현혹》 반전 정체 지렸다..🔥 흡혈귀 사냥꾼 진린 '김선호' X 뱀파이어 '수지'의 시대를 뛰어넘는 사랑 이야기ㄷㄷ (+ 1,2월 한국영화 라인업)",
+          "publishedAt": "2026-12-17T10:30:05.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=31SMcLqAGOE"
+        },
+        {
+          "videoId": "uBBrjNHDkag",
+          "title": "와.. 《나혼렙》새로운 캐릭터 떴다..🔥 황동수 '하정우', 고건희 '이성민' 확정된 넷플릭스판 실사화부터, [수지X김선호] 주연의 디즈니+ '현혹'까지ㄷㄷ",
+          "publishedAt": "2026-12-03T09:11:04.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=uBBrjNHDkag"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "key": "가족계획",
+      "title": "가족계획",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T04:50:28.000Z",
+      "latestAt": "2026-12-31T02:27:53.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "쿠팡플레이, ‘가족계획’ 시즌2 현장 스틸 공개…5화 1월 1일 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wLXZmOUlST1dkb0szZFF5MWJIU2p5WmlPTlgyVndvYVRLNUdsLTFIMkw4RnpLTVppenNldWNrSUNHVE9KMjFGZncwcGF2dDlEWUM1Tk9FSlE0VUllVXhEMWtIYVdWekl1QXVV0gFvQVVfeXFMUEFZQnlWUlBhYVowUTU5RjNKY3hoTkRoQ3hTT2I5eGR0ZmtTNjhYWXFGQ0VzTWJpRV96bFdWNWgxaEc4anFJWk15Smt6NVk4MnRnQlFPdmx3U0ZxN3NicGpZSW9DQWNOejNHbDBnNmEw?oc=5",
+          "publishedAt": "2026-12-31T02:27:53.000Z",
+          "source": "한스경제"
+        },
+        {
+          "title": "[보도자료] ‘가족계획’ 시즌2, 1/1(금) 오전 10시 공개! 과몰입 부르는 현장 스틸 1탄 대방출! - 쿠팡 뉴스룸",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MZ200R2JwdGExSzRIODVMVVJKaXBoOURPN3E1dFdpYm1qdXFXSUFlZ204anVfNkhaUkZndDhHMlphZm5yZ1NVMGdRMnA4R21NSEE?oc=5",
+          "publishedAt": "2026-12-31T00:24:41.000Z",
+          "source": "쿠팡 뉴스룸"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "신병더무비",
+      "title": "신병 더 무비",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-06T22:34:58.000Z",
+      "latestAt": "2026-12-31T05:53:20.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "'신병 더 무비', 유쾌한 에너지 고스란히…비하인드 스틸 공개 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xU29LeGRFaVU4MENLQ0lpLW1FaV80dmxHbjhYREprOGxHREUwdFVmTXZLc3JIQnZoZzBURUpmd2c2Vk1xbXlQR2xmM25sMWZxZzVr?oc=5",
+          "publishedAt": "2026-12-31T05:53:20.000Z",
+          "source": "entersia.net"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "PFy0nEW1ZFo",
+          "title": "인간 루왁 신병즈 | 신병 더 무비: 군병원에 귀신이 산다",
+          "publishedAt": "2026-12-31T07:00:17.000Z",
+          "channel": "스튜디오지니",
+          "url": "https://www.youtube.com/watch?v=PFy0nEW1ZFo"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
     {
       "key": "효녀구복이",
       "title": "효녀 구복이",
@@ -17,14 +267,14 @@
       "fresh": false,
       "articles": [
         {
-          "title": "서준영, MBC 일일극 '효녀 구복이' 출연 확정…뉴요커 스타 셰프 변신 - iMBC 연예",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OU0NhVlRPS2dyVzZxNUx5MldVYWhnbmNRcm9GOGVLSEdaSzJuT2Z5SVlDTVlwbEsxVzZzWmJTcWg4WWpCUWVWamYzRG84ak5uR0c1bQ?oc=5",
+          "title": "서준영, MBC 일일극 '효녀 구복이' 출연 확정…뉴요커 스타 셰프 변신 - MBC",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zdXZycWQzWW9jX0hYM2xpZXQ4LVVOY3VuRldLSy1wVEZxa2V6Z095ZjViRVF2MVlWeFVDa3JaUnNTbVcyRzRHM3ZVWEpxWFJSNEdxZnlnM0NxdW40Vy1Gak5qYw?oc=5",
           "publishedAt": "2026-12-31T01:29:00.000Z",
-          "source": "iMBC 연예"
+          "source": "MBC"
         },
         {
           "title": "‘효녀 구복이’ 심혜진, 오랜만의 MBC 드라마 복귀! 우아한 사모님 고미희로 완벽 변신한 스틸 첫 공개 - 아시아뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rWUdwQ1pkVjludXRsNnh5Mmg1SGlyV2g4eXBBZTlCTWNpVC1hU3ZMd19URzF6UEVwLTBzRzdpTEhkYjRURmZka0Z6X1d6NEdVWi00bTVPbGVUMk1S?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94dEN1VHRtOEtLNlBkWFlmeUFVQjRlMVd3WDJraEdQYkNzMVFqc2YzSkdiU0ZoYXI2MkhieklyanJDaTVWMEpJWW1GR1FMUzR6UnFITDlXNTJHT2ZoQTkxNGhwSDZQTWctSmpvMVJmc0VxemFo?oc=5",
           "publishedAt": "2026-12-31T00:50:30.000Z",
           "source": "아시아뉴스통신"
         }
@@ -58,30 +308,6 @@
       "score": 1
     },
     {
-      "key": "가족계획",
-      "title": "가족계획",
-      "events": [
-        "still"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-22T04:50:28.000Z",
-      "latestAt": "2026-12-31T02:27:53.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "쿠팡플레이, ‘가족계획’ 시즌2 현장 스틸 공개…5화 1월 1일 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wLXZmOUlST1dkb0szZFF5MWJIU2p5WmlPTlgyVndvYVRLNUdsLTFIMkw4RnpLTVppenNldWNrSUNHVE9KMjFGZncwcGF2dDlEWUM1Tk9FSlE0VUllVXhEMWtIYVdWekl1QXVV0gFvQVVfeXFMUEFZQnlWUlBhYVowUTU5RjNKY3hoTkRoQ3hTT2I5eGR0ZmtTNjhYWXFGQ0VzTWJpRV96bFdWNWgxaEc4anFJWk15Smt6NVk4MnRnQlFPdmx3U0ZxN3NicGpZSW9DQWNOejNHbDBnNmEw?oc=5",
-          "publishedAt": "2026-12-31T02:27:53.000Z",
-          "source": "한스경제"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "고딩형사",
       "title": "고딩형사",
       "events": [
@@ -99,6 +325,30 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zdWlHVENwbS0zNFlyZHFncFlwTmtrSmtWQkYzd19yT2RzN19KZmd6ZnEtUFotcWZnLVJkRGdYX0RfWVBWRzIzNW0ySWRxRkNfZURsRkZkTmEtQjJEMWc4ZHZGQzZBLW5TaWfSAW5BVV95cUxPQzNIQVlaSjRiekFqU1RMVmFSSHg2NDY4S2ZEdmRkRkt6OWZzVnMtVkcwcVNyUVlzSVFMUjJDOXhuSE4tWUVPc0UtWHNxcVUyQmg5NXlVcGF1Yk9lcWF2UldhWVlZVWpBUF9DRnljdw?oc=5",
           "publishedAt": "2026-12-31T02:01:31.000Z",
           "source": "앳스타일"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "극장판짱구는못말려",
+      "title": "극장판 짱구는 못말려",
+      "events": [
+        "poster"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-31T08:04:21.000Z",
+      "latestAt": "2026-12-31T08:04:21.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "'극장판 짱구는 못말려' 5주차 특전은 포스터 - 톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJR3FuTWNZUERqdTJTc0drbzFhUHlSMUF0VG9aREZ5SW5NRnZLVjUwUkJIdWpVbDRlak94WURqZjV1QllDTG5nQzdHbm1ENFRnNF8wWExYY0NScGlVR2NoZVVQVGlVVXVsbUVjSHNsRWtIUQ?oc=5",
+          "publishedAt": "2026-12-31T08:04:21.000Z",
+          "source": "톱스타뉴스"
         }
       ],
       "officialVideos": [],
@@ -178,30 +428,6 @@
       "score": 1
     },
     {
-      "key": "라인의법칙",
-      "title": "라인의 법칙",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-31T03:00:15.000Z",
-      "latestAt": "2026-12-31T03:00:15.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "장기용 주연 ‘라인의 법칙’, 티저 공개...배경 없는 은행원의 권력 쟁취기 - entersia.net",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzR1JRX2JYb3JoNmVaN2dYOHNGQlJzY2F0eXNqTU5WaGduR09VeTlmSHJOZUpEZGZtZlkzNnRhc3BrSGpYNzh3T1dVaWMzRDVHaGp3?oc=5",
-          "publishedAt": "2026-12-31T03:00:15.000Z",
-          "source": "entersia.net"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "마침내성리",
       "title": "마침내 성리",
       "events": [
@@ -250,6 +476,54 @@
       "score": 1
     },
     {
+      "key": "미스티",
+      "title": "미스티",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-30T15:23:33.000Z",
+      "latestAt": "2026-12-30T15:23:33.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘미스티’ 김남주X지진희, 쇼윈도 부부의 과거 vs 현재…스틸 컷 공개 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mcEN4ZG0wNzBLMF9EdmREOFFyYUo2d2lWUGpGd3NpZVNSZWdtRGZqRUNlNXhHZlUtQi1PQlpKRnI4UVlDT3JPSFE4OGxWaVFuay1NNg?oc=5",
+          "publishedAt": "2026-12-30T15:23:33.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "액션영화",
+      "title": "액션영화",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-31T07:13:56.000Z",
+      "latestAt": "2026-12-31T07:13:56.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "북한, 신작 '액션영화' 예고편 공개…영화로도 '적대적 두 국가' 부각 - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wUXdXQlBrVXZqQXdsNDNMZmdwbXhQeWxMYmdXeW54YzRSZGJWRmM0QmljUWlVeGpkQ09Ga3NzeGpSM0cxamNfakE3cUVkTDlKdW1xSENfcDk4UQ?oc=5",
+          "publishedAt": "2026-12-31T07:13:56.000Z",
+          "source": "뉴스1"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "왕을찾아서",
       "title": "왕을 찾아서",
       "events": [
@@ -267,54 +541,6 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFQkE2M0lNSDBSNzhsTkVlRDBiUkFLLTdFdEJqNEpsbFNOZlluMWZPa3FjcFlEQ2wtMXFQNWtkV3gxLU5sNTNlSnBNT0RqdThLY3hwVzBNbi12RG5rcXhFSnhHaVZBMlU1SzNRRmp6ZG7SAXRBVV95cUxOSG8yWURXbFNUVm1yWEstRl9aMF9mUnB6blJGVnJqZi1NS25tMWgyWjRsN2duQXN2RlZFN2JzWHllZGExZWVnMS1KRTRXSm9RR1V5OXV3Q01QNlZPMGFsLTk1UkR3SnpfdWFiQ0dVS3BnLWZscg?oc=5",
           "publishedAt": "2026-12-30T23:06:42.000Z",
           "source": "뉴스워커"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "의원님이보우하사",
-      "title": "의원님이 보우하사",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-16T07:47:31.000Z",
-      "latestAt": "2026-12-31T03:03:00.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "넷플릭스 예고편 공개…‘의원님이 보우하사’ 귀신 의원의 복수 계획 베일 벗다 - 위키트리",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0eG9SX1RHWkRZT3J4TjZGU1RhTmFVd2hCdHg4WElrNGEwRTBmYXVXNXZ1NmVuODlSUmFvUUxLMUVITERIVnlXZ2lQTE5fNXlpZXA3REhR?oc=5",
-          "publishedAt": "2026-12-31T03:03:00.000Z",
-          "source": "위키트리"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "현혹",
-      "title": "현혹",
-      "events": [
-        "still"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "unknown",
-      "firstSeenAt": "2026-12-06T23:06:00.000Z",
-      "latestAt": "2026-12-31T02:30:03.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "디즈니+, ‘현혹’ 최현욱 사냥꾼 운학 캐릭터 스틸 공개 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UTkVIUXBValpVQm16cHlBRUJiQ3ZoOTJhR0hueTFjMTNLckJLckZKaTNHMGdiQTJZZTBFOXItWU1NZUpFNlFZQjEwZjVaRUJpVTFSNk9aYmJPRl9Gbm5FRXV5VUtSZk1vYW930gFvQVVfeXFMTjJEWnhCRmI1TjFwY2dTcm9YRFgybEcyNWw5WmNFeXlNeG1HSHVXOHJ5Tzh1T3FzY3NyWG9tM2RhaEQtWi1PVDctMDNOMGJLSXN0aVdFVGo5UEJGbmRpSHpudWtZQVRhOGt2MEdQeU5z?oc=5",
-          "publishedAt": "2026-12-31T02:30:03.000Z",
-          "source": "한스경제"
         }
       ],
       "officialVideos": [],
