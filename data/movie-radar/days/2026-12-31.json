@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2027-01-01T00:07:35.254Z",
+  "updatedAt": "2027-01-01T06:38:14.988Z",
   "works": [
     {
       "key": "라인의법칙",
@@ -265,6 +265,37 @@
       "score": 2
     },
     {
+      "key": "미스터바코드",
+      "title": "미스터 바코드",
+      "events": [
+        "casting",
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-22T23:01:34.000Z",
+      "latestAt": "2026-12-31T09:40:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "김무열 주연 SBS 새 드라마 '미스터 바코드', 9월 방송 앞두고 티저 공개 - Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZZW8tZmlCMnFmYjVXYzd3dEJwY2dlOUFkMHdXTUZkWXVSa2pmYTZPWHRyV3R4aGhzOEgzcjc2VDg2WVI1UHAtT1BlT3I3ekNEZ0FFUVNmYW85QTNfY3g3RUtCN1ZTSmF5?oc=5",
+          "publishedAt": "2026-12-31T09:40:00.000Z",
+          "source": "Dosya Haber"
+        },
+        {
+          "title": "김무열·이선빈·허성태·장률, SBS 새 금토드라마 '미스터 바코드' 캐스팅 확정 - https://www.frame-less.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EalpaTG15SzZGVnFwcHI4LUV3dDJpWHZfNlo4ODBYQVpBMEMtQUFvbzhyV3YwZVlwUkZRSWM5OXRaRXpoUXY3eUk1U2N2SHRSYWZ1MlBuenNuYmFVZkZaNXFPVTNhQ3J0WmN2a0l3?oc=5",
+          "publishedAt": "2026-12-30T19:32:53.000Z",
+          "source": "https://www.frame-less.co.kr/"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
       "key": "신병더무비",
       "title": "신병 더 무비",
       "events": [
@@ -472,30 +503,6 @@
       "score": 1
     },
     {
-      "key": "미스터바코드",
-      "title": "미스터 바코드",
-      "events": [
-        "casting"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "drama",
-      "firstSeenAt": "2026-12-22T23:01:34.000Z",
-      "latestAt": "2026-12-30T19:32:53.000Z",
-      "fresh": false,
-      "articles": [
-        {
-          "title": "김무열·이선빈·허성태·장률, SBS 새 금토드라마 '미스터 바코드' 캐스팅 확정 - https://www.frame-less.co.kr/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EalpaTG15SzZGVnFwcHI4LUV3dDJpWHZfNlo4ODBYQVpBMEMtQUFvbzhyV3YwZVlwUkZRSWM5OXRaRXpoUXY3eUk1U2N2SHRSYWZ1MlBuenNuYmFVZkZaNXFPVTNhQ3J0WmN2a0l3?oc=5",
-          "publishedAt": "2026-12-30T19:32:53.000Z",
-          "source": "https://www.frame-less.co.kr/"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
       "key": "미스티",
       "title": "미스티",
       "events": [
@@ -634,6 +641,30 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pQS1CUERxS1JHTW5LUER4M1BMQmtJd25rQzhUaklXSUtxbnl2S1BEQVl5eElpUVg0NTNnRWNtRjUtNElwYWY4alRnLTB1UWdRTW0xSlR3ZmE1YWlDSjZEQ0N3RU9YaW1jUUtqaWVn0gFyQVVfeXFMT25KUkpSMV9IMEpmR3d5ZmhXXzBoeUhGSVNWM2psaHEzWEU3dVQ0N3NsZHVZUFFueDlGYTZJdW1aUkYzY0xUTldoN3JZOXktZ3lUWmxhMXN1Z3BDYmR0VUI4R3RRUW43Zl82WUFPOG4xdXRB?oc=5",
           "publishedAt": "2026-12-31T02:57:22.000Z",
           "source": "잡포스트"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "화폐개혁",
+      "title": "화폐개혁",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-27T23:04:57.000Z",
+      "latestAt": "2026-12-31T12:12:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "허남준 주연 SBS 드라마 '화폐개혁' 티저 공개…2027년 하반기 방송 - Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtYml1VXB4SjFiREtuaDg0N0gyV1lTLVJOQ2dVdldvb3ljOTlmN2ZXblozc1VPV3BBT3JjZnlJWmFhbXRvNTFfOUktY0xUUE40SHFHUVNmanZwYkI4c2NwOG5zcWRRUXBKZzd6SQ?oc=5",
+          "publishedAt": "2026-12-31T12:12:00.000Z",
+          "source": "Dosya Haber"
         }
       ],
       "officialVideos": [],

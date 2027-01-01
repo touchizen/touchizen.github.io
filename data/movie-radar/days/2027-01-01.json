@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T00:07:35.254Z",
+  "updatedAt": "2027-01-01T06:38:14.988Z",
   "works": [
     {
       "key": "미스터바코드",
@@ -35,6 +35,54 @@
       "score": 2
     },
     {
+      "key": "시티헌터2",
+      "title": "시티헌터 2",
+      "events": [
+        "release"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-31T22:00:00.000Z",
+      "latestAt": "2026-12-31T22:00:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "넷플릭스 영화 '시티헌터 2' 4월 공개 확정, 각본 완성도에 스즈키 료헤이 \"솔직히 쫄았다\" - nexduck.com",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYV0hCRzJBZU9GTjZyODBZWG9RRDU5LXVXb1lFN2JsdFlWMzRCMGxxY0k1QVRUbGQ0ZHpWZUE2MWtlLWlBcDlLNjhtaTRqVnVhYlNvd3BQMDZOUW9TQ05McndWT1FiUHdZWFlIMkQyeHFaVU9YSkJOdmtBMEU3dk0?oc=5",
+          "publishedAt": "2026-12-31T22:00:00.000Z",
+          "source": "nexduck.com"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "약한영웅",
+      "title": "약한영웅",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-13T21:47:21.000Z",
+      "latestAt": "2027-01-01T00:11:53.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "박지훈·최현욱·홍경, 웨이브 ‘약한영웅’ 출연 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zZUNDcG9FM21ja0ZhSlhIR2dqbjZDQXVyWjBQUnV3RTZjWktaUDNkai1ob0VyNnU0VmFDdHVaNFNBX3FWZEQwdlpDZERPaFBlR29mUA?oc=5",
+          "publishedAt": "2027-01-01T00:11:53.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "지금우리학교는",
       "title": "지금 우리 학교는",
       "events": [
@@ -52,6 +100,54 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KbzlRTmpZX3EyUnMtSmIwSjR1UGN2eXd1UFl1ZHJ4Qkc5bFFFbEZ4VFduSENUUHFlWnY5VTZuaGRINFY1RUkxTHcwcVFPUmRjMUhldw?oc=5",
           "publishedAt": "2026-12-31T17:03:56.000Z",
           "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "풀카운트",
+      "title": "풀카운트",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2027-01-01T03:19:47.000Z",
+      "latestAt": "2027-01-01T03:19:47.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "SBS 야구 드라마 ‘풀카운트’ 티저 공개, ‘스토브리그’ 명성 이을까? - 서울신문",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoSkdJekFRNUN6Z09ILWliZVhWd01BcWRSRXI1Sjc0V2ZabUpVc0NCOVZhM2xHbHJ6UFUyR3l5WDBaOWpjcXpEN2Z6aUpDckhmanZ3ZklwYnJWc3NVbFBuTG91aEtyWC1EQ19wVlhQdVdYYmM?oc=5",
+          "publishedAt": "2027-01-01T03:19:47.000Z",
+          "source": "서울신문"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "화폐개혁",
+      "title": "화폐개혁",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-27T23:04:57.000Z",
+      "latestAt": "2027-01-01T03:32:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "SBS ‘화폐개혁’ 티저 속 흙밭·도박장·빌딩숲…오만원권으로 엮은 허남준의 상속 게임 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oNWdwUEwzMDNBdDZsMm1HNExjb0h1UEs1b0ZaZzg0cHhjRWtuNVg3QzFtbERSaXE0YlNQZ3dNZXdldUotTnpFR19ycFBxSm1JWXdVc29B?oc=5",
+          "publishedAt": "2027-01-01T03:32:00.000Z",
+          "source": "위키트리"
         }
       ],
       "officialVideos": [],
