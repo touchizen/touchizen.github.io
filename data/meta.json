@@ -473,7 +473,7 @@
  },
  "BryceYuuu/RUN": {
   "description": "RUN · 润：中国护照持有人的海外移居手册。欧洲 36 国 111 条移民路线 + 13 个主要移民地区：数字游民签证、欧盟蓝卡、技术移民、留学转工作、创业自雇、投资居留，每条附官方来源，持续更新。",
-  "language": "Python"
+  "language": "JavaScript"
  },
  "BuilderIO/agent-native": {
   "description": "Apps that adapt to every person",
@@ -3643,6 +3643,10 @@
   "description": "🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time",
   "language": "Python"
  },
+ "babysor/UniThroat": {
+  "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
+  "language": "Rust"
+ },
  "babysor/UniversalThroat": {
   "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
   "language": "Rust"
@@ -6764,7 +6768,7 @@
   "language": null
  },
  "lymvista/DeskDive": {
-  "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+  "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
   "language": "Rust"
  },
  "lyogavin/airllm": {
