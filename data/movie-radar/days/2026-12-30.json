@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-31T17:07:24.544Z",
+  "updatedAt": "2027-01-01T00:07:35.254Z",
   "works": [
     {
       "key": "각성",
@@ -61,9 +61,15 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-29T23:26:00.000Z",
-      "latestAt": "2026-12-30T03:35:00.000Z",
-      "fresh": true,
+      "latestAt": "2026-12-30T04:47:00.000Z",
+      "fresh": false,
       "articles": [
+        {
+          "title": "‘혹하는 로맨스’ 정경호X전여빈, 2027년 볼빨간 어른들의 화끈한 리얼 연애담이 온다! 1차 티저 영상·티저 포스터 공개 - RNX뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VMUdTZlI3VW41dXh2S0M2NFBBemxKWlFzN0toeUEyaGJZM21aX2hPUjFjYnhjWmNPR0lWMTRhUWJTbnU3RHFCOW1hS3JsV0RhUExUcEt4WnlSZ3pnbTdnYnRjcw?oc=5",
+          "publishedAt": "2026-12-30T04:47:00.000Z",
+          "source": "RNX뉴스"
+        },
         {
           "title": "‘혹하는 로맨스’ 정경호, 눈물에 식은땀에 머리 위 김까지…포스터 속 증상 4종 정체 - 위키트리",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10YW83Qnk2ek9rUkdSY0o5VFM2SEFNV0o4RWdka3N1ZUdKMUczZzhoUUdPMlNvUEdlOXNoMzJfVk9qSlppMl9BbXZaS0tRRGRNeF9CU1l3?oc=5",
@@ -81,12 +87,6 @@
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RLW1yTkVPUVZsLS1HT0tUa3JuVWd5bVpHeEJmd2JUU1JySnQ3Tlpibm83YTVwdi1LdmYzZHNJOHlLMC0xbzNpYnhSYzRiN0U4VHpVSHpLYUVTeFl1Y3c?oc=5",
           "publishedAt": "2026-12-30T00:37:00.000Z",
           "source": "YTN"
-        },
-        {
-          "title": "정경호·전여빈, 티격태격하다 핑크빛 로맨스…'혹하는 로맨스' 티저 공개 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WUVFSa3NqMEFfYzVQRHNCNkRwbHh0bjVkNnJydzl3N1huNmt0ZXI1YTg5bjR3X2ZtMDNQMzRpLWpZTWduOFp5UDJKOG5EVzlySE1uVmJ4azVPN1lD?oc=5",
-          "publishedAt": "2026-12-29T23:26:00.000Z",
-          "source": "뉴스핌"
         }
       ],
       "officialVideos": [
@@ -333,8 +333,8 @@
         },
         {
           "title": "북한, 신작 액션영화 '적구종심에서' 예고편 공개 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NTldaQTRKVkdFMnJHdFNZZV9QSGlTQnNXQlNiRm5hZ3hXSllITWk0aDlnTHBvdFhfRU1JTDRzUGZzNzFnTmhFMUNGQjBkWXVZYndPTmJjUXpDaTI1X2MyadIBYEFVX3lxTE9NTldaQTRKVkdFMnJHdFNZZV9QSGlTQnNXQlNiRm5hZ3hXSllITWk0aDlnTHBvdFhfRU1JTDRzUGZzNzFnTmhFMUNGQjBkWXVZYndPTmJjUXpDaTI1X2MyaQ?oc=5",
-          "publishedAt": "2026-12-30T03:13:10.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16RmJVeUhSaU5fcXB0UjYtSDFJVFBQMWwtMUZ1bGxfby1LS2dkTm1PaHlBamZYcURPQUNxaXFKUnNISEtOQ0RVMWF6M3NpVGZISE1DUnkxbmRKelXSAWBBVV95cUxQRGI2dlR1Vzk1WmNGLU5ZUnl5VURHY1FyV1M2MlJGeUFIMlRwRnVvNXhuem1hRzRiY25lTzNWaFZ3dkpKUWNhTHNJWGJyWFpnVjRWS0wtbWlBdk9TdGwxOE0?oc=5",
+          "publishedAt": "2026-12-30T03:13:05.000Z",
           "source": "연합뉴스"
         }
       ],
@@ -649,6 +649,38 @@
       ],
       "officialVideos": [],
       "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "크로스2",
+      "title": "크로스 2",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "film",
+      "firstSeenAt": "2026-12-10T00:13:24.000Z",
+      "latestAt": "2026-12-30T03:01:23.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "[넷플릭스] '크로스 2', 글로벌 TOP 10 비영어 영화 2위…팀 케미 담은 비하인드 스틸 공개 - entersia.net",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkNzhGX3lBZTI0X05xVVZmU2pTZnRkN0lTX3hKcGFWYkxhcmd2X2xyYTRRckZXdHh2LWNfMWtJczh6VGV2U0Z4SjAxMzdZWkFqNkZv?oc=5",
+          "publishedAt": "2026-12-30T03:01:23.000Z",
+          "source": "entersia.net"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [
+        {
+          "videoId": "KMM8eh6fxo8",
+          "title": "🔥볼트론 실사화, '고질라X콩' 지리네ㄷㄷ🔥 스케일 진짜 미쳐버렸다는 《해외 블록버스터 라인업》 + 연말 개봉하는 '크로스 2'까지!",
+          "publishedAt": "2026-12-11T08:20:10.000Z",
+          "channel": "매드무비",
+          "url": "https://www.youtube.com/watch?v=KMM8eh6fxo8"
+        }
+      ],
       "score": 1
     }
   ]

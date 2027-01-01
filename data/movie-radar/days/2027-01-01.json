@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T00:07:35.254Z",
+  "works": [
+    {
+      "key": "미스터바코드",
+      "title": "미스터 바코드",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-22T23:01:34.000Z",
+      "latestAt": "2026-12-31T22:24:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "SBS ‘미스터 바코드’ 스페셜 티저 공개, 편의점 아저씨 김무열의 사이다 액션 예고 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85RGxmRlZOdXlSUjlrMG1ucmtyWE5fMmxCcVhCak90T2diUURRQTlDdXFvbzd2S3JuUWVfTE1nLV9HOXRLTUstMWZ2NFFiTHRMQ1Y5Z1Rn?oc=5",
+          "publishedAt": "2026-12-31T22:24:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "ysLFZhPTYBQ",
+          "title": "[스페셜 티저] 낮엔 편의점 아저씨, 밤엔 빌런 청소부! ‘힘순찐’ 히어로 김무열의 반전 이중생활_‘미스터 바코드’ 2027년 SBS 첫방송",
+          "publishedAt": "2026-12-31T15:35:34.000Z",
+          "channel": "SBS Drama",
+          "url": "https://www.youtube.com/watch?v=ysLFZhPTYBQ"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "지금우리학교는",
+      "title": "지금 우리 학교는",
+      "events": [
+        "production"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-25T14:38:32.000Z",
+      "latestAt": "2026-12-31T17:03:56.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "넷플릭스, ‘지금 우리 학교는’ 시즌2 제작 확정 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KbzlRTmpZX3EyUnMtSmIwSjR1UGN2eXd1UFl1ZHJ4Qkc5bFFFbEZ4VFduSENUUHFlWnY5VTZuaGRINFY1RUkxTHcwcVFPUmRjMUhldw?oc=5",
+          "publishedAt": "2026-12-31T17:03:56.000Z",
+          "source": "JTBC"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}
