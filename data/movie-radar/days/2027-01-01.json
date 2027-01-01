@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T06:38:14.988Z",
+  "updatedAt": "2027-01-01T17:17:29.281Z",
   "works": [
     {
       "key": "미스터바코드",
@@ -35,6 +35,116 @@
       "score": 2
     },
     {
+      "key": "아소카",
+      "title": "아소카",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2027-01-01T04:12:08.000Z",
+      "latestAt": "2027-01-01T04:12:08.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "아나킨과 어린 아소카, '아소카' 시즌 2 최종 예고편서 재회 - Hypebeast.KR",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDZlRjVaX0NCTmNGaEhrVzZJMlB4SGxPdFZSQXVFOFhXQWd1YjZEMzNzcUhWMGVPR1o0dGZuYVpGMTVOSDFlZDZaU21LT0hpdFNWRnA5Q1ZKUkpFODlydWxvYWFNWHlUb3N1ODd0cFdWZlA3ck9MV1Z2NlZyQUlnOEd0RUJ5bF8wV3ZyN0NBUHh6T2I0dVh6Mk1fZ3ZkM1NBOHNFdEYtdVU?oc=5",
+          "publishedAt": "2027-01-01T04:12:08.000Z",
+          "source": "Hypebeast.KR"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "S2V_U7j5PDY",
+          "title": "아소카 시즌 2｜한국 팬들을 위한 2027 새해 인사｜디즈니+",
+          "publishedAt": "2026-12-31T15:00:32.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=S2V_U7j5PDY"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "피라밋",
+      "title": "피라밋",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 2,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-21T23:02:17.000Z",
+      "latestAt": "2027-01-01T10:04:26.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "SBS ‘피라밋’ 스페셜 티저 공개…3조원 금융 피라밋 ‘에덴’ 등장 - 메디컬투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94TXlhcjAzczF3OFBfOElFVHkxZHBCSUREV25TZzJZVXU5bkRRekVNN1BOWVAzLWh3XzRLb0FEMThzWjQ0NlY2REJuTnk3UWFlQVNQek03SHR4aUlKV0lSaVBza2NCX3VOZm9BRQ?oc=5",
+          "publishedAt": "2027-01-01T10:04:26.000Z",
+          "source": "메디컬투데이"
+        },
+        {
+          "title": "윤계상, '2026 SBS 연기대상' 시상자로 깜짝 등장…'피라밋' 스페셜 티저 최초 공개 - 케이트렌디뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VSDZuTVNyQnMyT2xpSEpTd2ptVFJ6UTd0TzgzQUtHVzhWVFJ4Z1V0aTc1OW9HSjN1VTN2QnY4RGlldzhlMHRhRVNveGctTnA0QUpFaUVZaWloWDVMNWp4dW1hX0R2M3plQnI4MFN6UTE?oc=5",
+          "publishedAt": "2027-01-01T07:27:33.000Z",
+          "source": "케이트렌디뉴스"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "고막남친",
+      "title": "고막남친",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2027-01-01T00:59:00.000Z",
+      "latestAt": "2027-01-01T00:59:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "임영웅, 뜻밖의 친분 밝혀졌다 \"말없이 밥만 먹어도 편한 사이\"…새해 첫날 '고막남친' 출연 확정 - 텐아시아",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tajh5aEZ4UVJodFRRX0NpQW1pbG96aVU1eFR4UVdxN3ZpVFZhUFRQMDFsUkd2WktlZ2gtc2V4X2pFWHR4TXNxZ3NZTFJjMzFITXdaUHRqRFlrQ2M?oc=5",
+          "publishedAt": "2027-01-01T00:59:00.000Z",
+          "source": "텐아시아"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "단",
+      "title": "단",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2027-01-01T14:25:00.000Z",
+      "latestAt": "2027-01-01T14:25:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘버추얼 러브’ 이민호, 박규영 최애 ‘단’의 정체는 알고 보니 마왕 상사…티저 공개 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSGx2eW8ycnEyN1lJbXYxMmJTaDlWUVFPQ0MwYlVQTGNfOU9MUVRCYnA3dy15bnhYbS1zMkFIZUlIWFBEVzNmM0J2S2VSU1V3QXQySFFR?oc=5",
+          "publishedAt": "2027-01-01T14:25:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
       "key": "시티헌터2",
       "title": "시티헌터 2",
       "events": [
@@ -52,6 +162,30 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYV0hCRzJBZU9GTjZyODBZWG9RRDU5LXVXb1lFN2JsdFlWMzRCMGxxY0k1QVRUbGQ0ZHpWZUE2MWtlLWlBcDlLNjhtaTRqVnVhYlNvd3BQMDZOUW9TQ05McndWT1FiUHdZWFlIMkQyeHFaVU9YSkJOdmtBMEU3dk0?oc=5",
           "publishedAt": "2026-12-31T22:00:00.000Z",
           "source": "nexduck.com"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "악몽",
+      "title": "악몽",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-21T00:28:00.000Z",
+      "latestAt": "2027-01-01T09:34:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "김남길·이유미, 꿈속 자경단 ‘샌드맨’ 된다…SBS 새 드라마 ‘악몽’, 티저 공개 - 브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbmJPZW9PcWxyekxqYVZIYXBOMkZMcHgwTEN5SFpfRVB4RTczRG9hRjc3OHlTbk9meGRrNjFWVFEwVWYtTUhQWjVyanFKYVVmT25iUk5NUkFhdw?oc=5",
+          "publishedAt": "2027-01-01T09:34:00.000Z",
+          "source": "브릿지경제"
         }
       ],
       "officialVideos": [],
@@ -124,6 +258,30 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoSkdJekFRNUN6Z09ILWliZVhWd01BcWRSRXI1Sjc0V2ZabUpVc0NCOVZhM2xHbHJ6UFUyR3l5WDBaOWpjcXpEN2Z6aUpDckhmanZ3ZklwYnJWc3NVbFBuTG91aEtyWC1EQ19wVlhQdVdYYmM?oc=5",
           "publishedAt": "2027-01-01T03:19:47.000Z",
           "source": "서울신문"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "학폭의혹",
+      "title": "학폭 의혹",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2027-01-01T01:58:39.000Z",
+      "latestAt": "2027-01-01T01:58:39.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘학폭 의혹’ 황영웅, 강진청자축제 출연 확정에 재검토 청원 - 일요시사",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pQTl1c1gtQTFQTWhDekp2elZJTEs1NURUYm5vLW90OU1CX1lLNVFuZkRvYkZJVWUwNmd2a1A2SXNuM0JZVXBJN3hhUmQyZ1hhalFpdXpGSXZ0c3ZBbVo3TVc1MUdaUkJDdlpiRk4xX0hFdw?oc=5",
+          "publishedAt": "2027-01-01T01:58:39.000Z",
+          "source": "일요시사"
         }
       ],
       "officialVideos": [],
