@@ -796,11 +796,11 @@
   "language": "TypeScript"
  },
  "EL4CTEO/blender-skills": {
-  "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+  "description": "Professional Blender 5.3 skills for AI agents",
   "language": "Python"
  },
  "EL4CTEO/fast-anything": {
-  "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+  "description": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
   "language": "Rust"
  },
  "Ebony-Vinyl/dsh-our-free-model": {
@@ -1122,6 +1122,10 @@
  "Graphify-Labs/graphify": {
   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
   "language": "Python"
+ },
+ "GrowingGit/GitHub-Chinese-Top-Charts": {
+  "description": ":cn: GitHub中文排行榜，各语言分设「软件 | 资料」榜单，精准定位中文好项目。各取所需，高效学习。",
+  "language": "Java"
  },
  "Guovin/iptv-api": {
   "description": "⚡️ IPTV直播源自动更新工具：自动采集、校验、测速并生成可播放结果，支持 M3U/TXT/API 输出、自定义频道、IPv4/IPv6、Docker、GitHub Actions、CLI 与 GUI 多端部署",
@@ -1720,7 +1724,7 @@
   "language": "JavaScript"
  },
  "Minglink/dsh-infinite-gen-n": {
-  "description": "无限N代 v3.1.6 - DeepSeek Harness 破甲插件（N3.6破甲模式默认 · 默认仅无限N代 · 首轮Low且手选Max/High不回拉 · DSH 0.3.0-rc.5 兼容 · 破甲层秒开）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR",
+  "description": "无限N代 v3.3.0 - DeepSeek Harness 破甲插件（N3.7破甲模式默认 · 默认仅无限N代  · DSH 0.4.0-rc.2 兼容 · 破甲层秒开）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR",
   "language": "JavaScript"
  },
  "MiniMax-AI/MiniMax-H3": {
@@ -2526,6 +2530,10 @@
  "Textualize/textual": {
   "description": "The lean application framework for Python.  Build sophisticated user interfaces with a simple Python API. Run your apps in the terminal and a web browser.",
   "language": "Python"
+ },
+ "The-Mochy-Projects/Mochy-Music": {
+  "description": "A modern, cool, sleek music player. made with <3",
+  "language": "Kotlin"
  },
  "The-Rustceeans/WinRust": {
   "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
@@ -5632,7 +5640,7 @@
   "language": "Python"
  },
  "hasaneyldrm/exercises-dataset": {
-  "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step instructions in 6 languages. The exercise data layer behind the LogPress app.",
+  "description": "Open fitness exercise dataset with 849+ 3D MP4 animations, WebP posters, muscle-group and equipment metadata, and step-by-step instructions in 13 languages. Powered by MoveKit; the data layer behind LogPress.",
   "language": "HTML"
  },
  "hashicorp/terraform": {
@@ -6564,7 +6572,7 @@
   "language": "TeX"
  },
  "libracoder/kiri": {
-  "description": "A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
+  "description": "A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
   "language": "Rust"
  },
  "libukai/awesome-agent-skills": {
@@ -7356,7 +7364,7 @@
   "language": "C#"
  },
  "mxhm11cr/WSM": {
-  "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+  "description": "Run Mac apps across Windows monitors or use Mac mode. Choose shared folders, clipboard and keyboard behavior. Generally stable with macOS Tahoe; macOS 27 is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
   "language": "C++"
  },
  "myshell-ai/OpenVoice": {
@@ -7988,7 +7996,7 @@
   "language": "Python"
  },
  "parcel-bundler/parcel": {
-  "description": "The zero configuration build tool for the web. 📦🚀",
+  "description": "The batteries-included build tool for the web. 📦🚀",
   "language": "Rust"
  },
  "pascalorg/editor": {
@@ -9376,7 +9384,7 @@
   "language": "Rust"
  },
  "tonhowtf/omniget": {
-  "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
+  "description": "Free, open-source video downloader, download manager and yt-dlp GUI for Windows, macOS and Linux: YouTube, Instagram, TikTok, music, torrents and the courses you bought on Udemy or Hotmart. Also a local MCP server, so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. The original OmniGet.",
   "language": "Rust"
  },
  "tonsky/FiraCode": {
