@@ -1,7 +1,60 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T05:55:23.036Z",
+  "updatedAt": "2027-01-02T09:07:38.569Z",
   "works": [
+    {
+      "key": "가족계획",
+      "title": "가족계획",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T04:50:28.000Z",
+      "latestAt": "2027-01-02T04:20:06.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘가족계획’ 시즌2 5화 리뷰스틸 공개…배두나 압도적 존재감 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZ0NDR0x2Sl9oNDBVOXRUYkNkZkhvMXBxaTFNWEs3aW1kTzNTOEV4MWpkdUZkS1JhTWhMUkp2WTh2YW1saS1YbElHZG9XUkJSeUJXME1BVXFyc2M1ODJHTzlvc2xGODZEX19j0gFvQVVfeXFMTjcxcVFRLWYyendVMUQzR3RYS3R0SkUweXpLcGpHa0VaZ3Y0dmlmZlV3WmJzU3VvUEQ0VUJHRThncWJid3ZOZ0N6UjV4TGtKZmxCeFo4SU53YUlpdURKLTlVSnhTZkVsWHpaQm5kdzdB?oc=5",
+          "publishedAt": "2027-01-02T04:20:06.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "9JX9Btq3ddc",
+          "title": "내 혈육의 연애 ‘가족계획’ 시즌2",
+          "publishedAt": "2027-01-02T03:15:18.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=9JX9Btq3ddc"
+        },
+        {
+          "videoId": "5-zoNo_d7uE",
+          "title": "엄마 우리가 처리 할게요 ‘가족계획’ 시즌2",
+          "publishedAt": "2027-01-02T03:10:00.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=5-zoNo_d7uE"
+        },
+        {
+          "videoId": "HfOtL4a8HXA",
+          "title": "하나는 훈련, 둘은 작전 '가족계획' 시즌2 5화 하이라이트",
+          "publishedAt": "2027-01-02T03:05:20.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=HfOtL4a8HXA"
+        },
+        {
+          "videoId": "RHsm5mYLrfs",
+          "title": "진짜 광인이네 ‘가족계획’ 시즌2",
+          "publishedAt": "2027-01-02T03:00:01.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=RHsm5mYLrfs"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 5
+    },
     {
       "key": "자정결투",
       "title": "자정 결투",
@@ -20,6 +73,30 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4S1dtek53NGVzSWY1SGtxMFBpSVVlSUtENW5QUHpDTHNPV29oMUZGQnNMNXBBSXZfLXpKNWhqcWlKb1BJVjhlQTQ1NGhsbjZkWm9QaXRCdkNTLVV5UnVHbVl5Rml5eEo1eVpDb29XUkxzMHNlQ2ViT2hkWQ?oc=5",
           "publishedAt": "2027-01-02T02:12:12.000Z",
           "source": "VOCO News"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "지옥에서온판사2",
+      "title": "지옥에서 온 판사2",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T23:01:41.000Z",
+      "latestAt": "2027-01-02T06:44:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "SBS ‘지옥에서 온 판사2’ 티저 공개, 조은지 연출·조이수 극본으로 2027년 첫 방송 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKZzZNOGo2Ym5nb1BXMWhDSnVPZUJDOWdKa01aOXM3cERHWVZTaDJJNTVXSDJXM3hoblNySWVqTW83VFI0UXBXWENSUDV2QXNQMDU1SkpB?oc=5",
+          "publishedAt": "2027-01-02T06:44:00.000Z",
+          "source": "위키트리"
         }
       ],
       "officialVideos": [],
@@ -60,13 +137,13 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-21T23:02:17.000Z",
-      "latestAt": "2027-01-02T00:17:02.000Z",
+      "latestAt": "2027-01-02T00:17:00.000Z",
       "fresh": false,
       "articles": [
         {
           "title": "손우현, '피라밋' 출연 확정⋯강한나 옆 지킨다 - 조이뉴스24",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WY2RYR0J5XzdpTXlUaVRZLThnT19xMzNSVzBjTXNybHVkOUxiYnNTQzBkdDhlcFNmTjQ3LU5pZVBmR1JvRUhxQUNCbklMdWc?oc=5",
-          "publishedAt": "2027-01-02T00:17:02.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GSmVGUHRLTk95dnhtb0xVTXp5MzZ3ckw5SlVVVzB6TDZXRE5IQUxJVUJYN0tiZXNFTTlPQU9DWmh3Yi1Hd1c4Y1dNUmhVVzg?oc=5",
+          "publishedAt": "2027-01-02T00:17:00.000Z",
           "source": "조이뉴스24"
         }
       ],

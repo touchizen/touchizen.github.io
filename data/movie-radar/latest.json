@@ -1,7 +1,74 @@
 {
-  "generatedAt": "2027-01-02T05:55:23.036Z",
+  "generatedAt": "2027-01-02T09:07:38.569Z",
   "windowHours": 48,
   "works": [
+    {
+      "key": "가족계획",
+      "title": "가족계획",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-22T04:50:28.000Z",
+      "latestAt": "2027-01-02T04:20:06.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "‘가족계획’ 시즌2 5화 리뷰스틸 공개…배두나 압도적 존재감 - 한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZ0NDR0x2Sl9oNDBVOXRUYkNkZkhvMXBxaTFNWEs3aW1kTzNTOEV4MWpkdUZkS1JhTWhMUkp2WTh2YW1saS1YbElHZG9XUkJSeUJXME1BVXFyc2M1ODJHTzlvc2xGODZEX19j0gFvQVVfeXFMTjcxcVFRLWYyendVMUQzR3RYS3R0SkUweXpLcGpHa0VaZ3Y0dmlmZlV3WmJzU3VvUEQ0VUJHRThncWJid3ZOZ0N6UjV4TGtKZmxCeFo4SU53YUlpdURKLTlVSnhTZkVsWHpaQm5kdzdB?oc=5",
+          "publishedAt": "2027-01-02T04:20:06.000Z",
+          "source": "한스경제"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "9JX9Btq3ddc",
+          "title": "내 혈육의 연애 ‘가족계획’ 시즌2",
+          "publishedAt": "2027-01-02T03:15:18.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=9JX9Btq3ddc"
+        },
+        {
+          "videoId": "5-zoNo_d7uE",
+          "title": "엄마 우리가 처리 할게요 ‘가족계획’ 시즌2",
+          "publishedAt": "2027-01-02T03:10:00.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=5-zoNo_d7uE"
+        },
+        {
+          "videoId": "HfOtL4a8HXA",
+          "title": "하나는 훈련, 둘은 작전 '가족계획' 시즌2 5화 하이라이트",
+          "publishedAt": "2027-01-02T03:05:20.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=HfOtL4a8HXA"
+        },
+        {
+          "videoId": "RHsm5mYLrfs",
+          "title": "진짜 광인이네 ‘가족계획’ 시즌2",
+          "publishedAt": "2027-01-02T03:00:01.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=RHsm5mYLrfs"
+        },
+        {
+          "videoId": "3AJQzvAgWUg",
+          "title": "새해 복 많이 받으세요 ‘가족계획 시즌2’",
+          "publishedAt": "2027-01-01T01:00:15.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=3AJQzvAgWUg"
+        },
+        {
+          "videoId": "03BvHlEWmDc",
+          "title": "할아버지의 가족계획이 시작된다 ‘가족계획’ 시즌2 선공개 영상",
+          "publishedAt": "2026-12-31T11:00:39.000Z",
+          "channel": "쿠팡플레이",
+          "url": "https://www.youtube.com/watch?v=03BvHlEWmDc"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 7
+    },
     {
       "key": "피라밋",
       "title": "피라밋",
@@ -13,13 +80,13 @@
       "official": false,
       "kind": "drama",
       "firstSeenAt": "2026-12-21T23:02:17.000Z",
-      "latestAt": "2027-01-02T00:17:02.000Z",
+      "latestAt": "2027-01-02T00:17:00.000Z",
       "fresh": false,
       "articles": [
         {
           "title": "손우현, '피라밋' 출연 확정⋯강한나 옆 지킨다 - 조이뉴스24",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WY2RYR0J5XzdpTXlUaVRZLThnT19xMzNSVzBjTXNybHVkOUxiYnNTQzBkdDhlcFNmTjQ3LU5pZVBmR1JvRUhxQUNCbklMdWc?oc=5",
-          "publishedAt": "2027-01-02T00:17:02.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GSmVGUHRLTk95dnhtb0xVTXp5MzZ3ckw5SlVVVzB6TDZXRE5IQUxJVUJYN0tiZXNFTTlPQU9DWmh3Yi1Hd1c4Y1dNUmhVVzg?oc=5",
+          "publishedAt": "2027-01-02T00:17:00.000Z",
           "source": "조이뉴스24"
         },
         {
@@ -38,6 +105,110 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 3
+    },
+    {
+      "key": "시고르아모르",
+      "title": "시고르 아모르",
+      "events": [
+        "poster",
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2026-12-23T00:55:29.000Z",
+      "latestAt": "2026-12-31T12:10:36.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "김지훈 X 박주현 두 남녀의 시장통 로맨스 '시고르 아모르' 메인 포스터 & 티저 예고편 공개! - 연예투데이뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jSnJmVDZMbkpReHVudFk0bktWLTdySlQ4SXBvNlJISUNIRWJWeUt0aTR2WE9SNXpmUER2ZmJyTmI4eDUzLVJaMWVSR0NKbTg1Y0dLNzdXVktsb0ZINVhnU29xYUwtX0XSAWtBVV95cUxOV0JzUDJ0YXZEazNlR0ZmYVROdmtOVFBFc0V0U3Jvc0N3WXRUYjZlcjF1SmEzRmNpRU45QWl6SWsyNlRGMXg1THRPamQ4U1NIbmlqSG4yYndVVXYyajg0dWZlYVZrbHVydlZyVQ?oc=5",
+          "publishedAt": "2026-12-31T12:10:36.000Z",
+          "source": "연예투데이뉴스"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "mGB_1JdhZjY",
+          "title": "시고르 아모르 | 자자, 여러분 D-7입니다! | 디즈니+",
+          "publishedAt": "2026-12-28T07:00:01.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=mGB_1JdhZjY"
+        },
+        {
+          "videoId": "ngb4lgUcXAk",
+          "title": "시고르 아모르 | 티저 예고편 | 디즈니+",
+          "publishedAt": "2026-12-28T00:00:21.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=ngb4lgUcXAk"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 3
+    },
+    {
+      "key": "단",
+      "title": "단",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2027-01-01T14:25:00.000Z",
+      "latestAt": "2027-01-01T14:25:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "‘버추얼 러브’ 이민호, 박규영 최애 ‘단’의 정체는 알고 보니 마왕 상사…티저 공개 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSGx2eW8ycnEyN1lJbXYxMmJTaDlWUVFPQ0MwYlVQTGNfOU9MUVRCYnA3dy15bnhYbS1zMkFIZUlIWFBEVzNmM0J2S2VSU1V3QXQySFFR?oc=5",
+          "publishedAt": "2027-01-01T14:25:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "XSTLc2Jzruk",
+          "title": "현혹되기까지 단 일주일🔥| [현혹] 공개 D-7 카운트다운 | 디즈니+",
+          "publishedAt": "2026-12-30T01:00:21.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=XSTLc2Jzruk"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
+    },
+    {
+      "key": "아소카",
+      "title": "아소카",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2027-01-01T04:12:08.000Z",
+      "latestAt": "2027-01-01T04:12:08.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "아나킨과 어린 아소카, '아소카' 시즌 2 최종 예고편서 재회 - Hypebeast.KR",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDZlRjVaX0NCTmNGaEhrVzZJMlB4SGxPdFZSQXVFOFhXQWd1YjZEMzNzcUhWMGVPR1o0dGZuYVpGMTVOSDFlZDZaU21LT0hpdFNWRnA5Q1ZKUkpFODlydWxvYWFNWHlUb3N1ODd0cFdWZlA3ck9MV1Z2NlZyQUlnOEd0RUJ5bF8wV3ZyN0NBUHh6T2I0dVh6Mk1fZ3ZkM1NBOHNFdEYtdVU?oc=5",
+          "publishedAt": "2027-01-01T04:12:08.000Z",
+          "source": "Hypebeast.KR"
+        }
+      ],
+      "officialVideos": [
+        {
+          "videoId": "S2V_U7j5PDY",
+          "title": "아소카 시즌 2｜한국 팬들을 위한 2027 새해 인사｜디즈니+",
+          "publishedAt": "2026-12-31T15:00:32.000Z",
+          "channel": "Disney Plus Korea",
+          "url": "https://www.youtube.com/watch?v=S2V_U7j5PDY"
+        }
+      ],
+      "competitorVideos": [],
+      "score": 2
     },
     {
       "key": "화폐개혁",
@@ -98,6 +269,30 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 2
+    },
+    {
+      "key": "지옥에서온판사2",
+      "title": "지옥에서 온 판사2",
+      "events": [
+        "trailer"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-23T23:01:41.000Z",
+      "latestAt": "2027-01-02T06:44:00.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "SBS ‘지옥에서 온 판사2’ 티저 공개, 조은지 연출·조이수 극본으로 2027년 첫 방송 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKZzZNOGo2Ym5nb1BXMWhDSnVPZUJDOWdKa01aOXM3cERHWVZTaDJJNTVXSDJXM3hoblNySWVqTW83VFI0UXBXWENSUDV2QXNQMDU1SkpB?oc=5",
+          "publishedAt": "2027-01-02T06:44:00.000Z",
+          "source": "위키트리"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
     },
     {
       "key": "자정결투",
@@ -290,76 +485,9 @@
       "officialVideos": [],
       "competitorVideos": [],
       "score": 1
-    },
-    {
-      "key": "극장판짱구는못말려",
-      "title": "극장판 짱구는 못말려",
-      "events": [
-        "poster"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-31T08:04:21.000Z",
-      "latestAt": "2026-12-31T08:04:21.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "'극장판 짱구는 못말려' 5주차 특전은 포스터 - 톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJR3FuTWNZUERqdTJTc0drbzFhUHlSMUF0VG9aREZ5SW5NRnZLVjUwUkJIdWpVbDRlak94WURqZjV1QllDTG5nQzdHbm1ENFRnNF8wWExYY0NScGlVR2NoZVVQVGlVVXVsbUVjSHNsRWtIUQ?oc=5",
-          "publishedAt": "2026-12-31T08:04:21.000Z",
-          "source": "톱스타뉴스"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
-    },
-    {
-      "key": "액션영화",
-      "title": "액션영화",
-      "events": [
-        "trailer"
-      ],
-      "sourceCount": 1,
-      "official": false,
-      "kind": "film",
-      "firstSeenAt": "2026-12-31T07:13:56.000Z",
-      "latestAt": "2026-12-31T07:13:56.000Z",
-      "fresh": true,
-      "articles": [
-        {
-          "title": "북한, 신작 '액션영화' 예고편 공개…영화로도 '적대적 두 국가' 부각 - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wUXdXQlBrVXZqQXdsNDNMZmdwbXhQeWxMYmdXeW54YzRSZGJWRmM0QmljUWlVeGpkQ09Ga3NzeGpSM0cxamNfakE3cUVkTDlKdW1xSENfcDk4UQ?oc=5",
-          "publishedAt": "2026-12-31T07:13:56.000Z",
-          "source": "뉴스1"
-        }
-      ],
-      "officialVideos": [],
-      "competitorVideos": [],
-      "score": 1
     }
   ],
-  "errors": [
-    "CJ ENM Movie: HTTP 503",
-    "롯데엔터테인먼트: HTTP 503",
-    "쇼박스: HTTP 503",
-    "플러스엠: HTTP 503",
-    "바이포엠스튜디오: HTTP 503",
-    "Netflix Korea: HTTP 503",
-    "Disney Plus Korea: HTTP 503",
-    "TVING: HTTP 503",
-    "쿠팡플레이: HTTP 503",
-    "wavve: HTTP 503",
-    "tvN DRAMA: HTTP 503",
-    "KBS Drama: HTTP 503",
-    "MBCdrama: HTTP 503",
-    "JTBC Drama: HTTP 503",
-    "ENA DRAMA: HTTP 503",
-    "ENA: HTTP 503",
-    "스튜디오지니: HTTP 503",
-    "매드무비: HTTP 503"
-  ],
+  "errors": [],
   "seen": {
     "2027": "2026-12-08T04:06:11.000Z",
     "리갈하이": "2026-12-05T04:50:10.000Z",
@@ -661,8 +789,8 @@
     "풀카운트": "2027-01-01T03:19:47.000Z",
     "아소카": "2027-01-01T04:12:08.000Z",
     "단": "2027-01-01T14:25:00.000Z",
-    "자정결투": "2027-01-02T02:12:12.000Z",
-    "탤런트전도연이잘하겠어": "2027-01-01T22:00:00.000Z"
+    "탤런트전도연이잘하겠어": "2027-01-01T22:00:00.000Z",
+    "자정결투": "2027-01-02T02:12:12.000Z"
   },
   "lastSeen": {
     "2027": "2026-12-09T11:07:08.699Z",
@@ -762,7 +890,7 @@
     "로맨틱컴퓨터": "2026-12-14T13:53:43.872Z",
     "블러드액스": "2026-12-15T00:07:34.933Z",
     "범죄도시5": "2026-12-19T09:07:40.422Z",
-    "약한영웅": "2027-01-02T05:55:23.036Z",
+    "약한영웅": "2027-01-02T09:07:38.569Z",
     "감옥의맛": "2026-12-27T16:02:30.977Z",
     "웨어울프": "2026-12-16T00:07:30.084Z",
     "2026mbc가요대제전": "2026-12-14T00:08:02.337Z",
@@ -851,7 +979,7 @@
     "채드파워스": "2026-12-21T09:07:39.620Z",
     "초호화": "2026-12-22T16:39:33.937Z",
     "유퀴즈": "2026-12-22T16:39:33.937Z",
-    "악몽": "2027-01-02T05:55:23.036Z",
+    "악몽": "2027-01-02T09:07:38.569Z",
     "구미호뎐연의시작": "2026-12-22T00:07:36.904Z",
     "더서드페어런트": "2026-12-23T00:07:37.465Z",
     "쇼맨쉽시즌2더무비": "2026-12-23T16:30:01.822Z",
@@ -859,25 +987,25 @@
     "109876543210": "2026-12-22T09:07:36.482Z",
     "검은악마": "2026-12-22T09:07:36.482Z",
     "엑소시스트마터스": "2026-12-23T16:30:01.822Z",
-    "피라밋": "2027-01-02T05:55:23.036Z",
+    "피라밋": "2027-01-02T09:07:38.569Z",
     "실연당한사람들을위한일곱시조찬모임": "2026-12-23T16:30:01.822Z",
     "터치미낫": "2027-01-01T00:07:35.254Z",
     "이거로저맞지": "2026-12-24T00:07:36.606Z",
-    "가족계획": "2027-01-01T17:17:29.281Z",
+    "가족계획": "2027-01-02T09:07:38.569Z",
     "슈퍼펫원더독vs데빌캣": "2026-12-23T09:07:40.516Z",
     "내가죄인이오": "2026-12-24T00:07:36.606Z",
     "가족계획2": "2026-12-31T00:07:38.499Z",
     "젤다의전설": "2026-12-26T09:07:40.762Z",
     "마침내성리": "2027-01-01T06:38:14.988Z",
     "극장판브레드이발소브레드와윌크의타임머신": "2026-12-24T16:24:03.104Z",
-    "미스터바코드": "2027-01-02T05:55:23.036Z",
+    "미스터바코드": "2027-01-02T09:07:38.569Z",
     "환승연애5": "2026-12-23T09:07:40.516Z",
     "구기동프렌즈2": "2026-12-24T16:24:03.104Z",
     "효녀구복이": "2027-01-01T17:17:29.281Z",
     "드립걸즈2027": "2026-12-23T05:50:57.526Z",
     "발레리나": "2027-01-01T06:38:14.988Z",
     "티저는분위기본예고편은이야기": "2026-12-25T00:07:36.579Z",
-    "시고르아모르": "2027-01-01T17:17:29.281Z",
+    "시고르아모르": "2027-01-02T09:07:38.569Z",
     "러브액츄얼리": "2026-12-25T05:48:48.429Z",
     "신랑수업결혼할결심": "2026-12-25T00:07:36.579Z",
     "은혜로운": "2026-12-25T05:48:48.429Z",
@@ -896,7 +1024,7 @@
     "결혼할결심": "2026-12-25T16:29:31.265Z",
     "애니씽벗고스트": "2026-12-26T05:42:22.285Z",
     "한일무당전": "2026-12-25T16:29:31.265Z",
-    "지옥에서온판사2": "2026-12-26T00:07:48.284Z",
+    "지옥에서온판사2": "2027-01-02T09:07:38.569Z",
     "가토": "2026-12-26T15:39:20.617Z",
     "최종악장울려라유포니엄": "2026-12-24T16:24:03.104Z",
     "히든싱어9": "2026-12-26T05:42:22.285Z",
@@ -918,7 +1046,7 @@
     "모래먼지속에서": "2026-12-29T09:07:34.751Z",
     "6시내고향": "2026-12-29T17:10:02.360Z",
     "투피스": "2026-12-31T00:07:38.499Z",
-    "화폐개혁": "2027-01-02T05:55:23.036Z",
+    "화폐개혁": "2027-01-02T09:07:38.569Z",
     "더스팟": "2027-01-01T00:07:35.254Z",
     "빛을따라가면": "2026-12-30T09:07:38.997Z",
     "럭키금순": "2026-12-30T06:03:45.554Z",
@@ -950,13 +1078,13 @@
     "프레쉬맨": "2027-01-01T17:17:29.281Z",
     "액션영화": "2027-01-02T05:55:23.036Z",
     "극장판짱구는못말려": "2027-01-02T05:55:23.036Z",
-    "시티헌터2": "2027-01-02T05:55:23.036Z",
-    "고막남친": "2027-01-02T05:55:23.036Z",
-    "학폭의혹": "2027-01-02T05:55:23.036Z",
-    "풀카운트": "2027-01-02T05:55:23.036Z",
-    "아소카": "2027-01-01T17:17:29.281Z",
-    "단": "2027-01-01T17:17:29.281Z",
-    "자정결투": "2027-01-02T05:55:23.036Z",
-    "탤런트전도연이잘하겠어": "2027-01-02T05:55:23.036Z"
+    "시티헌터2": "2027-01-02T09:07:38.569Z",
+    "고막남친": "2027-01-02T09:07:38.569Z",
+    "학폭의혹": "2027-01-02T09:07:38.569Z",
+    "풀카운트": "2027-01-02T09:07:38.569Z",
+    "아소카": "2027-01-02T09:07:38.569Z",
+    "단": "2027-01-02T09:07:38.569Z",
+    "탤런트전도연이잘하겠어": "2027-01-02T09:07:38.569Z",
+    "자정결투": "2027-01-02T09:07:38.569Z"
   }
 }
