@@ -1325,7 +1325,7 @@
  },
  "InukaAsith/TwinDesk": {
   "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
-  "language": "JavaScript"
+  "language": "C++"
  },
  "ItsNotRexed/Leonida": {
   "description": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6",
@@ -3466,6 +3466,10 @@
  "arman-bd/guppylm": {
   "description": "A ~9M parameter LLM that talks like a small fish.",
   "language": "Python"
+ },
+ "artemnovitckii/claude-animation-skills": {
+  "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+  "language": "HTML"
  },
  "arvids-unavailable/openGym": {
   "description": "https://github.com/DuarteSantos8/openGym",
@@ -7228,7 +7232,7 @@
   "language": "Python"
  },
  "mjmirza/app-store-compliance": {
-  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 122 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 149 documented rejection patterns and fixes, privacy manifest and Data safety checks, 122 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
   "language": "Shell"
  },
  "mksglu/context-mode": {
@@ -7314,6 +7318,10 @@
  "mrdoob/three.js": {
   "description": "JavaScript 3D Library.",
   "language": "JavaScript"
+ },
+ "mrnote-ai/MRNote": {
+  "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+  "language": "TypeScript"
  },
  "mromidev/claude-animated-shorts": {
   "description": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
@@ -7812,7 +7820,7 @@
   "language": "Svelte"
  },
  "openBitFun/OpenBitFun": {
-  "description": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.",
+  "description": "An open-source, distributed AI workspace that brings your favorite agents, projects, and devices together. Build software, create content, and automate everyday work from anywhere.",
   "language": "Rust"
  },
  "openJiuwen-ai/jiuwenswarm": {
@@ -8128,7 +8136,7 @@
   "language": null
  },
  "physicsdolphin/nv-uefi-unlocker": {
-  "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+  "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
   "language": "Rust"
  },
  "pi-hole/pi-hole": {
@@ -8828,7 +8836,7 @@
   "language": "Shell"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "4,098+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "language": "Python"
  },
  "siddharthvaddem/openscreen": {
