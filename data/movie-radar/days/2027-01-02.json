@@ -1,0 +1,78 @@
+{
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02T05:55:23.036Z",
+  "works": [
+    {
+      "key": "자정결투",
+      "title": "자정 결투",
+      "events": [
+        "still"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2027-01-02T02:12:12.000Z",
+      "latestAt": "2027-01-02T02:12:12.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "HBO '해리 포터' 드라마 3화 '자정 결투' 스틸 13장 공개, 스네이프의 포션 수업 장면 최초 공개 - VOCO News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4S1dtek53NGVzSWY1SGtxMFBpSVVlSUtENW5QUHpDTHNPV29oMUZGQnNMNXBBSXZfLXpKNWhqcWlKb1BJVjhlQTQ1NGhsbjZkWm9QaXRCdkNTLVV5UnVHbVl5Rml5eEo1eVpDb29XUkxzMHNlQ2ViT2hkWQ?oc=5",
+          "publishedAt": "2027-01-02T02:12:12.000Z",
+          "source": "VOCO News"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "탤런트전도연이잘하겠어",
+      "title": "탤런트 전도연이 잘 하겠어?",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "unknown",
+      "firstSeenAt": "2027-01-01T22:00:00.000Z",
+      "latestAt": "2027-01-01T22:00:00.000Z",
+      "fresh": true,
+      "articles": [
+        {
+          "title": "“탤런트 전도연이 잘 하겠어?” 모두가 우려한 캐스팅...데뷔작 흥행 결과는? - 한국일보",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SRlpKVzBwajEzWU0zOWFOVU5oOUY2UThZNnpMYVFWZ1hTMW03c0ZyYWQ0T3g1NzZMZUdwSWEtbU8yUFJGcERGY1RYUlEzT3RrYlRWeGVyN3pwVE9wNUV5U2xpd01Fbld2NTEtZ3NB0gFzQVVfeXFMT2ljNUxVV0c1OVR5U2dUWWJoZXZYcTAzTnBPdUJMNi01MDJva3ZxMG8tZzdwM0pOOHJXejREang5cklDQ1o0bzA1dEdTRnc0anpwQU5ZdmpZYXJaUTA5cWhMYzJhbnRnb0hwdTNQME9jajNQbw?oc=5",
+          "publishedAt": "2027-01-01T22:00:00.000Z",
+          "source": "한국일보"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    },
+    {
+      "key": "피라밋",
+      "title": "피라밋",
+      "events": [
+        "casting"
+      ],
+      "sourceCount": 1,
+      "official": false,
+      "kind": "drama",
+      "firstSeenAt": "2026-12-21T23:02:17.000Z",
+      "latestAt": "2027-01-02T00:17:02.000Z",
+      "fresh": false,
+      "articles": [
+        {
+          "title": "손우현, '피라밋' 출연 확정⋯강한나 옆 지킨다 - 조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WY2RYR0J5XzdpTXlUaVRZLThnT19xMzNSVzBjTXNybHVkOUxiYnNTQzBkdDhlcFNmTjQ3LU5pZVBmR1JvRUhxQUNCbklMdWc?oc=5",
+          "publishedAt": "2027-01-02T00:17:02.000Z",
+          "source": "조이뉴스24"
+        }
+      ],
+      "officialVideos": [],
+      "competitorVideos": [],
+      "score": 1
+    }
+  ]
+}
