@@ -4,7 +4,7 @@
   "language": "Python"
  },
  "0x0funky/agent-sprite-forge": {
-  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
   "language": "Python"
  },
  "0xAX/linux-insides": {
@@ -424,7 +424,7 @@
   "language": "C++"
  },
  "BaaRai/ARTEX": {
-  "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+  "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
   "language": "Go"
  },
  "BehiSecc/awesome-claude-skills": {
@@ -561,6 +561,10 @@
  },
  "Chunyu33/light-c": {
   "description": "A free, minimalist, lightweight, and high-performance C-drive cleanup tool.",
+  "language": "Rust"
+ },
+ "Clash-Projects/LastWave-Desktop": {
+  "description": "YouTube Client built with Rust & Tauri - infinite customization via community plugins.",
   "language": "Rust"
  },
  "Clash-Projects/LastWave-Native": {
@@ -707,6 +711,10 @@
   "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
   "language": "JavaScript"
  },
+ "DeadInternetStudios/wet-pixels": {
+  "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+  "language": "Python"
+ },
  "DeanChensj/jiangshan-map": {
   "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
   "language": "JavaScript"
@@ -800,7 +808,7 @@
   "language": "Python"
  },
  "EL4CTEO/fast-anything": {
-  "description": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
+  "description": "Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents.",
   "language": "Rust"
  },
  "Ebony-Vinyl/dsh-our-free-model": {
@@ -976,7 +984,7 @@
   "language": "JavaScript"
  },
  "FortoGraphy/prism-download-manager": {
-  "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+  "description": "Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
   "language": "Rust"
  },
  "FoundZiGu/GuJumpgate": {
@@ -3644,7 +3652,7 @@
   "language": "Python"
  },
  "babysor/UniThroat": {
-  "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
+  "description": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
   "language": "Rust"
  },
  "babysor/UniversalThroat": {
@@ -4894,6 +4902,10 @@
  "evanw/esbuild": {
   "description": "An extremely fast bundler for the web",
   "language": "Go"
+ },
+ "everettjf/PocketNT": {
+  "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+  "language": "C++"
  },
  "every-app/open-seo": {
   "description": "Open source alternative to Semrush and Ahrefs",
@@ -7695,6 +7707,10 @@
   "description": "Self-hosted AI workspace. ",
   "language": "Python"
  },
+ "offhive/nectarlink": {
+  "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+  "language": "Rust"
+ },
  "ohmyzsh/ohmyzsh": {
   "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
   "language": "Shell"
@@ -8697,7 +8713,7 @@
  },
  "seedds/nxnative": {
   "description": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)",
-  "language": "Objective-C"
+  "language": "Python"
  },
  "serenakeyitan/awesome-notebookLM-prompts": {
   "description": "A curated collection of the strongest NotebookLM slide prompts sourced from the real creative underground . Your go-to resource for AI powerpoint :P",
@@ -9496,7 +9512,7 @@
   "language": "Rust"
  },
  "tt-a1i/archify": {
-  "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+  "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
   "language": "JavaScript"
  },
  "tutti-os/tutti": {
@@ -9999,6 +10015,10 @@
   "description": "",
   "language": "HTML"
  },
+ "wondelai/skills": {
+  "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+  "language": "Shell"
+ },
  "wrong-nebula/forma": {
   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
   "language": "Rust"
@@ -10353,6 +10373,10 @@
  },
  "zheznanohana/nekodrop": {
   "description": "One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。",
+  "language": "Rust"
+ },
+ "zhinea/tinydroid": {
+  "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
   "language": "Rust"
  },
  "zhishile/codex-auth-helper": {
